@@ -4,7 +4,7 @@
 <line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
 <rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
 <text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 21</text>
-<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.2" font-weight="700" fill="#0F172A">Causal Inference DAG: Confounder, Mediator &amp;amp; Collider</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.2" font-weight="700" fill="#0F172A">Causal Inference DAG: Confounder, Mediator &amp; Collider</text>
 <text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.6" fill="#64748B">Pearl structural causal model contrasting backdoor adjustment vs. do(X) intervention graph</text>
 <rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
 <text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">ECONOMICS / CAUSAL · #229</text>
@@ -27,12 +27,12 @@
 <text x="388.0" y="570.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">C (Collider)</text>
 <text x="388.0" y="589.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">selection bias</text>
 <text x="388.0" y="533" font-family="Menlo, Consolas, monospace" font-size="9.3" font-weight="600" fill="#CC79A7" text-anchor="middle">DO NOT COND.</text>
-<line x1="220" y1="292" x2="220" y2="379" stroke="#E69F00" stroke-width="1.8"/><polygon points="220,384 216.4,378 223.6,378" fill="#E69F00"/>
-<line x1="556" y1="292" x2="556" y2="379" stroke="#E69F00" stroke-width="1.8"/><polygon points="556,384 552.4,378 559.6,378" fill="#E69F00"/>
+<line x1="330" y1="292" x2="224.2" y2="380.5" stroke="#E69F00" stroke-width="1.8"/><polygon points="220,384 226.9,382.9 222.3,377.4" fill="#E69F00"/>
+<line x1="446" y1="292" x2="551.8" y2="380.5" stroke="#E69F00" stroke-width="1.8"/><polygon points="556,384 553.7,377.4 549.1,382.9" fill="#E69F00"/>
 <line x1="276" y1="419" x2="311" y2="419" stroke="#009E73" stroke-width="1.9"/><polygon points="316,419 310,415.4 310,422.6" fill="#009E73"/>
 <line x1="464" y1="419" x2="499" y2="419" stroke="#009E73" stroke-width="1.9"/><polygon points="504,419 498,415.4 498,422.6" fill="#009E73"/>
-<line x1="220" y1="454" x2="220" y2="536" stroke="#CC79A7" stroke-width="1.5" stroke-dasharray="5,3"/><polygon points="220,540 217.0,535 223.0,535" fill="#CC79A7"/>
-<line x1="556" y1="454" x2="556" y2="536" stroke="#CC79A7" stroke-width="1.5" stroke-dasharray="5,3"/><polygon points="556,540 553.0,535 559.0,535" fill="#CC79A7"/>
+<line x1="220" y1="454" x2="325.6" y2="536.6" stroke="#CC79A7" stroke-width="1.5" stroke-dasharray="5,3"/><polygon points="330,540 327.4,533.5 323.0,539.1" fill="#CC79A7"/>
+<line x1="556" y1="454" x2="450.4" y2="536.6" stroke="#CC79A7" stroke-width="1.5" stroke-dasharray="5,3"/><polygon points="446,540 453.0,539.1 448.6,533.5" fill="#CC79A7"/>
 <rect x="792" y="142" width="680" height="528" rx="6" fill="#ECFDF5" stroke="#009E73" stroke-width="1.6"/>
 <text x="816" y="176" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#009E73">(b) Interventional Graph under do(X) (Backdoor Cut)</text>
 <rect x="1032" y="224" width="200" height="68" rx="5" fill="#FFFFFF" stroke="#E69F00" stroke-width="1.4"/>
@@ -50,7 +50,7 @@
 <text x="1336.0" y="434.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">E[Y | do(X)]</text>
 <line x1="1032" y1="292" x2="964" y2="384" stroke="#D55E00" stroke-width="1.4" stroke-dasharray="4,4"/>
 <text x="976" y="338" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18" font-weight="800" fill="#D55E00">✂</text>
-<line x1="1300" y1="292" x2="1300" y2="379" stroke="#E69F00" stroke-width="1.6"/><polygon points="1300,384 1296.4,378 1303.6,378" fill="#E69F00"/>
+<line x1="1232" y1="292" x2="1296.7" y2="379.6" stroke="#E69F00" stroke-width="1.6"/><polygon points="1300,384 1299.3,377.0 1293.5,381.3" fill="#E69F00"/>
 <line x1="1020" y1="419" x2="1055" y2="419" stroke="#009E73" stroke-width="2.2"/><polygon points="1060,419 1054,415.4 1054,422.6" fill="#009E73"/>
 <line x1="1208" y1="419" x2="1243" y2="419" stroke="#009E73" stroke-width="2.2"/><polygon points="1248,419 1242,415.4 1242,422.6" fill="#009E73"/>
 <rect x="842" y="534" width="582" height="78" rx="5" fill="#FFFFFF" stroke="#009E73" stroke-width="1.3"/>

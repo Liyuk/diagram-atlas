@@ -14,25 +14,27 @@
 <rect x="560" y="178" width="3" height="74" rx="1.5" fill="#0F172A"/>
 <text x="574" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Cayman / US Delaware HoldCo</text>
 <text x="574" y="222" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">HoldCo · ESOP Vehicle · IP Ownership</text>
-<line x1="222" y1="252" x2="222" y2="271.5" stroke="#2B5CE6" stroke-width="1.8"/><polygon points="222,276 218.425,270.5 225.575,270.5" fill="#2B5CE6"/>
+<line x1="760" y1="252" x2="760" y2="262" stroke="#64748B" stroke-width="1.8"/>
+<line x1="222" y1="262" x2="1290" y2="262" stroke="#64748B" stroke-width="1.8"/>
+<line x1="222" y1="262" x2="222" y2="271.5" stroke="#2B5CE6" stroke-width="1.8"/><polygon points="222,276 218.425,270.5 225.575,270.5" fill="#2B5CE6"/>
 <rect x="72" y="276" width="300" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="72" y="276" width="3" height="74" rx="1.5" fill="#2B5CE6"/>
 <text x="86" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">US OpCo (Inc.)</text>
 <text x="86" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">NA Signings / Stripe Billing</text>
 <text x="86" y="339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">SOC2 Type II / CCPA</text>
-<line x1="578" y1="252" x2="578" y2="271.5" stroke="#0F8A6C" stroke-width="1.8"/><polygon points="578,276 574.425,270.5 581.575,270.5" fill="#0F8A6C"/>
+<line x1="578" y1="262" x2="578" y2="271.5" stroke="#0F8A6C" stroke-width="1.8"/><polygon points="578,276 574.425,270.5 581.575,270.5" fill="#0F8A6C"/>
 <rect x="428" y="276" width="300" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="428" y="276" width="3" height="74" rx="1.5" fill="#0F8A6C"/>
 <text x="442" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">EU OpCo (Ireland/NL)</text>
 <text x="442" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">EU Customers / VAT</text>
 <text x="442" y="339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">GDPR / SCC Cross-Border</text>
-<line x1="934" y1="252" x2="934" y2="271.5" stroke="#6D4DC4" stroke-width="1.8"/><polygon points="934,276 930.425,270.5 937.575,270.5" fill="#6D4DC4"/>
+<line x1="934" y1="262" x2="934" y2="271.5" stroke="#6D4DC4" stroke-width="1.8"/><polygon points="934,276 930.425,270.5 937.575,270.5" fill="#6D4DC4"/>
 <rect x="784" y="276" width="300" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="784" y="276" width="3" height="74" rx="1.5" fill="#6D4DC4"/>
 <text x="798" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">APAC OpCo (SG Pte.)</text>
 <text x="798" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">SEA Hub / R&amp;D Sync</text>
 <text x="798" y="339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">PDPA / Regional Settlement</text>
-<line x1="1290" y1="252" x2="1290" y2="271.5" stroke="#B87314" stroke-width="1.8"/><polygon points="1290,276 1286.425,270.5 1293.575,270.5" fill="#B87314"/>
+<line x1="1290" y1="262" x2="1290" y2="271.5" stroke="#B87314" stroke-width="1.8"/><polygon points="1290,276 1286.425,270.5 1293.575,270.5" fill="#B87314"/>
 <rect x="1140" y="276" width="300" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="1140" y="276" width="3" height="74" rx="1.5" fill="#B87314"/>
 <text x="1154" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">CN WFOE / Local Entity</text>

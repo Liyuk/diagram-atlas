@@ -17,7 +17,7 @@
 <path d="M 748 174 C 840 174, 920 274, 1038 398 L 1038 532 L 748 532 Z" fill="#FEF7EB" stroke="#B87314" stroke-width="1.6"/>
 <path d="M 1038 398 C 1106 472, 1190 522, 1312 532 L 1038 532 Z" fill="#F1F5F9" stroke="#475569" stroke-width="1.6"/>
 <path d="M 390 250 Q 482 146 574 226" fill="none" stroke="#0B1554" stroke-width="3" stroke-dasharray="6,3"/>
-<line x1="564" y1="228" x2="572" y2="228" stroke="#0B1554" stroke-width="2.5"/><polygon points="578,228 571,223.45 571,232.55" fill="#0B1554"/>
+<polygon points="578,229.5 566.3,226.2 573.1,218.4" fill="#0B1554"/>
 <rect x="422" y="138" width="120" height="24" rx="12" fill="#0B1554"/>
 <text x="482" y="154" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Whole Product Crossing</text>
 <text x="170" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#6D4DC4" text-anchor="middle">Innovators</text>

@@ -41,7 +41,7 @@
 <rect x="520" y="616" width="480" height="68" rx="5" fill="#ECFDF5" stroke="#009E73" stroke-width="1.6"/>
 <text x="760.0" y="646.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Corollary 1: Optimal k* Scales as log(E)</text>
 <text x="760.0" y="665.0" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">Tight match with empirical Figure 3(a)</text>
-<text x="760.0" y="609" font-family="Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#009E73" text-anchor="middle">Section 4</text>
+<text x="772" y="592" font-family="Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#009E73" text-anchor="start">Section 4</text>
 <line x1="760" y1="560" x2="760" y2="611" stroke="#009E73" stroke-width="1.8"/><polygon points="760,616 756.4,610 763.6,610" fill="#009E73"/>
 <line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
 <text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Figure 9. Proof dependency roadmap linking core assumptions (sky), technical lemmas (blue), main theorem (vermilion), and corollary (green).</text>

@@ -91,8 +91,8 @@
 <rect x="498" y="616" width="384" height="5" rx="2.5" fill="#D9533F"/>
 <text x="690.0" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Fix Break 2: Monitoring Blind Spot</text>
 <text x="690.0" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">→  Funnel Track + Triage + AI Locate</text>
-<line x1="690.0" y1="616" x2="690.0" y2="578" stroke="#D9533F" stroke-width="1.8"/>
-<polygon points="690.0,572 685.45,579 694.55,579" fill="#D9533F"/>
+<polyline points="690,616 690,596 760,596 760,578" fill="none" stroke="#D9533F" stroke-width="1.8"/>
+<polygon points="760,572 755.45,579 764.55,579" fill="#D9533F"/>
 <rect x="940" y="616" width="384" height="82" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
 <rect x="940" y="616" width="384" height="5" rx="2.5" fill="#D9533F"/>
 <text x="1132.0" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Fix Break 3: Manual External Channel</text>

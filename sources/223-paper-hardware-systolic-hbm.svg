@@ -96,7 +96,7 @@
 <rect x="1046" y="506" width="80" height="76" rx="4" fill="#FFF7ED" stroke="#D55E00" stroke-width="1.3"/>
 <text x="1086" y="540" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="middle">PE</text>
 <text x="1086" y="558" font-family="Menlo, Consolas, monospace" font-size="9" fill="#64748B" text-anchor="middle">[3,3]</text>
-<line x1="1166" y1="398" x2="1231" y2="398" stroke="#1E293B" stroke-width="2.0"/><polygon points="1236,398 1230,394.4 1230,401.6" fill="#1E293B"/>
+<line x1="1166" y1="299" x2="1231" y2="299" stroke="#1E293B" stroke-width="2.0"/><polygon points="1236,299 1230,295.4 1230,302.6" fill="#1E293B"/>
 <rect x="1236" y="224" width="228" height="150" rx="5" fill="#FEFCE8" stroke="#E69F00" stroke-width="1.6"/>
 <text x="1350.0" y="295.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Vector SFU</text>
 <text x="1350.0" y="314.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Softmax / GELU</text>
@@ -105,7 +105,7 @@
 <rect x="1236" y="428" width="228" height="146" rx="5" fill="#ECFDF5" stroke="#009E73" stroke-width="1.6"/>
 <text x="1350.0" y="497.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Accumulator</text>
 <text x="1350.0" y="516.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">FP32 Output Buf</text>
-<text x="1350.0" y="421" font-family="Menlo, Consolas, monospace" font-size="9.3" font-weight="600" fill="#009E73" text-anchor="middle">Write-back</text>
+<text x="1362" y="405" font-family="Menlo, Consolas, monospace" font-size="9.3" font-weight="600" fill="#009E73" text-anchor="start">Write-back</text>
 <line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
 <text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.6" fill="#334155">Figure 15. Output-stationary systolic array accelerator. Arrows depict horizontal activation broadcast (green) and vertical weight streaming (blue).</text>
 </svg>

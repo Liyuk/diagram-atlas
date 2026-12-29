@@ -58,6 +58,14 @@
 
 ---
 
+## Recommended Workflows
+
+DiagramAtlas is designed to plug cleanly into the way you already work—including **Feishu Whiteboard**, where exported SVGs become natively editable:
+
+1. **Web Studio → Feishu Whiteboard / Figma / Overleaf (No CLI needed):** Open [liyuk.github.io/diagram-atlas](https://liyuk.github.io/diagram-atlas/), pick a skeleton, switch between the 10 Design Systems, download the clean **SVG**, and **drag it straight onto a Feishu Whiteboard** (or into Figma / Overleaf). Because forbidden tags and `opacity` are hard-gated out, nodes, boxes, and text remain natively editable. Use **`Copy PNG`** for quick pasting into Slides or chat.
+2. **Coding Agent Skill (`/diagram-atlas`):** Install once with the command below and turn PRDs, codebases, or paper drafts into editable SVGs from any repository.
+3. **Evergreen Live Sync:** Run `pipeline/run_pipeline.py` locally with `--mode watch`, schedule it via `cron` / GitHub Actions, or push in place to Feishu Whiteboard via `lark-cli`.
+
 ## 30-Second Quick Start (Zero-MCP Skill)
 
 ```bash

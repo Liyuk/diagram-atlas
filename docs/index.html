@@ -913,7 +913,7 @@ const I18N = {
     inst_eye: 'STEP 1 · 10-SECOND INSTALL', inst_h3: '1. 一行命令安装到 ~/.diagram-atlas 并同步 Skill', inst_desc: '自动同步 <code>diagram-atlas</code> Skill 到 <code>~/.agents/skills</code>、<code>~/.claude/skills</code> 与 <code>~/.codex/skills</code>（并自动清理旧目录）。', inst_btn: '复制安装命令',
     invoke_h3: '2. 在对话框直接敲指令开画（任意仓库目录通用）',
     sync3_h3: '3. 接入自动更新（3 种方式，零外部 Python 依赖）',
-    sync3_desc: '默认使用 <code>~/.diagram-atlas</code>；内置 <code>source_hash</code> 幂等跳过（真源未变不重绘）。推飞书白板需提前安装并登录 <code>lark-cli</code>，从飞书白板链接/块信息获取 <code>&lt;TOKEN&gt;</code>。',
+    sync3_desc: '默认使用 <code>~/.diagram-atlas</code>；内置 <code>source_hash</code> 幂等跳过（真源未变不重绘）。使用飞书白板有两条路：① 导出纯净 SVG 后直接拖进飞书白板二次编辑（零 CLI 依赖）；② 安装并登录 <code>lark-cli</code> 后用 <code>--sink feishu-whiteboard --token &lt;TOKEN&gt;</code> 原地增量更新。',
     wf1_h3: '选骨架或丢文档', wf1_p: '在图谱工作台挑一张骨架（点击详情复制指令），或直接把 PRD、代码仓库、论文草稿交给 Agent。',
     wf2_h3: '读 Skill & 脱敏抽取 IR', wf2_p: 'Agent 自动读取 <code>SKILL.md</code>，抽取分层/节点/边/KPI 生成 <code>DiagramIR</code>，并自动脱敏邮箱、手机号与 AK/SK。',
     wf3_h3: '换肤渲染 & QA 门禁', wf3_p: '按所选 Design System 渲染 100% 飞书兼容 SVG（零 opacity / 禁用标签），并运行 <code>scripts/svg_qa_check.py</code> 校验零告警。',
@@ -1002,7 +1002,7 @@ const I18N = {
     inst_eye: 'STEP 1 · 10-SECOND INSTALL', inst_h3: '1. One-Line Install to ~/.diagram-atlas & Sync Skill', inst_desc: 'Automatically syncs <code>diagram-atlas</code> to <code>~/.agents/skills</code>, <code>~/.claude/skills</code>, and <code>~/.codex/skills</code> (and removes legacy folders).', inst_btn: 'Copy Install Commands',
     invoke_h3: '2. Invoke in Your Agent (Works in Any Repo)',
     sync3_h3: '3. Auto-Update (Live Sync — 3 Ways, Zero Python Deps)',
-    sync3_desc: 'Defaults to <code>~/.diagram-atlas</code> with <code>source_hash</code> idempotent skipping. For Feishu Whiteboard push, install &amp; log in with <code>lark-cli</code> first and copy <code>&lt;TOKEN&gt;</code> from the board URL.',
+    sync3_desc: 'Defaults to <code>~/.diagram-atlas</code> with <code>source_hash</code> idempotent skipping. Two ways to use Feishu Whiteboard: (1) drag any exported clean SVG straight into a board for native editing (no CLI needed); (2) install &amp; log in with <code>lark-cli</code> and push in place via <code>--sink feishu-whiteboard --token &lt;TOKEN&gt;</code>.',
     wf1_h3: 'Pick Skeleton or Input Doc', wf1_p: 'Choose a skeleton in Studio (or hand a PRD, codebase, or paper draft straight to your Agent).',
     wf2_h3: 'Read Skill & Redact to IR', wf2_p: 'Agent reads <code>SKILL.md</code>, extracts layers/nodes/edges/KPIs into <code>DiagramIR</code>, and redacts emails, phones, and AK/SK.',
     wf3_h3: 'Theme Render & QA Gate', wf3_p: 'Renders 100% Feishu-compatible SVG in your chosen Design System and validates via <code>scripts/svg_qa_check.py</code> (0 warnings).',
@@ -1541,7 +1541,7 @@ const THEME_PALETTES = {
     font:"Georgia,'Songti SC','Noto Serif SC','Times New Roman',serif", sharpCorners:true, hairline:true,
   },
   mermaid: {
-    card:'#FFFFFF', canvas:'#FFFFFF', surface:'#ECECFF', border:'#9370DB', muted:'#333333', ink2:'#333333', ink:'#1F2937',
+    card:'#FFFFFF', canvas:'#FFFFFF', surface:'#F8FAFC', border:'#CBD5E1', muted:'#334155', ink2:'#1E293B', ink:'#0F172A',
     blue:'#9370DB', blueTint:'#ECECFF', green:'#2E7D32', greenTint:'#E8F5E9', red:'#C62828', redTint:'#FFEBEE',
     amber:'#E65100', amberTint:'#FFF3E0', purple:'#7B1FA2', purpleTint:'#F3E5F5',
     font:"'Trebuchet MS',Verdana,Arial,'PingFang SC',sans-serif", uniformRadius:5, strokeWidth:'1.3px',
@@ -1569,26 +1569,32 @@ function hexToHsl(hex) {
 
 function mapHexSemantic(hex, p) {
   const u = hex.toUpperCase();
-  if (u === '#FFFFFF') return p.card;
+  if (u === '#FFFFFF' || u === '#FEFEFE') return p.card;
+  if (u === '#F8FAFC' || u === '#FAFAF9' || u === '#FAFAFA') return p.canvas;
+  if (u === '#F1F5F9' || u === '#F3F4F6' || u === '#F4F4F5' || u === '#F5F5F4') return p.surface;
+  if (u === '#E2E8F0' || u === '#CBD5E1' || u === '#E5E7EB' || u === '#D1D5DB' || u === '#D4D4D8') return p.border;
+  if (u === '#94A3B8' || u === '#64748B' || u === '#9CA3AF' || u === '#6B7280') return p.muted;
+  if (u === '#475569' || u === '#334155' || u === '#374151' || u === '#4B5563') return p.ink2;
+  if (u === '#1E293B' || u === '#0F172A' || u === '#111827' || u === '#020617') return p.ink;
   const [h, s, l] = hexToHsl(u);
-  if (s <= 0.20) {
+  if (s <= 0.28) {
     if (l >= 0.95) return p.canvas;
     if (l >= 0.88) return p.surface;
     if (l >= 0.68) return p.border;
-    if (l >= 0.30) return p.muted;
-    if (l >= 0.14) return p.ink2;
+    if (l >= 0.32) return p.muted;
+    if (l >= 0.16) return p.ink2;
     return p.ink;
   }
-  if (l < 0.14 && s <= 0.40) return p.ink;
-  if (l < 0.30 && s <= 0.36) return p.ink2;
-  if (l >= 0.95) return p.canvas;
+  if (l < 0.14) return p.ink;
+  if (l < 0.22) return p.ink2;
+  if (l >= 0.96) return p.canvas;
   let hue = 'blue';
   if (h < 22 || h >= 330) hue = 'red';
   else if (h < 75) hue = 'amber';
   else if (h < 195) hue = 'green';
   else if (h < 258) hue = 'blue';
   else hue = 'purple';
-  return l >= 0.84 ? p[hue + 'Tint'] : p[hue];
+  return l >= 0.68 ? p[hue + 'Tint'] : p[hue];
 }
 
 function rethemeSvg(raw, theme) {
@@ -1596,14 +1602,14 @@ function rethemeSvg(raw, theme) {
   if (!p) return raw;
   let out = raw.replace(/#[0-9a-fA-F]{6}\b/g, m => mapHexSemantic(m, p));
   if (p.sharpCorners) {
-    out = out.replace(/<rect\b([^>]*?)>/gi, (all, attrs) => {
+    out = out.replace(/<rect\b([^>]*?)(\s*\/?)>/gi, (all, attrs, close) => {
       const a = attrs.replace(/\s+(rx|ry)=["'][^"']*["']/gi, '');
-      return `<rect${a} rx="0" ry="0">`;
+      return `<rect${a} rx="0" ry="0"${close}>`;
     });
   } else if (typeof p.uniformRadius === 'number') {
-    out = out.replace(/<rect\b([^>]*?)>/gi, (all, attrs) => {
+    out = out.replace(/<rect\b([^>]*?)(\s*\/?)>/gi, (all, attrs, close) => {
       const a = attrs.replace(/\s+(rx|ry)=["'][^"']*["']/gi, '');
-      return `<rect${a} rx="${p.uniformRadius}" ry="${p.uniformRadius}">`;
+      return `<rect${a} rx="${p.uniformRadius}" ry="${p.uniformRadius}"${close}>`;
     });
   }
   const css = [];
@@ -1613,7 +1619,7 @@ function rethemeSvg(raw, theme) {
   if (p.strokeWidth) css.push(`rect[stroke],path[stroke],line[stroke]{stroke-width:${p.strokeWidth};}`);
   let inject = '';
   if (p.sketchWobble) {
-    inject += `<defs><filter id="da-sketch"><feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.1" xChannelSelector="R" yChannelSelector="G"/></filter></defs>`;
+    inject += `<defs><filter id="da-sketch" filterUnits="userSpaceOnUse" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G"/></filter></defs>`;
     css.push(`rect,path,line,polygon,circle,ellipse{filter:url(#da-sketch);}`);
   }
   if (css.length) inject += `<style>${css.join('')}</style>`;
@@ -1668,13 +1674,23 @@ function isMermaidSupported(x) {
   return true;
 }
 
+function isThemeSupported(x, themeKey) {
+  if (!x) return true;
+  if (x.style === 'dark-cockpit' && themeKey !== 'default') return false;
+  if (themeKey === 'mermaid' && !isMermaidSupported(x)) return false;
+  return true;
+}
+
 function renderDsPicker() {
   const cur = BY_ID[curDetailId];
   document.getElementById('ds-picker').innerHTML = DS_THEMES.map(t => {
-    const dis = t.k === 'mermaid' && !isMermaidSupported(cur);
+    const dis = !isThemeSupported(cur, t.k);
     const lbl = curLang === 'zh' ? t.zh : t.en;
     if (dis) {
-      const tip = curLang === 'zh' ? '当前图型不适合 Mermaid 风格，已自动回退到默认风格' : 'Not suitable for Mermaid — falls back to Default';
+      const isDark = cur && cur.style === 'dark-cockpit' && t.k !== 'default';
+      const tip = isDark
+        ? (curLang === 'zh' ? '深色座舱图仅支持默认暗色主题' : 'Dark cockpit diagram keeps its native dark theme')
+        : (curLang === 'zh' ? '当前图型不适合 Mermaid 风格，已自动回退到默认风格' : 'Not suitable for Mermaid — falls back to Default');
       return `<button class="chip" disabled title="${tip}" style="padding:5px 10px;font-size:11px;opacity:0.42;cursor:not-allowed">${lbl}</button>`;
     }
     return `<button class="chip ${t.k===curTheme?'active':''}" style="padding:5px 10px;font-size:11px" onclick="curTheme='${t.k}';renderDsPicker();applyLiveSvgTheme();updateAgentPrompt()">${lbl}</button>`;
@@ -1764,7 +1780,7 @@ function renderDetail(id) {
   curDetailId = x.id;
   curModalId = x.id;
   curSource = x.source;
-  if (curTheme === 'mermaid' && !isMermaidSupported(x)) curTheme = 'default';
+  if (!isThemeSupported(x, curTheme)) curTheme = 'default';
   const domEnc = encodeURIComponent(x.domain);
   document.getElementById('d-crumbs').innerHTML =
     `<a href="#/">${t('crumb_home')}</a> <span>/</span> <a href="#/studio">${t('crumb_studio')}</a> <span>/</span> <a href="#/studio?tab=explorer&dom=${domEnc}">${x.domain}</a> <span>/</span> <strong style="color:var(--ink)">#${String(x.id).padStart(3,'0')} · ${itemTitle(x)}</strong>`;

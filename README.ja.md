@@ -45,6 +45,12 @@
 
 ---
 
+## おすすめの使い方（Feishu ホワイトボード対応）
+
+1. **Web Studio → Feishu ホワイトボード / Figma / Overleaf**：オンラインで骨格を選んで SVG を保存し、そのまま Feishu ホワイトボードにドラッグ＆ドロップするだけで、図形やテキストをネイティブ編集できます（CLI 不要）。
+2. **Agent Skill（`/diagram-atlas`）**：PRD・コード・論文草稿から任意のリポジトリで SVG を生成。
+3. **Live Sync 自動更新**：`--mode watch`・`cron`・GitHub Actions、または `lark-cli` で Feishu ホワイトボードを自動更新。
+
 ## 30 秒クイックスタート（Zero-MCP Skill）
 
 ```bash

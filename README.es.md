@@ -45,6 +45,12 @@
 
 ---
 
+## Flujos Recomendados (Compatible con Feishu Whiteboard)
+
+1. **Web Studio → Feishu Whiteboard / Figma / Overleaf**: elige un esqueleto, descarga el SVG limpio y arrástralo directamente a Feishu Whiteboard para editar nodos y textos de forma nativa (sin CLI).
+2. **Agent Skill (`/diagram-atlas`)**: genera SVGs desde PRDs, código o borradores de papers en cualquier repo.
+3. **Live Sync automático**: usa `--mode watch`, `cron`, GitHub Actions o `lark-cli` para actualizar Feishu Whiteboard en el sitio.
+
 ## Inicio Rápido en 30 Segundos (Skill Zero-MCP)
 
 ```bash

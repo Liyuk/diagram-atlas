@@ -45,6 +45,12 @@
 
 ---
 
+## 추천 워크플로 (Feishu 화이트보드 호환)
+
+1. **Web Studio → Feishu 화이트보드 / Figma / Overleaf**: 온라인에서 골격을 고르고 SVG를 내려받아 Feishu 화이트보드에 그대로 드래그하면 도형과 텍스트를 네이티브로 편집할 수 있습니다(CLI 불필요).
+2. **Agent Skill (`/diagram-atlas`)**: 어느 저장소에서나 PRD·코드·논문 초안으로 SVG 생성.
+3. **Live Sync 자동 업데이트**: `--mode watch`, `cron`, GitHub Actions 또는 `lark-cli`로 Feishu 화이트보드 자동 동기화.
+
 ## 30초 빠른 시작 (Zero-MCP Skill)
 
 ```bash

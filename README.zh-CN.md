@@ -38,6 +38,12 @@
 
 ---
 
+## 推荐用法（含飞书白板原生编辑）
+
+1. **在线选骨架 → 换肤 → 拖进飞书白板 / Figma / Overleaf 二次编辑（零 CLI 依赖）**：打开 [liyuk.github.io/diagram-atlas](https://liyuk.github.io/diagram-atlas/)，挑一张骨架、切换 10 套 Design System，导出纯净 **SVG** 后**直接拖进飞书白板**——因为导出时已按飞书白板兼容规则过滤禁用标签与 `opacity`，框体和文字都保持原生可双击编辑；临时贴进 PPT 或聊天可直接点 **`Copy PNG`**。
+2. **装进编码 Agent，随时敲 `/diagram-atlas` 生成**：一行命令安装后，在任意仓库里直接把 PRD、代码或论文草稿变成可编辑 SVG。
+3. **接入 Live Sync 自动更新**：用 `pipeline/run_pipeline.py` 的 `--mode watch` 本地监听、定时 `cron` / GitHub Actions，或配合 `lark-cli` 原地增量推送到飞书原生白板。
+
 ## 30 秒快速上手（Zero-MCP 纯 Skill）
 
 ```bash

@@ -48,17 +48,36 @@
 ## 30초 빠른 시작 (Zero-MCP Skill)
 
 ```bash
-# 방법 1: 한 줄 자동 설치 (~/.diagram-atlas에 clone 후 ~/.agents/skills 및 ~/.claude/skills에 동기화)
+# 방법 1: 한 줄 자동 설치 (~/.diagram-atlas에 clone 후 ~/.agents/skills, ~/.claude/skills, ~/.codex/skills에 동기화)
 curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
 # 방법 2: 수동 클론
-git clone https://github.com/liyuk/diagram-atlas.git
-cd diagram-atlas
-mkdir -p ~/.agents/skills && cp -r skills/feishu-diagram-studio ~/.agents/skills/
+git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
+for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do
+  mkdir -p "$d" && cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"
+done
 
 # 로컬 미리보기 (외부 CDN 없음)
-python3 -m http.server -d docs 8765
-# http://127.0.0.1:8765 열기
+python3 -m http.server -d ~/.diagram-atlas/docs 8765
+```
+
+### Agent 호출 예시 (어느 저장소에서나 동작)
+
+- **Claude Code**: `/diagram-atlas docs/arch.md를 읽고 아키텍처 SVG를 생성해 주세요`
+- **Codex**: `$diagram-atlas docs/arch.md를 읽고 아키텍처 SVG를 생성해 주세요`
+- **Cursor / Antigravity**: `diagram-atlas` (`~/.diagram-atlas/skills/diagram-atlas/SKILL.md`)를 참조하도록 요청하세요.
+
+### 자동 업데이트 / Live Sync
+
+```bash
+# 1. 단발 실행
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --theme apple --sink svg-file --out /tmp/da_demo
+# 2. 파일 저장 시 자동 재생성 (watch)
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode watch --sink svg-file --out /tmp/da_demo
+# 3. 예약 실행 (crontab -e 등록 또는 .github/workflows/diagram-live-sync.yml 활성화)
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode schedule --emit-cron
+# 4. 선택: Feishu 화이트보드 푸시 (사전 lark-cli 설치·로그인 필요)
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --sink feishu-whiteboard --token <WHITEBOARD_TOKEN>
 ```
 
 > **MCP 안내**: 본 프로젝트는 기본적으로 **Zero-MCP / Skill 우선** 구조입니다. 별도 MCP 서버가 필요하지 않으며, `mcp_server.py`는 로컬 파일 접근이 불가능한 MCP 전용 클라이언트를 위한 선택 옵션입니다.

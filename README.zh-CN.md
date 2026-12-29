@@ -41,32 +41,55 @@
 ## 30 秒快速上手（Zero-MCP 纯 Skill）
 
 ```bash
-# 方式 1：一行命令自动安装到 ~/.diagram-atlas 并同步 Skill 到 ~/.agents/skills & ~/.claude/skills
+# 方式 1：一行命令安装到 ~/.diagram-atlas 并同步 /diagram-atlas 到 ~/.agents/skills、~/.claude/skills、~/.codex/skills（自动清理旧名目录）
 curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
-# 方式 2：手动克隆
-git clone https://github.com/liyuk/diagram-atlas.git
-cd diagram-atlas
-
-# 安装 Zero-MCP Agent Skill（Claude Code / Antigravity / Codex）
-mkdir -p ~/.agents/skills && cp -r skills/feishu-diagram-studio ~/.agents/skills/
+# 方式 2：手动克隆安装
+git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
+for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do
+  mkdir -p "$d" && cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"
+done
 
 # 启动本地离线预览站点（零外部 CDN）
-python3 -m http.server -d docs 8765
+python3 -m http.server -d ~/.diagram-atlas/docs 8765
 # 打开 http://127.0.0.1:8765
 ```
 
-### 运行 3 阶段 Live Sync 流水线（零外部 Python 依赖）
+### 在 Agent 中调用 Skill（任意仓库目录通用）
+
+Skill 默认读取 `$DIAGRAM_ATLAS_HOME`（未设置时兜底 `~/.diagram-atlas`），所以你可以在任何业务仓库里直接调用：
+
+- **Claude Code**：
+  ```text
+  /diagram-atlas 读取 docs/arch.md，画一张系统架构图 SVG
+  ```
+- **Codex**：
+  ```text
+  $diagram-atlas 读取 docs/arch.md，画一张系统架构图 SVG
+  ```
+- **Cursor / Antigravity**：
+  对话里直接提到 `diagram-atlas`，或让 Agent 读取 `~/.diagram-atlas/skills/diagram-atlas/SKILL.md`。
+
+### 接入自动更新 / Live Sync（零外部 Python 依赖）
+
+所有模式默认计算 `source_hash`，真源未变化时自动跳过重绘。
 
 ```bash
-# 单次生成：Markdown -> 脱敏 DiagramIR -> 纯净 SVG（支持 --theme apple|anthropic|openai|deepmind|meta|academic|default）
-python3 pipeline/run_pipeline.py --input examples/sample_input_prd.md --mode once --theme apple --sink svg-file --out /tmp/da_demo
+# 1. 单次生成：Markdown / CSV / JSON / 目录 -> 脱敏 DiagramIR -> 纯净 SVG
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --theme apple --sink svg-file --out /tmp/da_demo
 
-# 生成定时调度配置（crontab + GitHub Actions）
-python3 pipeline/run_pipeline.py --input docs/arch.md --mode schedule --emit-cron
+# 2. 本地实时监听（文件保存即自动重绘）
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode watch --sink svg-file --out /tmp/da_demo
+
+# 3. 定时任务（输出 crontab 行，粘进 `crontab -e` 即可）
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode schedule --emit-cron
+# 或直接启用仓库自带的 GitHub Actions：.github/workflows/diagram-live-sync.yml
+
+# 4. 可选：推送到飞书白板（前置条件：本机安装并登录 lark-cli，Token 从飞书白板链接/块信息获取）
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --sink feishu-whiteboard --token <WHITEBOARD_TOKEN>
 
 # 校验 234 源码 + Golden 30 QA + 单元测试
-python3 sync_to_feishu.py --validate && python3 scripts/svg_qa_check.py && python3 -m unittest tests/test_kit_integrity.py -v
+python3 ~/.diagram-atlas/sync_to_feishu.py --validate && python3 ~/.diagram-atlas/scripts/svg_qa_check.py && python3 -m unittest discover -s ~/.diagram-atlas/tests -v
 ```
 
 > **关于 MCP**：本项目默认是 **Zero-MCP 纯文件 Skill**，不需要常驻 MCP 服务。仓库内的 `mcp_server.py` 仅作为可选壳子提供给无法直接读写本地文件的纯 MCP 客户端。

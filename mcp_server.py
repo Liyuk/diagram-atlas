@@ -222,7 +222,7 @@ def handle(req: dict):
             "result": {
                 "protocolVersion": "2024-11-05",
                 "capabilities": {"tools": {}},
-                "serverInfo": {"name": "feishu-diagram-studio", "version": "2.0.0"},
+                "serverInfo": {"name": "diagram-atlas", "version": "2.0.0"},
             },
         }
     if method == "notifications/initialized":

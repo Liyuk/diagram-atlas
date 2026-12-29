@@ -48,17 +48,36 @@
 ## 30 秒クイックスタート（Zero-MCP Skill）
 
 ```bash
-# 方法 1：1 行で自動導入（~/.diagram-atlas に clone し、~/.agents/skills と ~/.claude/skills に同期）
+# 方法 1：1 行で自動導入（~/.diagram-atlas に clone し、~/.agents/skills・~/.claude/skills・~/.codex/skills に同期）
 curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
 # 方法 2：手動クローン
-git clone https://github.com/liyuk/diagram-atlas.git
-cd diagram-atlas
-mkdir -p ~/.agents/skills && cp -r skills/feishu-diagram-studio ~/.agents/skills/
+git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
+for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do
+  mkdir -p "$d" && cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"
+done
 
 # ローカルプレビュー（外部 CDN 不要）
-python3 -m http.server -d docs 8765
-# http://127.0.0.1:8765 を開く
+python3 -m http.server -d ~/.diagram-atlas/docs 8765
+```
+
+### Agent での呼び出し例（どのリポジトリでも利用可）
+
+- **Claude Code**：`/diagram-atlas docs/arch.md を読んでアーキテクチャ SVG を作成してください`
+- **Codex**：`$diagram-atlas docs/arch.md を読んでアーキテクチャ SVG を作成してください`
+- **Cursor / Antigravity**：`diagram-atlas`（`~/.diagram-atlas/skills/diagram-atlas/SKILL.md`）を参照して指示します。
+
+### 自動更新 / Live Sync
+
+```bash
+# 1. 単発実行
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --theme apple --sink svg-file --out /tmp/da_demo
+# 2. 保存時に自動再描画（watch）
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode watch --sink svg-file --out /tmp/da_demo
+# 3. 定期実行（crontab -e に貼り付け、または .github/workflows/diagram-live-sync.yml を有効化）
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode schedule --emit-cron
+# 4. 任意：Feishu ホワイトボードへ送信（事前に lark-cli の導入・ログインが必要）
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --sink feishu-whiteboard --token <WHITEBOARD_TOKEN>
 ```
 
 > **MCP について**：本プロジェクトは標準で **Zero-MCP / Skill ファースト** です。常駐 MCP サーバーは不要です（`mcp_server.py` はローカルファイルにアクセスできない MCP 専用クライアント向けの任意オプションです）。

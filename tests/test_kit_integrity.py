@@ -85,10 +85,10 @@ class TestKitIntegrity(unittest.TestCase):
 
     def test_no_stale_131_references(self):
         targets = [
-            ROOT / "skills" / "feishu-diagram-studio" / "SKILL.md",
-            ROOT / "skills" / "feishu-diagram-studio" / "references" / "feishu-svg-rules.md",
-            Path.home() / ".agents" / "skills" / "feishu-diagram-studio" / "SKILL.md",
-            Path.home() / ".agents" / "skills" / "feishu-diagram-studio" / "references" / "feishu-svg-rules.md",
+            ROOT / "skills" / "diagram-atlas" / "SKILL.md",
+            ROOT / "skills" / "diagram-atlas" / "references" / "feishu-svg-rules.md",
+            Path.home() / ".agents" / "skills" / "diagram-atlas" / "SKILL.md",
+            Path.home() / ".agents" / "skills" / "diagram-atlas" / "references" / "feishu-svg-rules.md",
             ROOT / "mcp_server.py",
             ROOT / "gallery.html",
             ROOT / "README.md",
@@ -165,7 +165,7 @@ class TestKitIntegrity(unittest.TestCase):
 
         # 1. initialize
         self.assertEqual(resps[0]["id"], 1)
-        self.assertEqual(resps[0]["result"]["serverInfo"]["name"], "feishu-diagram-studio")
+        self.assertEqual(resps[0]["result"]["serverInfo"]["name"], "diagram-atlas")
 
         # 2. tools/list
         tools = {t["name"] for t in resps[1]["result"]["tools"]}
@@ -242,7 +242,7 @@ class TestKitIntegrity(unittest.TestCase):
         targets = [
             ROOT / "docs" / "index.html",
             ROOT / "README.md",
-            ROOT / "skills" / "feishu-diagram-studio" / "SKILL.md",
+            ROOT / "skills" / "diagram-atlas" / "SKILL.md",
             ROOT / "gallery.html",
         ]
         leaks = [str(p) for p in targets if p.exists() and "my.feishu.cn" in p.read_text(encoding="utf-8")]

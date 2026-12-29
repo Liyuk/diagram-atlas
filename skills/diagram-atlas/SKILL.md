@@ -1,15 +1,23 @@
 ---
-name: feishu-diagram-studio
+name: diagram-atlas
 description: Agent-First, zero-MCP Design System diagramming & Feishu native-editable whiteboard studio built on 146 S+A pure SVG templates (S-Tier 99 core skeletons including 24 cross-disciplinary academic paper figures + 5 Big-Tech lab paradigms + A-Tier 47 high-frequency variants), 5 Domain x 4 Structure x 7 Style taxonomy, 100% Feishu whiteboard compatibility rules, and a runnable 3-stage Live Sync pipeline (once/watch/schedule -> IR + sanitize -> Feishu/multi-sink). Use when creating, upgrading, auditing, or automating architecture, strategy, market, product, LLM, academic paper, or management diagrams.
 ---
 
-# Feishu Diagram Studio · Agent-First Skill（零 MCP · 146 S+A 纯 SVG · 100% 飞书兼容）
+# DiagramAtlas · Zero-MCP Agent Skill（146 S+A 纯 SVG · 10 套 Design System · Live Sync）
 
 本 Skill **不依赖任何 MCP Server**，任何能读写文件并执行 Python / Shell 的 Agent 直接读本文件 + `catalog.json` + `sources/*.svg` 即可开箱工作。
 
-- **工程根目录**：`$DIAGRAM_ATLAS_HOME`（默认为当前仓库根目录 `.`）
-- **交互式预览站点**：`docs/index.html`（毛玻璃滚动宣发首页 + 3 页路由 + 一键复制 Agent 指令）
+- **工程根目录**：`${DIAGRAM_ATLAS_HOME:-$HOME/.diagram-atlas}`（未设置环境变量时默认读取 `~/.diagram-atlas`；仅当你在本仓库目录内工作时回退到 `.`）
+- **交互式预览站点**：`https://liyuk.github.io/diagram-atlas/`（或本地 `docs/index.html`）
 - **三维正交索引**：**`5 Domain × 4 Structure × 7 Style`**（S-Tier 99 核心骨架含 17 张个人招牌 + **24 张全学科学术论文配图** + **5 张大厂视觉范式** + A-Tier 47 高频变体 = **146 张纯 SVG**）
+
+### 怎么调用（How to Invoke）
+
+| 客户端 | 触发指令示例 |
+| :--- | :--- |
+| **Claude Code** | `/diagram-atlas 读取 docs/arch.md，画一张系统架构图 SVG` |
+| **Codex** | `$diagram-atlas 读取 docs/arch.md，画一张系统架构图 SVG` |
+| **Cursor / Antigravity** | 自然语言提到 `diagram-atlas`，或让 Agent 读取 `~/.diagram-atlas/skills/diagram-atlas/SKILL.md` |
 
 ---
 
@@ -51,9 +59,10 @@ description: Agent-First, zero-MCP Design System diagramming & Feishu native-edi
 4. **路径白名单**：`lark-cli whiteboard +update` 前必须把文件 copy 到 `/tmp/` 再传 `--source @/tmp/xxx.svg --input_format svg --overwrite --as user`。
 5. **先校验、后推送、必目检**：
    ```bash
-   python3 "$DIAGRAM_ATLAS_HOME/sync_to_feishu.py" --search "<关键词>"
-   python3 "$DIAGRAM_ATLAS_HOME/scripts/svg_qa_check.py"
-   python3 "$DIAGRAM_ATLAS_HOME/sync_to_feishu.py" --validate <ids>
+   ATLAS="${DIAGRAM_ATLAS_HOME:-$HOME/.diagram-atlas}"
+   python3 "$ATLAS/sync_to_feishu.py" --search "<关键词>"
+   python3 "$ATLAS/scripts/svg_qa_check.py"
+   python3 "$ATLAS/sync_to_feishu.py" --validate <ids>
    ```
    推送后等待 **12 秒**再拉预览图目检，确认无文字溢出、无断头箭头、无重叠。
 
@@ -64,23 +73,30 @@ description: Agent-First, zero-MCP Design System diagramming & Feishu native-edi
 无需手写 SVG，直接跑零依赖 CLI `pipeline/run_pipeline.py`：
 
 ```bash
+ATLAS="${DIAGRAM_ATLAS_HOME:-$HOME/.diagram-atlas}"
+
 # 1. 单次执行：Markdown / CSV / JSON / Git 目录 → 脱敏 DiagramIR → 100% 飞书兼容 SVG
-python3 "$DIAGRAM_ATLAS_HOME/pipeline/run_pipeline.py" \
-  --input examples/sample_input_prd.md \
+python3 "$ATLAS/pipeline/run_pipeline.py" \
+  --input "$ATLAS/examples/sample_input_prd.md" \
   --mode once \
+  --theme apple \
   --sink svg-file \
   --out /tmp/pipeline_demo
 
-# 2. Live Sync（哈希未变自动跳过；仅真源变化时增量推送飞书画板）
-python3 "$DIAGRAM_ATLAS_HOME/pipeline/run_pipeline.py" \
-  --input docs/arch.md --mode once --sink feishu-whiteboard --token <WHITEBOARD_TOKEN>
+# 2. 本地实时监听（文件保存即自动重绘；source_hash 未变自动跳过）
+python3 "$ATLAS/pipeline/run_pipeline.py" \
+  --input docs/arch.md --mode watch --sink svg-file --out /tmp/diagrams
 
-# 3. 定时/自动化调度配置输出（crontab + GitHub Actions）
-python3 "$DIAGRAM_ATLAS_HOME/pipeline/run_pipeline.py" \
+# 3. 定时调度配置输出（输出 crontab 与 GitHub Actions 配置；也可直接启用 .github/workflows/diagram-live-sync.yml）
+python3 "$ATLAS/pipeline/run_pipeline.py" \
   --input docs/arch.md --mode schedule --emit-cron
 
-# 4. 外部工具 / MCP 桥接输出（将 ir.json 与 diagram.svg 传递给任意外部命令）
-python3 "$DIAGRAM_ATLAS_HOME/pipeline/run_pipeline.py" \
+# 4. 可选：增量推送飞书白板（前置条件：本机已安装并登录 lark-cli，Token 从飞书白板链接/块信息获取）
+python3 "$ATLAS/pipeline/run_pipeline.py" \
+  --input docs/arch.md --mode once --sink feishu-whiteboard --token <WHITEBOARD_TOKEN>
+
+# 5. 外部工具 / MCP 桥接输出（将 ir.json 与 diagram.svg 传递给任意外部命令）
+python3 "$ATLAS/pipeline/run_pipeline.py" \
   --input docs/arch.md --mode once --sink cmd --sink-cmd "cat {ir}"
 ```
 

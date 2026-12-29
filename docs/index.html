@@ -650,32 +650,61 @@
       <p data-i18n="pipe_p">零服务一键接入 Claude Code / Cursor / Antigravity / Codex，支持可选飞书 CLI 与外部 MCP 桥接</p>
     </div>
 
+    <div class="pipe-card glass" style="margin-bottom:24px;border-left:4px solid var(--blue)">
+      <span class="story-eyebrow" data-i18n="inst_eye">STEP 1 · 10-SECOND INSTALL</span>
+      <h3 data-i18n="inst_h3">1. 一行命令安装到 ~/.diagram-atlas 并同步 Skill</h3>
+      <p style="font-size:13px;color:var(--muted);margin:6px 0 0" data-i18n-html="inst_desc">自动同步 <code>diagram-atlas</code> Skill 到 <code>~/.agents/skills</code>、<code>~/.claude/skills</code> 与 <code>~/.codex/skills</code>（并自动清理旧目录）。</p>
+      <pre class="cmd" id="install-cmd" style="margin:12px 0"><code># Recommended: 1-line install (clones to ~/.diagram-atlas &amp; syncs /diagram-atlas)
+curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
+
+# Or manual:
+git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
+for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do mkdir -p "$d" &amp;&amp; cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"; done</code></pre>
+      <button class="btn btn-primary" style="padding:9px 16px;font-size:13px" onclick="copyText(document.getElementById('install-cmd').innerText)"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="inst_btn">复制安装命令</span></button>
+    </div>
+
+    <div class="pipe-card glass" style="margin-bottom:24px;border-left:4px solid #10b981">
+      <span class="story-eyebrow">STEP 2 · INVOKE THE SKILL</span>
+      <h3 data-i18n="invoke_h3">2. 在对话框直接敲指令开画（任意仓库目录通用）</h3>
+      <pre class="cmd" id="invoke-cmd" style="margin:12px 0;white-space:pre-wrap"><code># Claude Code
+/diagram-atlas Read docs/arch.md and generate a clean architecture SVG
+
+# Codex
+$diagram-atlas Read docs/arch.md and generate a clean architecture SVG
+
+# Cursor / Antigravity
+Use diagram-atlas (~/.diagram-atlas/skills/diagram-atlas/SKILL.md) to turn docs/arch.md into an editable SVG</code></pre>
+      <button class="btn" style="padding:8px 14px;font-size:12.5px" onclick="copyText(document.getElementById('invoke-cmd').innerText)"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="rc_copy">复制指令</span></button>
+    </div>
+
+    <div class="pipe-card glass" style="margin-bottom:24px;border-left:4px solid #f59e0b">
+      <span class="story-eyebrow">STEP 3 · AUTO-UPDATE (LIVE SYNC)</span>
+      <h3 data-i18n="sync3_h3">3. 接入自动更新（3 种方式，零外部 Python 依赖）</h3>
+      <p style="font-size:13px;color:var(--muted);margin:6px 0 0" data-i18n-html="sync3_desc">默认使用 <code>~/.diagram-atlas</code>；内置 <code>source_hash</code> 幂等跳过（真源未变不重绘）。推飞书白板需提前安装并登录 <code>lark-cli</code>，从飞书白板链接/块信息获取 <code>&lt;TOKEN&gt;</code>。</p>
+      <pre class="cmd" style="margin:12px 0;white-space:pre-wrap"><code># A. Single run (Markdown / CSV / JSON -&gt; Redacted IR -&gt; QA-gated SVG)
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --theme apple --sink svg-file --out /tmp/diagrams
+
+# B. Local watch (auto re-render whenever docs/arch.md is saved)
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode watch --sink svg-file --out /tmp/diagrams
+
+# C. Scheduled cron (paste printed line into `crontab -e`) or enable .github/workflows/diagram-live-sync.yml
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode schedule --emit-cron
+
+# D. Optional: Push to Feishu Whiteboard (requires lark-cli logged in)
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --sink feishu-whiteboard --token &lt;WHITEBOARD_TOKEN&gt;</code></pre>
+    </div>
+
     <div class="pipe-grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
       <div class="pipe-card glass">
         <span class="story-eyebrow" data-i18n="mcp1_eye">ARCHITECTURE · DEFAULT</span>
         <h3 style="display:flex;align-items:center;gap:7px"><svg class="ico" aria-hidden="true"><use href="#i-sparkles"/></svg><span data-i18n="mcp1_h3">为什么是 Zero-MCP（默认推荐）</span></h3>
-        <p data-i18n-html="mcp1_p">无需常驻 MCP Server、端口或 OAuth 配置。把 <code>skills/feishu-diagram-studio/SKILL.md</code> 放进 Agent 的 skills 目录后，Agent 直接读取规范 + 146 个 SVG 骨架并调用本地 Python 脚本完成生成与校验。</p>
+        <p data-i18n-html="mcp1_p">无需常驻 MCP Server、端口或 OAuth 配置。把 <code>~/.diagram-atlas/skills/diagram-atlas/SKILL.md</code> 放进 Agent 的 skills 目录后，Agent 直接读取规范 + 146 个 SVG 骨架并调用本地 Python 脚本完成生成与校验。</p>
       </div>
       <div class="pipe-card glass">
         <span class="story-eyebrow" data-i18n="mcp2_eye">BRIDGE · OPTIONAL</span>
         <h3 style="display:flex;align-items:center;gap:7px"><svg class="ico" aria-hidden="true"><use href="#i-plug"/></svg><span data-i18n="mcp2_h3">如何对接飞书 CLI 或外部 MCP（可选）</span></h3>
         <p data-i18n-html="mcp2_p">流水线默认产出标准 <code>DiagramIR JSON</code> + 100% 飞书兼容 SVG。你可以通过 <code>--sink feishu-whiteboard</code>（<code>lark-cli</code>）、<code>--sink feishu-doc</code> 推送飞书，或用 <code>--sink cmd --sink-cmd "..."</code> 桥接任意外部 CLI / MCP 工具。</p>
       </div>
-    </div>
-
-    <div class="pipe-card glass" style="margin-bottom:24px">
-      <span class="story-eyebrow" data-i18n="inst_eye">QUICK START · 30 SECONDS</span>
-      <h3 data-i18n="inst_h3">30 秒接入 Zero-MCP Skill（安装与验证）</h3>
-      <pre class="cmd" id="install-cmd" style="margin:12px 0"><code># 0. One-line install (recommended: clones to ~/.diagram-atlas &amp; syncs Skill)
-curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
-
-# Or manual:
-git clone https://github.com/liyuk/diagram-atlas.git
-mkdir -p ~/.agents/skills &amp;&amp; cp -r diagram-atlas/skills/feishu-diagram-studio ~/.agents/skills/
-
-# 3. Verify environment (0 external Python deps required)
-python3 diagram-atlas/pipeline/run_pipeline.py --input diagram-atlas/examples/sample_input_prd.md --mode once --sink svg-file --out /tmp/da_demo</code></pre>
-      <button class="btn btn-primary" style="padding:9px 16px;font-size:13px" onclick="copyText(document.getElementById('install-cmd').innerText)"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="inst_btn">复制安装命令</span></button>
     </div>
 
     <div class="pipe-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
@@ -750,17 +779,8 @@ python3 diagram-atlas/pipeline/run_pipeline.py --input diagram-atlas/examples/sa
       <button class="btn btn-primary" style="padding:9px 16px;font-size:13px" onclick="copyText(t('ls_prompt'))"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="ls_btn">复制 Live Sync 使用指令</span></button>
     </div>
 
-    <pre class="cmd"><code># 1. Single run: Markdown -&gt; redacted DiagramIR -&gt; 100% compatible SVG
-python3 pipeline/run_pipeline.py --input examples/sample_input_prd.md --mode once --sink svg-file --out /tmp/pipeline_demo
-
-# 2. Live Sync (skips unchanged hashes; incremental push only on diff)
-python3 pipeline/run_pipeline.py --input docs/arch.md --mode once --sink feishu-whiteboard --token &lt;YOUR_TOKEN&gt;
-
-# 3. Export schedule config (crontab + GitHub Actions)
-python3 pipeline/run_pipeline.py --input docs/arch.md --mode schedule --emit-cron
-
-# 4. Bridge any external CLI / MCP tool
-python3 pipeline/run_pipeline.py --input docs/arch.md --mode once --sink cmd --sink-cmd "cat {ir}"</code></pre>
+    <pre class="cmd"><code># Bridge any external CLI / MCP tool
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --sink cmd --sink-cmd "cat {ir}"</code></pre>
     <div style="text-align:center;margin-top:26px">
       <button class="btn btn-primary" onclick="copyText(t('pipe_skill_prompt'))"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="pipe_cta">复制 Zero-MCP Skill 接入指令</span></button>
     </div>
@@ -855,7 +875,7 @@ const I18N = {
     live_ir_h4: 'DiagramIR JSON（实时编辑 · Agent 可读）', live_reset: '重置预设',
     live_dl_ir: '导出 IR JSON', live_cp_ir: '复制 IR JSON', live_dl_svg: '导出纯净 SVG', live_cp_ag: '复制 Agent 指令', nav_studio: '图谱工作台 (146)', nav_pipeline: '自动化 & Skill',
     nav_copy_guide: '复制 Agent 引导',
-    nav_guide_prompt: '请阅读 skills/feishu-diagram-studio/SKILL.md，基于 S+A 146 张纯 SVG 图谱库，为我的文档/需求挑选最合适的骨架并生成 100% 兼容飞书白板的矢量图。',
+    nav_guide_prompt: '/diagram-atlas 请阅读 ~/.diagram-atlas/skills/diagram-atlas/SKILL.md，基于 S+A 146 张纯 SVG 图谱库，为我的文档/需求挑选最合适的骨架并生成 100% 兼容飞书白板的矢量图。',
     theme_title: '切换深色/浅色主题',
     hero_badge: '146 S+A 纯矢量图谱 · 5 Domain × 4 Structure × 7 Style · Zero MCP',
     hero_h1: '从一张图到<span class="grad">永不过期的<br/>全场景决策图谱</span>',
@@ -887,27 +907,30 @@ const I18N = {
     pipe_h2: '自动化流水线 & Agent Skill 使用指南',
     pipe_p: '零服务一键接入 Claude Code / Cursor / Antigravity / Codex，支持可选飞书 CLI 与外部 MCP 桥接',
     mcp1_eye: 'ARCHITECTURE · DEFAULT', mcp1_h3: '为什么是 Zero-MCP（默认推荐）',
-    mcp1_p: '无需常驻 MCP Server、端口或 OAuth 配置。把 <code>skills/feishu-diagram-studio/SKILL.md</code> 放进 Agent 的 skills 目录后，Agent 直接读取规范 + 146 个 SVG 骨架并调用本地 Python 脚本完成生成与校验。',
+    mcp1_p: '无需常驻 MCP Server、端口或 OAuth 配置。把 <code>~/.diagram-atlas/skills/diagram-atlas/SKILL.md</code> 放进 Agent 的 skills 目录后，Agent 直接读取规范 + 146 个 SVG 骨架并调用本地 Python 脚本完成生成与校验。',
     mcp2_eye: 'BRIDGE · OPTIONAL', mcp2_h3: '如何对接飞书 CLI 或外部 MCP（可选）',
     mcp2_p: '流水线默认产出标准 <code>DiagramIR JSON</code> + 100% 飞书兼容 SVG。你可以通过 <code>--sink feishu-whiteboard</code>（<code>lark-cli</code>）、<code>--sink feishu-doc</code> 推送飞书，或用 <code>--sink cmd --sink-cmd "..."</code> 桥接任意外部 CLI / MCP 工具。',
-    inst_eye: 'QUICK START · 30 SECONDS', inst_h3: '30 秒接入 Zero-MCP Skill（安装与验证）', inst_btn: '复制安装命令',
+    inst_eye: 'STEP 1 · 10-SECOND INSTALL', inst_h3: '1. 一行命令安装到 ~/.diagram-atlas 并同步 Skill', inst_desc: '自动同步 <code>diagram-atlas</code> Skill 到 <code>~/.agents/skills</code>、<code>~/.claude/skills</code> 与 <code>~/.codex/skills</code>（并自动清理旧目录）。', inst_btn: '复制安装命令',
+    invoke_h3: '2. 在对话框直接敲指令开画（任意仓库目录通用）',
+    sync3_h3: '3. 接入自动更新（3 种方式，零外部 Python 依赖）',
+    sync3_desc: '默认使用 <code>~/.diagram-atlas</code>；内置 <code>source_hash</code> 幂等跳过（真源未变不重绘）。推飞书白板需提前安装并登录 <code>lark-cli</code>，从飞书白板链接/块信息获取 <code>&lt;TOKEN&gt;</code>。',
     wf1_h3: '选骨架或丢文档', wf1_p: '在图谱工作台挑一张骨架（点击详情复制指令），或直接把 PRD、代码仓库、论文草稿交给 Agent。',
     wf2_h3: '读 Skill & 脱敏抽取 IR', wf2_p: 'Agent 自动读取 <code>SKILL.md</code>，抽取分层/节点/边/KPI 生成 <code>DiagramIR</code>，并自动脱敏邮箱、手机号与 AK/SK。',
     wf3_h3: '换肤渲染 & QA 门禁', wf3_p: '按所选 Design System 渲染 100% 飞书兼容 SVG（零 opacity / 禁用标签），并运行 <code>scripts/svg_qa_check.py</code> 校验零告警。',
     wf4_h3: '多端写入 & Live Sync', wf4_p: '导出本地 <code>.svg</code>，或基于 <code>source_hash</code> 幂等增量推送到飞书白板，配合 <code>watch</code> / GitHub Actions 永不过期。',
     rc1_h3: '从 PRD / 文档生成架构图', rc1_p: '读取业务需求文档与 SKILL 规范，自动匹配 5×4×7 骨架并输出可编辑 SVG。',
-    rc1_prompt: '请阅读 skills/feishu-diagram-studio/SKILL.md，读取我的 PRD 文档【填入路径】，按 5 Domain × 4 Structure × 7 Style 自动挑选最合适的骨架，生成 100% 兼容飞书白板的 SVG 并通过 scripts/svg_qa_check.py 校验。',
+    rc1_prompt: '/diagram-atlas 请阅读 ~/.diagram-atlas/skills/diagram-atlas/SKILL.md，读取我的 PRD 文档【填入路径】，按 5 Domain × 4 Structure × 7 Style 自动挑选最合适的骨架，生成 100% 兼容飞书白板的 SVG 并通过 ~/.diagram-atlas/scripts/svg_qa_check.py 校验。',
     rc2_h3: '代码库 Live Sync 定时同步', rc2_p: '扫描仓库结构计算 source_hash，生成 cron / GitHub Actions 配置实现增量更新。',
-    rc2_prompt: '请阅读 skills/feishu-diagram-studio/SKILL.md，使用 pipeline/run_pipeline.py --mode schedule --emit-cron 为我的仓库【填入目录】配置 Live Sync 定时任务（哈希未变自动跳过）。',
+    rc2_prompt: '/diagram-atlas 请阅读 ~/.diagram-atlas/skills/diagram-atlas/SKILL.md，使用 ~/.diagram-atlas/pipeline/run_pipeline.py --mode schedule --emit-cron 为我的仓库【填入目录】配置 Live Sync 定时任务（哈希未变自动跳过）。',
     rc3_h3: '顶会论文 Method / 实验图', rc3_p: '选用 Okabe-Ito 纯白底 academic-paper 骨架，一键产出可直接进 Overleaf 的矢量图。',
-    rc3_prompt: '请阅读 skills/feishu-diagram-studio/SKILL.md，参考 #206–#229 academic-paper (Okabe-Ito 纯白底) 骨架，为我的论文方法/实验【填入描述】生成色盲友好且黑白可辨的矢量 SVG。',
+    rc3_prompt: '/diagram-atlas 请阅读 ~/.diagram-atlas/skills/diagram-atlas/SKILL.md，参考 #206–#229 academic-paper (Okabe-Ito 纯白底) 骨架，为我的论文方法/实验【填入描述】生成色盲友好且黑白可辨的矢量 SVG。',
     rc_copy: '复制指令',
     ls_eye: 'LIVE SYNC · ONE-CLICK INSTRUCTION',
     ls_h3: 'Live Sync 一键使用指令（直接发给 Agent）',
     ls_btn: '复制 Live Sync 使用指令',
-    ls_prompt: '请阅读 skills/feishu-diagram-studio/SKILL.md，为我的文档/目录【填入路径，如 docs/arch.md】开启 Live Sync 自动同步：\n1. 先用 pipeline/run_pipeline.py --input <路径> --mode once --theme default --sink svg-file --out /tmp/live_sync 跑通首版并通过 scripts/svg_qa_check.py 校验（0 告警）；\n2. 计算 source_hash 并启用幂等跳过（真源未变不重绘）；\n3. 若需同步到飞书白板，改用 --sink feishu-whiteboard --token <白板Token>；若需自动监听/定时同步，使用 --mode watch 或 --mode schedule --emit-cron 生成定时配置。',
+    ls_prompt: '/diagram-atlas 请阅读 ~/.diagram-atlas/skills/diagram-atlas/SKILL.md，为我的文档/目录【填入路径，如 docs/arch.md】开启 Live Sync 自动同步：\n1. 先用 ~/.diagram-atlas/pipeline/run_pipeline.py --input <路径> --mode once --theme default --sink svg-file --out /tmp/live_sync 跑通首版并通过 ~/.diagram-atlas/scripts/svg_qa_check.py 校验（0 告警）；\n2. 计算 source_hash 并启用幂等跳过（真源未变不重绘）；\n3. 若需自动监听/定时同步，改用 --mode watch 或 --mode schedule --emit-cron；若需推飞书白板，先安装并登录 lark-cli 后用 --sink feishu-whiteboard --token <白板Token>。',
     pipe_cta: '复制 Zero-MCP Skill 接入指令',
-    pipe_skill_prompt: '请阅读 skills/feishu-diagram-studio/SKILL.md，按其中的 5 Domain × 4 Structure × 7 Style 规范与 100% 飞书兼容铁律，为我生成图谱。',
+    pipe_skill_prompt: '/diagram-atlas 请阅读 ~/.diagram-atlas/skills/diagram-atlas/SKILL.md，按其中的 5 Domain × 4 Structure × 7 Style 规范与 100% 飞书兼容铁律，为我生成图谱。',
     crumb_home: '首页', crumb_studio: '图谱工作台', btn_back: '← 返回',
     btn_fit: '适应窗口', btn_100: '1:1 原图', btn_180: '180% 细节', btn_dl: '下载当前主题 SVG',
     drawer_collapse: '收起 Agent', drawer_expand: '展开 Agent',
@@ -941,7 +964,7 @@ const I18N = {
     live_ir_h4: 'DiagramIR JSON (Editable · Agent-Ready)', live_reset: 'Reset',
     live_dl_ir: 'Export IR JSON', live_cp_ir: 'Copy IR JSON', live_dl_svg: 'Export Clean SVG', live_cp_ag: 'Copy Agent Prompt', nav_studio: 'Studio (146)', nav_pipeline: 'Pipeline & Skill',
     nav_copy_guide: 'Copy Agent Guide',
-    nav_guide_prompt: 'Please read skills/feishu-diagram-studio/SKILL.md and pick the best skeleton from the 146 S+A pure SVG library for my doc/request, generating 100% Feishu-compatible SVG.',
+    nav_guide_prompt: '/diagram-atlas Please read ~/.diagram-atlas/skills/diagram-atlas/SKILL.md and pick the best skeleton from the 146 S+A pure SVG library for my doc/request, generating 100% Feishu-compatible SVG.',
     theme_title: 'Toggle dark/light theme',
     hero_badge: '146 S+A Pure SVGs · 5 Domain × 4 Structure × 7 Style · Zero MCP',
     hero_h1: 'From one diagram to<span class="grad"> evergreen<br/>decision diagrams</span>',
@@ -973,27 +996,30 @@ const I18N = {
     pipe_h2: 'Live Sync Pipeline & Agent Skill Guide',
     pipe_p: 'Drop-in setup for Claude Code, Cursor, Antigravity & Codex — Zero-MCP by default, optional Feishu CLI & MCP bridge',
     mcp1_eye: 'ARCHITECTURE · DEFAULT', mcp1_h3: 'Why Zero-MCP (Recommended)',
-    mcp1_p: 'No daemon server, ports, or OAuth setup. Place <code>skills/feishu-diagram-studio/SKILL.md</code> in your Agent skills folder and let it read the spec + 146 SVG skeletons and run local Python checks directly.',
+    mcp1_p: 'No daemon server, ports, or OAuth setup. Place <code>~/.diagram-atlas/skills/diagram-atlas/SKILL.md</code> in your Agent skills folder and let it read the spec + 146 SVG skeletons and run local Python checks directly.',
     mcp2_eye: 'BRIDGE · OPTIONAL', mcp2_h3: 'Feishu CLI & External MCP Bridge (Optional)',
     mcp2_p: 'Outputs standard <code>DiagramIR JSON</code> + 100% Feishu-compatible SVG. Push via <code>--sink feishu-whiteboard</code> (<code>lark-cli</code>), <code>--sink feishu-doc</code>, or bridge any external CLI / MCP tool via <code>--sink cmd --sink-cmd "..."</code>.',
-    inst_eye: 'QUICK START · 30 SECONDS', inst_h3: '30-Second Zero-MCP Skill Install & Verify', inst_btn: 'Copy Install Commands',
+    inst_eye: 'STEP 1 · 10-SECOND INSTALL', inst_h3: '1. One-Line Install to ~/.diagram-atlas & Sync Skill', inst_desc: 'Automatically syncs <code>diagram-atlas</code> to <code>~/.agents/skills</code>, <code>~/.claude/skills</code>, and <code>~/.codex/skills</code> (and removes legacy folders).', inst_btn: 'Copy Install Commands',
+    invoke_h3: '2. Invoke in Your Agent (Works in Any Repo)',
+    sync3_h3: '3. Auto-Update (Live Sync — 3 Ways, Zero Python Deps)',
+    sync3_desc: 'Defaults to <code>~/.diagram-atlas</code> with <code>source_hash</code> idempotent skipping. For Feishu Whiteboard push, install &amp; log in with <code>lark-cli</code> first and copy <code>&lt;TOKEN&gt;</code> from the board URL.',
     wf1_h3: 'Pick Skeleton or Input Doc', wf1_p: 'Choose a skeleton in Studio (or hand a PRD, codebase, or paper draft straight to your Agent).',
     wf2_h3: 'Read Skill & Redact to IR', wf2_p: 'Agent reads <code>SKILL.md</code>, extracts layers/nodes/edges/KPIs into <code>DiagramIR</code>, and redacts emails, phones, and AK/SK.',
     wf3_h3: 'Theme Render & QA Gate', wf3_p: 'Renders 100% Feishu-compatible SVG in your chosen Design System and validates via <code>scripts/svg_qa_check.py</code> (0 warnings).',
     wf4_h3: 'Multi-Sink & Live Sync', wf4_p: 'Exports local <code>.svg</code> or pushes idempotently via <code>source_hash</code> to Feishu Whiteboard with <code>watch</code> / GitHub Actions.',
     rc1_h3: 'PRD / Doc to Architecture SVG', rc1_p: 'Reads your PRD + SKILL spec, matches the best 5×4×7 skeleton, and outputs editable SVG.',
-    rc1_prompt: 'Please read skills/feishu-diagram-studio/SKILL.md, inspect my PRD at [PATH], pick the best 5 Domain × 4 Structure × 7 Style skeleton, generate a 100% Feishu-compatible SVG, and verify with scripts/svg_qa_check.py.',
+    rc1_prompt: '/diagram-atlas Please read ~/.diagram-atlas/skills/diagram-atlas/SKILL.md, inspect my PRD at [PATH], pick the best 5 Domain × 4 Structure × 7 Style skeleton, generate a 100% Feishu-compatible SVG, and verify with ~/.diagram-atlas/scripts/svg_qa_check.py.',
     rc2_h3: 'Codebase Live Sync Schedule', rc2_p: 'Scans repo structure, hashes sources, and emits cron / GitHub Actions config for incremental updates.',
-    rc2_prompt: 'Please read skills/feishu-diagram-studio/SKILL.md and use pipeline/run_pipeline.py --mode schedule --emit-cron to configure Live Sync for my repo at [DIR] (skipping unchanged hashes).',
+    rc2_prompt: '/diagram-atlas Please read ~/.diagram-atlas/skills/diagram-atlas/SKILL.md and use ~/.diagram-atlas/pipeline/run_pipeline.py --mode schedule --emit-cron to configure Live Sync for my repo at [DIR] (skipping unchanged hashes).',
     rc3_h3: 'Paper Method / Experiment Fig', rc3_p: 'Uses Okabe-Ito white-canvas academic-paper skeletons for Overleaf-ready vector graphics.',
-    rc3_prompt: 'Please read skills/feishu-diagram-studio/SKILL.md, reference #206–#229 academic-paper (Okabe-Ito white canvas), and generate a colorblind-safe vector SVG for my paper method/results: [DESCRIBE].',
+    rc3_prompt: '/diagram-atlas Please read ~/.diagram-atlas/skills/diagram-atlas/SKILL.md, reference #206–#229 academic-paper (Okabe-Ito white canvas), and generate a colorblind-safe vector SVG for my paper method/results: [DESCRIBE].',
     rc_copy: 'Copy Prompt',
     ls_eye: 'LIVE SYNC · ONE-CLICK INSTRUCTION',
     ls_h3: 'One-Click Live Sync Instruction (Send to Agent)',
     ls_btn: 'Copy Live Sync Instruction',
-    ls_prompt: 'Please read skills/feishu-diagram-studio/SKILL.md and enable Live Sync for my doc/dir [PATH, e.g. docs/arch.md]:\n1. Run pipeline/run_pipeline.py --input <PATH> --mode once --theme default --sink svg-file --out /tmp/live_sync and verify with scripts/svg_qa_check.py (0 warnings);\n2. Compute source_hash and enable idempotent skipping (no re-render if unchanged);\n3. Push to Feishu Whiteboard via --sink feishu-whiteboard --token <TOKEN>, or schedule via --mode watch / --mode schedule --emit-cron.',
+    ls_prompt: '/diagram-atlas Please read ~/.diagram-atlas/skills/diagram-atlas/SKILL.md and enable Live Sync for my doc/dir [PATH, e.g. docs/arch.md]:\n1. Run ~/.diagram-atlas/pipeline/run_pipeline.py --input <PATH> --mode once --theme default --sink svg-file --out /tmp/live_sync and verify with ~/.diagram-atlas/scripts/svg_qa_check.py (0 warnings);\n2. Compute source_hash and enable idempotent skipping (no re-render if unchanged);\n3. For local auto-update use --mode watch; for scheduled sync use --mode schedule --emit-cron; for Feishu Whiteboard install/login lark-cli then use --sink feishu-whiteboard --token <TOKEN>.',
     pipe_cta: 'Copy Zero-MCP Skill Prompt',
-    pipe_skill_prompt: 'Please read skills/feishu-diagram-studio/SKILL.md and follow its 5 Domain × 4 Structure × 7 Style spec and 100% Feishu compatibility rules to generate diagrams for me.',
+    pipe_skill_prompt: '/diagram-atlas Please read ~/.diagram-atlas/skills/diagram-atlas/SKILL.md and follow its 5 Domain × 4 Structure × 7 Style spec and 100% Feishu compatibility rules to generate diagrams for me.',
     crumb_home: 'Home', crumb_studio: 'Studio', btn_back: '← Back',
     btn_fit: 'Fit', btn_100: '1:1', btn_180: '180%', btn_dl: 'Download Themed SVG',
     drawer_collapse: 'Hide Agent', drawer_expand: 'Show Agent',
@@ -1027,7 +1053,7 @@ const I18N = {
     live_ir_h4: 'DiagramIR JSON（編集・Agent 連携）', live_reset: 'リセット',
     live_dl_ir: 'IR JSON 保存', live_cp_ir: 'IR JSON コピー', live_dl_svg: 'SVG 保存', live_cp_ag: 'Agent 指示コピー', nav_studio: 'スタジオ (146)', nav_pipeline: '自動化 & Skill',
     nav_copy_guide: 'Agent ガイド',
-    nav_guide_prompt: 'skills/feishu-diagram-studio/SKILL.md を読み、146 個の S+A 純 SVG から最適な骨格を選んで Feishu ホワイトボード 100% 互換 SVG を生成してください。',
+    nav_guide_prompt: '/diagram-atlas ~/.diagram-atlas/skills/diagram-atlas/SKILL.md を読み、146 個の S+A 純 SVG から最適な骨格を選んで Feishu ホワイトボード 100% 互換 SVG を生成してください。',
     theme_title: 'ダーク/ライト切替',
     hero_badge: '146 S+A 純 SVG · 5 Domain × 4 Structure × 7 Style · Zero MCP',
     hero_h1: '1 枚の図から<span class="grad">陳腐化しない<br/>意思決定図譜へ</span>',
@@ -1059,7 +1085,7 @@ const I18N = {
     pipe_h2: '自動化パイプライン & Agent Skill ガイド',
     pipe_p: 'Claude Code / Cursor / Antigravity / Codex に即導入。標準は Zero-MCP、飛書 CLI や外部 MCP 連携にも対応',
     mcp1_eye: 'ARCHITECTURE · DEFAULT', mcp1_h3: 'Zero-MCP を標準にする理由',
-    mcp1_p: '常駐 MCP サーバーやポート設定は不要。<code>skills/feishu-diagram-studio/SKILL.md</code> を配置するだけで、Agent が 146 骨格と検証スクリプトを直接利用します。',
+    mcp1_p: '常駐 MCP サーバーやポート設定は不要。<code>~/.diagram-atlas/skills/diagram-atlas/SKILL.md</code> を配置するだけで、Agent が 146 骨格と検証スクリプトを直接利用します。',
     mcp2_eye: 'BRIDGE · OPTIONAL', mcp2_h3: '飛書 CLI / 外部 MCP 連携（任意）',
     mcp2_p: '標準の <code>DiagramIR JSON</code> と互換 SVG を出力。<code>--sink feishu-whiteboard</code> や <code>--sink cmd --sink-cmd "..."</code> で外部ツールに接続可能です。',
     inst_eye: 'QUICK START · 30 SECONDS', inst_h3: '30 秒インストール & 動作確認', inst_btn: 'コマンドをコピー',
@@ -1068,18 +1094,18 @@ const I18N = {
     wf3_h3: 'テーマ適用 & QA 検査', wf3_p: '選択した Design System で SVG を生成し、<code>scripts/svg_qa_check.py</code> で警告 0 件を確認します。',
     wf4_h3: '出力 & Live Sync', wf4_p: '<code>.svg</code> 保存や <code>source_hash</code> による増分更新を <code>watch</code> / GitHub Actions で自動化します。',
     rc1_h3: 'PRD / 文書から設計図', rc1_p: '要件定義書から最適な 5×4×7 骨格を選んで SVG を生成。',
-    rc1_prompt: 'skills/feishu-diagram-studio/SKILL.md を読み、[PATH] の PRD から最適な骨格を選んで互換 SVG を生成し、svg_qa_check.py で検証してください。',
+    rc1_prompt: '~/.diagram-atlas/skills/diagram-atlas/SKILL.md を読み、[PATH] の PRD から最適な骨格を選んで互換 SVG を生成し、svg_qa_check.py で検証してください。',
     rc2_h3: 'リポジトリ Live Sync', rc2_p: 'source_hash ベースの cron / GitHub Actions 定期同期を設定。',
-    rc2_prompt: 'skills/feishu-diagram-studio/SKILL.md を読み、pipeline/run_pipeline.py --mode schedule --emit-cron で [DIR] の Live Sync を設定してください。',
+    rc2_prompt: '~/.diagram-atlas/skills/diagram-atlas/SKILL.md を読み、pipeline/run_pipeline.py --mode schedule --emit-cron で [DIR] の Live Sync を設定してください。',
     rc3_h3: '論文 Method / 実験図', rc3_p: 'Okabe-Ito 白背景で Overleaf 向けのベクター図を生成。',
-    rc3_prompt: 'skills/feishu-diagram-studio/SKILL.md と #206–#229 academic-paper を参照し、次の論文内容のベクター SVG を作成してください: [DESCRIBE]。',
+    rc3_prompt: '~/.diagram-atlas/skills/diagram-atlas/SKILL.md と #206–#229 academic-paper を参照し、次の論文内容のベクター SVG を作成してください: [DESCRIBE]。',
     rc_copy: 'プロンプトをコピー',
     ls_eye: 'LIVE SYNC · ONE-CLICK INSTRUCTION',
     ls_h3: 'Live Sync ワンクリック指示（Agent に送信）',
     ls_btn: 'Live Sync 指示をコピー',
-    ls_prompt: 'skills/feishu-diagram-studio/SKILL.md を読み、[PATH] に対して Live Sync を設定してください:\n1. pipeline/run_pipeline.py --input <PATH> --mode once --theme default --sink svg-file --out /tmp/live_sync を実行し svg_qa_check.py で警告 0 件を確認;\n2. source_hash による差分スキップを有効化;\n3. Feishu へは --sink feishu-whiteboard --token <TOKEN>、定期実行は --mode watch / --mode schedule --emit-cron を使用。',
+    ls_prompt: '~/.diagram-atlas/skills/diagram-atlas/SKILL.md を読み、[PATH] に対して Live Sync を設定してください:\n1. pipeline/run_pipeline.py --input <PATH> --mode once --theme default --sink svg-file --out /tmp/live_sync を実行し svg_qa_check.py で警告 0 件を確認;\n2. source_hash による差分スキップを有効化;\n3. Feishu へは --sink feishu-whiteboard --token <TOKEN>、定期実行は --mode watch / --mode schedule --emit-cron を使用。',
     pipe_cta: 'Zero-MCP Skill 指示をコピー',
-    pipe_skill_prompt: 'skills/feishu-diagram-studio/SKILL.md の 5 Domain × 4 Structure × 7 Style 規範に従って図を生成してください。',
+    pipe_skill_prompt: '~/.diagram-atlas/skills/diagram-atlas/SKILL.md の 5 Domain × 4 Structure × 7 Style 規範に従って図を生成してください。',
     crumb_home: 'ホーム', crumb_studio: 'スタジオ', btn_back: '← 戻る',
     btn_fit: 'ウィンドウに合わせる', btn_100: '1:1', btn_180: '180%', btn_dl: 'SVG を保存',
     drawer_collapse: 'Agent を隠す', drawer_expand: 'Agent を表示',
@@ -1113,7 +1139,7 @@ const I18N = {
     live_ir_h4: 'DiagramIR JSON (편집 · Agent용)', live_reset: '초기화',
     live_dl_ir: 'IR JSON 저장', live_cp_ir: 'IR JSON 복사', live_dl_svg: 'SVG 저장', live_cp_ag: 'Agent 지침 복사', nav_studio: '스튜디오 (146)', nav_pipeline: '자동화 & Skill',
     nav_copy_guide: 'Agent 가이드',
-    nav_guide_prompt: 'skills/feishu-diagram-studio/SKILL.md를 읽고 146개 S+A SVG 라이브러리에서 최적의 골격을 골라 Feishu 호환 SVG를 생성해 주세요.',
+    nav_guide_prompt: '/diagram-atlas ~/.diagram-atlas/skills/diagram-atlas/SKILL.md를 읽고 146개 S+A SVG 라이브러리에서 최적의 골격을 골라 Feishu 호환 SVG를 생성해 주세요.',
     theme_title: '다크/라이트 전환',
     hero_badge: '146 S+A 순수 SVG · 5 Domain × 4 Structure × 7 Style · Zero MCP',
     hero_h1: '한 장의 도표에서<span class="grad">항상 최신인<br/>의사결정 도감으로</span>',
@@ -1145,7 +1171,7 @@ const I18N = {
     pipe_h2: '자동화 파이프라인 & Agent Skill 가이드',
     pipe_p: 'Claude Code / Cursor / Antigravity / Codex 즉시 연동 — 기본 Zero-MCP, Feishu CLI 및 외부 MCP 브리지 지원',
     mcp1_eye: 'ARCHITECTURE · DEFAULT', mcp1_h3: 'Zero-MCP가 기본인 이유',
-    mcp1_p: '상주 서버나 포트 설정이 필요 없습니다. <code>skills/feishu-diagram-studio/SKILL.md</code>만 배치하면 Agent가 146개 골격과 로컬 검증 스크립트를 바로 실행합니다.',
+    mcp1_p: '상주 서버나 포트 설정이 필요 없습니다. <code>~/.diagram-atlas/skills/diagram-atlas/SKILL.md</code>만 배치하면 Agent가 146개 골격과 로컬 검증 스크립트를 바로 실행합니다.',
     mcp2_eye: 'BRIDGE · OPTIONAL', mcp2_h3: 'Feishu CLI / 외부 MCP 연동 (선택)',
     mcp2_p: '표준 <code>DiagramIR JSON</code>과 호환 SVG를 생성합니다. <code>--sink feishu-whiteboard</code> 또는 <code>--sink cmd --sink-cmd "..."</code>로 외부 도구와 연결할 수 있습니다.',
     inst_eye: 'QUICK START · 30 SECONDS', inst_h3: '30초 설치 및 검증', inst_btn: '설치 명령 복사',
@@ -1154,18 +1180,18 @@ const I18N = {
     wf3_h3: '테마 렌더링 & QA 검증', wf3_p: '선택한 Design System으로 렌더링하고 <code>scripts/svg_qa_check.py</code>로 경고 0건을 확인합니다.',
     wf4_h3: '다중 출력 & Live Sync', wf4_p: '<code>.svg</code> 저장 및 <code>source_hash</code> 기반 증분 동기화를 <code>watch</code>/GitHub Actions로 자동화합니다.',
     rc1_h3: 'PRD / 문서 → 아키텍처 SVG', rc1_p: '문서에 맞는 5×4×7 골격을 자동으로 선택해 SVG를 생성합니다.',
-    rc1_prompt: 'skills/feishu-diagram-studio/SKILL.md를 읽고 [PATH] 문서를 분석해 최적 골격으로 Feishu 호환 SVG를 생성하고 svg_qa_check.py로 검증해 주세요.',
+    rc1_prompt: '~/.diagram-atlas/skills/diagram-atlas/SKILL.md를 읽고 [PATH] 문서를 분석해 최적 골격으로 Feishu 호환 SVG를 생성하고 svg_qa_check.py로 검증해 주세요.',
     rc2_h3: '코드베이스 Live Sync 설정', rc2_p: 'source_hash 기반 cron / GitHub Actions 정기 동기화를 생성합니다.',
-    rc2_prompt: 'skills/feishu-diagram-studio/SKILL.md를 읽고 pipeline/run_pipeline.py --mode schedule --emit-cron으로 [DIR]의 Live Sync를 설정해 주세요.',
+    rc2_prompt: '~/.diagram-atlas/skills/diagram-atlas/SKILL.md를 읽고 pipeline/run_pipeline.py --mode schedule --emit-cron으로 [DIR]의 Live Sync를 설정해 주세요.',
     rc3_h3: '논문 Method / 실험 도표', rc3_p: 'Okabe-Ito 화이트 캔버스로 Overleaf용 벡터 도표를 생성합니다.',
-    rc3_prompt: 'skills/feishu-diagram-studio/SKILL.md 및 #206–#229 academic-paper를 참고해 다음 논문 내용의 벡터 SVG를 생성해 주세요: [DESCRIBE].',
+    rc3_prompt: '~/.diagram-atlas/skills/diagram-atlas/SKILL.md 및 #206–#229 academic-paper를 참고해 다음 논문 내용의 벡터 SVG를 생성해 주세요: [DESCRIBE].',
     rc_copy: '프롬프트 복사',
     ls_eye: 'LIVE SYNC · ONE-CLICK INSTRUCTION',
     ls_h3: 'Live Sync 원클릭 지침 (Agent 전달용)',
     ls_btn: 'Live Sync 지침 복사',
-    ls_prompt: 'skills/feishu-diagram-studio/SKILL.md를 읽고 [PATH]에 Live Sync를 설정해 주세요:\n1. pipeline/run_pipeline.py --input <PATH> --mode once --theme default --sink svg-file --out /tmp/live_sync 실행 후 svg_qa_check.py 경고 0건 확인;\n2. source_hash 기반 변경 없음 건너뛰기 활성화;\n3. Feishu 연동은 --sink feishu-whiteboard --token <TOKEN>, 자동 감시/예약은 --mode watch 또는 --mode schedule --emit-cron 사용.',
+    ls_prompt: '~/.diagram-atlas/skills/diagram-atlas/SKILL.md를 읽고 [PATH]에 Live Sync를 설정해 주세요:\n1. pipeline/run_pipeline.py --input <PATH> --mode once --theme default --sink svg-file --out /tmp/live_sync 실행 후 svg_qa_check.py 경고 0건 확인;\n2. source_hash 기반 변경 없음 건너뛰기 활성화;\n3. Feishu 연동은 --sink feishu-whiteboard --token <TOKEN>, 자동 감시/예약은 --mode watch 또는 --mode schedule --emit-cron 사용.',
     pipe_cta: 'Zero-MCP Skill 지침 복사',
-    pipe_skill_prompt: 'skills/feishu-diagram-studio/SKILL.md의 5 Domain × 4 Structure × 7 Style 규칙에 따라 다이어그램을 생성해 주세요.',
+    pipe_skill_prompt: '~/.diagram-atlas/skills/diagram-atlas/SKILL.md의 5 Domain × 4 Structure × 7 Style 규칙에 따라 다이어그램을 생성해 주세요.',
     crumb_home: '홈', crumb_studio: '스튜디오', btn_back: '← 뒤로',
     btn_fit: '화면 맞춤', btn_100: '1:1', btn_180: '180%', btn_dl: '현재 테마 SVG 저장',
     drawer_collapse: 'Agent 숨기기', drawer_expand: 'Agent 보기',
@@ -1199,7 +1225,7 @@ const I18N = {
     live_ir_h4: 'DiagramIR JSON (Editable · Agent)', live_reset: 'Restablecer',
     live_dl_ir: 'Exportar IR JSON', live_cp_ir: 'Copiar IR JSON', live_dl_svg: 'Exportar SVG', live_cp_ag: 'Copiar Prompt', nav_studio: 'Estudio (146)', nav_pipeline: 'Pipeline y Skill',
     nav_copy_guide: 'Guía Agent',
-    nav_guide_prompt: 'Lee skills/feishu-diagram-studio/SKILL.md y elige el mejor esqueleto de los 146 SVG S+A para generar un diagrama SVG 100% compatible con Feishu.',
+    nav_guide_prompt: '/diagram-atlas Lee ~/.diagram-atlas/skills/diagram-atlas/SKILL.md y elige el mejor esqueleto de los 146 SVG S+A para generar un diagrama SVG 100% compatible con Feishu.',
     theme_title: 'Cambiar tema claro/oscuro',
     hero_badge: '146 SVG S+A · 5 Domain × 4 Structure × 7 Style · Zero MCP',
     hero_h1: 'De un diagrama a<span class="grad"> mapas de decisión<br/>siempre actualizados</span>',
@@ -1231,7 +1257,7 @@ const I18N = {
     pipe_h2: 'Pipeline Live Sync y Guía Agent Skill',
     pipe_p: 'Conecta en segundos con Claude Code, Cursor, Antigravity o Codex — Zero-MCP por defecto con puente opcional a Feishu CLI y MCP',
     mcp1_eye: 'ARCHITECTURE · DEFAULT', mcp1_h3: 'Por qué Zero-MCP (Recomendado)',
-    mcp1_p: 'Sin servidor residente, puertos ni OAuth. Coloca <code>skills/feishu-diagram-studio/SKILL.md</code> en tu carpeta de skills y el Agent usará los 146 esqueletos y scripts locales.',
+    mcp1_p: 'Sin servidor residente, puertos ni OAuth. Coloca <code>~/.diagram-atlas/skills/diagram-atlas/SKILL.md</code> en tu carpeta de skills y el Agent usará los 146 esqueletos y scripts locales.',
     mcp2_eye: 'BRIDGE · OPTIONAL', mcp2_h3: 'Puente Feishu CLI / MCP (Opcional)',
     mcp2_p: 'Genera <code>DiagramIR JSON</code> y SVG compatible. Envía mediante <code>--sink feishu-whiteboard</code> o enlaza cualquier CLI / MCP externo con <code>--sink cmd --sink-cmd "..."</code>.',
     inst_eye: 'QUICK START · 30 SECONDS', inst_h3: 'Instalación y prueba en 30 segundos', inst_btn: 'Copiar comandos',
@@ -1240,18 +1266,18 @@ const I18N = {
     wf3_h3: 'Estilos y control QA', wf3_p: 'Renderiza en el Design System elegido y valida con <code>scripts/svg_qa_check.py</code> (0 alertas).',
     wf4_h3: 'Publicación y Live Sync', wf4_p: 'Exporta <code>.svg</code> o sincroniza por <code>source_hash</code> con Feishu usando <code>watch</code> / GitHub Actions.',
     rc1_h3: 'PRD / Doc a SVG', rc1_p: 'Empareja el mejor esqueleto 5×4×7 y genera SVG editable.',
-    rc1_prompt: 'Lee skills/feishu-diagram-studio/SKILL.md, analiza mi documento en [RUTA], elige el mejor esqueleto y genera un SVG compatible con Feishu validado con svg_qa_check.py.',
+    rc1_prompt: 'Lee ~/.diagram-atlas/skills/diagram-atlas/SKILL.md, analiza mi documento en [RUTA], elige el mejor esqueleto y genera un SVG compatible con Feishu validado con svg_qa_check.py.',
     rc2_h3: 'Live Sync del repositorio', rc2_p: 'Genera cron / GitHub Actions con hash incremental.',
-    rc2_prompt: 'Lee skills/feishu-diagram-studio/SKILL.md y usa pipeline/run_pipeline.py --mode schedule --emit-cron para configurar Live Sync en [DIR].',
+    rc2_prompt: 'Lee ~/.diagram-atlas/skills/diagram-atlas/SKILL.md y usa pipeline/run_pipeline.py --mode schedule --emit-cron para configurar Live Sync en [DIR].',
     rc3_h3: 'Figuras académicas (Okabe-Ito)', rc3_p: 'Crea vectores listos para Overleaf con fondo blanco puro.',
-    rc3_prompt: 'Lee skills/feishu-diagram-studio/SKILL.md, toma como base #206–#229 academic-paper y genera un SVG vectorial para: [DESCRIPCIÓN].',
+    rc3_prompt: 'Lee ~/.diagram-atlas/skills/diagram-atlas/SKILL.md, toma como base #206–#229 academic-paper y genera un SVG vectorial para: [DESCRIPCIÓN].',
     rc_copy: 'Copiar prompt',
     ls_eye: 'LIVE SYNC · ONE-CLICK INSTRUCTION',
     ls_h3: 'Instrucción Live Sync (Enviar al Agent)',
     ls_btn: 'Copiar instrucción Live Sync',
-    ls_prompt: 'Lee skills/feishu-diagram-studio/SKILL.md y activa Live Sync para [RUTA, ej. docs/arch.md]:\n1. Ejecuta pipeline/run_pipeline.py --input <RUTA> --mode once --theme default --sink svg-file --out /tmp/live_sync y valida con scripts/svg_qa_check.py (0 alertas);\n2. Usa source_hash para omitir sin cambios;\n3. Publica en Feishu con --sink feishu-whiteboard --token <TOKEN> o programa con --mode watch / --mode schedule --emit-cron.',
+    ls_prompt: 'Lee ~/.diagram-atlas/skills/diagram-atlas/SKILL.md y activa Live Sync para [RUTA, ej. docs/arch.md]:\n1. Ejecuta pipeline/run_pipeline.py --input <RUTA> --mode once --theme default --sink svg-file --out /tmp/live_sync y valida con scripts/svg_qa_check.py (0 alertas);\n2. Usa source_hash para omitir sin cambios;\n3. Publica en Feishu con --sink feishu-whiteboard --token <TOKEN> o programa con --mode watch / --mode schedule --emit-cron.',
     pipe_cta: 'Copiar instrucción Zero-MCP Skill',
-    pipe_skill_prompt: 'Lee skills/feishu-diagram-studio/SKILL.md y sigue sus reglas 5 Domain × 4 Structure × 7 Style y compatibilidad Feishu.',
+    pipe_skill_prompt: 'Lee ~/.diagram-atlas/skills/diagram-atlas/SKILL.md y sigue sus reglas 5 Domain × 4 Structure × 7 Style y compatibilidad Feishu.',
     crumb_home: 'Inicio', crumb_studio: 'Estudio', btn_back: '← Volver',
     btn_fit: 'Ajustar', btn_100: '1:1', btn_180: '180%', btn_dl: 'Descargar SVG',
     drawer_collapse: 'Ocultar Agent', drawer_expand: 'Mostrar Agent',
@@ -1660,19 +1686,21 @@ function updateAgentPrompt() {
   if (!x) return;
   const topic = document.getElementById('agent-topic').value.trim() || t('prompt_topic_default');
   const prompt = curLang === 'zh' ? [
-    `1. Skill 规范：skills/feishu-diagram-studio/SKILL.md`,
-    `2. 参考骨架：${x.source}  （#${String(x.id).padStart(3,'0')} · ${x.domain} · ${x.structure}）`,
+    `/diagram-atlas 请按以下规格生成图谱：`,
+    `1. Skill 规范：~/.diagram-atlas/skills/diagram-atlas/SKILL.md`,
+    `2. 参考骨架：~/.diagram-atlas/${x.source}  （#${String(x.id).padStart(3,'0')} · ${x.domain} · ${x.structure}）`,
     `3. 我的内容：${topic}`,
-    `4. 设计系统：${curTheme}（通过 design_tokens.py 或 pipeline --theme ${curTheme} 换肤）`,
+    `4. 设计系统：${curTheme}（通过 ~/.diagram-atlas/pipeline/run_pipeline.py --theme ${curTheme} 或 design_tokens.py 换肤）`,
     `5. 输出语言：中文（图内标题与节点文案使用简体中文）`,
-    `6. 输出要求：100% 飞书白板兼容纯净 SVG（禁 opacity 与禁用标签，<polygon> 箭头），并用 scripts/svg_qa_check.py 校验 0 告警。`,
+    `6. 输出要求：100% 飞书白板兼容纯净 SVG（禁 opacity 与禁用标签，<polygon> 箭头），并用 ~/.diagram-atlas/scripts/svg_qa_check.py 校验 0 告警。`,
   ].join('\n') : [
-    `1. Skill: skills/feishu-diagram-studio/SKILL.md`,
-    `2. Skeleton: ${x.source}  (#${String(x.id).padStart(3,'0')} · ${x.domain} · ${x.structure})`,
+    `/diagram-atlas Generate a diagram with the following spec:`,
+    `1. Skill: ~/.diagram-atlas/skills/diagram-atlas/SKILL.md`,
+    `2. Skeleton: ~/.diagram-atlas/${x.source}  (#${String(x.id).padStart(3,'0')} · ${x.domain} · ${x.structure})`,
     `3. Input: ${topic}`,
-    `4. Design System: ${curTheme} (re-theme via design_tokens.py / pipeline --theme ${curTheme})`,
+    `4. Design System: ${curTheme} (re-theme via ~/.diagram-atlas/pipeline/run_pipeline.py --theme ${curTheme} or design_tokens.py)`,
     `5. Target Language: ${curLang} (write all diagram labels/titles in ${curLang})`,
-    `6. Output: 100% clean editable SVG (no opacity, no forbidden tags, <polygon> arrows). Validate with scripts/svg_qa_check.py (0 warnings).`,
+    `6. Output: 100% clean editable SVG (no opacity, no forbidden tags, <polygon> arrows). Validate with ~/.diagram-atlas/scripts/svg_qa_check.py (0 warnings).`,
   ].join('\n');
   document.getElementById('agent-prompt').value = prompt;
 }

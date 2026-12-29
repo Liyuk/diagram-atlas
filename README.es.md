@@ -48,17 +48,36 @@
 ## Inicio Rápido en 30 Segundos (Skill Zero-MCP)
 
 ```bash
-# Opción 1: Instalación en 1 línea (clona en ~/.diagram-atlas y sincroniza el Skill)
+# Opción 1: Instalación en 1 línea (clona en ~/.diagram-atlas y sincroniza /diagram-atlas)
 curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
 # Opción 2: Clonación manual
-git clone https://github.com/liyuk/diagram-atlas.git
-cd diagram-atlas
-mkdir -p ~/.agents/skills && cp -r skills/feishu-diagram-studio ~/.agents/skills/
+git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
+for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do
+  mkdir -p "$d" && cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"
+done
 
 # Vista previa local (sin CDN externos)
-python3 -m http.server -d docs 8765
-# Abre http://127.0.0.1:8765
+python3 -m http.server -d ~/.diagram-atlas/docs 8765
+```
+
+### Cómo invocar el Skill en tu Agent (en cualquier repo)
+
+- **Claude Code:** `/diagram-atlas Lee docs/arch.md y genera un SVG de arquitectura limpio`
+- **Codex:** `$diagram-atlas Lee docs/arch.md y genera un SVG de arquitectura limpio`
+- **Cursor / Antigravity:** menciona `diagram-atlas` (`~/.diagram-atlas/skills/diagram-atlas/SKILL.md`).
+
+### Actualización Automática / Live Sync
+
+```bash
+# 1. Ejecución única
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --theme apple --sink svg-file --out /tmp/da_demo
+# 2. Observador local (regenera al guardar el archivo)
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode watch --sink svg-file --out /tmp/da_demo
+# 3. Programado (pega la línea en `crontab -e` o activa .github/workflows/diagram-live-sync.yml)
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode schedule --emit-cron
+# 4. Opcional: Feishu Whiteboard (requiere lark-cli instalado y autenticado)
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py --input docs/arch.md --mode once --sink feishu-whiteboard --token <WHITEBOARD_TOKEN>
 ```
 
 > **Nota sobre MCP**: DiagramAtlas es **Zero-MCP / Skill-first** por defecto. `mcp_server.py` es solo un adaptador opcional para clientes MCP aislados sin acceso a archivos locales.

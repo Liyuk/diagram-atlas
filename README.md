@@ -61,43 +61,71 @@
 ## 30-Second Quick Start (Zero-MCP Skill)
 
 ```bash
-# Option 1: 1-line install (clones to ~/.diagram-atlas & syncs Skill to ~/.agents/skills & ~/.claude/skills)
+# Option 1: 1-line install (clones to ~/.diagram-atlas & syncs /diagram-atlas to ~/.agents/skills, ~/.claude/skills, ~/.codex/skills)
 curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
-# Option 2: Manual clone
-git clone https://github.com/liyuk/diagram-atlas.git
-cd diagram-atlas
+# Option 2: Manual clone & install
+git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
+for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do
+  mkdir -p "$d" && cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"
+done
 
-# 2. Install the Zero-MCP Agent Skill (Claude Code / Antigravity / Codex)
-mkdir -p ~/.agents/skills
-cp -r skills/feishu-diagram-studio ~/.agents/skills/
-
-# 3. Preview the web studio locally (zero external CDNs)
-python3 -m http.server -d docs 8765
+# Preview the web studio locally (zero external CDNs)
+python3 -m http.server -d ~/.diagram-atlas/docs 8765
 # Open http://127.0.0.1:8765
 ```
 
-### Run the 3-Stage Live Sync Pipeline (Zero External Python Deps)
+### Use the Skill in Your Agent (Works in Any Repo)
+
+Once installed, the skill defaults to `$DIAGRAM_ATLAS_HOME` (fallback: `~/.diagram-atlas`), so you can invoke it from **any** project directory:
+
+- **Claude Code:**
+  ```text
+  /diagram-atlas Read docs/arch.md and generate a clean architecture SVG
+  ```
+- **Codex:**
+  ```text
+  $diagram-atlas Read docs/arch.md and generate a clean architecture SVG
+  ```
+- **Cursor / Antigravity:**
+  Mention `diagram-atlas` or tell the agent to read `~/.diagram-atlas/skills/diagram-atlas/SKILL.md`.
+
+### Auto-Update / Live Sync Pipeline (Zero External Python Deps)
+
+Every mode computes a SHA-256 `source_hash` and skips unchanged sources automatically.
 
 ```bash
-# Single run: Markdown -> Redacted DiagramIR -> Clean QA-gated SVG
-python3 pipeline/run_pipeline.py \
-  --input examples/sample_input_prd.md \
+# 1. Single run: Markdown / CSV / JSON / dir -> Redacted DiagramIR -> Clean QA-gated SVG
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py \
+  --input docs/arch.md \
   --mode once \
   --theme apple \
   --sink svg-file \
   --out /tmp/da_demo
 
-# Emit cron / GitHub Actions schedule config
-python3 pipeline/run_pipeline.py --input docs/arch.md --mode schedule --emit-cron
+# 2. Local live watcher: auto re-render whenever the source file changes
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py \
+  --input docs/arch.md \
+  --mode watch \
+  --sink svg-file \
+  --out /tmp/da_demo
 
-# Optional: push directly to Feishu Whiteboard (requires lark-cli)
-python3 pipeline/run_pipeline.py --input docs/arch.md --mode once --sink feishu-whiteboard --token <TOKEN>
+# 3. Scheduled sync (print cron line to paste into `crontab -e`)
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py \
+  --input docs/arch.md \
+  --mode schedule \
+  --emit-cron
+# Or enable the included GitHub Actions workflow: .github/workflows/diagram-live-sync.yml
+
+# 4. Optional: Push directly to Feishu Whiteboard
+# Prerequisite: install & log in with `lark-cli`, then copy <WHITEBOARD_TOKEN> from the board URL/block
+python3 ~/.diagram-atlas/pipeline/run_pipeline.py \
+  --input docs/arch.md --mode once --sink feishu-whiteboard --token <WHITEBOARD_TOKEN>
 
 # Validate all 234 sources & run Golden 30 QA + integrity suite
-python3 sync_to_feishu.py --validate
-python3 scripts/svg_qa_check.py
-python3 -m unittest tests/test_kit_integrity.py -v
+python3 ~/.diagram-atlas/sync_to_feishu.py --validate
+python3 ~/.diagram-atlas/scripts/svg_qa_check.py
+python3 -m unittest discover -s ~/.diagram-atlas/tests -v
 ```
 
 > **Note on MCP:** DiagramAtlas is **Skill-first / Zero-MCP** by default. An optional zero-dependency stdio server (`mcp_server.py`) is included solely for sandboxed MCP-only clients that cannot read local files directly.

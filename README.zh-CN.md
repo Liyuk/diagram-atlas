@@ -18,9 +18,9 @@
 
 | 战略屋（`#001`） | Multi-Agent × MCP（`#168`） | 红队攻击树（`#196`） |
 | :---: | :---: | :---: |
-| <img src="docs/svgs/01-strategic-house.svg" width="280" alt="战略屋"/> | <img src="docs/svgs/168-ai-multi-agent-context-mcp.svg" width="280" alt="Multi-Agent MCP"/> | <img src="docs/svgs/196-lens-redteam-attack-tree.svg" width="280" alt="红队攻击树"/> |
+| <a href="https://liyuk.github.io/diagram-atlas/#/diagram/1"><img src="docs/svgs/01-strategic-house.svg" width="280" alt="战略屋"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/168"><img src="docs/svgs/168-ai-multi-agent-context-mcp.svg" width="280" alt="Multi-Agent MCP"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/196"><img src="docs/svgs/196-lens-redteam-attack-tree.svg" width="280" alt="红队攻击树"/></a> |
 | **论文方法总览（`#206`）** | **Anthropic 暖沙风（`#230`）** | **Apple Bento 网格（`#231`）** |
-| <img src="docs/svgs/206-paper-method-overview.svg" width="280" alt="方法总览"/> | <img src="docs/svgs/230-lab-anthropic-agent-patterns.svg" width="280" alt="Anthropic 暖沙"/> | <img src="docs/svgs/231-lab-apple-bento-architecture.svg" width="280" alt="Apple Bento"/> |
+| <a href="https://liyuk.github.io/diagram-atlas/#/diagram/206"><img src="docs/svgs/206-paper-method-overview.svg" width="280" alt="方法总览"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/230"><img src="docs/svgs/230-lab-anthropic-agent-patterns.svg" width="280" alt="Anthropic 暖沙"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/231"><img src="docs/svgs/231-lab-apple-bento-architecture.svg" width="280" alt="Apple Bento"/></a> |
 
 ---
 
@@ -39,6 +39,10 @@
 ## 30 秒快速上手（Zero-MCP 纯 Skill）
 
 ```bash
+# 方式 1：一行命令自动安装到 ~/.diagram-atlas 并同步 Skill 到 ~/.agents/skills & ~/.claude/skills
+curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
+
+# 方式 2：手动克隆
 git clone https://github.com/liyuk/diagram-atlas.git
 cd diagram-atlas
 

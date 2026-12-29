@@ -27,9 +27,9 @@
 
 | Strategy House (`#001`) | Multi-Agent × MCP (`#168`) | Red-Team Attack Tree (`#196`) |
 | :---: | :---: | :---: |
-| <img src="docs/svgs/01-strategic-house.svg" width="280" alt="Strategy House"/> | <img src="docs/svgs/168-ai-multi-agent-context-mcp.svg" width="280" alt="Multi-Agent MCP"/> | <img src="docs/svgs/196-lens-redteam-attack-tree.svg" width="280" alt="Red-Team Attack Tree"/> |
+| <a href="https://liyuk.github.io/diagram-atlas/#/diagram/1"><img src="docs/svgs/01-strategic-house.svg" width="280" alt="Strategy House"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/168"><img src="docs/svgs/168-ai-multi-agent-context-mcp.svg" width="280" alt="Multi-Agent MCP"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/196"><img src="docs/svgs/196-lens-redteam-attack-tree.svg" width="280" alt="Red-Team Attack Tree"/></a> |
 | **Paper Method Overview (`#206`)** | **Anthropic Warm Sand (`#230`)** | **Apple Bento Grid (`#231`)** |
-| <img src="docs/svgs/206-paper-method-overview.svg" width="280" alt="Method Overview"/> | <img src="docs/svgs/230-lab-anthropic-agent-patterns.svg" width="280" alt="Anthropic Patterns"/> | <img src="docs/svgs/231-lab-apple-bento-architecture.svg" width="280" alt="Apple Bento"/> |
+| <a href="https://liyuk.github.io/diagram-atlas/#/diagram/206"><img src="docs/svgs/206-paper-method-overview.svg" width="280" alt="Method Overview"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/230"><img src="docs/svgs/230-lab-anthropic-agent-patterns.svg" width="280" alt="Anthropic Patterns"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/231"><img src="docs/svgs/231-lab-apple-bento-architecture.svg" width="280" alt="Apple Bento"/></a> |
 
 ---
 
@@ -59,7 +59,10 @@
 ## 30-Second Quick Start (Zero-MCP Skill)
 
 ```bash
-# 1. Clone DiagramAtlas
+# Option 1: 1-line install (clones to ~/.diagram-atlas & syncs Skill to ~/.agents/skills & ~/.claude/skills)
+curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
+
+# Option 2: Manual clone
 git clone https://github.com/liyuk/diagram-atlas.git
 cd diagram-atlas
 

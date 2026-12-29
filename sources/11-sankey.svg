@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 620">
+  <rect x="0" y="0" width="1320" height="620" fill="#FAFAF9"/>
+
+  <text x="44" y="48" font-size="22" font-weight="700" fill="#111827">流量来源 → 承接场域 → 最终转化流向（Sankey Flow）</text>
+  <text x="44" y="74" font-size="13" fill="#4B5563">丝带宽度严格按 100 万曝光 UV 比例映射；采用 Design System 柔和实色带（无 alpha、无失真箭头）</text>
+
+  <!-- Column headers -->
+  <text x="150" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">1. 流量来源（1,000K）</text>
+  <text x="660" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">2. 承接场域（1,000K）</text>
+  <text x="1150" y="114" text-anchor="middle" font-size="13" font-weight="700" fill="#4B5563">3. 最终结果（1,000K）</text>
+
+  <!-- Smooth filled cubic-bezier Sankey Ribbons (Col1 -> Col2) -->
+  <!-- Total usable height: 390px (1000K => 0.39 px/K) -->
+  <!-- FYP (140..358, h=218): 340K (132px) -> POI货架; 220K (86px) -> 异形卡 -->
+  <path d="M 228 140 C 400 140, 410 140, 582 140 L 582 272 C 410 272, 400 272, 228 272 Z" fill="#CBD7FD"/>
+  <path d="M 228 272 C 400 272, 410 326, 582 326 L 582 412 C 410 412, 400 358, 228 358 Z" fill="#DCE3FE"/>
+
+  <!-- 直播间 (376..477, h=101): 120K (47px) -> POI货架; 140K (54px) -> 异形卡 -->
+  <path d="M 228 376 C 400 376, 410 272, 582 272 L 582 304 C 410 304, 400 423, 228 423 Z" fill="#BEE5DA"/>
+  <path d="M 228 423 C 400 423, 410 412, 582 412 L 582 466 C 410 466, 400 477, 228 477 Z" fill="#D5EFE7"/>
+
+  <!-- 搜索/端外 (495..565, h=70): 180K (70px) -> 中心频道页 -->
+  <path d="M 228 495 C 400 495, 410 484, 582 484 L 582 565 C 410 565, 400 565, 228 565 Z" fill="#DBD1F8"/>
+
+  <!-- Ribbons Col2 -> Col3 -->
+  <!-- POI货架 (140..304, h=164): 54K -> 成交; 96K -> 复访; 270K -> 流失 -->
+  <path d="M 738 140 C 900 140, 910 140, 1072 140 L 1072 161 C 910 161, 900 161, 738 161 Z" fill="#BEE5DA"/>
+  <path d="M 738 161 C 900 161, 910 206, 1072 206 L 1072 243 C 910 243, 900 198, 738 198 Z" fill="#F4DFBA"/>
+  <path d="M 738 198 C 900 198, 910 318, 1072 318 L 1072 424 C 910 424, 900 304, 738 304 Z" fill="#DCE3EC"/>
+
+  <!-- 异形卡 (326..466, h=140): 24K -> 成交; 78K -> 复访; 258K -> 流失 -->
+  <path d="M 738 326 C 900 326, 910 161, 1072 161 L 1072 171 C 910 171, 900 336, 738 336 Z" fill="#BEE5DA"/>
+  <path d="M 738 336 C 900 336, 910 243, 1072 243 L 1072 273 C 910 273, 900 366, 738 366 Z" fill="#F4DFBA"/>
+  <path d="M 738 366 C 900 366, 910 424, 1072 424 L 1072 524 C 910 524, 900 466, 738 466 Z" fill="#DCE3EC"/>
+
+  <!-- 中心频道页 (484..565, h=81): 14K -> 成交; 44K -> 复访; 162K -> 流失 -->
+  <path d="M 738 484 C 900 484, 910 171, 1072 171 L 1072 184 C 910 184, 900 490, 738 490 Z" fill="#BEE5DA"/>
+  <path d="M 738 490 C 900 490, 910 273, 1072 273 L 1072 296 C 910 296, 900 507, 738 507 Z" fill="#F4DFBA"/>
+  <path d="M 738 507 C 900 507, 910 524, 1072 524 L 1072 565 C 910 565, 900 565, 738 565 Z" fill="#E2E8F0"/>
+
+  <!-- Node Bars Col 1 -->
+  <rect x="64" y="140" width="164" height="218" rx="6" fill="#2B5CE6"/>
+  <text x="146" y="242" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">信息流 FYP</text>
+  <text x="146" y="266" text-anchor="middle" font-size="12.5" fill="#EEF2FF">560K · 56%</text>
+
+  <rect x="64" y="376" width="164" height="101" rx="6" fill="#0F8A6C"/>
+  <text x="146" y="420" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">直播间</text>
+  <text x="146" y="444" text-anchor="middle" font-size="12.5" fill="#ECF7F4">260K · 26%</text>
+
+  <rect x="64" y="495" width="164" height="70" rx="6" fill="#6D4DC4"/>
+  <text x="146" y="524" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">搜索 / 端外</text>
+  <text x="146" y="546" text-anchor="middle" font-size="12" fill="#F3F0FC">180K · 18%</text>
+
+  <!-- Node Bars Col 2 -->
+  <rect x="582" y="140" width="156" height="164" rx="6" fill="#1E40AF"/>
+  <text x="660" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">POI 货架</text>
+  <text x="660" y="240" text-anchor="middle" font-size="12.5" fill="#EEF2FF">420K · 42%</text>
+
+  <rect x="582" y="326" width="156" height="140" rx="6" fill="#0F766E"/>
+  <text x="660" y="390" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FFFFFF">异形卡 / 锚点</text>
+  <text x="660" y="414" text-anchor="middle" font-size="12.5" fill="#ECF7F4">360K · 36%</text>
+
+  <rect x="582" y="484" width="156" height="81" rx="6" fill="#5B21B6"/>
+  <text x="660" y="518" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">中心频道页</text>
+  <text x="660" y="540" text-anchor="middle" font-size="12" fill="#F3F0FC">220K · 22%</text>
+
+  <!-- Node Bars Col 3 -->
+  <rect x="1072" y="140" width="184" height="44" rx="6" fill="#0F8A6C"/>
+  <text x="1164" y="160" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">支付成交  92K (9.2%)</text>
+  <text x="1164" y="176" text-anchor="middle" font-size="10.5" fill="#ECF7F4">核销闭环转化</text>
+
+  <rect x="1072" y="206" width="184" height="90" rx="6" fill="#B87314"/>
+  <text x="1164" y="246" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">收藏 / 复访池</text>
+  <text x="1164" y="269" text-anchor="middle" font-size="12.5" fill="#FEF7EB">218K · 21.8%</text>
+
+  <rect x="1072" y="318" width="184" height="247" rx="6" fill="#64748B"/>
+  <text x="1164" y="434" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">未转化流失</text>
+  <text x="1164" y="458" text-anchor="middle" font-size="12.5" fill="#F1F5F9">690K · 69.0%</text>
+
+  <!-- Inline subtle ribbon volume labels -->
+  <rect x="372" y="194" width="60" height="22" rx="11" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+  <text x="402" y="209" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">340K</text>
+  <rect x="372" y="328" width="60" height="22" rx="11" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+  <text x="402" y="343" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">220K</text>
+  <rect x="372" y="519" width="60" height="22" rx="11" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1"/>
+  <text x="402" y="534" text-anchor="middle" font-size="11" font-weight="700" fill="#111827">180K</text>
+
+  <text x="44" y="598" font-size="11.5" fill="#6B7280">口径：同周期去重曝光 UV · 每条流带宽度等比映射 · 后续可直接替换 JSON 数据重绘</text>
+</svg>

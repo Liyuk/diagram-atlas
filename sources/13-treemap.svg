@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 620">
+  <rect x="0" y="0" width="1320" height="620" fill="#FFFFFF"/>
+
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#1F2329">矩形树图（Treemap）：研发人力投入结构占比（示意）</text>
+  <text x="40" y="70" font-size="13" fill="#4E5969">面积对应人力占比；同一色系归属同一战略板块，方便一眼识别过度投入或投入不足</text>
+
+  <!-- Business Delivery (62% width = 768px) -->
+  <rect x="40" y="100" width="440" height="270" rx="8" fill="#2563EB" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="260" y="226" text-anchor="middle" font-size="22" font-weight="700" fill="#FFFFFF">交易与营销导购</text>
+  <text x="260" y="256" text-anchor="middle" font-size="15" fill="#FFFFFF">32%（核心 GMV 引擎）</text>
+
+  <rect x="484" y="100" width="320" height="270" rx="8" fill="#3B82F6" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="644" y="226" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">商家 &amp; 运营平台</text>
+  <text x="644" y="256" text-anchor="middle" font-size="14" fill="#FFFFFF">19%（多国平台复用）</text>
+
+  <rect x="40" y="374" width="376" height="196" rx="8" fill="#059669" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="228" y="464" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">内容与 POI 生态</text>
+  <text x="228" y="492" text-anchor="middle" font-size="14" fill="#FFFFFF">11%（种草供给）</text>
+
+  <rect x="420" y="374" width="384" height="196" rx="8" fill="#10B981" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="612" y="464" text-anchor="middle" font-size="19" font-weight="700" fill="#FFFFFF">联盟与直播</text>
+  <text x="612" y="492" text-anchor="middle" font-size="14" fill="#FFFFFF">11%（增量渠道）</text>
+
+  <!-- Platform & Tech Foundation (38% width) -->
+  <rect x="808" y="100" width="472" height="176" rx="8" fill="#7C3AED" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="1044" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">AI 工程提效与基建</text>
+  <text x="1044" y="208" text-anchor="middle" font-size="14" fill="#FFFFFF">12%（AI DevKit / D2C / 智能运维）</text>
+
+  <rect x="808" y="280" width="246" height="290" rx="8" fill="#D97706" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="931" y="416" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">稳定性与质量</text>
+  <text x="931" y="444" text-anchor="middle" font-size="13.5" fill="#FFFFFF">8%（监控 / 大促）</text>
+
+  <rect x="1058" y="280" width="222" height="148" rx="8" fill="#0891B2" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="1169" y="348" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">跨端与性能</text>
+  <text x="1169" y="374" text-anchor="middle" font-size="13.5" fill="#FFFFFF">4%（SSR / 秒开）</text>
+
+  <rect x="1058" y="432" width="222" height="138" rx="8" fill="#475569" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="1169" y="494" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">安全合规</text>
+  <text x="1169" y="520" text-anchor="middle" font-size="13.5" fill="#FFFFFF">3%（风控 / 演练）</text>
+</svg>

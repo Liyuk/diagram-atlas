@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">跨境出海合规与企业治理架构图（主体隔离 × 数据驻留 × 董事会）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">开公司 · 全球化底座：HoldCo / OpCo 法律实体隔离 · GDPR/CCPA/SOC2 合规矩阵 · 董事会治理</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">FOUNDER · #185</text>
+<rect x="48" y="132" width="1424" height="236" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. 法律实体与股权架构隔离（HoldCo → Regional OpCo）</text>
+<rect x="560" y="178" width="400" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="560" y="178" width="5" height="74" rx="2.5" fill="#0F172A"/>
+<text x="574" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Cayman / US Delaware HoldCo</text>
+<text x="574" y="222" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">顶层融资主体 · ESOP 持股平台 · IP 归属</text>
+<line x1="222" y1="252" x2="222" y2="271.5" stroke="#2B5CE6" stroke-width="1.8"/><polygon points="222,276 218.425,270.5 225.575,270.5" fill="#2B5CE6"/>
+<rect x="72" y="276" width="300" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="72" y="276" width="5" height="74" rx="2.5" fill="#2B5CE6"/>
+<text x="86" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">US OpCo (Inc.)</text>
+<text x="86" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">北美签约 / Stripe 收款</text>
+<text x="86" y="339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">SOC2 Type II / CCPA</text>
+<line x1="578" y1="252" x2="578" y2="271.5" stroke="#0F8A6C" stroke-width="1.8"/><polygon points="578,276 574.425,270.5 581.575,270.5" fill="#0F8A6C"/>
+<rect x="428" y="276" width="300" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="428" y="276" width="5" height="74" rx="2.5" fill="#0F8A6C"/>
+<text x="442" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">EU OpCo (Ireland/NL)</text>
+<text x="442" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">欧洲客户 / VAT 税务</text>
+<text x="442" y="339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">GDPR / SCC 数据出境</text>
+<line x1="934" y1="252" x2="934" y2="271.5" stroke="#6D4DC4" stroke-width="1.8"/><polygon points="934,276 930.425,270.5 937.575,270.5" fill="#6D4DC4"/>
+<rect x="784" y="276" width="300" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="784" y="276" width="5" height="74" rx="2.5" fill="#6D4DC4"/>
+<text x="798" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">APAC OpCo (SG Pte.)</text>
+<text x="798" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">东南亚枢纽 / 研发协同</text>
+<text x="798" y="339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">PDPA / 区域结算</text>
+<line x1="1290" y1="252" x2="1290" y2="271.5" stroke="#B87314" stroke-width="1.8"/><polygon points="1290,276 1286.425,270.5 1293.575,270.5" fill="#B87314"/>
+<rect x="1140" y="276" width="300" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1140" y="276" width="5" height="74" rx="2.5" fill="#B87314"/>
+<text x="1154" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">CN WFOE / 境内实体</text>
+<text x="1154" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">本地研发 / 境内业务</text>
+<text x="1154" y="339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">等保三级 / PIPL 隔离</text>
+<rect x="48" y="394" width="920" height="276" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="72" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. 数据驻留与合规防火墙（严禁跨法域明文直连）</text>
+<rect x="72" y="450" width="268" height="100" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="72" y="450" width="5" height="100" rx="2.5" fill="#2B5CE6"/>
+<text x="86" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">US Region (Virginia)</text>
+<text x="86" y="494" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">客户 PII / 交易账本本地落盘</text>
+<text x="86" y="513" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">KMS BYOK 客户托管密钥</text>
+<rect x="372" y="450" width="268" height="100" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="372" y="450" width="5" height="100" rx="2.5" fill="#0F8A6C"/>
+<text x="386" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">EU Region (Frankfurt)</text>
+<text x="386" y="494" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">GDPR 被遗忘权 / 数据主权</text>
+<text x="386" y="513" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">脱敏聚合指标方可回传</text>
+<rect x="672" y="450" width="268" height="100" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="672" y="450" width="5" height="100" rx="2.5" fill="#6D4DC4"/>
+<text x="686" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">APAC Region (Singapore)</text>
+<text x="686" y="494" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">低延迟区域网关与日志库</text>
+<text x="686" y="513" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">ISO 27001 / 审计 365 天</text>
+<rect x="72" y="576" width="868" height="68" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.2"/>
+<text x="506" y="616" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D9533F" text-anchor="middle">合规红线：签 DPA（数据处理协议）· 零跨区 PII 明文复制 · 第三方 Sub-processor 白名单季度审查</text>
+<rect x="994" y="394" width="478" height="276" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="1018" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">C. 董事会与一票否决权清单</text>
+<rect x="1018" y="450" width="430" height="62" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1018" y="450" width="5" height="62" rx="2.5" fill="#2B5CE6"/>
+<text x="1032" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">董事会席位（示例 2-2-1）</text>
+<text x="1032" y="494" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">创始人 2 · 领投 VC 2 · 独立董事 1</text>
+<rect x="1018" y="522" width="430" height="62" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1018" y="522" width="5" height="62" rx="2.5" fill="#B87314"/>
+<text x="1032" y="546" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">保护性条款 (Protective Provisions)</text>
+<text x="1032" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">增发新股 / 并购出售 / 修改章程</text>
+<rect x="1018" y="594" width="430" height="62" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1018" y="594" width="5" height="62" rx="2.5" fill="#0F8A6C"/>
+<text x="1032" y="618" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">节奏：月度简报 + 季度董事会</text>
+<text x="1032" y="638" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">ARR · Cash · Top 3 风险与招聘进展</text>
+<rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">安全合规认证</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">SOC2 + ISO27001</text>
+<rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="409" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">数据法域隔离</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">US / EU / APAC 3 域</text>
+<rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="770" y="690" width="4" height="74" rx="2" fill="#B87314"/>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">财税审计周期</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">年度 Big4 审计</text>
+<rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1132" y="690" width="4" height="74" rx="2" fill="#6D4DC4"/>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">大客户进场门票</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">DPA + 渗透测试报告</text>
+</svg>

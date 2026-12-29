@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">决策与治理双联：单向门/双向门决策矩阵 × RACI 权责热力表</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">贝佐斯 Type 1/2 决策框架（区分可逆性以提速）+ 跨职能项目 RACI 矩阵（消除三不管与多人担责）</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍全集 · 9/12</text>
+<rect x="52" y="136" width="566" height="628" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="335" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. 单向门 vs 双向门决策矩阵</text>
+<rect x="78" y="198" width="514" height="240" rx="12" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.8"/>
+<rect x="78" y="198" width="514" height="44" rx="12" fill="#FDF2F0"/>
+<rect x="78" y="224" width="514" height="18" fill="#FDF2F0"/>
+<text x="102" y="226" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#D9533F">Type 1 · 单向门（不可逆）</text>
+<text x="572" y="226" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#D9533F" text-anchor="end">影响巨大 · 难以回滚 · 高代价</text>
+<text x="102" y="288" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  例：核心数据库选型、公开定价体系、并购签约</text>
+<text x="102" y="332" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  决策流程：充分论证 + 预演失败 + 多方评审</text>
+<text x="102" y="376" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  拍板层级：VP / CTO / 架构委员会严格把关</text>
+<rect x="78" y="466" width="514" height="240" rx="12" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.8"/>
+<rect x="78" y="466" width="514" height="44" rx="12" fill="#ECF7F4"/>
+<rect x="78" y="492" width="514" height="18" fill="#ECF7F4"/>
+<text x="102" y="494" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#0F8A6C">Type 2 · 双向门（可逆）</text>
+<text x="572" y="494" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F8A6C" text-anchor="end">低成本回滚 · 允许快速试错</text>
+<text x="102" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  例：UI 改版 A/B、新 Prompt 灰度、内部工具试用</text>
+<text x="102" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  决策流程：70% 信息即拍板，先上线看数据</text>
+<text x="102" y="644" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  拍板层级：直接下放一线负责人，拒绝层层审批</text>
+<rect x="646" y="136" width="702" height="628" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="997" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. 跨团队项目 RACI 权责热力矩阵</text>
+<rect x="674" y="212" width="212" height="48" rx="6" fill="#0B1554"/>
+<text x="780.0" y="241" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">里程碑 / 关键动作</text>
+<rect x="894" y="212" width="84" height="48" rx="6" fill="#0B1554"/>
+<text x="936.0" y="241" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">产品</text>
+<rect x="984" y="212" width="84" height="48" rx="6" fill="#0B1554"/>
+<text x="1026.0" y="241" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">前端</text>
+<rect x="1074" y="212" width="84" height="48" rx="6" fill="#0B1554"/>
+<text x="1116.0" y="241" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">后端</text>
+<rect x="1164" y="212" width="84" height="48" rx="6" fill="#0B1554"/>
+<text x="1206.0" y="241" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">SRE</text>
+<rect x="1254" y="212" width="84" height="48" rx="6" fill="#0B1554"/>
+<text x="1296.0" y="241" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">业务</text>
+<rect x="674" y="270" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="688" y="312" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">目标与指标口径对齐</text>
+<rect x="894" y="270" width="84" height="74" rx="7" fill="#D9533F"/>
+<text x="936.0" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="936.0" y="327" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">拍板</text>
+<rect x="984" y="270" width="84" height="74" rx="7" fill="#FEF7EB"/>
+<text x="1026.0" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#B87314" text-anchor="middle">C</text>
+<text x="1026.0" y="327" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314" text-anchor="middle">咨询</text>
+<rect x="1074" y="270" width="84" height="74" rx="7" fill="#FEF7EB"/>
+<text x="1116.0" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#B87314" text-anchor="middle">C</text>
+<text x="1116.0" y="327" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314" text-anchor="middle">咨询</text>
+<rect x="1164" y="270" width="84" height="74" rx="7" fill="#F1F5F9"/>
+<text x="1206.0" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#475569" text-anchor="middle">I</text>
+<text x="1206.0" y="327" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">知会</text>
+<rect x="1254" y="270" width="84" height="74" rx="7" fill="#2B5CE6"/>
+<text x="1296.0" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text>
+<text x="1296.0" y="327" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">执行</text>
+<rect x="674" y="354" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="688" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">架构评审与接口契约</text>
+<rect x="894" y="354" width="84" height="74" rx="7" fill="#F1F5F9"/>
+<text x="936.0" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#475569" text-anchor="middle">I</text>
+<text x="936.0" y="411" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">知会</text>
+<rect x="984" y="354" width="84" height="74" rx="7" fill="#2B5CE6"/>
+<text x="1026.0" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text>
+<text x="1026.0" y="411" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">执行</text>
+<rect x="1074" y="354" width="84" height="74" rx="7" fill="#D9533F"/>
+<text x="1116.0" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="1116.0" y="411" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">拍板</text>
+<rect x="1164" y="354" width="84" height="74" rx="7" fill="#FEF7EB"/>
+<text x="1206.0" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#B87314" text-anchor="middle">C</text>
+<text x="1206.0" y="411" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314" text-anchor="middle">咨询</text>
+<rect x="1254" y="354" width="84" height="74" rx="7" fill="#F1F5F9"/>
+<text x="1296.0" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#475569" text-anchor="middle">I</text>
+<text x="1296.0" y="411" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">知会</text>
+<rect x="674" y="438" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="688" y="480" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">核心链路开发与联调</text>
+<rect x="894" y="438" width="84" height="74" rx="7" fill="#FEF7EB"/>
+<text x="936.0" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#B87314" text-anchor="middle">C</text>
+<text x="936.0" y="495" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314" text-anchor="middle">咨询</text>
+<rect x="984" y="438" width="84" height="74" rx="7" fill="#2B5CE6"/>
+<text x="1026.0" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text>
+<text x="1026.0" y="495" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">执行</text>
+<rect x="1074" y="438" width="84" height="74" rx="7" fill="#2B5CE6"/>
+<text x="1116.0" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text>
+<text x="1116.0" y="495" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">执行</text>
+<rect x="1164" y="438" width="84" height="74" rx="7" fill="#F1F5F9"/>
+<text x="1206.0" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#475569" text-anchor="middle">I</text>
+<text x="1206.0" y="495" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">知会</text>
+<rect x="1254" y="438" width="84" height="74" rx="7" fill="#F1F5F9"/>
+<text x="1296.0" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#475569" text-anchor="middle">I</text>
+<text x="1296.0" y="495" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">知会</text>
+<rect x="674" y="522" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="688" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">压测与灰度放量门禁</text>
+<rect x="894" y="522" width="84" height="74" rx="7" fill="#F1F5F9"/>
+<text x="936.0" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#475569" text-anchor="middle">I</text>
+<text x="936.0" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">知会</text>
+<rect x="984" y="522" width="84" height="74" rx="7" fill="#FEF7EB"/>
+<text x="1026.0" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#B87314" text-anchor="middle">C</text>
+<text x="1026.0" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314" text-anchor="middle">咨询</text>
+<rect x="1074" y="522" width="84" height="74" rx="7" fill="#FEF7EB"/>
+<text x="1116.0" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#B87314" text-anchor="middle">C</text>
+<text x="1116.0" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314" text-anchor="middle">咨询</text>
+<rect x="1164" y="522" width="84" height="74" rx="7" fill="#D9533F"/>
+<text x="1206.0" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="1206.0" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">拍板</text>
+<rect x="1254" y="522" width="84" height="74" rx="7" fill="#F1F5F9"/>
+<text x="1296.0" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#475569" text-anchor="middle">I</text>
+<text x="1296.0" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#475569" text-anchor="middle">知会</text>
+<rect x="674" y="606" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="688" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">上线复盘与收益归因</text>
+<rect x="894" y="606" width="84" height="74" rx="7" fill="#2B5CE6"/>
+<text x="936.0" y="642" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">R</text>
+<text x="936.0" y="663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">执行</text>
+<rect x="984" y="606" width="84" height="74" rx="7" fill="#FEF7EB"/>
+<text x="1026.0" y="642" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#B87314" text-anchor="middle">C</text>
+<text x="1026.0" y="663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314" text-anchor="middle">咨询</text>
+<rect x="1074" y="606" width="84" height="74" rx="7" fill="#FEF7EB"/>
+<text x="1116.0" y="642" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#B87314" text-anchor="middle">C</text>
+<text x="1116.0" y="663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314" text-anchor="middle">咨询</text>
+<rect x="1164" y="606" width="84" height="74" rx="7" fill="#FEF7EB"/>
+<text x="1206.0" y="642" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#B87314" text-anchor="middle">C</text>
+<text x="1206.0" y="663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314" text-anchor="middle">咨询</text>
+<rect x="1254" y="606" width="84" height="74" rx="7" fill="#D9533F"/>
+<text x="1296.0" y="642" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="1296.0" y="663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">拍板</text>
+<rect x="674" y="688" width="646" height="48" rx="8" fill="#F4F5F7"/>
+<text x="997" y="717" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#4B5563" text-anchor="middle">铁律：每一行必须有且仅有 1 个 A（唯一最终拍板人）；没有 A 则推诿，多个 A 则内耗。</text>
+</svg>

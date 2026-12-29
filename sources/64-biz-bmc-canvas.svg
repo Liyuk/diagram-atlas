@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 760">
+  <rect x="0" y="0" width="1360" height="760" fill="#FAFAF9"/>
+  <text x="40" y="46" font-size="22" font-weight="700" fill="#111827">商业模式画布（Business Model Canvas · 九宫格自洽检查）</text>
+  <text x="40" y="72" font-size="13" fill="#4B5563">源自博客 business-model-canvas：画布用于检查逻辑自洽，假设必须标注待验证，不能讲成既定事实</text>
+
+  <!-- Row 1-2: 5 Columns (x=40..1320, w=1280 => 256 each) -->
+  <!-- Key Partners -->
+  <rect x="40" y="100" width="248" height="420" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <rect x="40" y="100" width="248" height="6" rx="3" fill="#475569"/>
+  <text x="60" y="136" font-size="14.5" font-weight="700" fill="#111827">重要伙伴 Key Partners</text>
+  <text x="60" y="168" font-size="12" fill="#4B5563">• 本地连锁与 SMB 商家</text>
+  <text x="60" y="196" font-size="12" fill="#4B5563">• 达人 MCN 与探店创作者</text>
+  <text x="60" y="224" font-size="12" fill="#4B5563">• 三方 SaaS / OTA 直联</text>
+  <text x="60" y="252" font-size="12" fill="#4B5563">• 本地支付与风控服务商</text>
+
+  <!-- Key Activities (top) & Key Resources (bottom) -->
+  <rect x="298" y="100" width="248" height="205" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <rect x="298" y="100" width="248" height="6" rx="3" fill="#2B5CE6"/>
+  <text x="318" y="136" font-size="14.5" font-weight="700" fill="#111827">关键业务 Key Activities</text>
+  <text x="318" y="168" font-size="12" fill="#4B5563">• 种草内容分发与撮合</text>
+  <text x="318" y="196" font-size="12" fill="#4B5563">• 交易导购与闭环提单</text>
+  <text x="318" y="224" font-size="12" fill="#4B5563">• 商家工具与履约核销</text>
+
+  <rect x="298" y="315" width="248" height="205" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <rect x="298" y="315" width="248" height="6" rx="3" fill="#2B5CE6"/>
+  <text x="318" y="351" font-size="14.5" font-weight="700" fill="#111827">核心资源 Key Resources</text>
+  <text x="318" y="383" font-size="12" fill="#4B5563">• 高活流量与兴趣图谱</text>
+  <text x="318" y="411" font-size="12" fill="#4B5563">• POI 与交易核销数据</text>
+  <text x="318" y="439" font-size="12" fill="#4B5563">• 多国配置化平台底座</text>
+
+  <!-- Value Propositions -->
+  <rect x="556" y="100" width="248" height="420" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.8"/>
+  <rect x="556" y="100" width="248" height="6" rx="3" fill="#2B5CE6"/>
+  <text x="576" y="136" font-size="14.5" font-weight="700" fill="#111827">价值主张 Value Props</text>
+  <text x="576" y="172" font-size="12.5" font-weight="700" fill="#111827">对 C 端用户</text>
+  <text x="576" y="198" font-size="12" fill="#4B5563">内容即发现，所见即所购</text>
+  <text x="576" y="220" font-size="12" fill="#4B5563">更高性价比券包与真实评价</text>
+  <text x="576" y="264" font-size="12.5" font-weight="700" fill="#111827">对商家 / 机构</text>
+  <text x="576" y="290" font-size="12" fill="#4B5563">低门槛获得精准到店客流</text>
+  <text x="576" y="312" font-size="12" fill="#4B5563">可归因、可复用的经营阵地</text>
+
+  <!-- Customer Relationships & Channels -->
+  <rect x="814" y="100" width="248" height="205" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <rect x="814" y="100" width="248" height="6" rx="3" fill="#0F8A6C"/>
+  <text x="834" y="136" font-size="14.5" font-weight="700" fill="#111827">客户关系 Relationships</text>
+  <text x="834" y="168" font-size="12" fill="#4B5563">• 积分会员与复购权益</text>
+  <text x="834" y="196" font-size="12" fill="#4B5563">• 评价与创作者激励社区</text>
+  <text x="834" y="224" font-size="12" fill="#4B5563">• 商家自助 + 客服兜底</text>
+
+  <rect x="814" y="315" width="248" height="205" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <rect x="814" y="315" width="248" height="6" rx="3" fill="#0F8A6C"/>
+  <text x="834" y="351" font-size="14.5" font-weight="700" fill="#111827">渠道通路 Channels</text>
+  <text x="834" y="383" font-size="12" fill="#4B5563">• 信息流锚点 / 异形卡</text>
+  <text x="834" y="411" font-size="12" fill="#4B5563">• 直播货架 / 搜索 / 中心场</text>
+  <text x="834" y="439" font-size="12" fill="#4B5563">• 端外 SEO / 线下扫码核销</text>
+
+  <!-- Customer Segments -->
+  <rect x="1072" y="100" width="248" height="420" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <rect x="1072" y="100" width="248" height="6" rx="3" fill="#6D4DC4"/>
+  <text x="1092" y="136" font-size="14.5" font-weight="700" fill="#111827">客户细分 Segments</text>
+  <text x="1092" y="172" font-size="12.5" font-weight="700" fill="#111827">需求侧</text>
+  <text x="1092" y="198" font-size="12" fill="#4B5563">• 高频餐饮与本地玩乐人群</text>
+  <text x="1092" y="224" font-size="12" fill="#4B5563">• 高客单酒旅 / 票务人群</text>
+  <text x="1092" y="268" font-size="12.5" font-weight="700" fill="#111827">供给侧</text>
+  <text x="1092" y="294" font-size="12" fill="#4B5563">• 连锁品牌 / 酒店集团</text>
+  <text x="1092" y="320" font-size="12" fill="#4B5563">• 长尾 SMB 与达人生态</text>
+
+  <!-- Bottom Row: Cost Structure & Revenue Streams -->
+  <rect x="40" y="534" width="634" height="154" rx="8" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.5"/>
+  <rect x="40" y="534" width="634" height="6" rx="3" fill="#D9533F"/>
+  <text x="64" y="570" font-size="14.5" font-weight="700" fill="#111827">成本结构 Cost Structure</text>
+  <text x="64" y="604" font-size="12.5" fill="#4B5563">• 流量获取与券补 / 货补投入（需盯单笔贡献毛利）</text>
+  <text x="64" y="632" font-size="12.5" fill="#4B5563">• 多国研发、支付手续费、风控与客服履约成本</text>
+  <text x="64" y="660" font-size="12.5" fill="#4B5563">• 算力、CDN 与基础设施弹性成本</text>
+
+  <rect x="686" y="534" width="634" height="154" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.5"/>
+  <rect x="686" y="534" width="634" height="6" rx="3" fill="#0F8A6C"/>
+  <text x="710" y="570" font-size="14.5" font-weight="700" fill="#111827">收入来源 Revenue Streams</text>
+  <text x="710" y="604" font-size="12.5" fill="#4B5563">• 闭环交易核销佣金（Take Rate × 核销 GMV）</text>
+  <text x="710" y="632" font-size="12.5" fill="#4B5563">• 商家本地推广与营销投放收入（Ads / 活动混资）</text>
+  <text x="710" y="660" font-size="12.5" fill="#4B5563">• 开环 CPS 分佣与 SaaS 增值服务订阅</text>
+
+  <rect x="40" y="704" width="1280" height="36" rx="6" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+  <text x="680" y="727" text-anchor="middle" font-size="12.5" fill="#4B5563">判断边界：画布自洽 ≠ 项目成立；路演用于说服；尽调与真实核销留存数据才构成独立验证。</text>
+</svg>

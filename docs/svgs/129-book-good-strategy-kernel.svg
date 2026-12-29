@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《好战略，坏战略》核心三要素架构（The Kernel of Good Strategy）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Richard Rumelt 战略解剖刀 · 用“诊断 → 指导方针 → 连贯行动”拦截一切空洞口号式规划</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">书籍模型扩展 · 4/6</text>
+<rect x="52" y="136" width="800" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="452" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. 好战略的三大内核（The Kernel）</text>
+<rect x="86" y="200" width="732" height="134" rx="12" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.8"/>
+<rect x="86" y="200" width="8" height="134" rx="4" fill="#2B5CE6"/>
+<text x="114" y="236" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#2B5CE6">1. 诊断（Diagnosis）</text>
+<text x="114" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">把混沌局面简化为唯一致命的核心挑战</text>
+<rect x="114" y="278" width="680" height="40" rx="7" fill="#EEF2FF"/>
+<text x="130" y="303" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">例：并非“流量不够”，而是“移动弱网首屏 4.2s 导致 48% 进店顾客流失 + 无主动监控盲区”。</text>
+<line x1="452" y1="334" x2="452" y2="362" stroke="#0B1554" stroke-width="2.2"/><polygon points="452,368 447.45,361 456.55,361" fill="#0B1554"/>
+<rect x="86" y="368" width="732" height="134" rx="12" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.8"/>
+<rect x="86" y="368" width="8" height="134" rx="4" fill="#0F8A6C"/>
+<text x="114" y="404" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#0F8A6C">2. 指导方针（Guiding Policy）</text>
+<text x="114" y="432" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">制定明确取舍的应对大原则（说清楚“不做什么”）</text>
+<rect x="114" y="446" width="680" height="40" rx="7" fill="#ECF7F4"/>
+<text x="130" y="471" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">例：今年停止平摊人力自建中台，集中 80% 研发火力复用组织已有底座，优先打穿转化与止损。</text>
+<line x1="452" y1="502" x2="452" y2="530" stroke="#0B1554" stroke-width="2.2"/><polygon points="452,536 447.45,529 456.55,529" fill="#0B1554"/>
+<rect x="86" y="536" width="732" height="134" rx="12" fill="#FFFFFF" stroke="#B87314" stroke-width="1.8"/>
+<rect x="86" y="536" width="8" height="134" rx="4" fill="#B87314"/>
+<text x="114" y="572" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#B87314">3. 连贯性行动（Coherent Actions）</text>
+<text x="114" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">一组彼此强化、资源聚焦且带 Gate 的落地动作</text>
+<rect x="114" y="614" width="680" height="40" rx="7" fill="#FEF7EB"/>
+<text x="130" y="639" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">例：Q1 聚合接口瘦身 → Q2 业务漏斗主动告警 → Q3 CI 性能预算卡点防回退（环环相扣）。</text>
+<rect x="880" y="136" width="468" height="580" rx="12" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.5"/>
+<text x="1114" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#D9533F" text-anchor="middle">B. 坏战略 4 大症状拦截清单</text>
+<rect x="906" y="204" width="416" height="104" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="926" y="236" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">✗ 空话连篇（Fluff）</text>
+<text x="926" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">用“赋能生态/抓手闭环/打造领先”</text>
+<text x="926" y="286" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">掩盖缺乏真实洞察的本质。</text>
+<rect x="906" y="328" width="416" height="104" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="926" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">✗ 回避真问题</text>
+<text x="926" y="388" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">不敢点破最痛的组织/技术瓶颈，</text>
+<text x="926" y="410" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">只罗列皆大欢喜的表面现象。</text>
+<rect x="906" y="452" width="416" height="104" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="926" y="484" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">✗ 把目标当战略</text>
+<text x="926" y="512" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">只喊“营收翻倍、零事故”，</text>
+<text x="926" y="534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">却没有任何如何实现的路径取舍。</text>
+<rect x="906" y="576" width="416" height="104" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="926" y="608" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">✗ 愿望清单式堆砌</text>
+<text x="926" y="636" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">10 个并列 P0 全都要做，</text>
+<text x="926" y="658" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">缺乏资源聚焦与明确的不做清单。</text>
+<rect x="52" y="736" width="1296" height="40" rx="8" fill="#F4F5F7"/>
+<text x="700" y="761" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">自检标尺：写完年度规划后对照右边逐项排查——如果删掉品牌名依然能套到任何公司，那它就是一份坏战略。</text>
+</svg>

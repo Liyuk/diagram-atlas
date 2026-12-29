@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800">
+<defs>
+<marker id="arr-slate" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#475569"/></marker>
+<marker id="arr-indigo" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2B5CE6"/></marker>
+<marker id="arr-teal" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#0F8A6C"/></marker>
+<marker id="arr-coral" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#D9533F"/></marker>
+<marker id="arr-amber" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#B87314"/></marker>
+<marker id="arr-plum" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#6D4DC4"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="800" fill="#FAFAF9"/>
+<rect x="0" y="0" width="1400" height="6" fill="#0F172A"/>
+<text x="40" y="46" font-size="22" font-weight="700" fill="#111827">产品闭环与北极星指标拆解树（North Star Metric Tree）</text>
+<text x="40" y="72" font-size="13" fill="#4B5563">将核心用户价值拆解为可实验、可归因的四维输入驱动因子与底线护栏指标</text>
+<line x1="40" y1="86" x2="1360" y2="86" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="40" y="108" width="1004" height="656" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="40" y="108" width="1004" height="4" rx="2" fill="#2B5CE6"/>
+<text x="58" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">北极星指标分解树（NSM Decomposition）</text>
+<rect x="190" y="148" width="704" height="88" rx="10" fill="#0F172A" stroke="#2B5CE6" stroke-width="2.0"/>
+<text x="542" y="180.0" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">NSM: Weekly Verified Active Value Users (WAVU)</text>
+<text x="542" y="208.0" text-anchor="middle" font-size="12" fill="#CBD5E1">每周完成 ≥1 次高满意度核心履约动作的活跃用户  ·  年度目标: +28% YoY</text>
+<rect x="310" y="250" width="464" height="28" rx="14.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
+<text x="542.0" y="268.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2B5CE6">NSM = Breadth (Reach) × Activation × Depth × Retention</text>
+<line x1="542" y1="278" x2="542" y2="298" stroke="#C4CBD7" stroke-width="1.6"/>
+<line x1="178.0" y1="298" x2="178.0" y2="315" stroke="#2B5CE6" stroke-width="1.8" marker-end="url(#arr-indigo)"/>
+<line x1="178.0" y1="298" x2="904.0" y2="298" stroke="#C4CBD7" stroke-width="1.6"/>
+<rect x="66" y="318" width="224" height="98" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
+<rect x="66" y="318" width="224" height="5" rx="2" fill="#2B5CE6"/>
+<text x="178.0" y="356.0" text-anchor="middle" font-size="13.2" font-weight="700" fill="#111827">1. Breadth (Reach)</text>
+<text x="178.0" y="386.0" text-anchor="middle" font-size="11.5" fill="#4B5563">每周新增高质量用户</text>
+<line x1="178.0" y1="416" x2="178.0" y2="457" stroke="#B8C8FA" stroke-width="1.6"/>
+<rect x="72" y="460" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.3"/>
+<rect x="72" y="460" width="5" height="74" rx="2" fill="#2B5CE6"/>
+<text x="88" y="488.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">自然裂变占比</text>
+<text x="88" y="512.0" text-anchor="start" font-size="10.8" fill="#6B7280">Organic Referral %</text>
+<line x1="178.0" y1="416" x2="178.0" y2="457" stroke="#B8C8FA" stroke-width="1.6"/>
+<line x1="178.0" y1="534" x2="178.0" y2="549" stroke="#B8C8FA" stroke-width="1.6"/>
+<rect x="72" y="552" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.3"/>
+<rect x="72" y="552" width="5" height="74" rx="2" fill="#2B5CE6"/>
+<text x="88" y="580.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">渠道质量分</text>
+<text x="88" y="604.0" text-anchor="start" font-size="10.8" fill="#6B7280">D7 Active Rate</text>
+<line x1="542" y1="278" x2="542" y2="298" stroke="#C4CBD7" stroke-width="1.6"/>
+<line x1="420.0" y1="298" x2="420.0" y2="315" stroke="#0F8A6C" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+<rect x="308" y="318" width="224" height="98" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
+<rect x="308" y="318" width="224" height="5" rx="2" fill="#0F8A6C"/>
+<text x="420.0" y="356.0" text-anchor="middle" font-size="13.2" font-weight="700" fill="#111827">2. Activation (Aha!)</text>
+<text x="420.0" y="386.0" text-anchor="middle" font-size="11.5" fill="#4B5563">24h 首次价值达成率</text>
+<line x1="420.0" y1="416" x2="420.0" y2="457" stroke="#9AD6C5" stroke-width="1.6"/>
+<rect x="314" y="460" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.3"/>
+<rect x="314" y="460" width="5" height="74" rx="2" fill="#0F8A6C"/>
+<text x="330" y="488.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">首次价值耗时</text>
+<text x="330" y="512.0" text-anchor="start" font-size="10.8" fill="#6B7280">TTFV &lt; 3 min</text>
+<line x1="420.0" y1="416" x2="420.0" y2="457" stroke="#9AD6C5" stroke-width="1.6"/>
+<line x1="420.0" y1="534" x2="420.0" y2="549" stroke="#9AD6C5" stroke-width="1.6"/>
+<rect x="314" y="552" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.3"/>
+<rect x="314" y="552" width="5" height="74" rx="2" fill="#0F8A6C"/>
+<text x="330" y="580.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">新手引导完成率</text>
+<text x="330" y="604.0" text-anchor="start" font-size="10.8" fill="#6B7280">Onboarding %</text>
+<line x1="542" y1="278" x2="542" y2="298" stroke="#C4CBD7" stroke-width="1.6"/>
+<line x1="662.0" y1="298" x2="662.0" y2="315" stroke="#6D4DC4" stroke-width="1.8" marker-end="url(#arr-plum)"/>
+<rect x="550" y="318" width="224" height="98" rx="8" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.4"/>
+<rect x="550" y="318" width="224" height="5" rx="2" fill="#6D4DC4"/>
+<text x="662.0" y="356.0" text-anchor="middle" font-size="13.2" font-weight="700" fill="#111827">3. Depth &amp; Freq</text>
+<text x="662.0" y="386.0" text-anchor="middle" font-size="11.5" fill="#4B5563">活跃用户核心动作数</text>
+<line x1="662.0" y1="416" x2="662.0" y2="457" stroke="#C9BAF2" stroke-width="1.6"/>
+<rect x="556" y="460" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.3"/>
+<rect x="556" y="460" width="5" height="74" rx="2" fill="#6D4DC4"/>
+<text x="572" y="488.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">多能力渗透率</text>
+<text x="572" y="512.0" text-anchor="start" font-size="10.8" fill="#6B7280">Multi-Feature %</text>
+<line x1="662.0" y1="416" x2="662.0" y2="457" stroke="#C9BAF2" stroke-width="1.6"/>
+<line x1="662.0" y1="534" x2="662.0" y2="549" stroke="#C9BAF2" stroke-width="1.6"/>
+<rect x="556" y="552" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.3"/>
+<rect x="556" y="552" width="5" height="74" rx="2" fill="#6D4DC4"/>
+<text x="572" y="580.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">周均访问会话</text>
+<text x="572" y="604.0" text-anchor="start" font-size="10.8" fill="#6B7280">Sessions / Wk</text>
+<line x1="542" y1="278" x2="542" y2="298" stroke="#C4CBD7" stroke-width="1.6"/>
+<line x1="904.0" y1="298" x2="904.0" y2="315" stroke="#B87314" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+<rect x="792" y="318" width="224" height="98" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.4"/>
+<rect x="792" y="318" width="224" height="5" rx="2" fill="#B87314"/>
+<text x="904.0" y="356.0" text-anchor="middle" font-size="13.2" font-weight="700" fill="#111827">4. Retention</text>
+<text x="904.0" y="386.0" text-anchor="middle" font-size="11.5" fill="#4B5563">W8 队列长期留存</text>
+<line x1="904.0" y1="416" x2="904.0" y2="457" stroke="#EED09D" stroke-width="1.6"/>
+<rect x="798" y="460" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.3"/>
+<rect x="798" y="460" width="5" height="74" rx="2" fill="#B87314"/>
+<text x="814" y="488.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">习惯回路重入</text>
+<text x="814" y="512.0" text-anchor="start" font-size="10.8" fill="#6B7280">Habit Re-entry %</text>
+<line x1="904.0" y1="416" x2="904.0" y2="457" stroke="#EED09D" stroke-width="1.6"/>
+<line x1="904.0" y1="534" x2="904.0" y2="549" stroke="#EED09D" stroke-width="1.6"/>
+<rect x="798" y="552" width="212" height="74" rx="7" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.3"/>
+<rect x="798" y="552" width="5" height="74" rx="2" fill="#B87314"/>
+<text x="814" y="580.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">流失挽回率</text>
+<text x="814" y="604.0" text-anchor="start" font-size="10.8" fill="#6B7280">Churn Save Rate</text>
+<rect x="66" y="666" width="950" height="74" rx="8" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.6"/>
+<rect x="66" y="666" width="950" height="4" rx="2" fill="#D9533F"/>
+<text x="86" y="690.0" text-anchor="start" font-size="12" font-weight="700" fill="#D9533F">Guardrail Metrics（底线护栏指标 · 禁止为拉升 NSM 而突破）</text>
+<rect x="86" y="700" width="212" height="28" rx="14.0" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.1"/>
+<text x="192.0" y="718.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Crash-Free ≥ 99.8%</text>
+<rect x="312" y="700" width="212" height="28" rx="14.0" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.1"/>
+<text x="418.0" y="718.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">P95 Latency &lt; 400ms</text>
+<rect x="538" y="700" width="212" height="28" rx="14.0" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.1"/>
+<text x="644.0" y="718.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Refund / Complaint &lt; 1.2%</text>
+<rect x="764" y="700" width="212" height="28" rx="14.0" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.1"/>
+<text x="870.0" y="718.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">User NPS ≥ +48</text>
+<rect x="1068" y="108" width="292" height="656" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="1068" y="108" width="292" height="4" rx="2" fill="#0F8A6C"/>
+<text x="1086" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">产品验证闭环（Feedback Loop）</text>
+<rect x="1092" y="166" width="244" height="104" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
+<rect x="1092" y="166" width="244" height="5" rx="2" fill="#2B5CE6"/>
+<text x="1214.0" y="200.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">1. Instrumentation</text>
+<text x="1214.0" y="226.6" text-anchor="middle" font-size="11.2" fill="#4B5563">全链路事件埋点</text>
+<text x="1214.0" y="241.4" text-anchor="middle" font-size="11.2" fill="#4B5563">定义 Core Action 口径</text>
+<line x1="1214" y1="273" x2="1214" y2="299" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="1092" y="302" width="244" height="104" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
+<rect x="1092" y="302" width="244" height="5" rx="2" fill="#0F8A6C"/>
+<text x="1214.0" y="336.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">2. Experiment</text>
+<text x="1214.0" y="362.6" text-anchor="middle" font-size="11.2" fill="#4B5563">A/B Test + Holdout</text>
+<text x="1214.0" y="377.4" text-anchor="middle" font-size="11.2" fill="#4B5563">样本量与统计显著性校验</text>
+<line x1="1214" y1="409" x2="1214" y2="435" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="1092" y="438" width="244" height="104" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.4"/>
+<rect x="1092" y="438" width="244" height="5" rx="2" fill="#B87314"/>
+<text x="1214.0" y="472.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">3. Ship Behind Flag</text>
+<text x="1214.0" y="498.6" text-anchor="middle" font-size="11.2" fill="#4B5563">灰度开关分阶段放量</text>
+<text x="1214.0" y="513.4" text-anchor="middle" font-size="11.2" fill="#4B5563">实时监控护栏告警</text>
+<line x1="1214" y1="545" x2="1214" y2="571" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="1092" y="574" width="244" height="104" rx="8" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.4"/>
+<rect x="1092" y="574" width="244" height="5" rx="2" fill="#6D4DC4"/>
+<text x="1214.0" y="608.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">4. Metric Attribution</text>
+<text x="1214.0" y="634.6" text-anchor="middle" font-size="11.2" fill="#4B5563">因果归因复盘</text>
+<text x="1214.0" y="649.4" text-anchor="middle" font-size="11.2" fill="#4B5563">沉淀可复用增长假设</text>
+<polyline points="1214,678 1214,728 1048,728" fill="none" stroke="#0F8A6C" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-teal)"/>
+<text x="1134" y="718.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0F8A6C">迭代输入权重与目标</text>
+</svg>

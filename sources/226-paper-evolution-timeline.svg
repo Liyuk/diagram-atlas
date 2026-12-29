@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 18</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.2" font-weight="700" fill="#0F172A">Paradigm Evolution Timeline (2017 → 2026)</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.6" fill="#64748B">Chronological milestones branching from core Transformer foundations into Reasoning &amp;amp; Agentic tracks</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">ACADEMIC · SURVEY · #226</text>
+<line x1="80" y1="398" x2="1440" y2="398" stroke="#1E293B" stroke-width="3.2"/>
+<polygon points="1456,398 1438,388 1438,408" fill="#1E293B"/>
+<circle cx="160" cy="398" r="10" fill="#0072B2" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="160" y1="388" x2="160" y2="270" stroke="#0072B2" stroke-width="1.6"/>
+<rect x="58" y="174" width="204" height="96" rx="5" fill="#F8FAFC" stroke="#0072B2" stroke-width="1.5"/>
+<text x="160.0" y="218.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">2017 · Transformer</text>
+<text x="160.0" y="237.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Self-Attention</text>
+<circle cx="360" cy="398" r="10" fill="#0072B2" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="360" y1="408" x2="360" y2="520" stroke="#0072B2" stroke-width="1.6"/>
+<rect x="258" y="520" width="204" height="96" rx="5" fill="#F8FAFC" stroke="#0072B2" stroke-width="1.5"/>
+<text x="360.0" y="564.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">2020 · GPT-3 / Scaling</text>
+<text x="360.0" y="583.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">In-Context</text>
+<circle cx="560" cy="398" r="10" fill="#E69F00" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="560" y1="388" x2="560" y2="270" stroke="#E69F00" stroke-width="1.6"/>
+<rect x="458" y="174" width="204" height="96" rx="5" fill="#F8FAFC" stroke="#E69F00" stroke-width="1.5"/>
+<text x="560.0" y="218.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">2022 · InstructGPT / CoT</text>
+<text x="560.0" y="237.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">RLHF Alignment</text>
+<circle cx="760" cy="398" r="10" fill="#009E73" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="760" y1="408" x2="760" y2="520" stroke="#009E73" stroke-width="1.6"/>
+<rect x="658" y="520" width="204" height="96" rx="5" fill="#F8FAFC" stroke="#009E73" stroke-width="1.5"/>
+<text x="760.0" y="564.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">2023 · vLLM / FlashAttn</text>
+<text x="760.0" y="583.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Efficient Serving</text>
+<circle cx="960" cy="398" r="10" fill="#D55E00" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="960" y1="388" x2="960" y2="270" stroke="#D55E00" stroke-width="1.6"/>
+<rect x="858" y="174" width="204" height="96" rx="5" fill="#F8FAFC" stroke="#D55E00" stroke-width="1.5"/>
+<text x="960.0" y="218.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">2024 · DeepSeek / MoE</text>
+<text x="960.0" y="237.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Sparse Reasoning</text>
+<circle cx="1160" cy="398" r="10" fill="#CC79A7" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="1160" y1="408" x2="1160" y2="520" stroke="#CC79A7" stroke-width="1.6"/>
+<rect x="1058" y="520" width="204" height="96" rx="5" fill="#F8FAFC" stroke="#CC79A7" stroke-width="1.5"/>
+<text x="1160.0" y="564.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">2025 · MCP &amp;amp; Multi-Agent</text>
+<text x="1160.0" y="583.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Tool Standards</text>
+<circle cx="1340" cy="398" r="10" fill="#D55E00" stroke="#FFFFFF" stroke-width="2.5"/>
+<line x1="1340" y1="388" x2="1340" y2="270" stroke="#D55E00" stroke-width="1.6"/>
+<rect x="1238" y="174" width="204" height="96" rx="5" fill="#F8FAFC" stroke="#D55E00" stroke-width="1.5"/>
+<text x="1340.0" y="218.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">2026 · Live Systems ★</text>
+<text x="1340.0" y="237.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Self-Evolving</text>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.6" fill="#334155">Figure 18. Evolution timeline of modern foundation models and agentic systems (2017–2026).</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 19</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.2" font-weight="700" fill="#0F172A">PRISMA 2020 Systematic Review Screening Flowchart</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.6" fill="#64748B">Mandatory reporting standard for Nature / Lancet / medical &amp;amp; social-science meta-analyses</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">MED / SOCIAL · PRISMA · #227</text>
+<rect x="56" y="148" width="170" height="128" rx="4" fill="#56B4E9"/>
+<text x="141" y="217.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Identification</text>
+<rect x="56" y="316" width="170" height="170" rx="4" fill="#0072B2"/>
+<text x="141" y="406.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Screening</text>
+<rect x="56" y="526" width="170" height="118" rx="4" fill="#009E73"/>
+<text x="141" y="590.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Included</text>
+<rect x="310" y="148" width="420" height="108" rx="5" fill="#F0F9FF" stroke="#56B4E9" stroke-width="1.5"/>
+<text x="520.0" y="198.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Records Identified (n = 4,820)</text>
+<text x="520.0" y="217.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">PubMed: 2,140 · ArXiv: 1,980 · IEEE: 700</text>
+<line x1="730" y1="202" x2="855" y2="202" stroke="#D55E00" stroke-width="1.6"/><polygon points="860,202 854,198.4 854,205.6" fill="#D55E00"/>
+<rect x="860" y="158" width="460" height="88" rx="5" fill="#FFF7ED" stroke="#D55E00" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text x="1090.0" y="198.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Removed Before Screening (n = 1,190)</text>
+<text x="1090.0" y="217.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Duplicates (940) · Retracted / non-EN (250)</text>
+<line x1="520" y1="256" x2="520" y2="311" stroke="#1E293B" stroke-width="1.8"/><polygon points="520,316 516.4,310 523.6,310" fill="#1E293B"/>
+<rect x="310" y="316" width="420" height="150" rx="5" fill="#EFF6FF" stroke="#0072B2" stroke-width="1.5"/>
+<text x="520.0" y="387.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Records Screened (n = 3,630)</text>
+<text x="520.0" y="406.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Title &amp;amp; abstract dual-reviewer audit</text>
+<line x1="730" y1="391" x2="855" y2="391" stroke="#D55E00" stroke-width="1.6"/><polygon points="860,391 854,387.4 854,394.6" fill="#D55E00"/>
+<rect x="860" y="326" width="460" height="130" rx="5" fill="#FFF7ED" stroke="#D55E00" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text x="1090.0" y="387.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Excluded at Full-Text (n = 3,482)</text>
+<text x="1090.0" y="406.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Wrong population (1,820) · No control (1,112) · Other (550)</text>
+<line x1="520" y1="466" x2="520" y2="521" stroke="#009E73" stroke-width="2.0"/><polygon points="520,526 516.4,520 523.6,520" fill="#009E73"/>
+<rect x="310" y="526" width="420" height="118" rx="5" fill="#ECFDF5" stroke="#009E73" stroke-width="2.0"/>
+<text x="520.0" y="581.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Studies Included in Synthesis (n = 148)</text>
+<text x="520.0" y="600.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Quantitative meta-analysis: n = 64 RCTs</text>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.6" fill="#334155">Figure 19. PRISMA 2020 flow diagram documenting study identification, dual screening, exclusions, and final meta-analysis cohort.</text>
+</svg>

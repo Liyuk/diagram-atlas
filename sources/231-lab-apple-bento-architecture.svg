@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#F5F5F7"/>
+<text x="52" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="28" font-weight="800" fill="#1D1D1F">Apple Bento · 端云协同 AI 架构</text>
+<text x="52" y="92" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" fill="#6E6E73">严苛 12 列网格 · 硬件级 20px 圆角 · 极高对比度模块化分块</text>
+<rect x="1264" y="42" width="204" height="32" rx="16" fill="#E8F2FC"/>
+<text x="1366" y="62" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0071E3" text-anchor="middle">APPLE BENTO · #231</text>
+<rect x="52" y="124" width="932" height="206" rx="20" fill="#1D1D1F" stroke="#3A3A3C" stroke-width="1.2"/>
+<text x="80" y="160" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0071E3">ON-DEVICE · NPU 35 TOPS</text>
+<text x="80" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="800" fill="#F5F5F7">端侧核心推理引擎</text>
+<text x="80" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#A1A1A6">3B 量化模型驻留统一内存 · 首字延迟 &lt; 180ms · 离线可用</text>
+<text x="80" y="248" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#A1A1A6">Adapter 动态热加载：写作 / 摘要 / 通知优先级 / 视觉理解</text>
+<rect x="740" y="176" width="212" height="114" rx="16" fill="#2C2C2E" stroke="#48484A"/>
+<text x="846" y="226" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="34" font-weight="800" fill="#64D2FF" text-anchor="middle">92%</text>
+<text x="846" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#E5E5EA" text-anchor="middle">请求端侧本地消化</text>
+<rect x="1006" y="124" width="462" height="206" rx="20" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.2"/>
+<text x="1034" y="160" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#5E5CE6">ORCHESTRATION</text>
+<text x="1034" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">智能意图路由器</text>
+<text x="1034" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#6E6E73">按隐私等级、任务复杂度与算力预算</text>
+<text x="1034" y="248" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#6E6E73">决定「端侧直出 / 私密云算 / 外部协同」</text>
+<rect x="52" y="352" width="456" height="200" rx="20" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.2"/>
+<text x="80" y="388" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#30D158">APP INTENTS</text>
+<text x="80" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">语义索引与上下文图谱</text>
+<text x="80" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#6E6E73">跨应用邮件、日历、照片与文档统一向量索引</text>
+<text x="80" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#6E6E73">零原始数据离开设备</text>
+<rect x="530" y="352" width="456" height="200" rx="20" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.2"/>
+<text x="558" y="388" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0071E3">PRIVATE CLOUD</text>
+<text x="558" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">无状态私密云计算</text>
+<text x="558" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#6E6E73">仅接收最小必要加密碎片 · 执行即销毁</text>
+<text x="558" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#6E6E73">硬件级证明 + 第三方独立审计日志</text>
+<rect x="1008" y="352" width="460" height="200" rx="20" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.2"/>
+<text x="1036" y="388" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FF9F0A">SAFETY GUARD</text>
+<text x="1036" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">多层隐私与安全护栏</text>
+<text x="1036" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#6E6E73">输入注入过滤 · 敏感字段掩码 · 权限二次确认</text>
+<text x="1036" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#6E6E73">默认最小授权（Zero Trust）</text>
+<rect x="52" y="574" width="1416" height="172" rx="20" fill="#FFFFFF" stroke="#D2D2D7" stroke-width="1.2"/>
+<text x="80" y="610" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0071E3">UNIFIED SILICON &amp;amp; MEMORY FOUNDATION</text>
+<text x="80" y="642" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">统一内存架构 · 零拷贝端云管线</text>
+<text x="80" y="674" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#6E6E73">CPU  ·  GPU  ·  Neural Engine 共享同一高带宽内存池（消除 PCIe 拷贝开销）</text>
+<text x="80" y="698" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#6E6E73">系统级能效优化：后台推理功耗降低 64%  |  热预算动态调频  |  端到端硬件加密 Enclave</text>
+</svg>

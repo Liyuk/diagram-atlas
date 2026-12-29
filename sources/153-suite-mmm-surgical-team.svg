@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《人月神话》外科手术队伍组织模型（Structure · 概念完整性）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Fred Brooks 经典组织设计 · 用 1 位主刀架构师守住设计灵魂，周围配专职辅助角色放大 10× 杠杆</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · 人月神话 1/4</text>
+<rect x="52" y="136" width="816" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="460" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. 外科手术队伍（Surgical Team · 围绕主刀运转）</text>
+<line x1="460" y1="428" x2="460" y2="240" stroke="#B8C8FA" stroke-width="2" stroke-dasharray="5,3"/>
+<rect x="354" y="204" width="212" height="72" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.5"/>
+<text x="460" y="236" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">Co-pilot 副手</text>
+<text x="460" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">设计备胎与审查伙伴</text>
+<line x1="460" y1="428" x2="710" y2="326" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="5,3"/>
+<rect x="604" y="290" width="212" height="72" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.5"/>
+<text x="710" y="322" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#475569" text-anchor="middle">Administrator 行政</text>
+<text x="710" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">预算 / 人事 / 排期</text>
+<line x1="460" y1="428" x2="710" y2="526" stroke="#9AD6C5" stroke-width="2" stroke-dasharray="5,3"/>
+<rect x="604" y="490" width="212" height="72" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.5"/>
+<text x="710" y="522" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">Editor 技术编辑</text>
+<text x="710" y="544" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">文档清晰与对外一致</text>
+<line x1="460" y1="428" x2="460" y2="620" stroke="#EED09D" stroke-width="2" stroke-dasharray="5,3"/>
+<rect x="354" y="584" width="212" height="72" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1.5"/>
+<text x="460" y="616" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#B87314" text-anchor="middle">Toolsmith 工具匠</text>
+<text x="460" y="638" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">专造脚手架/自动化</text>
+<line x1="460" y1="428" x2="210" y2="526" stroke="#F2B6AD" stroke-width="2" stroke-dasharray="5,3"/>
+<rect x="104" y="490" width="212" height="72" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
+<text x="210" y="522" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#D9533F" text-anchor="middle">Tester 测试专家</text>
+<text x="210" y="544" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">用例与破坏性回归</text>
+<line x1="460" y1="428" x2="210" y2="326" stroke="#C9BAF2" stroke-width="2" stroke-dasharray="5,3"/>
+<rect x="104" y="290" width="212" height="72" rx="10" fill="#FFFFFF" stroke="#6D4DC4" stroke-width="1.5"/>
+<text x="210" y="322" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#6D4DC4" text-anchor="middle">Language Lawyer</text>
+<text x="210" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">底层疑难与规范顾问</text>
+<circle cx="460" cy="428" r="82" fill="#0B1554" stroke="#FFFFFF" stroke-width="4"/>
+<text x="460" y="416" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Chief Programmer</text>
+<text x="460" y="440" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#93C5FD" text-anchor="middle">主刀架构师</text>
+<text x="460" y="462" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#CBD5E1" text-anchor="middle">守住概念完整性</text>
+<rect x="896" y="136" width="452" height="580" rx="12" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.5"/>
+<text x="1122" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#D9533F" text-anchor="middle">B. 对比：10 人扁平委员会</text>
+<rect x="924" y="216" width="396" height="94" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.2"/>
+<text x="944" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F">沟通边数量</text>
+<text x="944" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">n(n-1)/2 = 45 条全互联边</text>
+<rect x="924" y="332" width="396" height="94" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.2"/>
+<text x="944" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F">设计一致性</text>
+<text x="944" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">折中妥协拼凑 · 风格割裂</text>
+<rect x="924" y="448" width="396" height="94" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.2"/>
+<text x="944" y="478" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F">决策速度</text>
+<text x="944" y="506" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">无穷无尽的对齐会议内耗</text>
+<rect x="924" y="564" width="396" height="94" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="2"/>
+<text x="944" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6">AI 时代映射</text>
+<text x="944" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">1 位 Staff 工程师 + AI Copilot/Agents</text>
+<text x="944" y="644" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">正好复刻了“外科手术队”杠杆！</text>
+<rect x="52" y="736" width="1296" height="40" rx="8" fill="#F4F5F7"/>
+<text x="700" y="761" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">核心洞见：系统最怕“人人都有架构设计权”导致概念撕裂；最好的软件往往源于极少数大脑的清晰蓝图。</text>
+</svg>

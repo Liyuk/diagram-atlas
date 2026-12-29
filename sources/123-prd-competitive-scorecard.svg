@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">多维竞品深度拆解记分卡（Competitive Teardown Scorecard）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">6 大评估维度加权评分（5 点制圆点图）+ 综合竞争力总分条 · 汇报时直观回答“为什么客户选我们”</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">产品高管汇报 · 8/10</text>
+<rect x="64" y="148" width="330" height="48" rx="7" fill="#0B1554"/>
+<text x="84" y="177" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">评估维度与权重</text>
+<rect x="404" y="148" width="235" height="48" rx="7" fill="#2B5CE6"/>
+<text x="521.5" y="177" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">本品（我方）</text>
+<rect x="647" y="148" width="235" height="48" rx="7" fill="#0F172A"/>
+<text x="764.5" y="177" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">老牌龙头 A</text>
+<rect x="890" y="148" width="235" height="48" rx="7" fill="#0F172A"/>
+<text x="1007.5" y="177" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">挑战者 B</text>
+<rect x="1133" y="148" width="235" height="48" rx="7" fill="#0F172A"/>
+<text x="1250.5" y="177" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">轻量工具 C</text>
+<rect x="64" y="206" width="330" height="66" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">核心性能与延迟 (25%)</text>
+<rect x="404" y="206" width="235" height="66" rx="7" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<circle cx="456" cy="239" r="8" fill="#2B5CE6"/>
+<circle cx="484" cy="239" r="8" fill="#2B5CE6"/>
+<circle cx="512" cy="239" r="8" fill="#2B5CE6"/>
+<circle cx="540" cy="239" r="8" fill="#2B5CE6"/>
+<circle cx="568" cy="239" r="8" fill="#2B5CE6"/>
+<text x="610" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">5.0</text>
+<rect x="647" y="206" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="699" cy="239" r="8" fill="#475569"/>
+<circle cx="727" cy="239" r="8" fill="#475569"/>
+<circle cx="755" cy="239" r="8" fill="#475569"/>
+<circle cx="783" cy="239" r="8" fill="#E2E8F0"/>
+<circle cx="811" cy="239" r="8" fill="#E2E8F0"/>
+<text x="853" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">3.0</text>
+<rect x="890" y="206" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="942" cy="239" r="8" fill="#0F8A6C"/>
+<circle cx="970" cy="239" r="8" fill="#0F8A6C"/>
+<circle cx="998" cy="239" r="8" fill="#0F8A6C"/>
+<circle cx="1026" cy="239" r="8" fill="#0F8A6C"/>
+<circle cx="1054" cy="239" r="8" fill="#E2E8F0"/>
+<text x="1096" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">4.0</text>
+<rect x="1133" y="206" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="1185" cy="239" r="8" fill="#475569"/>
+<circle cx="1213" cy="239" r="8" fill="#475569"/>
+<circle cx="1241" cy="239" r="8" fill="#E2E8F0"/>
+<circle cx="1269" cy="239" r="8" fill="#E2E8F0"/>
+<circle cx="1297" cy="239" r="8" fill="#E2E8F0"/>
+<text x="1339" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">2.0</text>
+<rect x="64" y="280" width="330" height="66" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">AI 原生工作流深度 (20%)</text>
+<rect x="404" y="280" width="235" height="66" rx="7" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<circle cx="456" cy="313" r="8" fill="#2B5CE6"/>
+<circle cx="484" cy="313" r="8" fill="#2B5CE6"/>
+<circle cx="512" cy="313" r="8" fill="#2B5CE6"/>
+<circle cx="540" cy="313" r="8" fill="#2B5CE6"/>
+<circle cx="568" cy="313" r="8" fill="#2B5CE6"/>
+<text x="610" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">5.0</text>
+<rect x="647" y="280" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="699" cy="313" r="8" fill="#475569"/>
+<circle cx="727" cy="313" r="8" fill="#475569"/>
+<circle cx="755" cy="313" r="8" fill="#E2E8F0"/>
+<circle cx="783" cy="313" r="8" fill="#E2E8F0"/>
+<circle cx="811" cy="313" r="8" fill="#E2E8F0"/>
+<text x="853" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">2.0</text>
+<rect x="890" y="280" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="942" cy="313" r="8" fill="#475569"/>
+<circle cx="970" cy="313" r="8" fill="#475569"/>
+<circle cx="998" cy="313" r="8" fill="#475569"/>
+<circle cx="1026" cy="313" r="8" fill="#E2E8F0"/>
+<circle cx="1054" cy="313" r="8" fill="#E2E8F0"/>
+<text x="1096" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">3.0</text>
+<rect x="1133" y="280" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="1185" cy="313" r="8" fill="#475569"/>
+<circle cx="1213" cy="313" r="8" fill="#475569"/>
+<circle cx="1241" cy="313" r="8" fill="#475569"/>
+<circle cx="1269" cy="313" r="8" fill="#E2E8F0"/>
+<circle cx="1297" cy="313" r="8" fill="#E2E8F0"/>
+<text x="1339" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">3.0</text>
+<rect x="64" y="354" width="330" height="66" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="392" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">开箱即用体验 (15%)</text>
+<rect x="404" y="354" width="235" height="66" rx="7" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<circle cx="456" cy="387" r="8" fill="#2B5CE6"/>
+<circle cx="484" cy="387" r="8" fill="#2B5CE6"/>
+<circle cx="512" cy="387" r="8" fill="#2B5CE6"/>
+<circle cx="540" cy="387" r="8" fill="#2B5CE6"/>
+<circle cx="568" cy="387" r="8" fill="#E2E8F0"/>
+<text x="610" y="392" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">4.0</text>
+<rect x="647" y="354" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="699" cy="387" r="8" fill="#475569"/>
+<circle cx="727" cy="387" r="8" fill="#475569"/>
+<circle cx="755" cy="387" r="8" fill="#E2E8F0"/>
+<circle cx="783" cy="387" r="8" fill="#E2E8F0"/>
+<circle cx="811" cy="387" r="8" fill="#E2E8F0"/>
+<text x="853" y="392" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">2.0</text>
+<rect x="890" y="354" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="942" cy="387" r="8" fill="#0F8A6C"/>
+<circle cx="970" cy="387" r="8" fill="#0F8A6C"/>
+<circle cx="998" cy="387" r="8" fill="#0F8A6C"/>
+<circle cx="1026" cy="387" r="8" fill="#0F8A6C"/>
+<circle cx="1054" cy="387" r="8" fill="#E2E8F0"/>
+<text x="1096" y="392" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">4.0</text>
+<rect x="1133" y="354" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="1185" cy="387" r="8" fill="#0F8A6C"/>
+<circle cx="1213" cy="387" r="8" fill="#0F8A6C"/>
+<circle cx="1241" cy="387" r="8" fill="#0F8A6C"/>
+<circle cx="1269" cy="387" r="8" fill="#0F8A6C"/>
+<circle cx="1297" cy="387" r="8" fill="#E2E8F0"/>
+<text x="1339" y="392" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">4.0</text>
+<rect x="64" y="428" width="330" height="66" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="466" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">企业安全与合规 (15%)</text>
+<rect x="404" y="428" width="235" height="66" rx="7" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<circle cx="456" cy="461" r="8" fill="#2B5CE6"/>
+<circle cx="484" cy="461" r="8" fill="#2B5CE6"/>
+<circle cx="512" cy="461" r="8" fill="#2B5CE6"/>
+<circle cx="540" cy="461" r="8" fill="#2B5CE6"/>
+<circle cx="568" cy="461" r="8" fill="#E2E8F0"/>
+<text x="610" y="466" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">4.0</text>
+<rect x="647" y="428" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="699" cy="461" r="8" fill="#0F8A6C"/>
+<circle cx="727" cy="461" r="8" fill="#0F8A6C"/>
+<circle cx="755" cy="461" r="8" fill="#0F8A6C"/>
+<circle cx="783" cy="461" r="8" fill="#0F8A6C"/>
+<circle cx="811" cy="461" r="8" fill="#0F8A6C"/>
+<text x="853" y="466" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">5.0</text>
+<rect x="890" y="428" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="942" cy="461" r="8" fill="#475569"/>
+<circle cx="970" cy="461" r="8" fill="#475569"/>
+<circle cx="998" cy="461" r="8" fill="#475569"/>
+<circle cx="1026" cy="461" r="8" fill="#E2E8F0"/>
+<circle cx="1054" cy="461" r="8" fill="#E2E8F0"/>
+<text x="1096" y="466" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">3.0</text>
+<rect x="1133" y="428" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="1185" cy="461" r="8" fill="#475569"/>
+<circle cx="1213" cy="461" r="8" fill="#475569"/>
+<circle cx="1241" cy="461" r="8" fill="#E2E8F0"/>
+<circle cx="1269" cy="461" r="8" fill="#E2E8F0"/>
+<circle cx="1297" cy="461" r="8" fill="#E2E8F0"/>
+<text x="1339" y="466" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">2.0</text>
+<rect x="64" y="502" width="330" height="66" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">生态集成开放性 (15%)</text>
+<rect x="404" y="502" width="235" height="66" rx="7" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<circle cx="456" cy="535" r="8" fill="#2B5CE6"/>
+<circle cx="484" cy="535" r="8" fill="#2B5CE6"/>
+<circle cx="512" cy="535" r="8" fill="#2B5CE6"/>
+<circle cx="540" cy="535" r="8" fill="#2B5CE6"/>
+<circle cx="568" cy="535" r="8" fill="#E2E8F0"/>
+<text x="610" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">4.0</text>
+<rect x="647" y="502" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="699" cy="535" r="8" fill="#0F8A6C"/>
+<circle cx="727" cy="535" r="8" fill="#0F8A6C"/>
+<circle cx="755" cy="535" r="8" fill="#0F8A6C"/>
+<circle cx="783" cy="535" r="8" fill="#0F8A6C"/>
+<circle cx="811" cy="535" r="8" fill="#E2E8F0"/>
+<text x="853" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">4.0</text>
+<rect x="890" y="502" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="942" cy="535" r="8" fill="#475569"/>
+<circle cx="970" cy="535" r="8" fill="#475569"/>
+<circle cx="998" cy="535" r="8" fill="#475569"/>
+<circle cx="1026" cy="535" r="8" fill="#E2E8F0"/>
+<circle cx="1054" cy="535" r="8" fill="#E2E8F0"/>
+<text x="1096" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">3.0</text>
+<rect x="1133" y="502" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="1185" cy="535" r="8" fill="#475569"/>
+<circle cx="1213" cy="535" r="8" fill="#475569"/>
+<circle cx="1241" cy="535" r="8" fill="#475569"/>
+<circle cx="1269" cy="535" r="8" fill="#E2E8F0"/>
+<circle cx="1297" cy="535" r="8" fill="#E2E8F0"/>
+<text x="1339" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">3.0</text>
+<rect x="64" y="576" width="330" height="66" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="614" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">总体性价比 TCO (10%)</text>
+<rect x="404" y="576" width="235" height="66" rx="7" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<circle cx="456" cy="609" r="8" fill="#2B5CE6"/>
+<circle cx="484" cy="609" r="8" fill="#2B5CE6"/>
+<circle cx="512" cy="609" r="8" fill="#2B5CE6"/>
+<circle cx="540" cy="609" r="8" fill="#2B5CE6"/>
+<circle cx="568" cy="609" r="8" fill="#2B5CE6"/>
+<text x="610" y="614" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">5.0</text>
+<rect x="647" y="576" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="699" cy="609" r="8" fill="#475569"/>
+<circle cx="727" cy="609" r="8" fill="#475569"/>
+<circle cx="755" cy="609" r="8" fill="#E2E8F0"/>
+<circle cx="783" cy="609" r="8" fill="#E2E8F0"/>
+<circle cx="811" cy="609" r="8" fill="#E2E8F0"/>
+<text x="853" y="614" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">2.0</text>
+<rect x="890" y="576" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="942" cy="609" r="8" fill="#475569"/>
+<circle cx="970" cy="609" r="8" fill="#475569"/>
+<circle cx="998" cy="609" r="8" fill="#475569"/>
+<circle cx="1026" cy="609" r="8" fill="#E2E8F0"/>
+<circle cx="1054" cy="609" r="8" fill="#E2E8F0"/>
+<text x="1096" y="614" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">3.0</text>
+<rect x="1133" y="576" width="235" height="66" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<circle cx="1185" cy="609" r="8" fill="#0F8A6C"/>
+<circle cx="1213" cy="609" r="8" fill="#0F8A6C"/>
+<circle cx="1241" cy="609" r="8" fill="#0F8A6C"/>
+<circle cx="1269" cy="609" r="8" fill="#0F8A6C"/>
+<circle cx="1297" cy="609" r="8" fill="#E2E8F0"/>
+<text x="1339" y="614" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">4.0</text>
+<rect x="64" y="658" width="330" height="74" rx="8" fill="#0B1554"/>
+<text x="84" y="701" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">加权综合得分（满分 5.0）</text>
+<rect x="404" y="658" width="235" height="74" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="2"/>
+<text x="521.5" y="692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#2B5CE6" text-anchor="middle">4.55</text>
+<rect x="424" y="706" width="195" height="10" rx="5" fill="#E2E8F0"/>
+<rect x="424" y="706" width="177.4" height="10" rx="5" fill="#2B5CE6"/>
+<rect x="647" y="658" width="235" height="74" rx="8" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+<text x="764.5" y="692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#475569" text-anchor="middle">3.05</text>
+<rect x="667" y="706" width="195" height="10" rx="5" fill="#E2E8F0"/>
+<rect x="667" y="706" width="119.0" height="10" rx="5" fill="#475569"/>
+<rect x="890" y="658" width="235" height="74" rx="8" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+<text x="1007.5" y="692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#475569" text-anchor="middle">3.40</text>
+<rect x="910" y="706" width="195" height="10" rx="5" fill="#E2E8F0"/>
+<rect x="910" y="706" width="132.6" height="10" rx="5" fill="#475569"/>
+<rect x="1133" y="658" width="235" height="74" rx="8" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+<text x="1250.5" y="692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#475569" text-anchor="middle">2.85</text>
+<rect x="1153" y="706" width="195" height="10" rx="5" fill="#E2E8F0"/>
+<rect x="1153" y="706" width="111.2" height="10" rx="5" fill="#475569"/>
+<rect x="64" y="726" width="1284" height="48" rx="10" fill="#F4F5F7"/>
+<text x="706" y="755" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#4B5563" text-anchor="middle">胜负手结论：我方在「性能 + AI 原生工作流 + TCO」三大高权重维度形成代差；唯一短板「企业合规」补齐 SOC2/ISO 后可全面替代龙头 A。</text>
+</svg>

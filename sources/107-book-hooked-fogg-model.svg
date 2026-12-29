@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">行为设计双联：《上瘾》Hook 四步闭环 × Fogg 模型 (B = MAP)</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Nir Eyal 习惯养成飞轮 + BJ Fogg 行为激活曲线 · 解释用户为什么“主动打开并反复留下来”</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍全集 · 4/12</text>
+<rect x="52" y="134" width="626" height="584" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="365" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. Hook 模型（习惯养成四步闭环）</text>
+<circle cx="365" cy="434" r="152" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="2" stroke-dasharray="7,4"/>
+<circle cx="365" cy="434" r="58" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="2"/>
+<text x="365" y="432" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6" text-anchor="middle">习惯形成</text>
+<text x="365" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">循环加速</text>
+<rect x="261" y="244" width="208" height="76" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.8"/>
+<text x="365" y="276" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">1. 触发 Trigger</text>
+<text x="365" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">外部通知 → 内部情绪</text>
+<rect x="413" y="396" width="208" height="76" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.8"/>
+<text x="517" y="428" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">2. 行动 Action</text>
+<text x="517" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">极简路径完成微交互</text>
+<rect x="261" y="548" width="208" height="76" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1.8"/>
+<text x="365" y="580" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#B87314" text-anchor="middle">3. 多变酬赏 Reward</text>
+<text x="365" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">社交 / 猎物 / 自我成就</text>
+<rect x="109" y="396" width="208" height="76" rx="10" fill="#FFFFFF" stroke="#6D4DC4" stroke-width="1.8"/>
+<text x="213" y="428" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#6D4DC4" text-anchor="middle">4. 投入 Investment</text>
+<text x="213" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">沉淀数据/关注/关系链</text>
+<rect x="704" y="134" width="644" height="584" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="1026" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. Fogg 行为模型（B = Motivation × Ability × Prompt）</text>
+<rect x="776" y="212" width="520" height="420" rx="8" fill="#ECF7F4" stroke="#C4CBD7" stroke-width="1.4"/>
+<path d="M 776 260 C 886 472, 1026 562, 1296 582 L 1296 632 L 776 632 Z" fill="#FDF2F0"/>
+<path d="M 776 260 C 886 472, 1026 562, 1296 582" fill="none" stroke="#0B1554" stroke-width="3.5"/>
+<line x1="776" y1="632" x2="776" y2="208" stroke="#111827" stroke-width="2"/><polygon points="776,202 771.45,209 780.55,209" fill="#111827"/>
+<line x1="776" y1="632" x2="1300" y2="632" stroke="#111827" stroke-width="2"/><polygon points="1306,632 1299,627.45 1299,636.55" fill="#111827"/>
+<text x="752" y="422.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle" transform="rotate(-90 752 422.0)">动机 Motivation（低 → 高）</text>
+<text x="1036.0" y="658" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">能力 Ability / 易用度（难 → 易）</text>
+<text x="1116" y="352" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#0F8A6C" text-anchor="middle">Prompt 成功触发区 ✓</text>
+<text x="1116" y="376" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">动机足够 + 足够简单 → 立即行动</text>
+<text x="916" y="586" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">Prompt 失败区 ✗</text>
+<rect x="924" y="478" width="136" height="24" rx="12" fill="#0B1554"/>
+<text x="992" y="494" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Action Line 临界线</text>
+<rect x="52" y="736" width="1296" height="48" rx="10" fill="#F4F5F7"/>
+<text x="700" y="765" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#4B5563" text-anchor="middle">产品启示：动机难以强行拉高，最高 ROI 的杠杆永远是“右移能力轴”（减少步骤、免登体验、一键默认）把用户推到临界线右侧。</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《人月神话》没有银弹：本质复杂度 vs 偶发复杂度（Compare）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">AI 编程时代最清醒的诊断框架——为什么代码生成快了 5×，软件项目依然没有自动变成 5× 快？</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · 人月神话 4/4</text>
+<rect x="52" y="136" width="626" height="540" rx="12" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.8"/>
+<text x="365" y="176" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17" font-weight="700" fill="#0F8A6C" text-anchor="middle">偶发复杂度（Accidental Complexity）</text>
+<text x="365" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">工具与语言表达层的摩擦 · 已被技术演进压缩 10×</text>
+<rect x="82" y="234" width="566" height="84" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.3"/>
+<text x="106" y="266" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">语法与样板代码</text>
+<text x="106" y="294" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#0F8A6C">✓ 解法：高级语言 → 框架 → AI Coding 自动生成</text>
+<rect x="82" y="338" width="566" height="84" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.3"/>
+<text x="106" y="370" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">内存与并发底层管理</text>
+<text x="106" y="398" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#0F8A6C">✓ 解法：GC / Rust 所有权 / Serverless 自动扩缩容</text>
+<rect x="82" y="442" width="566" height="84" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.3"/>
+<text x="106" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">构建、测试与部署摩擦</text>
+<text x="106" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#0F8A6C">✓ 解法：CI/CD / 容器化 / 自动化回归门禁</text>
+<rect x="82" y="546" width="566" height="84" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.3"/>
+<text x="106" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">API 联调与文档整理</text>
+<text x="106" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#0F8A6C">✓ 解法：OpenAPI / MCP / AI Agent 自动抽取</text>
+<rect x="722" y="136" width="626" height="540" rx="12" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.8"/>
+<text x="1035" y="176" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17" font-weight="700" fill="#D9533F" text-anchor="middle">本质复杂度（Essential Complexity）</text>
+<text x="1035" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">软件概念结构本身固有的难题 · 没有任何“银弹”能消除</text>
+<rect x="752" y="234" width="566" height="84" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="776" y="266" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">1. 复杂度 Complexity</text>
+<text x="776" y="294" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">⚠ 本质：状态组合指数级增长，绝无重复零件可复制</text>
+<rect x="752" y="338" width="566" height="84" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="776" y="370" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">2. 一致性 Conformity</text>
+<text x="776" y="398" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">⚠ 本质：必须迁就历史遗留系统、法规与外部商业规则</text>
+<rect x="752" y="442" width="566" height="84" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="776" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">3. 可变性 Changeability</text>
+<text x="776" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">⚠ 本质：需求永远在变化，成功软件会被迫持续改造</text>
+<rect x="752" y="546" width="566" height="84" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="776" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">4. 不可见性 Invisibility</text>
+<text x="776" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">⚠ 本质：没有物理空间几何形态，必须靠架构图显式可视化</text>
+<rect x="52" y="700" width="1296" height="72" rx="12" fill="#0B1554"/>
+<text x="700" y="730" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AI 时代结论：当编码偶发成本趋近于 0，工程师的核心价值全面上移至「澄清需求边界 × 守住架构一致性 × 用图让不可见变可见」</text>
+<text x="700" y="756" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#93C5FD" text-anchor="middle">《人月神话》四图完结：#153 外科手术队（骨架） → #154 排期与曲线（流） → #155 布鲁克斯定律（闭环） → #156 没有银弹（对比）</text>
+</svg>

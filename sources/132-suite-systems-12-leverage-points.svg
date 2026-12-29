@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《系统之美》12 大杠杆点金字塔（Structure · 静态骨架）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Donella Meadows · 从底层“调参数”（低效）到顶层“改规则 / 改目标 / 改心智范式”（四两拨千斤）</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · 系统之美 2/4</text>
+<rect x="410.0" y="160" width="580" height="114" rx="12" fill="#0B1554" stroke="#C4CBD7" stroke-width="1.4"/>
+<text x="700" y="194" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">最高杠杆 · 心智与目标</text>
+<text x="700" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1" text-anchor="middle">1. 超越范式  ·  2. 社会/组织范式  ·  3. 系统目标</text>
+<text x="700" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">改变考核口径与根本价值观，整个组织行为瞬间重塑</text>
+<rect x="310.0" y="296" width="780" height="114" rx="12" fill="#2B5CE6" stroke="#C4CBD7" stroke-width="1.4"/>
+<text x="700" y="330" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">高杠杆 · 规则与自组织</text>
+<text x="700" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#DBEAFE" text-anchor="middle">4. 自组织能力  ·  5. 系统规则（奖惩/约束）  ·  6. 信息流结构</text>
+<text x="700" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#DBEAFE" text-anchor="middle">让决策者看到实时反馈、调整门禁与权限规则</text>
+<rect x="210.0" y="432" width="980" height="114" rx="12" fill="#0F8A6C" stroke="#C4CBD7" stroke-width="1.4"/>
+<text x="700" y="466" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">中杠杆 · 反馈回路设计</text>
+<text x="700" y="496" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#D1FAE5" text-anchor="middle">7. 增强回路增益（R）  ·  8. 调节回路强度（B）  ·  9. 时间延迟长度（||）</text>
+<text x="700" y="522" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#D1FAE5" text-anchor="middle">装上自动化 CI/CD 与告警，缩短反馈延迟</text>
+<rect x="110.0" y="568" width="1180" height="114" rx="12" fill="#FEF7EB" stroke="#C4CBD7" stroke-width="1.4"/>
+<text x="700" y="602" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#B87314" text-anchor="middle">低杠杆 · 物理与参数微调</text>
+<text x="700" y="632" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#4B5563" text-anchor="middle">10. 存量流量结构  ·  11. 缓冲区大小  ·  12. 常数/参数/补贴标准</text>
+<text x="700" y="658" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">90% 团队把精力耗在最底层（改数字、加人、堆服务器）</text>
+<line x1="62" y1="650" x2="62" y2="185" stroke="#2B5CE6" stroke-width="3"/><polygon points="62,178 56.8,186 67.2,186" fill="#2B5CE6"/>
+<text x="42" y="414" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#2B5CE6" text-anchor="middle" transform="rotate(-90 42 414)">杠杆威力递增（低 → 高）</text>
+<rect x="52" y="726" width="1296" height="46" rx="10" fill="#F4F5F7"/>
+<text x="700" y="754" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#4B5563" text-anchor="middle">配套阅读：结合 #98（存量-流量与 R/B 回路）看结构运转；越往上层阻力越大，但一旦拨动收益是数个数量级。</text>
+</svg>

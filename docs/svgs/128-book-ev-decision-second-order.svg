@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《思考，快与慢》&amp;《原则》概率期望决策树 × 二阶效应推演链</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">左侧量化不确定性下的期望收益 (EV = Σ P×V)，右侧推演容易被直觉忽略的二阶与三阶连锁反噬</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">书籍模型扩展 · 3/6</text>
+<rect x="52" y="136" width="668" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="386" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. 概率期望决策树（EV = Σ 概率 × 收益）</text>
+<rect x="82" y="394" width="104" height="58" rx="8" fill="#0B1554"/>
+<text x="134" y="428" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">自研 vs 采买</text>
+<polyline points="186,423 220,423 220,256 248,256" fill="none" stroke="#2B5CE6" stroke-width="2"/>
+<rect x="248" y="226" width="176" height="60" rx="9" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.6"/>
+<text x="336" y="252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">方案 A：自研底座</text>
+<text x="336" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">EV = +$2.2M</text>
+<polyline points="424,256 454,256 454,218 478,218" fill="none" stroke="#B8C8FA" stroke-width="1.5"/>
+<rect x="478" y="196" width="218" height="44" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="492" y="222" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6">P=60% 成功</text>
+<text x="684" y="222" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="end">+$5.0M (+$3.0M)</text>
+<polyline points="424,256 454,256 454,294 478,294" fill="none" stroke="#B8C8FA" stroke-width="1.5"/>
+<rect x="478" y="272" width="218" height="44" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="492" y="298" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6">P=40% 延期</text>
+<text x="684" y="298" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="end">-$2.0M (-$0.8M)</text>
+<polyline points="186,423 220,423 220,423 248,423" fill="none" stroke="#0F8A6C" stroke-width="2"/>
+<rect x="248" y="393" width="176" height="60" rx="9" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.6"/>
+<text x="336" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">方案 B：开源定制</text>
+<text x="336" y="441" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">EV = +$3.1M ★</text>
+<polyline points="424,423 454,423 454,385 478,385" fill="none" stroke="#9AD6C5" stroke-width="1.5"/>
+<rect x="478" y="363" width="218" height="44" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="492" y="389" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">P=80% 稳态</text>
+<text x="684" y="389" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="end">+$4.2M (+$3.36M)</text>
+<polyline points="424,423 454,423 454,461 478,461" fill="none" stroke="#9AD6C5" stroke-width="1.5"/>
+<rect x="478" y="439" width="218" height="44" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="492" y="465" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">P=20% 重构</text>
+<text x="684" y="465" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="end">-$1.3M (-$0.26M)</text>
+<polyline points="186,423 220,423 220,590 248,590" fill="none" stroke="#B87314" stroke-width="2"/>
+<rect x="248" y="560" width="176" height="60" rx="9" fill="#FEF7EB" stroke="#B87314" stroke-width="1.6"/>
+<text x="336" y="586" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#B87314" text-anchor="middle">方案 C：全量外采</text>
+<text x="336" y="608" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">EV = +$1.4M</text>
+<polyline points="424,590 454,590 454,552 478,552" fill="none" stroke="#EED09D" stroke-width="1.5"/>
+<rect x="478" y="530" width="218" height="44" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="492" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#B87314">P=90% 上线</text>
+<text x="684" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="end">+$2.0M (+$1.8M)</text>
+<polyline points="424,590 454,590 454,628 478,628" fill="none" stroke="#EED09D" stroke-width="1.5"/>
+<rect x="478" y="606" width="218" height="44" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="492" y="632" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#B87314">P=10% 锁定</text>
+<text x="684" y="632" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="end">-$4.0M (-$0.4M)</text>
+<rect x="748" y="136" width="600" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="1048" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. 二阶效应推演链（“然后呢？”法则）</text>
+<rect x="782" y="216" width="532" height="122" rx="12" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
+<rect x="782" y="216" width="6" height="122" rx="3" fill="#2B5CE6"/>
+<text x="806" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">一阶结果 · 眼前直觉（1 周内）</text>
+<text x="806" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">用“无条件补贴券”冲量 → 当月订单暴涨 +40%</text>
+<text x="806" y="312" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">盲区提示：大多数拍脑袋决策只看到这一层</text>
+<line x1="1048" y1="338" x2="1048" y2="372" stroke="#6B7280" stroke-width="2"/><polygon points="1048,378 1043.45,371 1052.55,371" fill="#6B7280"/>
+<rect x="1064" y="346" width="76" height="22" rx="11" fill="#F4F5F7"/>
+<text x="1102" y="361" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#6B7280" text-anchor="middle">然后呢？</text>
+<rect x="782" y="378" width="532" height="122" rx="12" fill="#FFFFFF" stroke="#B87314" stroke-width="1.6"/>
+<rect x="782" y="378" width="6" height="122" rx="3" fill="#B87314"/>
+<text x="806" y="412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#B87314">二阶反噬 · 真实博弈（1–3 个月）</text>
+<text x="806" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">羊毛党涌入 + 商户被迫降价 → 复购率反跌 -18%</text>
+<text x="806" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">盲区提示：忽略了各方对新规则的套利反应</text>
+<line x1="1048" y1="500" x2="1048" y2="534" stroke="#6B7280" stroke-width="2"/><polygon points="1048,540 1043.45,533 1052.55,533" fill="#6B7280"/>
+<rect x="1064" y="508" width="76" height="22" rx="11" fill="#F4F5F7"/>
+<text x="1102" y="523" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#6B7280" text-anchor="middle">然后呢？</text>
+<rect x="782" y="540" width="532" height="122" rx="12" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.6"/>
+<rect x="782" y="540" width="6" height="122" rx="3" fill="#D9533F"/>
+<text x="806" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">三阶均衡 · 长期后果（6–12 个月）</text>
+<text x="806" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">老客觉得平时卖贵了 → 品牌心智受损、停补即崩</text>
+<text x="806" y="636" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">盲区提示：短期 KPI 透支了长期护城河</text>
+<rect x="52" y="736" width="1296" height="40" rx="8" fill="#F4F5F7"/>
+<text x="700" y="761" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">重大决策前先画左边算概率期望，再画右边追问两轮“然后呢？”，同时避开单点押注与短视陷阱。</text>
+</svg>

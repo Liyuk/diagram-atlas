@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800">
+<defs>
+<marker id="arr-slate" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#475569"/></marker>
+<marker id="arr-indigo" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2B5CE6"/></marker>
+<marker id="arr-teal" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#0F8A6C"/></marker>
+<marker id="arr-coral" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#D9533F"/></marker>
+<marker id="arr-amber" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#B87314"/></marker>
+<marker id="arr-plum" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#6D4DC4"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="800" fill="#FAFAF9"/>
+<rect x="0" y="0" width="1400" height="6" fill="#0F172A"/>
+<text x="40" y="46" font-size="22" font-weight="700" fill="#111827">运营视角：AARRR × 人货场精细化运营矩阵</text>
+<text x="40" y="72" font-size="13" fill="#4B5563">横向打通用户全生命周期五阶段，纵向拆解人（用户分层）、货（供给权益）、场（转化场域）协同杠杆</text>
+<line x1="40" y1="86" x2="1360" y2="86" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="40" y="102" width="1320" height="44" rx="8" fill="#0F172A" stroke="#0F172A" stroke-width="1"/>
+<text x="700" y="129.0" text-anchor="middle" font-size="13.2" font-weight="700" fill="#FFFFFF">运营总原则：用「人货场」三维精准匹配替代粗放补贴，按 AARRR 阶段动态分配预算与资源</text>
+<rect x="40" y="162" width="148" height="56" rx="7" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="114.0" y="194.0" text-anchor="middle" font-size="12" font-weight="700" fill="#4B5563">维度 \ 阶段</text>
+<rect x="202" y="162" width="222" height="56" rx="7" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
+<rect x="202" y="162" width="222" height="5" rx="2" fill="#2B5CE6"/>
+<text x="313.0" y="188.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#2B5CE6">A · Acquisition</text>
+<text x="313.0" y="207.0" text-anchor="middle" font-size="11.2" fill="#4B5563">拉新获客</text>
+<rect x="436" y="162" width="222" height="56" rx="7" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
+<rect x="436" y="162" width="222" height="5" rx="2" fill="#0F8A6C"/>
+<text x="547.0" y="188.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#0F8A6C">A · Activation</text>
+<text x="547.0" y="207.0" text-anchor="middle" font-size="11.2" fill="#4B5563">激活促活</text>
+<rect x="670" y="162" width="222" height="56" rx="7" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.4"/>
+<rect x="670" y="162" width="222" height="5" rx="2" fill="#6D4DC4"/>
+<text x="781.0" y="188.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#6D4DC4">R · Retention</text>
+<text x="781.0" y="207.0" text-anchor="middle" font-size="11.2" fill="#4B5563">留存复购</text>
+<rect x="904" y="162" width="222" height="56" rx="7" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.4"/>
+<rect x="904" y="162" width="222" height="5" rx="2" fill="#B87314"/>
+<text x="1015.0" y="188.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#B87314">R · Revenue</text>
+<text x="1015.0" y="207.0" text-anchor="middle" font-size="11.2" fill="#4B5563">商业变现</text>
+<rect x="1138" y="162" width="222" height="56" rx="7" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.4"/>
+<rect x="1138" y="162" width="222" height="5" rx="2" fill="#D9533F"/>
+<text x="1249.0" y="188.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#D9533F">R · Referral</text>
+<text x="1249.0" y="207.0" text-anchor="middle" font-size="11.2" fill="#4B5563">社交裂变</text>
+<rect x="40" y="232" width="148" height="140" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
+<rect x="40" y="232" width="6" height="140" rx="3" fill="#2B5CE6"/>
+<text x="116.0" y="269.8" text-anchor="middle" font-size="16" font-weight="700" fill="#2B5CE6">人</text>
+<text x="116.0" y="290.2" text-anchor="middle" font-size="16" font-weight="700" fill="#2B5CE6">People</text>
+<text x="116.0" y="329.1" text-anchor="middle" font-size="10.8" fill="#4B5563">用户分层与</text>
+<text x="116.0" y="342.9" text-anchor="middle" font-size="10.8" fill="#4B5563">生命周期</text>
+<rect x="202" y="232" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="216" y="260.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">高潜人群种子</text>
+<text x="216" y="286.4" text-anchor="start" font-size="11.2" fill="#4B5563">Lookalike + 达人粉丝</text>
+<text x="216" y="301.6" text-anchor="start" font-size="11.2" fill="#4B5563">精准定向圈选</text>
+<rect x="216" y="334" width="104" height="24" rx="12.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
+<text x="268.0" y="350.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#2B5CE6">CTR / CPM</text>
+<rect x="436" y="232" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="450" y="260.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">新客首单路径</text>
+<text x="450" y="286.4" text-anchor="start" font-size="11.2" fill="#4B5563">0→1 新手引导任务</text>
+<text x="450" y="301.6" text-anchor="start" font-size="11.2" fill="#4B5563">首单转化加速</text>
+<rect x="450" y="334" width="104" height="24" rx="12.0" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="502.0" y="350.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#0F8A6C">D1 Act %</text>
+<rect x="670" y="232" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="684" y="260.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">RFM 精细分层</text>
+<text x="684" y="286.4" text-anchor="start" font-size="11.2" fill="#4B5563">VIP 保活 / 预警挽留</text>
+<text x="684" y="301.6" text-anchor="start" font-size="11.2" fill="#4B5563">沉默人群唤醒</text>
+<rect x="684" y="334" width="104" height="24" rx="12.0" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.1"/>
+<text x="736.0" y="350.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#6D4DC4">W8 Retain</text>
+<rect x="904" y="232" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="918" y="260.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">高 LTV 交叉销售</text>
+<text x="918" y="286.4" text-anchor="start" font-size="11.2" fill="#4B5563">权益升级与 Pro 订阅</text>
+<text x="918" y="301.6" text-anchor="start" font-size="11.2" fill="#4B5563">复购频次拉升</text>
+<rect x="918" y="334" width="104" height="24" rx="12.0" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
+<text x="970.0" y="350.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#B87314">ARPU / LTV</text>
+<rect x="1138" y="232" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="1152" y="260.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">超级用户激励</text>
+<text x="1152" y="286.4" text-anchor="start" font-size="11.2" fill="#4B5563">双边邀请返券</text>
+<text x="1152" y="301.6" text-anchor="start" font-size="11.2" fill="#4B5563">KOC 种草激励</text>
+<rect x="1152" y="334" width="104" height="24" rx="12.0" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.1"/>
+<text x="1204.0" y="350.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#D9533F">K-Factor</text>
+<rect x="40" y="386" width="148" height="140" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
+<rect x="40" y="386" width="6" height="140" rx="3" fill="#0F8A6C"/>
+<text x="116.0" y="423.8" text-anchor="middle" font-size="16" font-weight="700" fill="#0F8A6C">货</text>
+<text x="116.0" y="444.2" text-anchor="middle" font-size="16" font-weight="700" fill="#0F8A6C">Goods</text>
+<text x="116.0" y="483.1" text-anchor="middle" font-size="10.8" fill="#4B5563">供给结构与</text>
+<text x="116.0" y="496.9" text-anchor="middle" font-size="10.8" fill="#4B5563">商品权益</text>
+<rect x="202" y="386" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="216" y="414.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">引流爆品钩子</text>
+<text x="216" y="440.4" text-anchor="start" font-size="11.2" fill="#4B5563">高点击率 Hero SKU</text>
+<text x="216" y="455.6" text-anchor="start" font-size="11.2" fill="#4B5563">低决策门槛切入</text>
+<rect x="216" y="488" width="104" height="24" rx="12.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
+<text x="268.0" y="504.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#2B5CE6">Click→Visit</text>
+<rect x="436" y="386" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="450" y="414.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">破冰体验组合</text>
+<text x="450" y="440.4" text-anchor="start" font-size="11.2" fill="#4B5563">轻门槛试用包 / $1 券</text>
+<text x="450" y="455.6" text-anchor="start" font-size="11.2" fill="#4B5563">快速建立价值感知</text>
+<rect x="450" y="488" width="104" height="24" rx="12.0" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="502.0" y="504.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#0F8A6C">First Order</text>
+<rect x="670" y="386" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="684" y="414.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">周期复购供给</text>
+<text x="684" y="440.4" text-anchor="start" font-size="11.2" fill="#4B5563">应季上新 + 订阅常备</text>
+<text x="684" y="455.6" text-anchor="start" font-size="11.2" fill="#4B5563">提高心智绑定</text>
+<rect x="684" y="488" width="104" height="24" rx="12.0" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.1"/>
+<text x="736.0" y="504.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#6D4DC4">M3 Repeat</text>
+<rect x="904" y="386" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="918" y="414.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">分层毛利组合</text>
+<text x="918" y="440.4" text-anchor="start" font-size="11.2" fill="#4B5563">加购组合 / 品牌套装</text>
+<text x="918" y="455.6" text-anchor="start" font-size="11.2" fill="#4B5563">高毛利心智品</text>
+<rect x="918" y="488" width="104" height="24" rx="12.0" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
+<text x="970.0" y="504.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#B87314">Gross Margin</text>
+<rect x="1138" y="386" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="1152" y="414.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">社交拼团好物</text>
+<text x="1152" y="440.4" text-anchor="start" font-size="11.2" fill="#4B5563">可分享双人团购</text>
+<text x="1152" y="455.6" text-anchor="start" font-size="11.2" fill="#4B5563">限量联名掉落</text>
+<rect x="1152" y="488" width="104" height="24" rx="12.0" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.1"/>
+<text x="1204.0" y="504.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#D9533F">Share Rate</text>
+<rect x="40" y="540" width="148" height="140" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.4"/>
+<rect x="40" y="540" width="6" height="140" rx="3" fill="#B87314"/>
+<text x="116.0" y="577.8" text-anchor="middle" font-size="16" font-weight="700" fill="#B87314">场</text>
+<text x="116.0" y="598.2" text-anchor="middle" font-size="16" font-weight="700" fill="#B87314">Venue</text>
+<text x="116.0" y="637.1" text-anchor="middle" font-size="10.8" fill="#4B5563">触点矩阵与</text>
+<text x="116.0" y="650.9" text-anchor="middle" font-size="10.8" fill="#4B5563">转化场域</text>
+<rect x="202" y="540" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="216" y="568.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">公域流量场</text>
+<text x="216" y="594.4" text-anchor="start" font-size="11.2" fill="#4B5563">短视频信息流、SEO</text>
+<text x="216" y="609.6" text-anchor="start" font-size="11.2" fill="#4B5563">线下门店二维码</text>
+<rect x="216" y="642" width="104" height="24" rx="12.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
+<text x="268.0" y="658.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#2B5CE6">New UV</text>
+<rect x="436" y="540" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="450" y="568.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">站内承接场</text>
+<text x="450" y="594.4" text-anchor="start" font-size="11.2" fill="#4B5563">智能引导卡、搜索联想</text>
+<text x="450" y="609.6" text-anchor="start" font-size="11.2" fill="#4B5563">新客专属落地页</text>
+<rect x="450" y="642" width="104" height="24" rx="12.0" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="502.0" y="658.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#0F8A6C">TTFV &lt; 3m</text>
+<rect x="670" y="540" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="684" y="568.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">私域触达场</text>
+<text x="684" y="594.4" text-anchor="start" font-size="11.2" fill="#4B5563">Push / CRM 自动化</text>
+<text x="684" y="609.6" text-anchor="start" font-size="11.2" fill="#4B5563">首页个性化推荐</text>
+<rect x="684" y="642" width="104" height="24" rx="12.0" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.1"/>
+<text x="736.0" y="658.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#6D4DC4">DAU / MAU</text>
+<rect x="904" y="540" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="918" y="568.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">交易转化场</text>
+<text x="918" y="594.4" text-anchor="start" font-size="11.2" fill="#4B5563">直播货架、结算加购</text>
+<text x="918" y="609.6" text-anchor="start" font-size="11.2" fill="#4B5563">大促活动会场</text>
+<rect x="918" y="642" width="104" height="24" rx="12.0" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
+<text x="970.0" y="658.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#B87314">CVR / AOV</text>
+<rect x="1138" y="540" width="222" height="140" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="1152" y="568.0" text-anchor="start" font-size="12.6" font-weight="700" fill="#111827">裂变传播场</text>
+<text x="1152" y="594.4" text-anchor="start" font-size="11.2" fill="#4B5563">购后分享卡片</text>
+<text x="1152" y="609.6" text-anchor="start" font-size="11.2" fill="#4B5563">UGC 徽章与榜单</text>
+<rect x="1152" y="642" width="104" height="24" rx="12.0" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.1"/>
+<text x="1204.0" y="658.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#D9533F">Viral Traffic</text>
+<rect x="40" y="694" width="1320" height="70" rx="8" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="40" y="694" width="6" height="70" rx="3" fill="#0B1554"/>
+<text x="68" y="718.0" text-anchor="start" font-size="12" font-weight="700" fill="#111827">运营治理节奏（Cadence &amp; Governance）</text>
+<rect x="68" y="726" width="408" height="28" rx="14" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.1"/>
+<text x="82" y="744.0" text-anchor="start" font-size="11" font-weight="700" fill="#2B5CE6">Daily · 日度</text>
+<text x="182" y="744.0" text-anchor="start" font-size="11" fill="#4B5563">核心指标异动监控 &amp; 预算 pacing</text>
+<rect x="494" y="726" width="408" height="28" rx="14" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="508" y="744.0" text-anchor="start" font-size="11" font-weight="700" fill="#0F8A6C">Weekly · 周度</text>
+<text x="608" y="744.0" text-anchor="start" font-size="11" fill="#4B5563">Cohort 漏斗复盘 &amp; 实验收益评审</text>
+<rect x="920" y="726" width="408" height="28" rx="14" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.1"/>
+<text x="934" y="744.0" text-anchor="start" font-size="11" font-weight="700" fill="#B87314">Monthly · 月度</text>
+<text x="1034" y="744.0" text-anchor="start" font-size="11" fill="#4B5563">供给结构校准 &amp; LTV/CAC 预算重分配</text>
+</svg>

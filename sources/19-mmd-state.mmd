@@ -1,0 +1,13 @@
+stateDiagram-v2
+    [*] --> Created: 点击下单
+    Created --> RiskChecked: 库存预扣与风控校验
+    RiskChecked --> Cancelled: 风控拦截/超卖
+    RiskChecked --> Paying: 拉起收银台
+    Paying --> Paid: 支付成功回调
+    Paying --> Cancelled: 超时关单(释放库存)
+    Paid --> Redeemed: 扫码/POS核销
+    Paid --> Refunding: 发起退款
+    Refunding --> Refunded: 资金原路退回
+    Redeemed --> [*]
+    Cancelled --> [*]
+    Refunded --> [*]

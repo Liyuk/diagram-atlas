@@ -1,0 +1,34 @@
+@startuml
+title 交易核心微服务组件与依赖关系（生产架构）
+skinparam backgroundColor #FAFAF9
+skinparam linetype ortho
+skinparam roundcorner 10
+skinparam shadowing false
+
+package "接入与 BFF 层" {
+  [App / 跨端容器] as FE
+  [交易 BFF 网关] as BFF
+}
+
+package "核心交易域" {
+  [导购服务] as Guide
+  [订单中心] as Order
+  [营销券中心] as Coupon
+  [履约核销] as Fulfill
+}
+
+package "存储与消息底座" {
+  database "MySQL 主从" as DB
+  database "Redis 缓存" as Cache
+  [Kafka 消息] as MQ
+}
+
+FE --> BFF
+BFF --> Guide
+BFF --> Order
+Order --> Coupon : 锁券
+Guide --> Cache : 读热点
+Order --> DB : 落单
+Order --> MQ : 异步事件
+MQ --> Fulfill : 发核销码
+@enduml

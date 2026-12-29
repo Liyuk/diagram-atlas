@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《系统之美》6 大常见系统基模诊断矩阵（Compare · 模式识别）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">把反复出现的管理与架构顽疾归类为 6 种标准陷阱，直接对照右侧“破局杠杆”快速施救</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · 系统之美 4/4</text>
+<rect x="52" y="148" width="414" height="240" rx="12" fill="#FAFAF9" stroke="#F2B6AD" stroke-width="1.5"/>
+<rect x="52" y="148" width="414" height="46" rx="12" fill="#FDF2F0"/>
+<rect x="52" y="176" width="414" height="18" fill="#FDF2F0"/>
+<text x="72" y="178" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">1. 饮鸩止渴 Fixes that Fail</text>
+<rect x="72" y="216" width="374" height="64" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="86" y="243" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6B7280">典型症状</text>
+<text x="86" y="266" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">临时 patch 见效快，几周后故障更重</text>
+<rect x="72" y="296" width="374" height="68" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
+<text x="86" y="323" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">破局杠杆</text>
+<text x="86" y="346" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">停用临时止痛药，直攻根因与门禁</text>
+<rect x="493" y="148" width="414" height="240" rx="12" fill="#FAFAF9" stroke="#EED09D" stroke-width="1.5"/>
+<rect x="493" y="148" width="414" height="46" rx="12" fill="#FEF7EB"/>
+<rect x="493" y="176" width="414" height="18" fill="#FEF7EB"/>
+<text x="513" y="178" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#B87314">2. 公地悲剧 Tragedy of Commons</text>
+<rect x="513" y="216" width="374" height="64" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="527" y="243" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6B7280">典型症状</text>
+<text x="527" y="266" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">共用数据库/集群被个别服务打爆</text>
+<rect x="513" y="296" width="374" height="68" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
+<text x="527" y="323" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">破局杠杆</text>
+<text x="527" y="346" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">按租户设配额限流与内部计费</text>
+<rect x="934" y="148" width="414" height="240" rx="12" fill="#FAFAF9" stroke="#C9BAF2" stroke-width="1.5"/>
+<rect x="934" y="148" width="414" height="46" rx="12" fill="#F3F0FC"/>
+<rect x="934" y="176" width="414" height="18" fill="#F3F0FC"/>
+<text x="954" y="178" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#6D4DC4">3. 目标侵蚀 Eroding Goals</text>
+<rect x="954" y="216" width="374" height="64" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="968" y="243" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6B7280">典型症状</text>
+<text x="968" y="266" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">SLA 不达标就不断下调合格线</text>
+<rect x="954" y="296" width="374" height="68" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
+<text x="968" y="323" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">破局杠杆</text>
+<text x="968" y="346" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">锁定绝对外部基准，禁止自降标准</text>
+<rect x="52" y="414" width="414" height="240" rx="12" fill="#FAFAF9" stroke="#B8C8FA" stroke-width="1.5"/>
+<rect x="52" y="414" width="414" height="46" rx="12" fill="#EEF2FF"/>
+<rect x="52" y="442" width="414" height="18" fill="#EEF2FF"/>
+<text x="72" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6">4. 富者愈富 Success to Successful</text>
+<rect x="72" y="482" width="374" height="64" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="86" y="509" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6B7280">典型症状</text>
+<text x="86" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">赢家拿走所有人力，边缘域彻底枯萎</text>
+<rect x="72" y="562" width="374" height="68" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
+<text x="86" y="589" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">破局杠杆</text>
+<text x="86" y="612" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">设独立创新预算池保护新物种</text>
+<rect x="493" y="414" width="414" height="240" rx="12" fill="#FAFAF9" stroke="#9AD6C5" stroke-width="1.5"/>
+<rect x="493" y="414" width="414" height="46" rx="12" fill="#ECF7F4"/>
+<rect x="493" y="442" width="414" height="18" fill="#ECF7F4"/>
+<text x="513" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C">5. 成长上限 Limits to Growth</text>
+<rect x="513" y="482" width="374" height="64" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="527" y="509" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6B7280">典型症状</text>
+<text x="527" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">猛推拉新但转化突然停滞甚至下滑</text>
+<rect x="513" y="562" width="374" height="68" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
+<text x="527" y="589" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">破局杠杆</text>
+<text x="527" y="612" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">停止加码推力，转向消除留存瓶颈</text>
+<rect x="934" y="414" width="414" height="240" rx="12" fill="#FAFAF9" stroke="#F2B6AD" stroke-width="1.5"/>
+<rect x="934" y="414" width="414" height="46" rx="12" fill="#FDF2F0"/>
+<rect x="934" y="442" width="414" height="18" fill="#FDF2F0"/>
+<text x="954" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">6. 恶性竞争 Escalation</text>
+<rect x="954" y="482" width="374" height="64" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="968" y="509" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6B7280">典型症状</text>
+<text x="968" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">两家无限打补贴战双双失血</text>
+<rect x="954" y="562" width="374" height="68" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
+<text x="968" y="589" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">破局杠杆</text>
+<text x="968" y="612" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">切换差异化赛道（蓝海错位竞争）</text>
+<rect x="52" y="692" width="1296" height="72" rx="10" fill="#F4F5F7"/>
+<text x="700" y="734" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#4B5563" text-anchor="middle">《系统之美》四图完结：#132 杠杆点（骨架） → #133 延迟振荡（演化） → #98 存量流量回路（闭环） → #134 六大基模（诊断矩阵）</text>
+</svg>

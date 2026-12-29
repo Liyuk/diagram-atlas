@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">20% 核心不变式 × 80% 可剥离外围保命图</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">结构换镜：如果预算砍半或大促过载，哪 20% 绝不能死、哪 80% 可以优雅降级甩掉</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">STRUCTURE · #193</text>
+<rect x="48" y="132" width="1424" height="538" rx="14" fill="#F1F5F9" stroke="#475569" stroke-width="1.6" stroke-dasharray="8,4"/>
+<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#475569">外环 · 40% 可随时关停区（L3 Sheddable：预算砍半或 P0 故障优先切断）</text>
+<rect x="72" y="184" width="326" height="70" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="72" y="184" width="5" height="70" rx="2.5" fill="#475569"/>
+<text x="86" y="208" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">个性化推荐排序</text>
+<text x="86" y="228" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">降级策略：直接隐藏或返静态兜底</text>
+<rect x="420" y="184" width="326" height="70" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="420" y="184" width="5" height="70" rx="2.5" fill="#475569"/>
+<text x="434" y="208" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">营销弹窗/徽章</text>
+<text x="434" y="228" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">降级策略：直接隐藏或返静态兜底</text>
+<rect x="768" y="184" width="326" height="70" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="768" y="184" width="5" height="70" rx="2.5" fill="#475569"/>
+<text x="782" y="208" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">离线报表大屏</text>
+<text x="782" y="228" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">降级策略：直接隐藏或返静态兜底</text>
+<rect x="1116" y="184" width="326" height="70" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1116" y="184" width="5" height="70" rx="2.5" fill="#475569"/>
+<text x="1130" y="208" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">社交评论/点赞</text>
+<text x="1130" y="228" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">降级策略：直接隐藏或返静态兜底</text>
+<rect x="110" y="282" width="1300" height="222" rx="14" fill="#FEF7EB" stroke="#B87314" stroke-width="1.6"/>
+<text x="134" y="314" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#B87314">中环 · 40% 有损降级区（L2 Degradable：保留骨架，允许延迟/只读）</text>
+<rect x="134" y="336" width="294" height="78" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="134" y="336" width="5" height="78" rx="2.5" fill="#B87314"/>
+<text x="148" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">搜索召回 (切缓存)</text>
+<text x="148" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">降级影响：体验降一档，主交易不断</text>
+<rect x="450" y="336" width="294" height="78" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="450" y="336" width="5" height="78" rx="2.5" fill="#B87314"/>
+<text x="464" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">通知推送 (改异步)</text>
+<text x="464" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">降级影响：体验降一档，主交易不断</text>
+<rect x="766" y="336" width="294" height="78" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="766" y="336" width="5" height="78" rx="2.5" fill="#B87314"/>
+<text x="780" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">优惠券计算 (免券兜底)</text>
+<text x="780" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">降级影响：体验降一档，主交易不断</text>
+<rect x="1082" y="336" width="294" height="78" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1082" y="336" width="5" height="78" rx="2.5" fill="#B87314"/>
+<text x="1096" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">商家后台 (只读模式)</text>
+<text x="1096" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">降级影响：体验降一档，主交易不断</text>
+<rect x="180" y="446" width="1160" height="196" rx="14" fill="#FDF2F0" stroke="#D9533F" stroke-width="2.4"/>
+<text x="206" y="480" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="800" fill="#D9533F">内核 · 20% 生命线不变式（L1 Must-Survive：任何情况下绝不妥协）</text>
+<rect x="206" y="504" width="260" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="206" y="504" width="5" height="108" rx="2.5" fill="#D9533F"/>
+<text x="220" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">用户登录鉴权</text>
+<text x="220" y="548" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">零误拒 / 零越权</text>
+<text x="220" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">独立资源池隔离</text>
+<rect x="486" y="504" width="260" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="486" y="504" width="5" height="108" rx="2.5" fill="#D9533F"/>
+<text x="500" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">下单扣库存事务</text>
+<text x="500" y="548" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">严禁超卖/丢单</text>
+<text x="500" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">独立资源池隔离</text>
+<rect x="766" y="504" width="260" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="766" y="504" width="5" height="108" rx="2.5" fill="#D9533F"/>
+<text x="780" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">支付与账本平账</text>
+<text x="780" y="548" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">资金绝对一致</text>
+<text x="780" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">独立资源池隔离</text>
+<rect x="1046" y="504" width="260" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1046" y="504" width="5" height="108" rx="2.5" fill="#D9533F"/>
+<text x="1060" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">可观测紧急熔断</text>
+<text x="1060" y="548" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">全局一键止血</text>
+<text x="1060" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">独立资源池隔离</text>
+<rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">保命内核占比</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">20% (占 80% 稳定性预算)</text>
+<rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="409" y="690" width="4" height="74" rx="2" fill="#B87314"/>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">一级降级释放算力</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">+45% 峰值余量</text>
+<rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="770" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">演练要求</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">每季 Chaos 断链演练</text>
+<rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1132" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">资源隔离底线</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">内核独立集群/DB</text>
+</svg>

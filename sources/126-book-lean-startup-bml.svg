@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《精益创业》Build-Measure-Learn 闭环 × Pivot / Persevere 决策门</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Eric Ries 经典验证循环 · 目标不是“最快写完代码”，而是以最小成本跑完一轮“认知学习周期”</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">书籍模型扩展 · 1/6</text>
+<rect x="52" y="136" width="668" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="386" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. Build → Measure → Learn 最小可行闭环</text>
+<circle cx="386" cy="434" r="148" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="2" stroke-dasharray="7,4"/>
+<circle cx="386" cy="434" r="58" fill="#0B1554"/>
+<text x="386" y="431" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">最小化</text>
+<text x="386" y="451" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#93C5FD" text-anchor="middle">总循环耗时</text>
+<rect x="272" y="242" width="228" height="88" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.8"/>
+<text x="386" y="272" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6" text-anchor="middle">1. 开发 Build</text>
+<text x="386" y="298" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">构建最小可行产品 (MVP)</text>
+<text x="386" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">只验证 1 个核心风险假设</text>
+<rect x="430" y="482" width="228" height="88" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.8"/>
+<text x="544" y="512" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C" text-anchor="middle">2. 测量 Measure</text>
+<text x="544" y="538" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">追踪可执行指标（留存/转化）</text>
+<text x="544" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">拒绝虚荣指标（PV/总注册）</text>
+<rect x="114" y="482" width="228" height="88" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1.8"/>
+<text x="228" y="512" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#B87314" text-anchor="middle">3. 认知 Learn</text>
+<text x="228" y="538" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">产出经证实的认知</text>
+<text x="228" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">反哺下一轮核心假设修正</text>
+<rect x="748" y="136" width="600" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="1048" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. 创新核算 · Pivot 转型 vs Persevere 坚持</text>
+<rect x="778" y="206" width="540" height="226" rx="12" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.7"/>
+<rect x="778" y="206" width="6" height="226" rx="3" fill="#0F8A6C"/>
+<text x="802" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#0F8A6C">Persevere · 坚持并放大</text>
+<text x="802" y="270" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">满足以下 2 项以上信号时加大投入</text>
+<text x="802" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#111827">•  核心群组 M3 留存曲线拉平或微笑回升</text>
+<text x="802" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#111827">•  自然推荐 / 口碑占比 &gt; 35% 且 CAC 递减</text>
+<text x="802" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#111827">•  关键付费转化率稳定越过盈亏平衡线</text>
+<rect x="778" y="456" width="540" height="226" rx="12" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.7"/>
+<rect x="778" y="456" width="6" height="226" rx="3" fill="#D9533F"/>
+<text x="802" y="494" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#D9533F">Pivot · 果断转型</text>
+<text x="802" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">连续 2 轮实验指标无起色时切换假设</text>
+<text x="802" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#111827">•  客户细分转型（换一类更痛的目标客群）</text>
+<text x="802" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#111827">•  价值定位转型（把原辅助功能升为主打）</text>
+<text x="802" y="630" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#111827">•  增长引擎转型（从买量转向口碑/渠道）</text>
+<rect x="52" y="736" width="1296" height="40" rx="8" fill="#F4F5F7"/>
+<text x="700" y="761" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">逆向规划法：写 PRD 时先确定“想验证什么认知 (Learn)” → 再定“看什么指标 (Measure)” → 最后设计“最小功能 (Build)”。</text>
+</svg>

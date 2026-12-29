@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1040">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 z" fill="#475569"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1800" height="1040" fill="#FAFAF9"/>
+
+  <!-- Executive Header Banner (Deep Slate) -->
+  <rect x="30" y="24" width="1740" height="104" rx="12" fill="#0F172A"/>
+  <text x="64" y="66" font-size="26" font-weight="700" fill="#FFFFFF">全球智能电动汽车与自动驾驶云平台（Smart EV &amp; Mobility OS）</text>
+  <text x="64" y="98" font-size="14" fill="#CBD5E1">弱化背景色噪音，仅高亮 3 个 P0 核心战役，让高层 10 秒看清车云一体战略取舍</text>
+
+  <!-- Ratio Bar -->
+  <text x="1150" y="54" font-size="13" font-weight="700" fill="#E2E8F0">能力演进阶段分布（按模块项数占比）</text>
+  <rect x="1150" y="66" width="234" height="22" rx="4" fill="#475569"/>
+  <text x="1267" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">2025 现状 ~39%</text>
+  <rect x="1388" y="66" width="246" height="22" rx="4" fill="#2B5CE6"/>
+  <text x="1511" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">2026 规划 ~41%</text>
+  <rect x="1638" y="66" width="104" height="22" rx="4" fill="#B87314"/>
+  <text x="1690" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">2027 ~20%</text>
+
+  <!-- Left Value-Flow Rail -->
+  <rect x="30" y="148" width="96" height="794" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.4"/>
+  <text x="78" y="182" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">出行需求</text>
+  <text x="78" y="200" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">向下传导</text>
+  <line x1="60" y1="220" x2="60" y2="830" stroke="#2B5CE6" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="96" y1="830" x2="96" y2="220" stroke="#0F8A6C" stroke-width="2.2" marker-end="url(#arr)"/>
+  <text x="78" y="866" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">车云底座</text>
+  <text x="78" y="884" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">向上支撑</text>
+
+  <!-- Layer 1 -->
+  <rect x="148" y="148" width="1400" height="82" rx="10" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
+  <rect x="148" y="148" width="6" height="82" rx="3" fill="#0F8A6C"/>
+  <text x="172" y="169" font-size="12" font-weight="700" fill="#4B5563">1. 用户与生态角色层</text>
+  <rect x="170" y="178" width="420" height="40" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="380" y="203" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">C端车主：个人乘用车 / 家庭出行 / 订阅会员</text>
+  <rect x="606" y="178" width="460" height="40" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="836" y="203" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">生态伙伴：Robotaxi 车队 / 补能运营商 / 保险 / 维修</text>
+  <rect x="1082" y="178" width="446" height="40" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="1305" y="203" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">内部研发：智驾算法 / 整车标定 / 供应链 / 售后安全</text>
+
+  <!-- Layer 2 -->
+  <rect x="148" y="250" width="1400" height="128" rx="10" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
+  <rect x="148" y="250" width="6" height="128" rx="3" fill="#2B5CE6"/>
+  <text x="172" y="271" font-size="12" font-weight="700" fill="#4B5563">2. 出行与智驾核心场景</text>
+  <rect x="170" y="280" width="180" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="260" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">智能座舱</text>
+  <text x="260" y="332" text-anchor="middle" font-size="11.5" fill="#4B5563">多模态语音 · AR-HUD</text>
+  <text x="260" y="350" text-anchor="middle" font-size="11.5" fill="#6B7280">多屏联动 · 车家互联</text>
+  <rect x="364" y="280" width="210" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="469" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">城市 NOA 智驾</text>
+  <text x="469" y="332" text-anchor="middle" font-size="11.5" fill="#4B5563">BEV 感知 · 规划控制</text>
+  <text x="469" y="350" text-anchor="middle" font-size="11.5" fill="#6B7280">自动泊车 · 记忆行车</text>
+  <rect x="588" y="280" width="170" height="82" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="673" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">超充补能网</text>
+  <text x="673" y="332" text-anchor="middle" font-size="11.5" fill="#4B5563">800V 桩群 · 预约</text>
+  <text x="673" y="350" text-anchor="middle" font-size="11.5" fill="#6B7280">光储充 · V2G 调度</text>
+  <rect x="772" y="280" width="180" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="862" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">车联网与 OTA</text>
+  <text x="862" y="332" text-anchor="middle" font-size="11.5" fill="#4B5563">差分升级 · 远程控车</text>
+  <text x="862" y="350" text-anchor="middle" font-size="11.5" fill="#6B7280">数字钥匙 · 诊断回传</text>
+  <rect x="966" y="280" width="164" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="1048" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">车队调度运营</text>
+  <text x="1048" y="332" text-anchor="middle" font-size="11.5" fill="#4B5563">运力预测 · 路径</text>
+  <text x="1048" y="350" text-anchor="middle" font-size="11.5" fill="#6B7280">远程脱困 · 结算</text>
+  <!-- P0 #1 -->
+  <rect x="1150" y="284" width="380" height="82" rx="8" fill="#CBD7FD"/>
+  <rect x="1146" y="280" width="380" height="82" rx="8" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="2.4"/>
+  <rect x="1394" y="268" width="120" height="22" rx="11" fill="#2B5CE6"/>
+  <text x="1454" y="283" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">P0 战役① 车云一体</text>
+  <text x="1336" y="310" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">全球多车型统一软件底座</text>
+  <text x="1336" y="334" text-anchor="middle" font-size="11.5" fill="#4B5563">SOA 服务化 · 中央域控 · 跨车型复用</text>
+  <text x="1336" y="352" text-anchor="middle" font-size="11.5" font-weight="600" fill="#111827">目标：核心固件跨车型复用率 ≥ 80%</text>
+
+  <!-- Layer 3 -->
+  <rect x="148" y="398" width="1400" height="104" rx="10" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
+  <rect x="148" y="398" width="6" height="104" rx="3" fill="#B87314"/>
+  <text x="172" y="419" font-size="12" font-weight="700" fill="#4B5563">3. 关键体验与安全指标</text>
+  <rect x="170" y="428" width="210" height="60" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="275" y="452" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">智驾性能</text>
+  <text x="275" y="472" text-anchor="middle" font-size="11.5" fill="#4B5563">MPI 接管里程 · 通行效率</text>
+  <rect x="394" y="428" width="218" height="60" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="503" y="452" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">三电与续航</text>
+  <text x="503" y="472" text-anchor="middle" font-size="11.5" fill="#4B5563">电耗 · 10-80% 补能分钟</text>
+  <!-- P0 #2 -->
+  <rect x="632" y="432" width="256" height="60" rx="6" fill="#F2B6AD"/>
+  <rect x="628" y="428" width="256" height="60" rx="6" fill="#FDF2F0" stroke="#D9533F" stroke-width="2.4"/>
+  <rect x="756" y="416" width="118" height="22" rx="11" fill="#D9533F"/>
+  <text x="815" y="431" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">P0 战役② 零事故</text>
+  <text x="756" y="452" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">功能安全 &amp; 电池热失控</text>
+  <text x="756" y="472" text-anchor="middle" font-size="11.5" font-weight="600" fill="#111827">ISO 26262 ASIL-D · 0 起热失控</text>
+  <rect x="900" y="428" width="218" height="60" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="1009" y="452" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">OTA 与车云</text>
+  <text x="1009" y="472" text-anchor="middle" font-size="11.5" fill="#4B5563">升级成功率 99.95% · 时延</text>
+  <rect x="1134" y="428" width="394" height="60" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="1331" y="452" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">数据闭环效率指标</text>
+  <text x="1331" y="472" text-anchor="middle" font-size="11.5" fill="#4B5563">Corner Case 自动挖掘率 · 仿真覆盖率 · 周更迭代周期</text>
+
+  <!-- Layer 4 -->
+  <rect x="148" y="522" width="980" height="122" rx="10" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
+  <rect x="148" y="522" width="6" height="122" rx="3" fill="#475569"/>
+  <text x="172" y="543" font-size="12" font-weight="700" fill="#4B5563">4. 智驾与车联网平台</text>
+  <rect x="170" y="554" width="178" height="74" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="259" y="584" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">影子模式采集</text><text x="259" y="608" text-anchor="middle" font-size="11.5" fill="#4B5563">触发 · 脱敏 · 回传</text>
+  <rect x="362" y="554" width="178" height="74" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="451" y="584" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">世界模型仿真</text><text x="451" y="608" text-anchor="middle" font-size="11.5" fill="#4B5563">SIL · HIL · 回归库</text>
+  <rect x="554" y="554" width="178" height="74" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="643" y="584" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">高精与轻地图</text><text x="643" y="608" text-anchor="middle" font-size="11.5" fill="#4B5563">众包建图 · 车道级</text>
+  <rect x="746" y="554" width="178" height="74" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="835" y="584" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">电池云 BMS</text><text x="835" y="608" text-anchor="middle" font-size="11.5" fill="#4B5563">SOH 预测 · 预警</text>
+  <rect x="938" y="554" width="172" height="74" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="1024" y="584" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">车辆诊断台</text><text x="1024" y="608" text-anchor="middle" font-size="11.5" fill="#4B5563">CAN 日志 · 远程修</text>
+  <!-- P0 #3 -->
+  <rect x="1152" y="526" width="396" height="122" rx="10" fill="#DBD1F8"/>
+  <rect x="1148" y="522" width="396" height="122" rx="10" fill="#F3F0FC" stroke="#6D4DC4" stroke-width="2.4"/>
+  <rect x="1408" y="510" width="122" height="22" rx="11" fill="#6D4DC4"/>
+  <text x="1469" y="525" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">P0 战役③ 端到端 AI</text>
+  <text x="1346" y="560" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">端到端智驾大模型（VLA）</text>
+  <text x="1346" y="588" text-anchor="middle" font-size="12" fill="#4B5563">视觉-语言-动作统一 · 蒸馏车端量化</text>
+  <text x="1346" y="612" text-anchor="middle" font-size="12" fill="#4B5563">万卡算力训练 · 闭环仿真安全验证</text>
+
+  <!-- Layer 5 -->
+  <rect x="148" y="666" width="1400" height="138" rx="10" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
+  <rect x="148" y="666" width="6" height="138" rx="3" fill="#0F172A"/>
+  <text x="172" y="687" font-size="12" font-weight="700" fill="#4B5563">5. 车端与云端技术层</text>
+  <rect x="170" y="698" width="212" height="88" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="276" y="728" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">整车 OS 内核</text><text x="276" y="752" text-anchor="middle" font-size="11.5" fill="#4B5563">QNX · RTOS · Linux</text><text x="276" y="770" text-anchor="middle" font-size="11.5" fill="#6B7280">Hypervisor 虚拟化隔离</text>
+  <rect x="396" y="698" width="212" height="88" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="502" y="728" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">车载通信总线</text><text x="502" y="752" text-anchor="middle" font-size="11.5" fill="#4B5563">Ethernet · CAN-FD</text><text x="502" y="770" text-anchor="middle" font-size="11.5" fill="#6B7280">TSN 时间敏感网络</text>
+  <rect x="624" y="698" width="216" height="88" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="732" y="728" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">传感器融合</text><text x="732" y="752" text-anchor="middle" font-size="11.5" fill="#4B5563">4D 雷达 · 视觉 · LiDAR</text><text x="732" y="770" text-anchor="middle" font-size="11.5" fill="#6B7280">亚毫秒硬同步标定</text>
+  <rect x="856" y="698" width="224" height="88" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="968" y="728" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">车端推理引擎</text><text x="968" y="752" text-anchor="middle" font-size="11.5" fill="#4B5563">INT8/FP8 算子编译</text><text x="968" y="770" text-anchor="middle" font-size="11.5" fill="#6B7280">Orin / 自研 SoC 调度</text>
+  <rect x="1096" y="698" width="208" height="88" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="1200" y="728" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">信息与数据安全</text><text x="1200" y="752" text-anchor="middle" font-size="11.5" fill="#4B5563">HSM 硬件信任根</text><text x="1200" y="770" text-anchor="middle" font-size="11.5" fill="#6B7280">ISO 21434 · 车内脱敏</text>
+  <rect x="1320" y="698" width="208" height="88" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="1424" y="728" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">V2X 车路协同</text><text x="1424" y="752" text-anchor="middle" font-size="11.5" fill="#4B5563">C-V2X · 5G 切片</text><text x="1424" y="770" text-anchor="middle" font-size="11.5" fill="#6B7280">低延迟广播预警</text>
+
+  <!-- Layer 6 -->
+  <rect x="148" y="824" width="1400" height="118" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="148" y="824" width="6" height="118" rx="3" fill="#64748B"/>
+  <text x="172" y="845" font-size="12" font-weight="700" fill="#4B5563">6. 汽车云与算力基础设施</text>
+  <rect x="170" y="854" width="328" height="70" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/><text x="334" y="882" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">车联网接入</text><text x="334" y="906" text-anchor="middle" font-size="11" fill="#4B5563">MQTT · QUIC · 千万并发 · 全球边缘</text>
+  <rect x="514" y="854" width="276" height="70" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/><text x="652" y="882" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">时序与点云湖</text><text x="652" y="906" text-anchor="middle" font-size="10.5" fill="#4B5563">ClickHouse · Iceberg · PB 对象存储</text>
+  <rect x="806" y="854" width="254" height="70" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/><text x="933" y="882" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">智驾算力集群</text><text x="933" y="906" text-anchor="middle" font-size="10" fill="#4B5563">GPU Pool · NVLink · RoCEv2</text>
+  <rect x="1076" y="854" width="198" height="70" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/><text x="1175" y="882" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">车规 DevOps</text><text x="1175" y="906" text-anchor="middle" font-size="10.5" fill="#4B5563">CI · HIL 台架 · OTA 灰度</text>
+  <rect x="1290" y="854" width="238" height="70" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,3"/><text x="1409" y="882" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">全球合规云域</text><text x="1409" y="906" text-anchor="middle" font-size="10.5" fill="#4B5563">CN / EU / US 物理驻留隔离</text>
+
+  <!-- Right Sidebar -->
+  <rect x="1572" y="148" width="198" height="794" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.4"/>
+  <rect x="1588" y="137" width="96" height="22" rx="4" fill="#0F172A"/>
+  <text x="1636" y="153" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">安全与组织</text>
+  <rect x="1588" y="176" width="166" height="176" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="1671" y="206" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">安全第一文化</text>
+  <text x="1671" y="236" text-anchor="middle" font-size="11.5" fill="#4B5563">敬畏生命 · 冗余设计</text>
+  <text x="1671" y="262" text-anchor="middle" font-size="11.5" fill="#4B5563">严控 OTA 灰发门槛</text>
+  <text x="1671" y="288" text-anchor="middle" font-size="11.5" fill="#4B5563">透明披露接管指标</text>
+  <text x="1671" y="314" text-anchor="middle" font-size="11.5" fill="#4B5563">无指责事故复盘</text>
+  <rect x="1588" y="370" width="166" height="168" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="1671" y="400" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">技术影响力</text>
+  <text x="1671" y="432" text-anchor="middle" font-size="11.5" fill="#4B5563">顶会论文 · 开源基准</text>
+  <text x="1671" y="458" text-anchor="middle" font-size="11.5" fill="#4B5563">AUTOSAR 标准贡献</text>
+  <text x="1671" y="484" text-anchor="middle" font-size="11.5" fill="#4B5563">安全白皮书发布</text>
+  <rect x="1588" y="556" width="166" height="180" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="1671" y="586" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">跨学科团队</text>
+  <text x="1671" y="618" text-anchor="middle" font-size="11.5" fill="#4B5563">算法 × 嵌入式协同</text>
+  <text x="1671" y="646" text-anchor="middle" font-size="11.5" fill="#4B5563">车规测试认证梯队</text>
+  <text x="1671" y="674" text-anchor="middle" font-size="11.5" fill="#4B5563">路测安全员体系</text>
+  <text x="1671" y="702" text-anchor="middle" font-size="11.5" fill="#4B5563">IC/M 双通道晋升</text>
+  <rect x="1588" y="754" width="166" height="168" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="1671" y="794" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">核心底线</text>
+  <rect x="1604" y="814" width="134" height="36" rx="6" fill="#F4F5F7" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1671" y="837" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">安全冗余优先</text>
+  <rect x="1604" y="862" width="134" height="36" rx="6" fill="#F4F5F7" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1671" y="885" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">数据主权合规</text>
+
+  <!-- Bottom Invariant Bar -->
+  <rect x="30" y="964" width="1740" height="52" rx="10" fill="#0F172A"/>
+  <text x="900" y="996" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">架构不变量：智驾安全高于通行效率  ·  车端断网可独立保命  ·  数据严格按法域驻留  ·  每次 OTA 必过仿真+台架双门禁</text>
+</svg>

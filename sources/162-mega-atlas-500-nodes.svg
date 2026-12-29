@@ -1,0 +1,1589 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3600 2200" width="3600" height="2200">
+<rect x="0" y="0" width="3600" height="2200" rx="20" fill="#FAFAF9"/>
+<rect x="24" y="24" width="3552" height="2152" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+<rect x="24" y="24" width="3552" height="120" rx="18" fill="#0F172A"/>
+<rect x="24" y="100" width="3552" height="44" fill="#0F172A"/>
+<text x="72" y="80" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="38" font-weight="700" fill="#FFFFFF">Enterprise Digital Mega-Atlas · 504 节点全景压测图（6 层 × 24 域）</text>
+<text x="72" y="122" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" fill="#CBD5E1">Feishu Native Whiteboard Density Stress-Test · 真实验证飞书画板单图数百节点渲染上限与可编辑性能</text>
+<rect x="3240" y="58" width="290" height="50" rx="25" fill="#1E293B" stroke="#475569" stroke-width="1.5"/>
+<text x="3385" y="90" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="18" font-weight="700" fill="#93C5FD" text-anchor="middle">STRESS TEST · 504 NODES</text>
+<rect x="64" y="180" width="3472" height="304" rx="14" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.6"/>
+<rect x="64" y="180" width="10" height="304" rx="5" fill="#2563EB"/>
+<text x="92" y="214" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="700" fill="#0F172A">L1 · 触点与渠道层 (Touchpoints)</text>
+<rect x="92" y="228" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="106" y="252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2563EB">Web 门户</text>
+<rect x="106" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="118" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M001 · We能力_1-1</text>
+<rect x="378" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="390" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M002 · We能力_1-2</text>
+<rect x="650" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="662" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M003 · We能力_1-3</text>
+<rect x="106" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="118" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M004 · We能力_2-1</text>
+<rect x="378" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="390" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M005 · We能力_2-2</text>
+<rect x="650" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="662" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M006 · We能力_2-3</text>
+<rect x="106" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="118" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M007 · We能力_3-1</text>
+<rect x="378" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="390" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M008 · We能力_3-2</text>
+<rect x="650" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="662" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M009 · We能力_3-3</text>
+<rect x="106" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="118" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M010 · We能力_4-1</text>
+<rect x="378" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="390" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M011 · We能力_4-2</text>
+<rect x="650" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="662" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M012 · We能力_4-3</text>
+<rect x="106" y="380" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="380" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="118" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M013 · We能力_5-1</text>
+<rect x="378" y="380" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="380" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="390" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M014 · We能力_5-2</text>
+<rect x="650" y="380" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="380" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="662" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M015 · We能力_5-3</text>
+<rect x="106" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="118" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M016 · We能力_6-1</text>
+<rect x="378" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="390" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M017 · We能力_6-2</text>
+<rect x="650" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="662" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M018 · We能力_6-3</text>
+<rect x="106" y="438" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="106" y="438" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="118" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M019 · We能力_7-1</text>
+<rect x="378" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="390" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M020 · We能力_7-2</text>
+<rect x="650" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="662" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M021 · We能力_7-3</text>
+<rect x="944" y="228" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="958" y="252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2563EB">iOS 客户端</text>
+<rect x="958" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="970" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M022 · iO能力_1-1</text>
+<rect x="1230" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1242" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M023 · iO能力_1-2</text>
+<rect x="1502" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1514" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M024 · iO能力_1-3</text>
+<rect x="958" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="970" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M025 · iO能力_2-1</text>
+<rect x="1230" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1242" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M026 · iO能力_2-2</text>
+<rect x="1502" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1514" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M027 · iO能力_2-3</text>
+<rect x="958" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="970" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M028 · iO能力_3-1</text>
+<rect x="1230" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1242" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M029 · iO能力_3-2</text>
+<rect x="1502" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1514" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M030 · iO能力_3-3</text>
+<rect x="958" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="970" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M031 · iO能力_4-1</text>
+<rect x="1230" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1242" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M032 · iO能力_4-2</text>
+<rect x="1502" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1514" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M033 · iO能力_4-3</text>
+<rect x="958" y="380" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="380" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="970" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M034 · iO能力_5-1</text>
+<rect x="1230" y="380" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="380" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1242" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M035 · iO能力_5-2</text>
+<rect x="1502" y="380" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="380" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1514" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M036 · iO能力_5-3</text>
+<rect x="958" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="970" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M037 · iO能力_6-1</text>
+<rect x="1230" y="409" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="1230" y="409" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="1242" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M038 · iO能力_6-2</text>
+<rect x="1502" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1514" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M039 · iO能力_6-3</text>
+<rect x="958" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="970" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M040 · iO能力_7-1</text>
+<rect x="1230" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1242" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M041 · iO能力_7-2</text>
+<rect x="1502" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1514" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M042 · iO能力_7-3</text>
+<rect x="1796" y="228" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1810" y="252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2563EB">Android 客户端</text>
+<rect x="1810" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1822" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M043 · An能力_1-1</text>
+<rect x="2082" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2094" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M044 · An能力_1-2</text>
+<rect x="2354" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2366" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M045 · An能力_1-3</text>
+<rect x="1810" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1822" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M046 · An能力_2-1</text>
+<rect x="2082" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2094" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M047 · An能力_2-2</text>
+<rect x="2354" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2366" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M048 · An能力_2-3</text>
+<rect x="1810" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1822" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M049 · An能力_3-1</text>
+<rect x="2082" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2094" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M050 · An能力_3-2</text>
+<rect x="2354" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2366" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M051 · An能力_3-3</text>
+<rect x="1810" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1822" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M052 · An能力_4-1</text>
+<rect x="2082" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2094" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M053 · An能力_4-2</text>
+<rect x="2354" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2366" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M054 · An能力_4-3</text>
+<rect x="1810" y="380" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="380" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1822" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M055 · An能力_5-1</text>
+<rect x="2082" y="380" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="380" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2094" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M056 · An能力_5-2</text>
+<rect x="2354" y="380" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="2354" y="380" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="2366" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M057 · An能力_5-3</text>
+<rect x="1810" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1822" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M058 · An能力_6-1</text>
+<rect x="2082" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2094" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M059 · An能力_6-2</text>
+<rect x="2354" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2366" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M060 · An能力_6-3</text>
+<rect x="1810" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="1822" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M061 · An能力_7-1</text>
+<rect x="2082" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2094" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M062 · An能力_7-2</text>
+<rect x="2354" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2366" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M063 · An能力_7-3</text>
+<rect x="2648" y="228" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="2662" y="252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2563EB">小程序生态</text>
+<rect x="2662" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2674" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M064 · 小程能力_1-1</text>
+<rect x="2934" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2946" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M065 · 小程能力_1-2</text>
+<rect x="3206" y="264" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="264" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="3218" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M066 · 小程能力_1-3</text>
+<rect x="2662" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2674" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M067 · 小程能力_2-1</text>
+<rect x="2934" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2946" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M068 · 小程能力_2-2</text>
+<rect x="3206" y="293" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="293" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="3218" y="309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M069 · 小程能力_2-3</text>
+<rect x="2662" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2674" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M070 · 小程能力_3-1</text>
+<rect x="2934" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2946" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M071 · 小程能力_3-2</text>
+<rect x="3206" y="322" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="322" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="3218" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M072 · 小程能力_3-3</text>
+<rect x="2662" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2674" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M073 · 小程能力_4-1</text>
+<rect x="2934" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2946" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M074 · 小程能力_4-2</text>
+<rect x="3206" y="351" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="351" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="3218" y="367" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M075 · 小程能力_4-3</text>
+<rect x="2662" y="380" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="2662" y="380" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="2674" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M076 · 小程能力_5-1</text>
+<rect x="2934" y="380" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="380" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2946" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M077 · 小程能力_5-2</text>
+<rect x="3206" y="380" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="380" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="3218" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M078 · 小程能力_5-3</text>
+<rect x="2662" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2674" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M079 · 小程能力_6-1</text>
+<rect x="2934" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2946" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M080 · 小程能力_6-2</text>
+<rect x="3206" y="409" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="409" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="3218" y="425" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M081 · 小程能力_6-3</text>
+<rect x="2662" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2674" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M082 · 小程能力_7-1</text>
+<rect x="2934" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="2946" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M083 · 小程能力_7-2</text>
+<rect x="3206" y="438" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="438" width="4" height="24" rx="2" fill="#2563EB"/>
+<text x="3218" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M084 · 小程能力_7-3</text>
+<rect x="64" y="504" width="3472" height="304" rx="14" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.6"/>
+<rect x="64" y="504" width="10" height="304" rx="5" fill="#4F46E5"/>
+<text x="92" y="538" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="700" fill="#0F172A">L2 · 增长与用户运营层 (Growth)</text>
+<rect x="92" y="552" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="106" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">拉新获客</text>
+<rect x="106" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="118" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M085 · 拉新能力_1-1</text>
+<rect x="378" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="390" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M086 · 拉新能力_1-2</text>
+<rect x="650" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="662" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M087 · 拉新能力_1-3</text>
+<rect x="106" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="118" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M088 · 拉新能力_2-1</text>
+<rect x="378" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="390" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M089 · 拉新能力_2-2</text>
+<rect x="650" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="662" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M090 · 拉新能力_2-3</text>
+<rect x="106" y="646" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="646" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="118" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M091 · 拉新能力_3-1</text>
+<rect x="378" y="646" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="646" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="390" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M092 · 拉新能力_3-2</text>
+<rect x="650" y="646" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="646" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="662" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M093 · 拉新能力_3-3</text>
+<rect x="106" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="118" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M094 · 拉新能力_4-1</text>
+<rect x="378" y="675" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="378" y="675" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="390" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M095 · 拉新能力_4-2</text>
+<rect x="650" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="662" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M096 · 拉新能力_4-3</text>
+<rect x="106" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="118" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M097 · 拉新能力_5-1</text>
+<rect x="378" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="390" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M098 · 拉新能力_5-2</text>
+<rect x="650" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="662" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M099 · 拉新能力_5-3</text>
+<rect x="106" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="118" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M100 · 拉新能力_6-1</text>
+<rect x="378" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="390" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M101 · 拉新能力_6-2</text>
+<rect x="650" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="662" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M102 · 拉新能力_6-3</text>
+<rect x="106" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="118" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M103 · 拉新能力_7-1</text>
+<rect x="378" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="390" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M104 · 拉新能力_7-2</text>
+<rect x="650" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="662" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M105 · 拉新能力_7-3</text>
+<rect x="944" y="552" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="958" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">会员权益</text>
+<rect x="958" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="970" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M106 · 会员能力_1-1</text>
+<rect x="1230" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1242" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M107 · 会员能力_1-2</text>
+<rect x="1502" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1514" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M108 · 会员能力_1-3</text>
+<rect x="958" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="970" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M109 · 会员能力_2-1</text>
+<rect x="1230" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1242" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M110 · 会员能力_2-2</text>
+<rect x="1502" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1514" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M111 · 会员能力_2-3</text>
+<rect x="958" y="646" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="646" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="970" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M112 · 会员能力_3-1</text>
+<rect x="1230" y="646" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="646" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1242" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M113 · 会员能力_3-2</text>
+<rect x="1502" y="646" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="1502" y="646" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="1514" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M114 · 会员能力_3-3</text>
+<rect x="958" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="970" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M115 · 会员能力_4-1</text>
+<rect x="1230" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1242" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M116 · 会员能力_4-2</text>
+<rect x="1502" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1514" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M117 · 会员能力_4-3</text>
+<rect x="958" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="970" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M118 · 会员能力_5-1</text>
+<rect x="1230" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1242" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M119 · 会员能力_5-2</text>
+<rect x="1502" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1514" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M120 · 会员能力_5-3</text>
+<rect x="958" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="970" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M121 · 会员能力_6-1</text>
+<rect x="1230" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1242" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M122 · 会员能力_6-2</text>
+<rect x="1502" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1514" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M123 · 会员能力_6-3</text>
+<rect x="958" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="970" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M124 · 会员能力_7-1</text>
+<rect x="1230" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1242" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M125 · 会员能力_7-2</text>
+<rect x="1502" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1514" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M126 · 会员能力_7-3</text>
+<rect x="1796" y="552" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1810" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">营销触达</text>
+<rect x="1810" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1822" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M127 · 营销能力_1-1</text>
+<rect x="2082" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2094" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M128 · 营销能力_1-2</text>
+<rect x="2354" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2366" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M129 · 营销能力_1-3</text>
+<rect x="1810" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1822" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M130 · 营销能力_2-1</text>
+<rect x="2082" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2094" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M131 · 营销能力_2-2</text>
+<rect x="2354" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2366" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M132 · 营销能力_2-3</text>
+<rect x="1810" y="646" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="1810" y="646" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="1822" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M133 · 营销能力_3-1</text>
+<rect x="2082" y="646" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="646" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2094" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M134 · 营销能力_3-2</text>
+<rect x="2354" y="646" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="646" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2366" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M135 · 营销能力_3-3</text>
+<rect x="1810" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1822" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M136 · 营销能力_4-1</text>
+<rect x="2082" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2094" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M137 · 营销能力_4-2</text>
+<rect x="2354" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2366" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M138 · 营销能力_4-3</text>
+<rect x="1810" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1822" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M139 · 营销能力_5-1</text>
+<rect x="2082" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2094" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M140 · 营销能力_5-2</text>
+<rect x="2354" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2366" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M141 · 营销能力_5-3</text>
+<rect x="1810" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1822" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M142 · 营销能力_6-1</text>
+<rect x="2082" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2094" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M143 · 营销能力_6-2</text>
+<rect x="2354" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2366" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M144 · 营销能力_6-3</text>
+<rect x="1810" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="1822" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M145 · 营销能力_7-1</text>
+<rect x="2082" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2094" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M146 · 营销能力_7-2</text>
+<rect x="2354" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2366" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M147 · 营销能力_7-3</text>
+<rect x="2648" y="552" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="2662" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">内容社区</text>
+<rect x="2662" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2674" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M148 · 内容能力_1-1</text>
+<rect x="2934" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2946" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M149 · 内容能力_1-2</text>
+<rect x="3206" y="588" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="588" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="3218" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M150 · 内容能力_1-3</text>
+<rect x="2662" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2674" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M151 · 内容能力_2-1</text>
+<rect x="2934" y="617" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="2934" y="617" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="2946" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M152 · 内容能力_2-2</text>
+<rect x="3206" y="617" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="617" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="3218" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M153 · 内容能力_2-3</text>
+<rect x="2662" y="646" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="646" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2674" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M154 · 内容能力_3-1</text>
+<rect x="2934" y="646" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="646" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2946" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M155 · 内容能力_3-2</text>
+<rect x="3206" y="646" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="646" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="3218" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M156 · 内容能力_3-3</text>
+<rect x="2662" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2674" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M157 · 内容能力_4-1</text>
+<rect x="2934" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2946" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M158 · 内容能力_4-2</text>
+<rect x="3206" y="675" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="675" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="3218" y="691" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M159 · 内容能力_4-3</text>
+<rect x="2662" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2674" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M160 · 内容能力_5-1</text>
+<rect x="2934" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2946" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M161 · 内容能力_5-2</text>
+<rect x="3206" y="704" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="704" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="3218" y="720" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M162 · 内容能力_5-3</text>
+<rect x="2662" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2674" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M163 · 内容能力_6-1</text>
+<rect x="2934" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2946" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M164 · 内容能力_6-2</text>
+<rect x="3206" y="733" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="733" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="3218" y="749" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M165 · 内容能力_6-3</text>
+<rect x="2662" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2674" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M166 · 内容能力_7-1</text>
+<rect x="2934" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="2946" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M167 · 内容能力_7-2</text>
+<rect x="3206" y="762" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="762" width="4" height="24" rx="2" fill="#4F46E5"/>
+<text x="3218" y="778" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M168 · 内容能力_7-3</text>
+<rect x="64" y="828" width="3472" height="304" rx="14" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.6"/>
+<rect x="64" y="828" width="10" height="304" rx="5" fill="#0D9488"/>
+<text x="92" y="862" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="700" fill="#0F172A">L3 · 核心业务中台层 (Business)</text>
+<rect x="92" y="876" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="106" y="900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0D9488">商品中心</text>
+<rect x="106" y="912" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="912" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="118" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M169 · 商品能力_1-1</text>
+<rect x="378" y="912" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="912" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="390" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M170 · 商品能力_1-2</text>
+<rect x="650" y="912" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="650" y="912" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="662" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M171 · 商品能力_1-3</text>
+<rect x="106" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="118" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M172 · 商品能力_2-1</text>
+<rect x="378" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="390" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M173 · 商品能力_2-2</text>
+<rect x="650" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="662" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M174 · 商品能力_2-3</text>
+<rect x="106" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="118" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M175 · 商品能力_3-1</text>
+<rect x="378" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="390" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M176 · 商品能力_3-2</text>
+<rect x="650" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="662" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M177 · 商品能力_3-3</text>
+<rect x="106" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="118" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M178 · 商品能力_4-1</text>
+<rect x="378" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="390" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M179 · 商品能力_4-2</text>
+<rect x="650" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="662" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M180 · 商品能力_4-3</text>
+<rect x="106" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="118" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M181 · 商品能力_5-1</text>
+<rect x="378" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="390" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M182 · 商品能力_5-2</text>
+<rect x="650" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="662" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M183 · 商品能力_5-3</text>
+<rect x="106" y="1057" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1057" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="118" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M184 · 商品能力_6-1</text>
+<rect x="378" y="1057" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1057" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="390" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M185 · 商品能力_6-2</text>
+<rect x="650" y="1057" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1057" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="662" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M186 · 商品能力_6-3</text>
+<rect x="106" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="118" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M187 · 商品能力_7-1</text>
+<rect x="378" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="390" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M188 · 商品能力_7-2</text>
+<rect x="650" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="662" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M189 · 商品能力_7-3</text>
+<rect x="944" y="876" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="958" y="900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0D9488">交易订单</text>
+<rect x="958" y="912" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="958" y="912" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="970" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M190 · 交易能力_1-1</text>
+<rect x="1230" y="912" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="912" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1242" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M191 · 交易能力_1-2</text>
+<rect x="1502" y="912" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="912" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1514" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M192 · 交易能力_1-3</text>
+<rect x="958" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="970" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M193 · 交易能力_2-1</text>
+<rect x="1230" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1242" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M194 · 交易能力_2-2</text>
+<rect x="1502" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1514" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M195 · 交易能力_2-3</text>
+<rect x="958" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="970" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M196 · 交易能力_3-1</text>
+<rect x="1230" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1242" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M197 · 交易能力_3-2</text>
+<rect x="1502" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1514" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M198 · 交易能力_3-3</text>
+<rect x="958" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="970" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M199 · 交易能力_4-1</text>
+<rect x="1230" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1242" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M200 · 交易能力_4-2</text>
+<rect x="1502" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1514" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M201 · 交易能力_4-3</text>
+<rect x="958" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="970" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M202 · 交易能力_5-1</text>
+<rect x="1230" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1242" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M203 · 交易能力_5-2</text>
+<rect x="1502" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1514" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M204 · 交易能力_5-3</text>
+<rect x="958" y="1057" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1057" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="970" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M205 · 交易能力_6-1</text>
+<rect x="1230" y="1057" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1057" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1242" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M206 · 交易能力_6-2</text>
+<rect x="1502" y="1057" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1057" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1514" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M207 · 交易能力_6-3</text>
+<rect x="958" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="970" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M208 · 交易能力_7-1</text>
+<rect x="1230" y="1086" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="1230" y="1086" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="1242" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M209 · 交易能力_7-2</text>
+<rect x="1502" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1514" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M210 · 交易能力_7-3</text>
+<rect x="1796" y="876" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1810" y="900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0D9488">支付结算</text>
+<rect x="1810" y="912" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="912" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1822" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M211 · 支付能力_1-1</text>
+<rect x="2082" y="912" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="912" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2094" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M212 · 支付能力_1-2</text>
+<rect x="2354" y="912" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="912" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2366" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M213 · 支付能力_1-3</text>
+<rect x="1810" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1822" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M214 · 支付能力_2-1</text>
+<rect x="2082" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2094" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M215 · 支付能力_2-2</text>
+<rect x="2354" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2366" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M216 · 支付能力_2-3</text>
+<rect x="1810" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1822" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M217 · 支付能力_3-1</text>
+<rect x="2082" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2094" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M218 · 支付能力_3-2</text>
+<rect x="2354" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2366" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M219 · 支付能力_3-3</text>
+<rect x="1810" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1822" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M220 · 支付能力_4-1</text>
+<rect x="2082" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2094" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M221 · 支付能力_4-2</text>
+<rect x="2354" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2366" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M222 · 支付能力_4-3</text>
+<rect x="1810" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1822" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M223 · 支付能力_5-1</text>
+<rect x="2082" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2094" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M224 · 支付能力_5-2</text>
+<rect x="2354" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2366" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M225 · 支付能力_5-3</text>
+<rect x="1810" y="1057" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1057" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1822" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M226 · 支付能力_6-1</text>
+<rect x="2082" y="1057" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1057" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2094" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M227 · 支付能力_6-2</text>
+<rect x="2354" y="1057" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="2354" y="1057" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="2366" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M228 · 支付能力_6-3</text>
+<rect x="1810" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="1822" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M229 · 支付能力_7-1</text>
+<rect x="2082" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2094" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M230 · 支付能力_7-2</text>
+<rect x="2354" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2366" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M231 · 支付能力_7-3</text>
+<rect x="2648" y="876" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="2662" y="900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0D9488">履约调度</text>
+<rect x="2662" y="912" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="912" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2674" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M232 · 履约能力_1-1</text>
+<rect x="2934" y="912" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="912" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2946" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M233 · 履约能力_1-2</text>
+<rect x="3206" y="912" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="912" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="3218" y="928" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M234 · 履约能力_1-3</text>
+<rect x="2662" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2674" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M235 · 履约能力_2-1</text>
+<rect x="2934" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2946" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M236 · 履约能力_2-2</text>
+<rect x="3206" y="941" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="941" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="3218" y="957" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M237 · 履约能力_2-3</text>
+<rect x="2662" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2674" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M238 · 履约能力_3-1</text>
+<rect x="2934" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2946" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M239 · 履约能力_3-2</text>
+<rect x="3206" y="970" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="970" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="3218" y="986" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M240 · 履约能力_3-3</text>
+<rect x="2662" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2674" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M241 · 履约能力_4-1</text>
+<rect x="2934" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2946" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M242 · 履约能力_4-2</text>
+<rect x="3206" y="999" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="999" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="3218" y="1015" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M243 · 履约能力_4-3</text>
+<rect x="2662" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2674" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M244 · 履约能力_5-1</text>
+<rect x="2934" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2946" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M245 · 履约能力_5-2</text>
+<rect x="3206" y="1028" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1028" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="3218" y="1044" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M246 · 履约能力_5-3</text>
+<rect x="2662" y="1057" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="2662" y="1057" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="2674" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M247 · 履约能力_6-1</text>
+<rect x="2934" y="1057" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1057" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2946" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M248 · 履约能力_6-2</text>
+<rect x="3206" y="1057" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1057" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="3218" y="1073" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M249 · 履约能力_6-3</text>
+<rect x="2662" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2674" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M250 · 履约能力_7-1</text>
+<rect x="2934" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="2946" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M251 · 履约能力_7-2</text>
+<rect x="3206" y="1086" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1086" width="4" height="24" rx="2" fill="#0D9488"/>
+<text x="3218" y="1102" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M252 · 履约能力_7-3</text>
+<rect x="64" y="1152" width="3472" height="304" rx="14" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.6"/>
+<rect x="64" y="1152" width="10" height="304" rx="5" fill="#7C3AED"/>
+<text x="92" y="1186" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="700" fill="#0F172A">L4 · 数据与 AI 智能层 (Data &amp; AI)</text>
+<rect x="92" y="1200" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="106" y="1224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#7C3AED">数仓治理</text>
+<rect x="106" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="118" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M253 · 数仓能力_1-1</text>
+<rect x="378" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="390" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M254 · 数仓能力_1-2</text>
+<rect x="650" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="662" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M255 · 数仓能力_1-3</text>
+<rect x="106" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="118" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M256 · 数仓能力_2-1</text>
+<rect x="378" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="390" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M257 · 数仓能力_2-2</text>
+<rect x="650" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="662" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M258 · 数仓能力_2-3</text>
+<rect x="106" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="118" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M259 · 数仓能力_3-1</text>
+<rect x="378" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="390" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M260 · 数仓能力_3-2</text>
+<rect x="650" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="662" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M261 · 数仓能力_3-3</text>
+<rect x="106" y="1323" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1323" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="118" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M262 · 数仓能力_4-1</text>
+<rect x="378" y="1323" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1323" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="390" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M263 · 数仓能力_4-2</text>
+<rect x="650" y="1323" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1323" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="662" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M264 · 数仓能力_4-3</text>
+<rect x="106" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="118" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M265 · 数仓能力_5-1</text>
+<rect x="378" y="1352" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="378" y="1352" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="390" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M266 · 数仓能力_5-2</text>
+<rect x="650" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="662" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M267 · 数仓能力_5-3</text>
+<rect x="106" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="118" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M268 · 数仓能力_6-1</text>
+<rect x="378" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="390" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M269 · 数仓能力_6-2</text>
+<rect x="650" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="662" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M270 · 数仓能力_6-3</text>
+<rect x="106" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="118" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M271 · 数仓能力_7-1</text>
+<rect x="378" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="390" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M272 · 数仓能力_7-2</text>
+<rect x="650" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="662" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M273 · 数仓能力_7-3</text>
+<rect x="944" y="1200" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="958" y="1224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#7C3AED">特征平台</text>
+<rect x="958" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="970" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M274 · 特征能力_1-1</text>
+<rect x="1230" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1242" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M275 · 特征能力_1-2</text>
+<rect x="1502" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1514" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M276 · 特征能力_1-3</text>
+<rect x="958" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="970" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M277 · 特征能力_2-1</text>
+<rect x="1230" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1242" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M278 · 特征能力_2-2</text>
+<rect x="1502" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1514" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M279 · 特征能力_2-3</text>
+<rect x="958" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="970" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M280 · 特征能力_3-1</text>
+<rect x="1230" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1242" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M281 · 特征能力_3-2</text>
+<rect x="1502" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1514" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M282 · 特征能力_3-3</text>
+<rect x="958" y="1323" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1323" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="970" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M283 · 特征能力_4-1</text>
+<rect x="1230" y="1323" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1323" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1242" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M284 · 特征能力_4-2</text>
+<rect x="1502" y="1323" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="1502" y="1323" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="1514" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M285 · 特征能力_4-3</text>
+<rect x="958" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="970" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M286 · 特征能力_5-1</text>
+<rect x="1230" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1242" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M287 · 特征能力_5-2</text>
+<rect x="1502" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1514" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M288 · 特征能力_5-3</text>
+<rect x="958" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="970" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M289 · 特征能力_6-1</text>
+<rect x="1230" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1242" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M290 · 特征能力_6-2</text>
+<rect x="1502" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1514" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M291 · 特征能力_6-3</text>
+<rect x="958" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="970" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M292 · 特征能力_7-1</text>
+<rect x="1230" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1242" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M293 · 特征能力_7-2</text>
+<rect x="1502" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1514" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M294 · 特征能力_7-3</text>
+<rect x="1796" y="1200" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1810" y="1224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#7C3AED">推荐排序</text>
+<rect x="1810" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1822" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M295 · 推荐能力_1-1</text>
+<rect x="2082" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2094" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M296 · 推荐能力_1-2</text>
+<rect x="2354" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2366" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M297 · 推荐能力_1-3</text>
+<rect x="1810" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1822" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M298 · 推荐能力_2-1</text>
+<rect x="2082" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2094" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M299 · 推荐能力_2-2</text>
+<rect x="2354" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2366" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M300 · 推荐能力_2-3</text>
+<rect x="1810" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1822" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M301 · 推荐能力_3-1</text>
+<rect x="2082" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2094" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M302 · 推荐能力_3-2</text>
+<rect x="2354" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2366" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M303 · 推荐能力_3-3</text>
+<rect x="1810" y="1323" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="1810" y="1323" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="1822" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M304 · 推荐能力_4-1</text>
+<rect x="2082" y="1323" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1323" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2094" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M305 · 推荐能力_4-2</text>
+<rect x="2354" y="1323" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1323" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2366" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M306 · 推荐能力_4-3</text>
+<rect x="1810" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1822" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M307 · 推荐能力_5-1</text>
+<rect x="2082" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2094" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M308 · 推荐能力_5-2</text>
+<rect x="2354" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2366" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M309 · 推荐能力_5-3</text>
+<rect x="1810" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1822" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M310 · 推荐能力_6-1</text>
+<rect x="2082" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2094" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M311 · 推荐能力_6-2</text>
+<rect x="2354" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2366" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M312 · 推荐能力_6-3</text>
+<rect x="1810" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="1822" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M313 · 推荐能力_7-1</text>
+<rect x="2082" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2094" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M314 · 推荐能力_7-2</text>
+<rect x="2354" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2366" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M315 · 推荐能力_7-3</text>
+<rect x="2648" y="1200" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="2662" y="1224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#7C3AED">Agent 平台</text>
+<rect x="2662" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2674" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M316 · Ag能力_1-1</text>
+<rect x="2934" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2946" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M317 · Ag能力_1-2</text>
+<rect x="3206" y="1236" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1236" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="3218" y="1252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M318 · Ag能力_1-3</text>
+<rect x="2662" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2674" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M319 · Ag能力_2-1</text>
+<rect x="2934" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2946" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M320 · Ag能力_2-2</text>
+<rect x="3206" y="1265" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1265" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="3218" y="1281" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M321 · Ag能力_2-3</text>
+<rect x="2662" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2674" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M322 · Ag能力_3-1</text>
+<rect x="2934" y="1294" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="2934" y="1294" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="2946" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M323 · Ag能力_3-2</text>
+<rect x="3206" y="1294" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1294" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="3218" y="1310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M324 · Ag能力_3-3</text>
+<rect x="2662" y="1323" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1323" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2674" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M325 · Ag能力_4-1</text>
+<rect x="2934" y="1323" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1323" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2946" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M326 · Ag能力_4-2</text>
+<rect x="3206" y="1323" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1323" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="3218" y="1339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M327 · Ag能力_4-3</text>
+<rect x="2662" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2674" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M328 · Ag能力_5-1</text>
+<rect x="2934" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2946" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M329 · Ag能力_5-2</text>
+<rect x="3206" y="1352" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1352" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="3218" y="1368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M330 · Ag能力_5-3</text>
+<rect x="2662" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2674" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M331 · Ag能力_6-1</text>
+<rect x="2934" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2946" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M332 · Ag能力_6-2</text>
+<rect x="3206" y="1381" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1381" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="3218" y="1397" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M333 · Ag能力_6-3</text>
+<rect x="2662" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2674" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M334 · Ag能力_7-1</text>
+<rect x="2934" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="2946" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M335 · Ag能力_7-2</text>
+<rect x="3206" y="1410" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1410" width="4" height="24" rx="2" fill="#7C3AED"/>
+<text x="3218" y="1426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M336 · Ag能力_7-3</text>
+<rect x="64" y="1476" width="3472" height="304" rx="14" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.6"/>
+<rect x="64" y="1476" width="10" height="304" rx="5" fill="#D97706"/>
+<text x="92" y="1510" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="700" fill="#0F172A">L5 · 研发与质量效能层 (DevEx)</text>
+<rect x="92" y="1524" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="106" y="1548" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D97706">CI/CD 流水线</text>
+<rect x="106" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="118" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M337 · CI能力_1-1</text>
+<rect x="378" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="390" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M338 · CI能力_1-2</text>
+<rect x="650" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="662" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M339 · CI能力_1-3</text>
+<rect x="106" y="1589" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1589" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="118" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M340 · CI能力_2-1</text>
+<rect x="378" y="1589" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1589" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="390" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M341 · CI能力_2-2</text>
+<rect x="650" y="1589" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="650" y="1589" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="662" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M342 · CI能力_2-3</text>
+<rect x="106" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="118" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M343 · CI能力_3-1</text>
+<rect x="378" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="390" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M344 · CI能力_3-2</text>
+<rect x="650" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="662" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M345 · CI能力_3-3</text>
+<rect x="106" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="118" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M346 · CI能力_4-1</text>
+<rect x="378" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="390" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M347 · CI能力_4-2</text>
+<rect x="650" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="662" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M348 · CI能力_4-3</text>
+<rect x="106" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="118" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M349 · CI能力_5-1</text>
+<rect x="378" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="390" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M350 · CI能力_5-2</text>
+<rect x="650" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="662" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M351 · CI能力_5-3</text>
+<rect x="106" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="118" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M352 · CI能力_6-1</text>
+<rect x="378" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="390" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M353 · CI能力_6-2</text>
+<rect x="650" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="662" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M354 · CI能力_6-3</text>
+<rect x="106" y="1734" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1734" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="118" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M355 · CI能力_7-1</text>
+<rect x="378" y="1734" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1734" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="390" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M356 · CI能力_7-2</text>
+<rect x="650" y="1734" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1734" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="662" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M357 · CI能力_7-3</text>
+<rect x="944" y="1524" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="958" y="1548" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D97706">可观测监控</text>
+<rect x="958" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="970" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M358 · 可观能力_1-1</text>
+<rect x="1230" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1242" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M359 · 可观能力_1-2</text>
+<rect x="1502" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1514" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M360 · 可观能力_1-3</text>
+<rect x="958" y="1589" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="958" y="1589" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="970" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M361 · 可观能力_2-1</text>
+<rect x="1230" y="1589" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1589" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1242" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M362 · 可观能力_2-2</text>
+<rect x="1502" y="1589" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1589" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1514" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M363 · 可观能力_2-3</text>
+<rect x="958" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="970" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M364 · 可观能力_3-1</text>
+<rect x="1230" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1242" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M365 · 可观能力_3-2</text>
+<rect x="1502" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1514" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M366 · 可观能力_3-3</text>
+<rect x="958" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="970" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M367 · 可观能力_4-1</text>
+<rect x="1230" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1242" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M368 · 可观能力_4-2</text>
+<rect x="1502" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1514" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M369 · 可观能力_4-3</text>
+<rect x="958" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="970" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M370 · 可观能力_5-1</text>
+<rect x="1230" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1242" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M371 · 可观能力_5-2</text>
+<rect x="1502" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1514" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M372 · 可观能力_5-3</text>
+<rect x="958" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="970" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M373 · 可观能力_6-1</text>
+<rect x="1230" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1242" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M374 · 可观能力_6-2</text>
+<rect x="1502" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1514" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M375 · 可观能力_6-3</text>
+<rect x="958" y="1734" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1734" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="970" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M376 · 可观能力_7-1</text>
+<rect x="1230" y="1734" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1734" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1242" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M377 · 可观能力_7-2</text>
+<rect x="1502" y="1734" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1734" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1514" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M378 · 可观能力_7-3</text>
+<rect x="1796" y="1524" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1810" y="1548" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D97706">发布灰度</text>
+<rect x="1810" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1822" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M379 · 发布能力_1-1</text>
+<rect x="2082" y="1560" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="2082" y="1560" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="2094" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M380 · 发布能力_1-2</text>
+<rect x="2354" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2366" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M381 · 发布能力_1-3</text>
+<rect x="1810" y="1589" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1589" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1822" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M382 · 发布能力_2-1</text>
+<rect x="2082" y="1589" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1589" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2094" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M383 · 发布能力_2-2</text>
+<rect x="2354" y="1589" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1589" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2366" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M384 · 发布能力_2-3</text>
+<rect x="1810" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1822" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M385 · 发布能力_3-1</text>
+<rect x="2082" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2094" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M386 · 发布能力_3-2</text>
+<rect x="2354" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2366" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M387 · 发布能力_3-3</text>
+<rect x="1810" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1822" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M388 · 发布能力_4-1</text>
+<rect x="2082" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2094" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M389 · 发布能力_4-2</text>
+<rect x="2354" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2366" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M390 · 发布能力_4-3</text>
+<rect x="1810" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1822" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M391 · 发布能力_5-1</text>
+<rect x="2082" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2094" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M392 · 发布能力_5-2</text>
+<rect x="2354" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2366" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M393 · 发布能力_5-3</text>
+<rect x="1810" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1822" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M394 · 发布能力_6-1</text>
+<rect x="2082" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2094" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M395 · 发布能力_6-2</text>
+<rect x="2354" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2366" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M396 · 发布能力_6-3</text>
+<rect x="1810" y="1734" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1734" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="1822" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M397 · 发布能力_7-1</text>
+<rect x="2082" y="1734" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1734" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2094" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M398 · 发布能力_7-2</text>
+<rect x="2354" y="1734" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="2354" y="1734" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="2366" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M399 · 发布能力_7-3</text>
+<rect x="2648" y="1524" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="2662" y="1548" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D97706">安全合规</text>
+<rect x="2662" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2674" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M400 · 安全能力_1-1</text>
+<rect x="2934" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2946" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M401 · 安全能力_1-2</text>
+<rect x="3206" y="1560" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1560" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="3218" y="1576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M402 · 安全能力_1-3</text>
+<rect x="2662" y="1589" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1589" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2674" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M403 · 安全能力_2-1</text>
+<rect x="2934" y="1589" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1589" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2946" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M404 · 安全能力_2-2</text>
+<rect x="3206" y="1589" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1589" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="3218" y="1605" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M405 · 安全能力_2-3</text>
+<rect x="2662" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2674" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M406 · 安全能力_3-1</text>
+<rect x="2934" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2946" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M407 · 安全能力_3-2</text>
+<rect x="3206" y="1618" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1618" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="3218" y="1634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M408 · 安全能力_3-3</text>
+<rect x="2662" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2674" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M409 · 安全能力_4-1</text>
+<rect x="2934" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2946" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M410 · 安全能力_4-2</text>
+<rect x="3206" y="1647" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1647" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="3218" y="1663" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M411 · 安全能力_4-3</text>
+<rect x="2662" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2674" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M412 · 安全能力_5-1</text>
+<rect x="2934" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2946" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M413 · 安全能力_5-2</text>
+<rect x="3206" y="1676" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1676" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="3218" y="1692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M414 · 安全能力_5-3</text>
+<rect x="2662" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2674" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M415 · 安全能力_6-1</text>
+<rect x="2934" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2946" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M416 · 安全能力_6-2</text>
+<rect x="3206" y="1705" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1705" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="3218" y="1721" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M417 · 安全能力_6-3</text>
+<rect x="2662" y="1734" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="2662" y="1734" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="2674" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M418 · 安全能力_7-1</text>
+<rect x="2934" y="1734" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1734" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="2946" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M419 · 安全能力_7-2</text>
+<rect x="3206" y="1734" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1734" width="4" height="24" rx="2" fill="#D97706"/>
+<text x="3218" y="1750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M420 · 安全能力_7-3</text>
+<rect x="64" y="1800" width="3472" height="304" rx="14" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.6"/>
+<rect x="64" y="1800" width="10" height="304" rx="5" fill="#0F172A"/>
+<text x="92" y="1834" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="20" font-weight="700" fill="#0F172A">L6 · 云原生基础设施层 (Infra)</text>
+<rect x="92" y="1848" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="106" y="1872" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F172A">容器调度</text>
+<rect x="106" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="118" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M421 · 容器能力_1-1</text>
+<rect x="378" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="390" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M422 · 容器能力_1-2</text>
+<rect x="650" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="662" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M423 · 容器能力_1-3</text>
+<rect x="106" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="118" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M424 · 容器能力_2-1</text>
+<rect x="378" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="390" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M425 · 容器能力_2-2</text>
+<rect x="650" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="662" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M426 · 容器能力_2-3</text>
+<rect x="106" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="118" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M427 · 容器能力_3-1</text>
+<rect x="378" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="390" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M428 · 容器能力_3-2</text>
+<rect x="650" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="662" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M429 · 容器能力_3-3</text>
+<rect x="106" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="118" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M430 · 容器能力_4-1</text>
+<rect x="378" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="390" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M431 · 容器能力_4-2</text>
+<rect x="650" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="662" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M432 · 容器能力_4-3</text>
+<rect x="106" y="2000" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="2000" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="118" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M433 · 容器能力_5-1</text>
+<rect x="378" y="2000" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="2000" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="390" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M434 · 容器能力_5-2</text>
+<rect x="650" y="2000" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="2000" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="662" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M435 · 容器能力_5-3</text>
+<rect x="106" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="118" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M436 · 容器能力_6-1</text>
+<rect x="378" y="2029" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="378" y="2029" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="390" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M437 · 容器能力_6-2</text>
+<rect x="650" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="662" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M438 · 容器能力_6-3</text>
+<rect x="106" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="106" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="118" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M439 · 容器能力_7-1</text>
+<rect x="378" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="378" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="390" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M440 · 容器能力_7-2</text>
+<rect x="650" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="650" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="662" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M441 · 容器能力_7-3</text>
+<rect x="944" y="1848" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="958" y="1872" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F172A">存储引擎</text>
+<rect x="958" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="970" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M442 · 存储能力_1-1</text>
+<rect x="1230" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1242" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M443 · 存储能力_1-2</text>
+<rect x="1502" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1514" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M444 · 存储能力_1-3</text>
+<rect x="958" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="970" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M445 · 存储能力_2-1</text>
+<rect x="1230" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1242" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M446 · 存储能力_2-2</text>
+<rect x="1502" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1514" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M447 · 存储能力_2-3</text>
+<rect x="958" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="970" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M448 · 存储能力_3-1</text>
+<rect x="1230" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1242" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M449 · 存储能力_3-2</text>
+<rect x="1502" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1514" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M450 · 存储能力_3-3</text>
+<rect x="958" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="970" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M451 · 存储能力_4-1</text>
+<rect x="1230" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1242" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M452 · 存储能力_4-2</text>
+<rect x="1502" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1514" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M453 · 存储能力_4-3</text>
+<rect x="958" y="2000" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="2000" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="970" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M454 · 存储能力_5-1</text>
+<rect x="1230" y="2000" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="2000" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1242" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M455 · 存储能力_5-2</text>
+<rect x="1502" y="2000" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="1502" y="2000" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="1514" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M456 · 存储能力_5-3</text>
+<rect x="958" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="970" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M457 · 存储能力_6-1</text>
+<rect x="1230" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1242" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M458 · 存储能力_6-2</text>
+<rect x="1502" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1514" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M459 · 存储能力_6-3</text>
+<rect x="958" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="958" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="970" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M460 · 存储能力_7-1</text>
+<rect x="1230" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1230" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1242" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M461 · 存储能力_7-2</text>
+<rect x="1502" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1502" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1514" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M462 · 存储能力_7-3</text>
+<rect x="1796" y="1848" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="1810" y="1872" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F172A">网络网关</text>
+<rect x="1810" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1822" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M463 · 网络能力_1-1</text>
+<rect x="2082" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2094" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M464 · 网络能力_1-2</text>
+<rect x="2354" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2366" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M465 · 网络能力_1-3</text>
+<rect x="1810" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1822" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M466 · 网络能力_2-1</text>
+<rect x="2082" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2094" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M467 · 网络能力_2-2</text>
+<rect x="2354" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2366" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M468 · 网络能力_2-3</text>
+<rect x="1810" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1822" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M469 · 网络能力_3-1</text>
+<rect x="2082" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2094" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M470 · 网络能力_3-2</text>
+<rect x="2354" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2366" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M471 · 网络能力_3-3</text>
+<rect x="1810" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1822" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M472 · 网络能力_4-1</text>
+<rect x="2082" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2094" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M473 · 网络能力_4-2</text>
+<rect x="2354" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2366" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M474 · 网络能力_4-3</text>
+<rect x="1810" y="2000" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="1810" y="2000" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="1822" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M475 · 网络能力_5-1</text>
+<rect x="2082" y="2000" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="2000" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2094" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M476 · 网络能力_5-2</text>
+<rect x="2354" y="2000" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="2000" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2366" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M477 · 网络能力_5-3</text>
+<rect x="1810" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1822" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M478 · 网络能力_6-1</text>
+<rect x="2082" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2094" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M479 · 网络能力_6-2</text>
+<rect x="2354" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2366" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M480 · 网络能力_6-3</text>
+<rect x="1810" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="1810" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="1822" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M481 · 网络能力_7-1</text>
+<rect x="2082" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2082" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2094" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M482 · 网络能力_7-2</text>
+<rect x="2354" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2354" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2366" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M483 · 网络能力_7-3</text>
+<rect x="2648" y="1848" width="830" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="2662" y="1872" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F172A">多活容灾</text>
+<rect x="2662" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2674" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M484 · 多活能力_1-1</text>
+<rect x="2934" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2946" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M485 · 多活能力_1-2</text>
+<rect x="3206" y="1884" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1884" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="3218" y="1900" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M486 · 多活能力_1-3</text>
+<rect x="2662" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2674" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M487 · 多活能力_2-1</text>
+<rect x="2934" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2946" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M488 · 多活能力_2-2</text>
+<rect x="3206" y="1913" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1913" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="3218" y="1929" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M489 · 多活能力_2-3</text>
+<rect x="2662" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2674" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M490 · 多活能力_3-1</text>
+<rect x="2934" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2946" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M491 · 多活能力_3-2</text>
+<rect x="3206" y="1942" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1942" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="3218" y="1958" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M492 · 多活能力_3-3</text>
+<rect x="2662" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2674" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M493 · 多活能力_4-1</text>
+<rect x="2934" y="1971" width="258" height="24" rx="4" fill="#FFF1F2" stroke="#E11D48" stroke-width="0.9"/>
+<rect x="2934" y="1971" width="4" height="24" rx="2" fill="#E11D48"/>
+<text x="2946" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M494 · 多活能力_4-2</text>
+<rect x="3206" y="1971" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="1971" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="3218" y="1987" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M495 · 多活能力_4-3</text>
+<rect x="2662" y="2000" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="2000" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2674" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M496 · 多活能力_5-1</text>
+<rect x="2934" y="2000" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="2000" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2946" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M497 · 多活能力_5-2</text>
+<rect x="3206" y="2000" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="2000" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="3218" y="2016" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M498 · 多活能力_5-3</text>
+<rect x="2662" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2674" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M499 · 多活能力_6-1</text>
+<rect x="2934" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2946" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M500 · 多活能力_6-2</text>
+<rect x="3206" y="2029" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="2029" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="3218" y="2045" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M501 · 多活能力_6-3</text>
+<rect x="2662" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2662" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2674" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M502 · 多活能力_7-1</text>
+<rect x="2934" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="2934" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="2946" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M503 · 多活能力_7-2</text>
+<rect x="3206" y="2058" width="258" height="24" rx="4" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.9"/>
+<rect x="3206" y="2058" width="4" height="24" rx="2" fill="#0F172A"/>
+<text x="3218" y="2074" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F172A">M504 · 多活能力_7-3</text>
+<text x="72" y="2154" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="600" fill="#475569">Total leaf nodes rendered: 504 | Domains: 24 | Tiers: 6 | Coral highlights: 26 priority bottleneck modules</text>
+</svg>

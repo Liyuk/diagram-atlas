@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Pre-Mortem 事前验尸法：假设 1 年后惨败倒推 5 大死因</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">目标换镜：别等项目死了再复盘——启动前集体假设已失败，把隐性雷提前拆掉</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">MGMT · #205</text>
+<rect x="380" y="138" width="760" height="78" rx="12" fill="#0F172A"/>
+<text x="760" y="172" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="800" fill="#FDA4AF" text-anchor="middle">时间机器假设：2027 年底该项目彻底失败并下线，到底是怎么死的？</text>
+<text x="760" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">团队每人独立写下 3 个最可能死因 → 聚类排序 → 给 Top 5 配早期预警信号与防死措施</text>
+<line x1="760" y1="216" x2="760" y2="242" stroke="#64748B" stroke-width="2"/>
+<line x1="180" y1="242" x2="1340" y2="242" stroke="#64748B" stroke-width="2"/>
+<line x1="180" y1="242" x2="180" y2="267.5" stroke="#D9533F" stroke-width="1.8"/><polygon points="180,272 176.425,266.5 183.575,266.5" fill="#D9533F"/>
+<rect x="48" y="272" width="264" height="360" rx="12" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.6"/>
+<rect x="48" y="272" width="264" height="46" rx="12" fill="#D9533F"/>
+<rect x="48" y="302" width="264" height="16" fill="#D9533F"/>
+<text x="180" y="301" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">死因 1 · 伪需求无付费意愿</text>
+<rect x="62" y="340" width="236" height="112" rx="8" fill="#FDF2F0" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="62" y="340" width="5" height="112" rx="2.5" fill="#D9533F"/>
+<text x="76" y="364" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">早期预警信号</text>
+<text x="76" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">信号：POC 热闹但拒签年框</text>
+<rect x="62" y="474" width="236" height="134" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="62" y="474" width="5" height="134" rx="2.5" fill="#0F8A6C"/>
+<text x="76" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">事前拆雷动作</text>
+<text x="76" y="518" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">拆雷：先收 3 家定金再写全量</text>
+<text x="76" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">责任人：实名 Owner</text>
+<line x1="470" y1="242" x2="470" y2="267.5" stroke="#B87314" stroke-width="1.8"/><polygon points="470,272 466.425,266.5 473.575,266.5" fill="#B87314"/>
+<rect x="338" y="272" width="264" height="360" rx="12" fill="#FFFFFF" stroke="#B87314" stroke-width="1.6"/>
+<rect x="338" y="272" width="264" height="46" rx="12" fill="#B87314"/>
+<rect x="338" y="302" width="264" height="16" fill="#B87314"/>
+<text x="470" y="301" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">死因 2 · AI 成本失控吃光毛利</text>
+<rect x="352" y="340" width="236" height="112" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="352" y="340" width="5" height="112" rx="2.5" fill="#B87314"/>
+<text x="366" y="364" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">早期预警信号</text>
+<text x="366" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">信号：单客户 Token &gt; 客单价 40%</text>
+<rect x="352" y="474" width="236" height="134" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="352" y="474" width="5" height="134" rx="2.5" fill="#0F8A6C"/>
+<text x="366" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">事前拆雷动作</text>
+<text x="366" y="518" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">拆雷：上线首日带路由+硬配额</text>
+<text x="366" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">责任人：实名 Owner</text>
+<line x1="760" y1="242" x2="760" y2="267.5" stroke="#6D4DC4" stroke-width="1.8"/><polygon points="760,272 756.425,266.5 763.575,266.5" fill="#6D4DC4"/>
+<rect x="628" y="272" width="264" height="360" rx="12" fill="#FFFFFF" stroke="#6D4DC4" stroke-width="1.6"/>
+<rect x="628" y="272" width="264" height="46" rx="12" fill="#6D4DC4"/>
+<rect x="628" y="302" width="264" height="16" fill="#6D4DC4"/>
+<text x="760" y="301" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">死因 3 · 核心数据合规暴雷</text>
+<rect x="642" y="340" width="236" height="112" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="642" y="340" width="5" height="112" rx="2.5" fill="#6D4DC4"/>
+<text x="656" y="364" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">早期预警信号</text>
+<text x="656" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">信号：EU 客户法务卡死无 DPA</text>
+<rect x="642" y="474" width="236" height="134" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="642" y="474" width="5" height="134" rx="2.5" fill="#0F8A6C"/>
+<text x="656" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">事前拆雷动作</text>
+<text x="656" y="518" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">拆雷：M1 同步启动合规审计</text>
+<text x="656" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">责任人：实名 Owner</text>
+<line x1="1050" y1="242" x2="1050" y2="267.5" stroke="#2B5CE6" stroke-width="1.8"/><polygon points="1050,272 1046.425,266.5 1053.575,266.5" fill="#2B5CE6"/>
+<rect x="918" y="272" width="264" height="360" rx="12" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
+<rect x="918" y="272" width="264" height="46" rx="12" fill="#2B5CE6"/>
+<rect x="918" y="302" width="264" height="16" fill="#2B5CE6"/>
+<text x="1050" y="301" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">死因 4 · 架构耦合拖慢迭代</text>
+<rect x="932" y="340" width="236" height="112" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="932" y="340" width="5" height="112" rx="2.5" fill="#2B5CE6"/>
+<text x="946" y="364" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">早期预警信号</text>
+<text x="946" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">信号：发版频率从周更变月更</text>
+<rect x="932" y="474" width="236" height="134" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="932" y="474" width="5" height="134" rx="2.5" fill="#0F8A6C"/>
+<text x="946" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">事前拆雷动作</text>
+<text x="946" y="518" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">拆雷：按 Pace Layering 切边界</text>
+<text x="946" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">责任人：实名 Owner</text>
+<line x1="1340" y1="242" x2="1340" y2="267.5" stroke="#0F8A6C" stroke-width="1.8"/><polygon points="1340,272 1336.425,266.5 1343.575,266.5" fill="#0F8A6C"/>
+<rect x="1208" y="272" width="264" height="360" rx="12" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
+<rect x="1208" y="272" width="264" height="46" rx="12" fill="#0F8A6C"/>
+<rect x="1208" y="302" width="264" height="16" fill="#0F8A6C"/>
+<text x="1340" y="301" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">死因 5 · 关键骨干流失断档</text>
+<rect x="1222" y="340" width="236" height="112" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1222" y="340" width="5" height="112" rx="2.5" fill="#0F8A6C"/>
+<text x="1236" y="364" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">早期预警信号</text>
+<text x="1236" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">信号：核心模块只有 1 人懂</text>
+<rect x="1222" y="474" width="236" height="134" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="1222" y="474" width="5" height="134" rx="2.5" fill="#0F8A6C"/>
+<text x="1236" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">事前拆雷动作</text>
+<text x="1236" y="518" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">拆雷：强制 Pair+活文档备份</text>
+<text x="1236" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">责任人：实名 Owner</text>
+<rect x="48" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">研究依据</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Pre-Mortem 预测准确率 +30%</text>
+<rect x="530" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="530" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="544" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">心理安全</text>
+<text x="544" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">让内向专家敢提前说真话</text>
+<rect x="1012" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1012" y="690" width="4" height="74" rx="2" fill="#B87314"/>
+<text x="1026" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">使用时机</text>
+<text x="1026" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">重大立项 / 融资前 / 大迁库前</text>
+</svg>

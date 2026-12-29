@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《系统之美》延迟效应与系统振荡波形图（Flow · 时序演化）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">同样的负反馈调节回路，仅因为“反馈延迟 ||”不同，就会演化出平稳收敛、超调震荡甚至失控崩溃</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · 系统之美 3/4</text>
+<rect x="52" y="148" width="414" height="496" rx="12" fill="#FAFAF9" stroke="#9AD6C5" stroke-width="1.5"/>
+<rect x="52" y="148" width="414" height="52" rx="12" fill="#ECF7F4"/>
+<rect x="52" y="180" width="414" height="20" fill="#ECF7F4"/>
+<text x="72" y="178" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#0F8A6C">A. 短延迟 · 平稳收敛</text>
+<text x="72" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">例：秒级自动扩缩容 / 实时指标告警</text>
+<rect x="78" y="252" width="362" height="310" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<line x1="78" y1="422.5" x2="440" y2="422.5" stroke="#475569" stroke-width="1.4" stroke-dasharray="6,4"/>
+<text x="434" y="416.5" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280" text-anchor="end">目标水位</text>
+<polyline points="78.0,298.5 121.4,400.8 164.9,438.0 215.6,410.1 277.1,422.5 349.5,422.5 440.0,422.5" fill="none" stroke="#0F8A6C" stroke-width="3.2" stroke-linejoin="round"/>
+<rect x="72" y="582" width="374" height="42" rx="8" fill="#ECF7F4"/>
+<text x="259.0" y="608" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">结果：迅速贴合目标线，成本与稳定性双优</text>
+<rect x="493" y="148" width="414" height="496" rx="12" fill="#FAFAF9" stroke="#EED09D" stroke-width="1.5"/>
+<rect x="493" y="148" width="414" height="52" rx="12" fill="#FEF7EB"/>
+<rect x="493" y="180" width="414" height="20" fill="#FEF7EB"/>
+<text x="513" y="178" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#B87314">B. 中延迟 · 阻尼振荡</text>
+<text x="513" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">例：季度招聘补人 / 供应链补货</text>
+<rect x="519" y="252" width="362" height="310" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<line x1="519" y1="422.5" x2="881" y2="422.5" stroke="#475569" stroke-width="1.4" stroke-dasharray="6,4"/>
+<text x="875" y="416.5" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280" text-anchor="end">目标水位</text>
+<polyline points="519.0,298.5 573.3,462.8 620.4,506.2 681.9,351.2 743.4,456.6 801.4,400.8 881.0,425.6" fill="none" stroke="#B87314" stroke-width="3.2" stroke-linejoin="round"/>
+<rect x="513" y="582" width="374" height="42" rx="8" fill="#FEF7EB"/>
+<text x="700.0" y="608" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#B87314" text-anchor="middle">结果：反复超调（招多裁少/库存过山车）</text>
+<rect x="934" y="148" width="414" height="496" rx="12" fill="#FAFAF9" stroke="#F2B6AD" stroke-width="1.5"/>
+<rect x="934" y="148" width="414" height="52" rx="12" fill="#FDF2F0"/>
+<rect x="934" y="180" width="414" height="20" fill="#FDF2F0"/>
+<text x="954" y="178" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#D9533F">C. 长延迟 · 剧烈发散</text>
+<text x="954" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">例：年度绩效考核 / 缺失测试的技术债</text>
+<rect x="960" y="252" width="362" height="310" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<line x1="960" y1="422.5" x2="1322" y2="422.5" stroke="#475569" stroke-width="1.4" stroke-dasharray="6,4"/>
+<text x="1316" y="416.5" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280" text-anchor="end">目标水位</text>
+<polyline points="960.0,329.5 1025.2,407.0 1086.7,289.2 1148.2,518.6 1213.4,264.4 1278.6,543.4 1322.0,270.6" fill="none" stroke="#D9533F" stroke-width="3.2" stroke-linejoin="round"/>
+<rect x="954" y="582" width="374" height="42" rx="8" fill="#FDF2F0"/>
+<text x="1141.0" y="608" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F" text-anchor="middle">结果：越用力纠偏越失控，最终引发系统崩盘</text>
+<rect x="52" y="680" width="1296" height="84" rx="12" fill="#0B1554"/>
+<text x="700" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">工程解药：当反馈延迟无法缩短时，必须主动“降低单次纠偏幅度”（阻尼控制 / 渐进灰度 / 双周复盘）</text>
+<text x="700" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#93C5FD" text-anchor="middle">切忌“猛打方向盘”——在长延迟系统里，过度反应本身就是最大振荡源。</text>
+</svg>

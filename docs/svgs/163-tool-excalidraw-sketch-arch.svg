@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 860" width="1520" height="860">
+<rect x="0" y="0" width="1520" height="860" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="828" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">Excalidraw 手绘风技术图 + AI 流式 JSON 画图管线</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">蒸馏自腾讯云 AI+Excalidraw 实践：6 大图元原语 · 粗手绘边框 · 流式 Brace-Depth JSON 实时渲染</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">COMMUNITY TOOL · #163</text>
+<rect x="44" y="132" width="1432" height="330" rx="14" fill="#FFFDF7" stroke="#E5DEC9" stroke-width="1.6"/>
+<text x="72" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#0F172A">A. 流式自然语言 → Excalidraw 画板架构（无 Markdown 围栏实时解析）</text>
+<rect x="79" y="206" width="290" height="148" rx="14" fill="#1971C2"/>
+<rect x="76" y="203" width="290" height="148" rx="14" fill="#E7F5FF" stroke="#1E1E1E" stroke-width="2.2"/>
+<text x="221" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#1E1E1E" text-anchor="middle">1. 用户自然语言输入</text>
+<text x="221" y="286" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#495057" text-anchor="middle">“画 Redis 单线程模型”</text>
+<rect x="112" y="308" width="218" height="28" rx="14" fill="#FFFFFF" stroke="#1971C2" stroke-width="1.3"/>
+<text x="221" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#1971C2" text-anchor="middle">Prompt 约束：禁输出 ```</text>
+<line x1="370" y1="277" x2="407" y2="277" stroke="#1E1E1E" stroke-width="2.4"/><polygon points="414,277 406,271.8 406,282.2" fill="#1E1E1E"/>
+<rect x="419" y="206" width="290" height="148" rx="14" fill="#D9480F"/>
+<rect x="416" y="203" width="290" height="148" rx="14" fill="#FFF4E6" stroke="#1E1E1E" stroke-width="2.2"/>
+<text x="561" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#1E1E1E" text-anchor="middle">2. LLM 流式吐出 JSON</text>
+<text x="561" y="286" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#495057" text-anchor="middle">{&quot;type&quot;:&quot;rectangle&quot;,...}</text>
+<rect x="452" y="308" width="218" height="28" rx="14" fill="#FFFFFF" stroke="#D9480F" stroke-width="1.3"/>
+<text x="561" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#D9480F" text-anchor="middle">逐对象流式输出</text>
+<line x1="710" y1="277" x2="747" y2="277" stroke="#1E1E1E" stroke-width="2.4"/><polygon points="754,277 746,271.8 746,282.2" fill="#1E1E1E"/>
+<rect x="759" y="206" width="290" height="148" rx="14" fill="#2B8A3E"/>
+<rect x="756" y="203" width="290" height="148" rx="14" fill="#EBFBEE" stroke="#1E1E1E" stroke-width="2.2"/>
+<text x="901" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#1E1E1E" text-anchor="middle">3. Brace-Depth Parser</text>
+<text x="901" y="286" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#495057" text-anchor="middle">括号深度栈实时切分</text>
+<rect x="792" y="308" width="218" height="28" rx="14" fill="#FFFFFF" stroke="#2B8A3E" stroke-width="1.3"/>
+<text x="901" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#2B8A3E" text-anchor="middle">补全默认值 / 宽高计算</text>
+<line x1="1050" y1="277" x2="1087" y2="277" stroke="#1E1E1E" stroke-width="2.4"/><polygon points="1094,277 1086,271.8 1086,282.2" fill="#1E1E1E"/>
+<rect x="1099" y="206" width="290" height="148" rx="14" fill="#6741D9"/>
+<rect x="1096" y="203" width="290" height="148" rx="14" fill="#F3F0FF" stroke="#1E1E1E" stroke-width="2.2"/>
+<text x="1241" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#1E1E1E" text-anchor="middle">4. Excalidraw Canvas</text>
+<text x="1241" y="286" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#495057" text-anchor="middle">roughness=1 · 随机 seed</text>
+<rect x="1132" y="308" width="218" height="28" rx="14" fill="#FFFFFF" stroke="#6741D9" stroke-width="1.3"/>
+<text x="1241" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6741D9" text-anchor="middle">双端文字绑定实时上屏</text>
+<text x="72" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#5C5F66">工程关键：中文字符宽于英文，自动计算 textWidth 避免文字溢出边框；实时解析需容忍半截 JSON 字符串。</text>
+<rect x="44" y="486" width="1432" height="330" rx="14" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="72" y="522" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#0F172A">B. Excalidraw 6 大核心图元原语（JSON Element Types）与视觉默认值</text>
+<rect x="76" y="548" width="206" height="162" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="128" y="576" width="102" height="58" rx="8" fill="#A5D8FF" stroke="#1E1E1E" stroke-width="2.2"/>
+<text x="179" y="668" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">rectangle</text>
+<text x="179" y="692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">模块 / 服务节点</text>
+<rect x="306" y="548" width="206" height="162" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<ellipse cx="409" cy="605" rx="54" ry="30" fill="#B2F2BB" stroke="#1E1E1E" stroke-width="2.2"/>
+<text x="409" y="668" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">ellipse</text>
+<text x="409" y="692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">起止 / 角色 / 数据库</text>
+<rect x="536" y="548" width="206" height="162" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<polygon points="639,568 692,605 639,642 586,605" fill="#FFEC99" stroke="#1E1E1E" stroke-width="2.2"/>
+<text x="639" y="668" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">diamond</text>
+<text x="639" y="692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">条件分支 / 网关判断</text>
+<rect x="766" y="548" width="206" height="162" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<text x="869" y="614" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#1E1E1E" text-anchor="middle">Abc 中文</text>
+<text x="869" y="668" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">text</text>
+<text x="869" y="692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">中文标注 / 标题注释</text>
+<rect x="996" y="548" width="206" height="162" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<line x1="1038" y1="605" x2="1152" y2="605" stroke="#E03131" stroke-width="2.8"/><polygon points="1160,605 1151,599.15 1151,610.85" fill="#E03131"/>
+<text x="1099" y="668" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">arrow</text>
+<text x="1099" y="692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">相对坐标连线与绑定</text>
+<rect x="1226" y="548" width="206" height="162" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<line x1="1268" y1="605" x2="1390" y2="605" stroke="#7048E8" stroke-width="2.8" stroke-dasharray="8,5"/>
+<text x="1329" y="668" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="middle">line</text>
+<text x="1329" y="692" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">分隔线 / 虚线边界</text>
+<rect x="76" y="732" width="1356" height="58" rx="10" fill="#0F172A"/>
+<text x="754" y="767" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle">默认视觉签名：strokeColor=&quot;#1e1e1e&quot;  ·  strokeWidth=2  ·  roughness=1 (手绘抖动)  ·  fillStyle=&quot;solid&quot;  ·  Keynote 草图替代：羊皮纸底色 + 手札体</text>
+</svg>

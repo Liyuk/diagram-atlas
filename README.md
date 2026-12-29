@@ -1,0 +1,123 @@
+<p align="center">
+  <img src="assets/logo-atlas.svg" width="64" height="64" alt="DiagramAtlas Logo"/>
+</p>
+
+<h1 align="center">DiagramAtlas</h1>
+
+<p align="center">
+  <strong>146 curated S+A pure SVG diagrams, 24 Okabe-Ito academic paper figures, 5 Big-Tech visual paradigms, 10 live Design Systems, and a Zero-MCP Agent Skill.</strong>
+</p>
+
+<p align="center">
+  <b>English</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.es.md">Español</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/SVGs-146%20S%2BA%20(234%20Archive)-10B981.svg" alt="146 S+A Pure SVGs"/>
+  <img src="https://img.shields.io/badge/Academic-24%20Okabe--Ito%20Figs-0072B2.svg" alt="24 Academic Figures"/>
+  <img src="https://img.shields.io/badge/Design%20Systems-10%20Live%20Themes-6366F1.svg" alt="10 Design Systems"/>
+  <img src="https://img.shields.io/badge/Agent-Zero--MCP%20Skill-F59E0B.svg" alt="Zero-MCP Skill"/>
+  <a href="https://liyuk.github.io/diagram-atlas/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2563EB.svg" alt="Live Demo"/></a>
+</p>
+
+---
+
+## Visual Showcase
+
+| Strategy House (`#001`) | Multi-Agent × MCP (`#168`) | Red-Team Attack Tree (`#196`) |
+| :---: | :---: | :---: |
+| <img src="docs/svgs/01-strategic-house.svg" width="280" alt="Strategy House"/> | <img src="docs/svgs/168-ai-multi-agent-context-mcp.svg" width="280" alt="Multi-Agent MCP"/> | <img src="docs/svgs/196-lens-redteam-attack-tree.svg" width="280" alt="Red-Team Attack Tree"/> |
+| **Paper Method Overview (`#206`)** | **Anthropic Warm Sand (`#230`)** | **Apple Bento Grid (`#231`)** |
+| <img src="docs/svgs/206-paper-method-overview.svg" width="280" alt="Method Overview"/> | <img src="docs/svgs/230-lab-anthropic-agent-patterns.svg" width="280" alt="Anthropic Patterns"/> | <img src="docs/svgs/231-lab-apple-bento-architecture.svg" width="280" alt="Apple Bento"/> |
+
+---
+
+## Why DiagramAtlas?
+
+- **Zero-MCP Agent Skill (`SKILL.md`)** — No daemon server, no ports, no OAuth. Drop the skill into Claude Code, Cursor, Codex, or Antigravity and let your agent read `SKILL.md` + 146 SVG skeletons directly.
+- **10 Live Design Systems** — Re-theme all 146 diagrams in the browser (including **Apple Bento** `rx=14`, **Anthropic Sand**, **OpenAI Teal**, **Sketch**, **Editorial**, and **Mermaid**), with **Clean SVG**, **2x PNG**, and **shareable permalink** export.
+- **3-Axis Orthogonal Taxonomy** — `5 Domain × 4 Structure × 7 Style` covering executive strategy, cloud/SRE architecture, AI/LLM stacks, org/management, and **24 cross-disciplinary Okabe-Ito paper figures** (`#206–#229`).
+- **5 Big-Tech Lab Visual Paradigms** — Reference-grade layouts & tokens inspired by **Anthropic** (`#230`), **Apple Bento** (`#231`), **Google DeepMind** (`#232`), **OpenAI Research** (`#233`), and **Meta / PyTorch** (`#234`).
+- **Evergreen Live Sync Pipeline** — Zero-dependency Python stdlib CLI (`pipeline/run_pipeline.py`) with PII/secret redaction, SHA-256 `source_hash` idempotent skipping, and automated QA gating (`scripts/svg_qa_check.py`).
+- **100% Editable SVG & Feishu Compatible** — Hard-gated against `<filter>`, `<clipPath>`, `opacity`, and `<foreignObject>` on export so diagrams import cleanly into Feishu Whiteboard, Figma, Notion, and Overleaf.
+
+---
+
+## Unified Library Counts
+
+| Collection | Count | Notes |
+| --- | ---: | --- |
+| **Curated S+A Pure SVGs** | **146** | `99` S-Tier core skeletons + `47` A-Tier high-frequency variants |
+| **Full Local Archive** | **234** | Includes `88` archived/legacy SVG, Mermaid & PlantUML sources |
+| **Academic Paper Suite** | **24** | `#206–#229`, Okabe-Ito colorblind-safe on pure `#FFFFFF` canvas |
+| **Big-Tech Lab Paradigms** | **5** | Anthropic (`#230`), **Apple Bento** (`#231`), DeepMind (`#232`), OpenAI (`#233`), Meta (`#234`) |
+| **Golden QA Templates** | **30** | Verified `0 hard fails, 0 overflow warnings` |
+
+---
+
+## 30-Second Quick Start (Zero-MCP Skill)
+
+```bash
+# 1. Clone DiagramAtlas
+git clone https://github.com/liyuk/diagram-atlas.git
+cd diagram-atlas
+
+# 2. Install the Zero-MCP Agent Skill (Claude Code / Antigravity / Codex)
+mkdir -p ~/.agents/skills
+cp -r skills/feishu-diagram-studio ~/.agents/skills/
+
+# 3. Preview the web studio locally (zero external CDNs)
+python3 -m http.server -d docs 8765
+# Open http://127.0.0.1:8765
+```
+
+### Run the 3-Stage Live Sync Pipeline (Zero External Python Deps)
+
+```bash
+# Single run: Markdown -> Redacted DiagramIR -> Clean QA-gated SVG
+python3 pipeline/run_pipeline.py \
+  --input examples/sample_input_prd.md \
+  --mode once \
+  --theme apple \
+  --sink svg-file \
+  --out /tmp/da_demo
+
+# Emit cron / GitHub Actions schedule config
+python3 pipeline/run_pipeline.py --input docs/arch.md --mode schedule --emit-cron
+
+# Optional: push directly to Feishu Whiteboard (requires lark-cli)
+python3 pipeline/run_pipeline.py --input docs/arch.md --mode once --sink feishu-whiteboard --token <TOKEN>
+
+# Validate all 234 sources & run Golden 30 QA + integrity suite
+python3 sync_to_feishu.py --validate
+python3 scripts/svg_qa_check.py
+python3 -m unittest tests/test_kit_integrity.py -v
+```
+
+> **Note on MCP:** DiagramAtlas is **Skill-first / Zero-MCP** by default. An optional zero-dependency stdio server (`mcp_server.py`) is included solely for sandboxed MCP-only clients that cannot read local files directly.
+
+---
+
+## Big-Tech Visual Paradigms (5 Labs)
+
+| Lab | Template | Visual Signature |
+| --- | :---: | --- |
+| **Anthropic** | `#230` | Warm sand canvas `#FAF7F2`, terracotta accent `#C96442`, 1:1 code-pattern mapping |
+| **Apple Bento** | `#231` | `#F5F5F7` canvas, strict 12-col grid, `14px` hardware-grade rounded corners, SF Pro typography |
+| **Google DeepMind** | `#232` | Color-family grouping (Encoder / Dynamics / Environment) + closed feedback loop |
+| **OpenAI Research** | `#233` | 92% high-contrast monochrome + 8% `#10A37F` teal focus on core loop |
+| **Meta / PyTorch** | `#234` | High-density compute topology with explicit SW/HW boundary line |
+
+---
+
+## Privacy & Security
+
+- Zero private Feishu document URLs in any public repo file or web bundle.
+- Zero external CDNs in `docs/index.html` — works completely offline.
+- Built-in redaction for emails, phone numbers, AWS/Alibaba AK, `sk-` keys, GitHub PATs (`ghp_`/`github_pat_`), Bearer tokens, private keys, and `password=`/`secret=` fields.
+- See [SECURITY.md](SECURITY.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+Copyright (c) 2026 DiagramAtlas Contributors. Released under the [MIT License](LICENSE).

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《魅力质量理论》Kano 需求二维曲线坐标图（Kano Model）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">狩野纪昭经典需求分类模型 · 用“功能实现度 × 用户满意度”二维曲线决定研发投入优先级与时间衰减</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍蒸馏 · 6/6</text>
+<rect x="124" y="158" width="760" height="520" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.4"/>
+<line x1="124" y1="418.0" x2="891" y2="418.0" stroke="#111827" stroke-width="2.0"/><polygon points="898,418.0 890,412.8 890,423.2" fill="#111827"/>
+<line x1="504.0" y1="678" x2="504.0" y2="151" stroke="#111827" stroke-width="2.0"/><polygon points="504.0,144 498.8,152 509.2,152" fill="#111827"/>
+<text x="516.0" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">非常满意（Delighted）</text>
+<text x="516.0" y="698" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280">非常不满（Frustrated）</text>
+<text x="132" y="408.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">完全缺失</text>
+<text x="874" y="408.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="end">极其完备（实现度 →）</text>
+<line x1="180" y1="634" x2="828" y2="202" stroke="#0F8A6C" stroke-width="3.2" stroke-linecap="round"/>
+<rect x="524.0" y="256.0" width="144" height="26" rx="13" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.2"/>
+<text x="596.0" y="273.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">期望型 Performance</text>
+<path d="M 180 408.0 C 464.0 404.0, 564.0 382.0, 796 196" fill="none" stroke="#2B5CE6" stroke-width="3.4" stroke-linecap="round"/>
+<rect x="228" y="364.0" width="134" height="26" rx="13" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.2"/>
+<text x="295" y="381.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">兴奋型 Delighter</text>
+<path d="M 216 640 C 384.0 498.0, 544.0 442.0, 828 434.0" fill="none" stroke="#D9533F" stroke-width="3.4" stroke-linecap="round"/>
+<rect x="668" y="450.0" width="134" height="26" rx="13" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.2"/>
+<text x="735" y="467.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F" text-anchor="middle">基本型 Must-Be</text>
+<line x1="736" y1="252" x2="736" y2="416.0" stroke="#6D4DC4" stroke-width="2" stroke-dasharray="5,3"/>
+<line x1="736" y1="400.0" x2="736" y2="420.5" stroke="#6D4DC4" stroke-width="2"/><polygon points="736,426.0 731.775,419.5 740.225,419.5" fill="#6D4DC4"/>
+<rect x="636" y="328.0" width="92" height="22" rx="11" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1"/>
+<text x="682" y="343.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#6D4DC4" text-anchor="middle">时间衰减 ↓</text>
+<text x="936" y="182" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827">研发投入优先级与案例</text>
+<rect x="936" y="212" width="412" height="136" rx="12" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.5"/>
+<rect x="936" y="212" width="6" height="136" rx="3" fill="#D9533F"/>
+<text x="960" y="248" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">P0 · 基本型 Must-Be（先守底线）</text>
+<text x="960" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#111827">没有则极度不满，做好了也不加分</text>
+<rect x="960" y="298" width="364" height="32" rx="6" fill="#FDF2F0"/>
+<text x="974" y="319" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">例：支付稳定性、账号安全、基础权限</text>
+<rect x="936" y="372" width="412" height="136" rx="12" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.5"/>
+<rect x="936" y="372" width="6" height="136" rx="3" fill="#0F8A6C"/>
+<text x="960" y="408" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C">P1 · 期望型 Performance（拼核心）</text>
+<text x="960" y="440" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#111827">实现程度与满意度线性正相关</text>
+<rect x="960" y="458" width="364" height="32" rx="6" fill="#ECF7F4"/>
+<text x="974" y="479" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">例：页面秒开率、搜索准确率、报价透明度</text>
+<rect x="936" y="532" width="412" height="136" rx="12" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.5"/>
+<rect x="936" y="532" width="6" height="136" rx="3" fill="#2B5CE6"/>
+<text x="960" y="568" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6">P2 · 兴奋型 Delighter（造惊喜）</text>
+<text x="960" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#111827">没有也不扣分，一有就惊艳拉口碑</text>
+<rect x="960" y="618" width="364" height="32" rx="6" fill="#EEF2FF"/>
+<text x="974" y="639" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">例：AI 一键总结、免填表单、智能预测</text>
+<rect x="52" y="726" width="1296" height="48" rx="10" fill="#F4F5F7"/>
+<text x="700" y="755" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#4B5563" text-anchor="middle">动态规律：今天的“兴奋型”（如 AI 辅助）会在 1–2 年内随市场普及衰减为“期望型”乃至“基本型”，需每半年重新校准需求池。</text>
+</svg>

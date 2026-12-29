@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800">
+<defs>
+<marker id="arr-slate" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#475569"/></marker>
+<marker id="arr-indigo" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2B5CE6"/></marker>
+<marker id="arr-teal" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#0F8A6C"/></marker>
+<marker id="arr-coral" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#D9533F"/></marker>
+<marker id="arr-amber" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#B87314"/></marker>
+<marker id="arr-plum" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#6D4DC4"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="800" fill="#FAFAF9"/>
+<rect x="0" y="0" width="1400" height="6" fill="#0F172A"/>
+<text x="40" y="46" font-size="22" font-weight="700" fill="#111827">大模型端到端训练全景架构（LLM Training Pipeline）</text>
+<text x="40" y="72" font-size="13" fill="#4B5563">从语料清洗与 MoE 预训练，到 SFT、RLHF/GRPO 后训练及发布安全门禁的完整工程链路</text>
+<line x1="40" y1="86" x2="1360" y2="86" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="40" y="108" width="246" height="528" rx="10" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.5"/>
+<rect x="40" y="108" width="246" height="6" rx="3" fill="#B87314"/>
+<rect x="56" y="126" width="72" height="22" rx="11.0" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
+<text x="92.0" y="141.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#B87314">Phase 1</text>
+<text x="56" y="170.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#111827">数据策展与分词</text>
+<text x="56" y="190.0" text-anchor="start" font-size="11" fill="#6B7280">Data &amp; Tokenization</text>
+<rect x="54" y="212" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="163.0" y="236.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">多源语料采集</text>
+<text x="163.0" y="260.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Web / Code / Docs / 合成数据</text>
+<line x1="163.0" y1="281" x2="163.0" y2="294" stroke="#B87314" stroke-width="1.3" marker-end="url(#arr-amber)"/>
+<rect x="54" y="296" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="163.0" y="320.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">去重与清洗</text>
+<text x="163.0" y="344.0" text-anchor="middle" font-size="10.4" fill="#4B5563">MinHash LSH · 启发式过滤</text>
+<line x1="163.0" y1="365" x2="163.0" y2="378" stroke="#B87314" stroke-width="1.3" marker-end="url(#arr-amber)"/>
+<rect x="54" y="380" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="163.0" y="404.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">质量与安全过滤</text>
+<text x="163.0" y="428.0" text-anchor="middle" font-size="10.4" fill="#4B5563">质量打分 · 毒性与 PII 脱敏</text>
+<line x1="163.0" y1="449" x2="163.0" y2="462" stroke="#B87314" stroke-width="1.3" marker-end="url(#arr-amber)"/>
+<rect x="54" y="464" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="163.0" y="488.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">课程配比混合</text>
+<text x="163.0" y="505.5" text-anchor="middle" font-size="10.4" fill="#4B5563">60% Web · 20% Code</text>
+<text x="163.0" y="518.5" text-anchor="middle" font-size="10.4" fill="#4B5563">12% Math · 8% Long-Ctx</text>
+<line x1="163.0" y1="533" x2="163.0" y2="546" stroke="#B87314" stroke-width="1.3" marker-end="url(#arr-amber)"/>
+<rect x="54" y="548" width="218" height="68" rx="7" fill="#FEF7EB" stroke="#B87314" stroke-width="1.5"/>
+<text x="163.0" y="572.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#B87314">BPE Tokenizer</text>
+<text x="163.0" y="596.0" text-anchor="middle" font-size="10.4" fill="#4B5563">128K 词表 · 多语种高压缩</text>
+<line x1="288" y1="162" x2="306" y2="162" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="308" y="108" width="246" height="528" rx="10" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.5"/>
+<rect x="308" y="108" width="246" height="6" rx="3" fill="#2B5CE6"/>
+<rect x="324" y="126" width="72" height="22" rx="11.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
+<text x="360.0" y="141.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2B5CE6">Phase 2</text>
+<text x="324" y="170.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#111827">MoE 预训练</text>
+<text x="324" y="190.0" text-anchor="start" font-size="11" fill="#6B7280">Pre-Training</text>
+<rect x="322" y="212" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="431.0" y="236.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">Sparse MoE 架构</text>
+<text x="431.0" y="253.5" text-anchor="middle" font-size="10.4" fill="#4B5563">671B 总参 / 37B 激活</text>
+<text x="431.0" y="266.5" text-anchor="middle" font-size="10.4" fill="#4B5563">Top-K 专家路由负载均衡</text>
+<line x1="431.0" y1="281" x2="431.0" y2="294" stroke="#2B5CE6" stroke-width="1.3" marker-end="url(#arr-indigo)"/>
+<rect x="322" y="296" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="431.0" y="320.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">3D 并行训练</text>
+<text x="431.0" y="337.5" text-anchor="middle" font-size="10.4" fill="#4B5563">TP × PP × EP + ZeRO-3</text>
+<text x="431.0" y="350.5" text-anchor="middle" font-size="10.4" fill="#4B5563">万卡级通信重叠优化</text>
+<line x1="431.0" y1="365" x2="431.0" y2="378" stroke="#2B5CE6" stroke-width="1.3" marker-end="url(#arr-indigo)"/>
+<rect x="322" y="380" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="431.0" y="404.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">FP8 混合精度</text>
+<text x="431.0" y="421.5" text-anchor="middle" font-size="10.4" fill="#4B5563">FlashAttention-3 算子</text>
+<text x="431.0" y="434.5" text-anchor="middle" font-size="10.4" fill="#4B5563">显存与吞吐双倍提升</text>
+<line x1="431.0" y1="449" x2="431.0" y2="462" stroke="#2B5CE6" stroke-width="1.3" marker-end="url(#arr-indigo)"/>
+<rect x="322" y="464" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="431.0" y="488.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">退火与长上下文</text>
+<text x="431.0" y="505.5" text-anchor="middle" font-size="10.4" fill="#4B5563">Annealing 高质语料收敛</text>
+<text x="431.0" y="518.5" text-anchor="middle" font-size="10.4" fill="#4B5563">4K → 128K RoPE 扩展</text>
+<line x1="431.0" y1="533" x2="431.0" y2="546" stroke="#2B5CE6" stroke-width="1.3" marker-end="url(#arr-indigo)"/>
+<rect x="322" y="548" width="218" height="68" rx="7" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.5"/>
+<text x="431.0" y="572.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#2B5CE6">Base Checkpoint</text>
+<text x="431.0" y="596.0" text-anchor="middle" font-size="10.4" fill="#4B5563">基础世界知识与涌现能力</text>
+<line x1="556" y1="162" x2="574" y2="162" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="576" y="108" width="246" height="528" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.5"/>
+<rect x="576" y="108" width="246" height="6" rx="3" fill="#0F8A6C"/>
+<rect x="592" y="126" width="72" height="22" rx="11.0" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="628.0" y="141.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F8A6C">Phase 3</text>
+<text x="592" y="170.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#111827">监督微调 SFT</text>
+<text x="592" y="190.0" text-anchor="start" font-size="11" fill="#6B7280">Instruction Tuning</text>
+<rect x="590" y="212" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="699.0" y="236.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">指令与 CoT 配对</text>
+<text x="699.0" y="260.0" text-anchor="middle" font-size="10.4" fill="#4B5563">精标高质量推理轨迹</text>
+<line x1="699.0" y1="281" x2="699.0" y2="294" stroke="#0F8A6C" stroke-width="1.3" marker-end="url(#arr-teal)"/>
+<rect x="590" y="296" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="699.0" y="320.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">拒绝采样</text>
+<text x="699.0" y="344.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Rejection Sampling 优胜劣汰</text>
+<line x1="699.0" y1="365" x2="699.0" y2="378" stroke="#0F8A6C" stroke-width="1.3" marker-end="url(#arr-teal)"/>
+<rect x="590" y="380" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="699.0" y="404.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">Packing 打包</text>
+<text x="699.0" y="421.5" text-anchor="middle" font-size="10.4" fill="#4B5563">序列拼接 + 仅计算</text>
+<text x="699.0" y="434.5" text-anchor="middle" font-size="10.4" fill="#4B5563">Assistant Loss Mask</text>
+<line x1="699.0" y1="449" x2="699.0" y2="462" stroke="#0F8A6C" stroke-width="1.3" marker-end="url(#arr-teal)"/>
+<rect x="590" y="464" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="699.0" y="488.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">多轮对话对齐</text>
+<text x="699.0" y="512.0" text-anchor="middle" font-size="10.4" fill="#4B5563">工具调用与结构化输出</text>
+<line x1="699.0" y1="533" x2="699.0" y2="546" stroke="#0F8A6C" stroke-width="1.3" marker-end="url(#arr-teal)"/>
+<rect x="590" y="548" width="218" height="68" rx="7" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.5"/>
+<text x="699.0" y="572.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#0F8A6C">Instruct Model</text>
+<text x="699.0" y="596.0" text-anchor="middle" font-size="10.4" fill="#4B5563">具备指令遵循基础模型</text>
+<line x1="824" y1="162" x2="842" y2="162" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="844" y="108" width="246" height="528" rx="10" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.5"/>
+<rect x="844" y="108" width="246" height="6" rx="3" fill="#6D4DC4"/>
+<rect x="860" y="126" width="72" height="22" rx="11.0" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.1"/>
+<text x="896.0" y="141.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6D4DC4">Phase 4</text>
+<text x="860" y="170.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#111827">强化学习后训练</text>
+<text x="860" y="190.0" text-anchor="start" font-size="11" fill="#6B7280">RL Post-Training</text>
+<rect x="858" y="212" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="967.0" y="236.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">轨道 A: RLHF</text>
+<text x="967.0" y="253.5" text-anchor="middle" font-size="10.4" fill="#4B5563">偏好奖励模型 RM + PPO</text>
+<text x="967.0" y="266.5" text-anchor="middle" font-size="10.4" fill="#4B5563">对齐人类主观偏好</text>
+<line x1="967.0" y1="281" x2="967.0" y2="294" stroke="#6D4DC4" stroke-width="1.3" marker-end="url(#arr-plum)"/>
+<rect x="858" y="296" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="967.0" y="320.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">轨道 B: GRPO</text>
+<text x="967.0" y="337.5" text-anchor="middle" font-size="10.4" fill="#4B5563">可验证奖励（代码/数学</text>
+<text x="967.0" y="350.5" text-anchor="middle" font-size="10.4" fill="#4B5563">沙箱与规则校验器）</text>
+<line x1="967.0" y1="365" x2="967.0" y2="378" stroke="#6D4DC4" stroke-width="1.3" marker-end="url(#arr-plum)"/>
+<rect x="858" y="380" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="967.0" y="404.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">KL 散度约束</text>
+<text x="967.0" y="428.0" text-anchor="middle" font-size="10.4" fill="#4B5563">防止奖励劫持与灾难遗忘</text>
+<line x1="967.0" y1="449" x2="967.0" y2="462" stroke="#6D4DC4" stroke-width="1.3" marker-end="url(#arr-plum)"/>
+<rect x="858" y="464" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="967.0" y="488.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">迭代 DPO / 自博弈</text>
+<text x="967.0" y="512.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Self-Play 持续提升推理</text>
+<line x1="967.0" y1="533" x2="967.0" y2="546" stroke="#6D4DC4" stroke-width="1.3" marker-end="url(#arr-plum)"/>
+<rect x="858" y="548" width="218" height="68" rx="7" fill="#F3F0FC" stroke="#6D4DC4" stroke-width="1.5"/>
+<text x="967.0" y="572.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#6D4DC4">Aligned Checkpoint</text>
+<text x="967.0" y="596.0" text-anchor="middle" font-size="10.4" fill="#4B5563">强推理 + 稳偏好候选模型</text>
+<line x1="1092" y1="162" x2="1110" y2="162" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="1112" y="108" width="246" height="528" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.5"/>
+<rect x="1112" y="108" width="246" height="6" rx="3" fill="#D9533F"/>
+<rect x="1128" y="126" width="72" height="22" rx="11.0" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.1"/>
+<text x="1164.0" y="141.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#D9533F">Phase 5</text>
+<text x="1128" y="170.0" text-anchor="start" font-size="14.5" font-weight="700" fill="#111827">评测与安全门禁</text>
+<text x="1128" y="190.0" text-anchor="start" font-size="11" fill="#6B7280">Eval &amp; Release Gate</text>
+<rect x="1126" y="212" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1235.0" y="236.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">能力基准评测</text>
+<text x="1235.0" y="253.5" text-anchor="middle" font-size="10.4" fill="#4B5563">MMLU-Pro · SWE-bench</text>
+<text x="1235.0" y="266.5" text-anchor="middle" font-size="10.4" fill="#4B5563">GPQA · 私有业务集</text>
+<line x1="1235.0" y1="281" x2="1235.0" y2="294" stroke="#D9533F" stroke-width="1.3" marker-end="url(#arr-coral)"/>
+<rect x="1126" y="296" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1235.0" y="320.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">红队对抗测试</text>
+<text x="1235.0" y="337.5" text-anchor="middle" font-size="10.4" fill="#4B5563">越狱攻击 / 间接注入</text>
+<text x="1235.0" y="350.5" text-anchor="middle" font-size="10.4" fill="#4B5563">边界诱导探测</text>
+<line x1="1235.0" y1="365" x2="1235.0" y2="378" stroke="#D9533F" stroke-width="1.3" marker-end="url(#arr-coral)"/>
+<rect x="1126" y="380" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1235.0" y="404.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">偏见与拒答校准</text>
+<text x="1235.0" y="428.0" text-anchor="middle" font-size="10.4" fill="#4B5563">过度拒答率 vs 有害漏检</text>
+<line x1="1235.0" y1="449" x2="1235.0" y2="462" stroke="#D9533F" stroke-width="1.3" marker-end="url(#arr-coral)"/>
+<rect x="1126" y="464" width="218" height="68" rx="7" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1235.0" y="488.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#111827">回归对比报告</text>
+<text x="1235.0" y="512.0" text-anchor="middle" font-size="10.4" fill="#4B5563">相比上代基准零显著退化</text>
+<line x1="1235.0" y1="533" x2="1235.0" y2="546" stroke="#D9533F" stroke-width="1.3" marker-end="url(#arr-coral)"/>
+<rect x="1126" y="548" width="218" height="68" rx="7" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.5"/>
+<text x="1235.0" y="572.0" text-anchor="middle" font-size="12.2" font-weight="700" fill="#D9533F">发布 / 回滚门禁</text>
+<text x="1235.0" y="596.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Sign-Off 准入推理集群</text>
+<rect x="40" y="658" width="1320" height="106" rx="10" fill="#0F172A" stroke="#0F172A" stroke-width="1"/>
+<text x="64" y="686.0" text-anchor="start" font-size="13" font-weight="700" fill="#FFFFFF">算力与分布式训练基础设施底座（Compute &amp; Distributed Training Infrastructure）</text>
+<rect x="64" y="702" width="304" height="46" rx="7" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+<text x="216.0" y="722.0" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">GPU 集群与互联</text>
+<text x="216.0" y="739.0" text-anchor="middle" font-size="10.6" fill="#CBD5E1">H100 / B200 · InfiniBand / NVLink</text>
+<rect x="386" y="702" width="304" height="46" rx="7" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+<text x="538.0" y="722.0" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">异步 Checkpoint</text>
+<text x="538.0" y="739.0" text-anchor="middle" font-size="10.6" fill="#CBD5E1">秒级快照持久化至对象存储</text>
+<rect x="708" y="702" width="304" height="46" rx="7" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+<text x="860.0" y="722.0" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">实验追踪与血缘</text>
+<text x="860.0" y="739.0" text-anchor="middle" font-size="10.6" fill="#CBD5E1">Loss 曲线 · 数据版本 · 超参 Lineage</text>
+<rect x="1030" y="702" width="304" height="46" rx="7" fill="#1E293B" stroke="#334155" stroke-width="1.2"/>
+<text x="1182.0" y="722.0" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">故障自愈与容错</text>
+<text x="1182.0" y="739.0" text-anchor="middle" font-size="10.6" fill="#CBD5E1">坏卡自动驱逐 · 无感断点续训</text>
+</svg>

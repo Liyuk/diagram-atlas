@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860">
+<rect x="0" y="0" width="1440" height="860" rx="16" fill="#FAFAF9"/>
+<rect x="18" y="18" width="1404" height="824" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<text x="52" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#111827">高并发搜索与信息流架构演进（Before → After 深度对照）</text>
+<text x="52" y="92" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#6B7280">从「单体全跨端渲染」升级为「原生容器 + 隔离动态卡片 + 边缘流式预取」混合架构</text>
+<rect x="1088" y="42" width="300" height="32" rx="16" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<text x="1238" y="63" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#2B5CE6" text-anchor="middle">架构演进对照 · 含迁移路径与 SLO 量化收益</text>
+<line x1="52" y1="112" x2="1388" y2="112" stroke="#DFE3EA" stroke-width="1"/>
+<rect x="52" y="134" width="430" height="502" rx="12" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.6"/>
+<rect x="52" y="134" width="430" height="44" rx="12" fill="#D9533F"/>
+<rect x="52" y="160" width="430" height="18" fill="#D9533F"/>
+<text x="267.0" y="162" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">BEFORE · 单体全跨端渲染（旧架构）</text>
+<rect x="74" y="198" width="386" height="68" rx="8" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="267.0" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">App 容器入口  →  单实例跨端引擎</text>
+<text x="267.0" y="247" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">串行初始化 · Bridge 通信阻塞 ~380ms</text>
+<line x1="267.0" y1="266" x2="267.0" y2="285" stroke="#D9533F" stroke-width="1.6"/><polygon points="267.0,290 263.1,284 270.9,284" fill="#D9533F"/>
+<rect x="74" y="290" width="386" height="106" rx="8" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.8"/>
+<text x="267.0" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">全量动态列表渲染（主线程争抢）</text>
+<text x="267.0" y="341" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">同步 Hydration + 图片解码争抢主线程</text>
+<rect x="106" y="356" width="150" height="26" rx="13" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.2"/>
+<text x="181" y="373" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F" text-anchor="middle">★ FMP 1,420ms</text>
+<rect x="276" y="356" width="150" height="26" rx="13" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.2"/>
+<text x="351" y="373" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F" text-anchor="middle">★ 滑动 42fps</text>
+<line x1="267.0" y1="396" x2="267.0" y2="415" stroke="#D9533F" stroke-width="1.6"/><polygon points="267.0,420 263.1,414 270.9,414" fill="#D9533F"/>
+<rect x="74" y="420" width="386" height="74" rx="8" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="267.0" y="448" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">直连单体聚合源站（无流式分块）</text>
+<text x="267.0" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">长尾 RT 980ms · 单卡片异常触发整页白屏</text>
+<rect x="74" y="512" width="386" height="104" rx="8" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.2" stroke-dasharray="5,3"/>
+<text x="90" y="537" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#D9533F">核心根因瓶颈</text>
+<text x="90" y="560" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">1. 渲染与容器强耦合，滚动掉帧不可局部优化</text>
+<text x="90" y="581" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">2. 无卡片级沙箱隔离，爆炸半径波及整页</text>
+<text x="90" y="602" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">3. 串行请求与全量水合，弱网首屏劣化严重</text>
+<text x="671.0" y="156" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">3 大演进跃迁动作</text>
+<line x1="486" y1="249.0" x2="518" y2="249.0" stroke="#2B5CE6" stroke-width="2"/><polygon points="524,249.0 517,244.45 517,253.55" fill="#2B5CE6"/>
+<rect x="526" y="192" width="290" height="114" rx="10" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.6"/>
+<rect x="526" y="192" width="5" height="114" rx="2.5" fill="#2B5CE6"/>
+<text x="673.0" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">跃迁 1 · 职责边界重切</text>
+<text x="673.0" y="254" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#111827" text-anchor="middle">原生接管骨架、导航与滚动容器</text>
+<text x="673.0" y="278" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">动态引擎下沉为微卡片槽位</text>
+<line x1="818" y1="249.0" x2="850" y2="249.0" stroke="#2B5CE6" stroke-width="2"/><polygon points="856,249.0 849,244.45 849,253.55" fill="#2B5CE6"/>
+<line x1="486" y1="395.0" x2="518" y2="395.0" stroke="#B87314" stroke-width="2"/><polygon points="524,395.0 517,390.45 517,399.55" fill="#B87314"/>
+<rect x="526" y="338" width="290" height="114" rx="10" fill="#FEF7EB" stroke="#B87314" stroke-width="1.6"/>
+<rect x="526" y="338" width="5" height="114" rx="2.5" fill="#B87314"/>
+<text x="673.0" y="370" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#B87314" text-anchor="middle">跃迁 2 · 边缘流式预取</text>
+<text x="673.0" y="400" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#111827" text-anchor="middle">Edge BFF 拆包 + Chunked 流式直出</text>
+<text x="673.0" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">离线包预热 + 首屏并行拉取</text>
+<line x1="818" y1="395.0" x2="850" y2="395.0" stroke="#B87314" stroke-width="2"/><polygon points="856,395.0 849,390.45 849,399.55" fill="#B87314"/>
+<line x1="486" y1="541.0" x2="518" y2="541.0" stroke="#0F8A6C" stroke-width="2"/><polygon points="524,541.0 517,536.45 517,545.55" fill="#0F8A6C"/>
+<rect x="526" y="484" width="290" height="114" rx="10" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.6"/>
+<rect x="526" y="484" width="5" height="114" rx="2.5" fill="#0F8A6C"/>
+<text x="673.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">跃迁 3 · 契约与熔断护栏</text>
+<text x="673.0" y="546" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#111827" text-anchor="middle">版本化 Schema 协议解耦双端</text>
+<text x="673.0" y="570" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">跨容器埋点对齐 + 卡片级降级</text>
+<line x1="818" y1="541.0" x2="850" y2="541.0" stroke="#0F8A6C" stroke-width="2"/><polygon points="856,541.0 849,536.45 849,545.55" fill="#0F8A6C"/>
+<rect x="860" y="134" width="528" height="502" rx="12" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.6"/>
+<rect x="860" y="134" width="528" height="44" rx="12" fill="#0F8A6C"/>
+<rect x="860" y="160" width="528" height="18" fill="#0F8A6C"/>
+<text x="1124.0" y="162" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">AFTER · 原生容器 + 动态卡片混合架构（目标架构）</text>
+<rect x="882" y="198" width="484" height="96" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
+<text x="1124.0" y="223" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">Native Shell 原生容器层</text>
+<rect x="896" y="236" width="144" height="46" rx="6" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="968.0" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">原生路由与预加载</text>
+<text x="968.0" y="273" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">零冷启阻塞</text>
+<rect x="1052" y="236" width="144" height="46" rx="6" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="1124.0" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">120Hz 列表复用池</text>
+<text x="1124.0" y="273" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">内存与帧率可控</text>
+<rect x="1208" y="236" width="144" height="46" rx="6" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="1280.0" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">统一埋点与性能 SDK</text>
+<text x="1280.0" y="273" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">跨容器口径对齐</text>
+<line x1="1124.0" y1="294" x2="1124.0" y2="313" stroke="#2B5CE6" stroke-width="1.6"/><polygon points="1124.0,318 1120.1,312 1127.9,312" fill="#2B5CE6"/>
+<rect x="882" y="318" width="484" height="150" rx="8" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
+<text x="1124.0" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">Hybrid Card Slot 隔离动态卡片层（热更免发版）</text>
+<rect x="896" y="360" width="144" height="94" rx="7" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.3"/>
+<text x="968.0" y="388" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">营销 / 广告卡</text>
+<text x="968.0" y="409" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">活动模板动态下发</text>
+<rect x="910" y="423" width="116" height="21" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1"/>
+<text x="968.0" y="437" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#B87314" text-anchor="middle">沙箱隔离 · 降级兜底</text>
+<rect x="1052" y="360" width="144" height="94" rx="7" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.3"/>
+<text x="1124.0" y="388" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">AI 摘要 / 问答卡</text>
+<text x="1124.0" y="409" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">流式输出与交互</text>
+<rect x="1066" y="423" width="116" height="21" rx="10" fill="#FFFFFF" stroke="#6D4DC4" stroke-width="1"/>
+<text x="1124.0" y="437" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#6D4DC4" text-anchor="middle">沙箱隔离 · 降级兜底</text>
+<rect x="1208" y="360" width="144" height="94" rx="7" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.3"/>
+<text x="1280.0" y="388" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">商业化异形卡</text>
+<text x="1280.0" y="409" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">多业务线按需插拔</text>
+<rect x="1222" y="423" width="116" height="21" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<text x="1280.0" y="437" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">沙箱隔离 · 降级兜底</text>
+<line x1="1124.0" y1="468" x2="1124.0" y2="487" stroke="#0F8A6C" stroke-width="1.6"/><polygon points="1124.0,492 1120.1,486 1127.9,486" fill="#0F8A6C"/>
+<rect x="882" y="492" width="484" height="124" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
+<text x="1124.0" y="518" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Edge Streaming BFF 边缘流式层</text>
+<rect x="896" y="534" width="144" height="64" rx="6" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
+<text x="968.0" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C" text-anchor="middle">首屏流式直出</text>
+<text x="968.0" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">Chunked 分块返回</text>
+<line x1="1040" y1="566" x2="1052" y2="566" stroke="#0F8A6C" stroke-width="1.5"/>
+<rect x="1052" y="534" width="144" height="64" rx="6" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
+<text x="1124.0" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C" text-anchor="middle">离线包预取缓存</text>
+<text x="1124.0" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">版本化命中率 &gt;92%</text>
+<line x1="1196" y1="566" x2="1208" y2="566" stroke="#0F8A6C" stroke-width="1.5"/>
+<rect x="1208" y="534" width="144" height="64" rx="6" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
+<text x="1280.0" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C" text-anchor="middle">空闲异步水合</text>
+<text x="1280.0" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">非关键卡延后加载</text>
+<rect x="52" y="660" width="316" height="96" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.5"/>
+<rect x="52" y="660" width="316" height="4" rx="2" fill="#0F8A6C"/>
+<text x="72" y="689" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#6B7280">首屏 FMP (P95)</text>
+<text x="72" y="719" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="19" font-weight="700" fill="#111827">1,420ms → 520ms</text>
+<rect x="72" y="728" width="122" height="20" rx="10" fill="#ECF7F4"/>
+<text x="133" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">↓ 63% 首屏耗时</text>
+<rect x="392" y="660" width="316" height="96" rx="10" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.5"/>
+<rect x="392" y="660" width="316" height="4" rx="2" fill="#2B5CE6"/>
+<text x="412" y="689" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#6B7280">列表滑动帧率</text>
+<text x="412" y="719" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="19" font-weight="700" fill="#111827">42 fps → 58.8 fps</text>
+<rect x="412" y="728" width="122" height="20" rx="10" fill="#EEF2FF"/>
+<text x="473" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">↑ 40% 流畅度</text>
+<rect x="732" y="660" width="316" height="96" rx="10" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.5"/>
+<rect x="732" y="660" width="316" height="4" rx="2" fill="#B87314"/>
+<text x="752" y="689" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#6B7280">动态卡片发版周期</text>
+<text x="752" y="719" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="19" font-weight="700" fill="#111827">14 天 → 2 小时</text>
+<rect x="752" y="728" width="122" height="20" rx="10" fill="#FEF7EB"/>
+<text x="813" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#B87314" text-anchor="middle">热更免发版上线</text>
+<rect x="1072" y="660" width="316" height="96" rx="10" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.5"/>
+<rect x="1072" y="660" width="316" height="4" rx="2" fill="#6D4DC4"/>
+<text x="1092" y="689" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#6B7280">白屏 / 崩溃率</text>
+<text x="1092" y="719" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="19" font-weight="700" fill="#111827">0.38% → 0.02%</text>
+<rect x="1092" y="728" width="122" height="20" rx="10" fill="#F3F0FC"/>
+<text x="1153" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#6D4DC4" text-anchor="middle">卡片级故障熔断</text>
+<rect x="52" y="776" width="1336" height="48" rx="10" fill="#0F172A"/>
+<text x="720" y="805" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="600" fill="#F8FAFC" text-anchor="middle">架构不变量：原生容器守住首屏、滚动流畅度与崩溃隔离底线；动态卡片承接高频业务与 AI 创新；所有跨端能力通过版本化 Schema 契约解耦。</text>
+</svg>

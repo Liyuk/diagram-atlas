@@ -1,0 +1,31 @@
+mindmap
+  root((高可用分布式系统设计))
+    流量治理与入口
+      多级缓存
+        CDN 边缘缓存
+        本地 L1 + 分布式 L2
+      限流与熔断
+        令牌桶 / 滑动窗口
+        自适应降级与排队
+    数据一致性与存储
+      分库分表与路由
+        一致性哈希
+        读写分离与多活同步
+      分布式事务
+        Outbox 事务发件箱
+        TCC / Saga 补偿状态机
+    可观测性与 SRE
+      三大支柱
+        Metrics 黄金四指标
+        Distributed Tracing
+        Structured Logging
+      应急与韧性
+        SLO / Error Budget
+        混沌工程与故障演练
+    发布与工程效能
+      渐进式交付
+        金丝雀灰度与自动回滚
+        Feature Flag 动态开关
+      契约与安全
+        OpenAPI / Protobuf 演进
+        Zero-Trust mTLS 鉴权

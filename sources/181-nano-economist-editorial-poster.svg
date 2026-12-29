@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+<rect x="0" y="0" width="1440" height="900" rx="12" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1408" height="868" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1408" height="8" fill="#DC2626"/>
+<rect x="48" y="38" width="136" height="24" fill="#DC2626"/>
+<text x="116" y="55" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">DATA BRIEFING</text>
+<text x="200" y="55" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6B7280">STRATEGY · ENTERPRISE AI ECONOMICS · 2022–2027E</text>
+<text x="1392" y="55" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#6B7280" text-anchor="end">Strategy · #181</text>
+<text x="48" y="106" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="31" font-weight="800" fill="#0F172A">推理成本三年暴跌 92%，企业软件利润池正向「结果编排层」迁移</text>
+<text x="48" y="136" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" fill="#4B5563">单位 Token 价格指数 vs 高价值工作流编排毛利率对照（2022 = 100 基准指数）</text>
+<line x1="48" y1="154" x2="1392" y2="154" stroke="#0F172A" stroke-width="2"/>
+<text x="48" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">基准指数走势（2022 = 100 · 对话式/Agent 场景）</text>
+<rect x="549" y="224" width="302" height="460" fill="#F1F5F9"/>
+<text x="700" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#475569" text-anchor="middle">2025–2027E 商业化拐点区</text>
+<line x1="96" y1="224.0" x2="851" y2="224.0" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="228.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="end">140</text>
+<line x1="96" y1="289.7" x2="851" y2="289.7" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="293.7" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="end">120</text>
+<line x1="96" y1="355.4" x2="851" y2="355.4" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="359.4" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="end">100</text>
+<line x1="96" y1="421.1" x2="851" y2="421.1" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="425.1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="end">80</text>
+<line x1="96" y1="486.9" x2="851" y2="486.9" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="490.9" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="end">60</text>
+<line x1="96" y1="552.6" x2="851" y2="552.6" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="556.6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="end">40</text>
+<line x1="96" y1="618.3" x2="851" y2="618.3" stroke="#DFE3EA" stroke-width="1"/>
+<text x="84" y="622.3" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="end">20</text>
+<line x1="96" y1="684.0" x2="851" y2="684.0" stroke="#0F172A" stroke-width="1.8"/>
+<text x="84" y="688.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="end">0</text>
+<text x="96.0" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#4B5563" text-anchor="middle">2022</text>
+<text x="247.0" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#4B5563" text-anchor="middle">2023</text>
+<text x="398.0" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#4B5563" text-anchor="middle">2024</text>
+<text x="549.0" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#4B5563" text-anchor="middle">2025</text>
+<text x="700.0" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#4B5563" text-anchor="middle">2026E</text>
+<text x="851.0" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#4B5563" text-anchor="middle">2027E</text>
+<polyline points="96.0,506.6 247.0,480.3 398.0,440.9 549.0,381.7 700.0,309.4 851.0,250.3" fill="none" stroke="#DC2626" stroke-width="3.5"/>
+<circle cx="96.0" cy="506.6" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="247.0" cy="480.3" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="398.0" cy="440.9" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="549.0" cy="381.7" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="700.0" cy="309.4" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="851.0" cy="250.3" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="861.0" y="254.3" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#DC2626">132 · 编排毛利</text>
+<polyline points="96.0,355.4 247.0,345.6 398.0,339.0 549.0,342.3 700.0,348.9 851.0,352.1" fill="none" stroke="#0F172A" stroke-width="2.8"/>
+<circle cx="96.0" cy="355.4" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="247.0" cy="345.6" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="398.0" cy="339.0" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="549.0" cy="342.3" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="700.0" cy="348.9" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="851.0" cy="352.1" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="861.0" y="356.1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#0F172A">101 · 传统 SaaS</text>
+<polyline points="96.0,355.4 247.0,532.9 398.0,611.7 549.0,647.9 700.0,657.7 851.0,664.3" fill="none" stroke="#0284C7" stroke-width="3.2"/>
+<circle cx="96.0" cy="355.4" r="4.5" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="247.0" cy="532.9" r="4.5" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="398.0" cy="611.7" r="4.5" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="549.0" cy="647.9" r="4.5" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="700.0" cy="657.7" r="4.5" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="851.0" cy="664.3" r="4.5" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="861.0" y="668.3" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#0284C7">6 · 推理成本</text>
+<line x1="549.0" y1="381.7" x2="549.0" y2="647.9" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4,3"/>
+<rect x="408.0" y="467.1" width="174" height="44" rx="6" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1"/>
+<text x="418.0" y="485.1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626">2025 剪刀差反超</text>
+<text x="418.0" y="501.1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#4B5563">推理成本降至 11%，应用毛利扩张</text>
+<line x1="956" y1="178" x2="956" y2="718" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="980" y="186" width="412" height="184" fill="#F4F5F7"/>
+<rect x="980" y="186" width="6" height="184" fill="#DC2626"/>
+<text x="1004" y="220" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#DC2626">核心判断 · THE THESIS</text>
+<text x="1004" y="278" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="52" font-weight="800" fill="#0F172A">-92%</text>
+<text x="1004" y="310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">三年内每百万 Token 等效推理成本降幅</text>
+<text x="1004" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">“模型层走向公用事业化，真正具备定价权的是</text>
+<text x="1004" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">握有私有工作流与评测闭环的应用编排层。”</text>
+<text x="980" y="414" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">2027E 企业 AI 利润池份额预测</text>
+<text x="980" y="434" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280">按技术栈分层毛利总额占比（合计 100%）</text>
+<text x="980" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">行业工作流 / Agent 应用层</text>
+<text x="1392" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#DC2626" text-anchor="end">38%</text>
+<rect x="980" y="482" width="412" height="18" rx="4" fill="#F4F5F7"/>
+<rect x="980" y="482" width="372" height="18" rx="4" fill="#DC2626"/>
+<text x="980" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">私有数据与上下文平台</text>
+<text x="1392" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">26%</text>
+<rect x="980" y="546" width="412" height="18" rx="4" fill="#F4F5F7"/>
+<rect x="980" y="546" width="255" height="18" rx="4" fill="#0F172A"/>
+<text x="980" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">算力基础设施与推理加速</text>
+<text x="1392" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#0284C7" text-anchor="end">21%</text>
+<rect x="980" y="610" width="412" height="18" rx="4" fill="#F4F5F7"/>
+<rect x="980" y="610" width="206" height="18" rx="4" fill="#0284C7"/>
+<text x="980" y="664" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">通用基础大模型 API</text>
+<text x="1392" y="664" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#94A3B8" text-anchor="end">15%</text>
+<rect x="980" y="674" width="412" height="18" rx="4" fill="#F4F5F7"/>
+<rect x="980" y="674" width="147" height="18" rx="4" fill="#94A3B8"/>
+<line x1="48" y1="742" x2="1392" y2="742" stroke="#0F172A" stroke-width="1.5"/>
+<rect x="48" y="762" width="1344" height="90" rx="8" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+<rect x="48" y="762" width="5" height="90" rx="2.5" fill="#0F172A"/>
+<text x="72" y="790" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="800" fill="#0F172A">TAKEAWAY · 战略启示</text>
+<text x="72" y="814" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">1. 避免在通用基座模型上做重资产同质化竞争，优先投资行业数据闭环与 MCP 工具生态；</text>
+<text x="72" y="834" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">2. 将定价锚点从 Seat 席位切换为「基础平台费 + 业务结果计量」，享受推理成本下降带来的毛利红利。</text>
+<text x="1370" y="834" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="end">数据口径：公开基准与内部测算综合指数（脱敏）</text>
+</svg>

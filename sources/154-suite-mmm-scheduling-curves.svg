@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《人月神话》1/3-1/6-1/4-1/4 排期法则 × 四类人月曲线（Flow）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">经验排期：编码只占 1/6，整整一半时间花在测试与联调；以及为什么“人”和“月”绝大多数时候不能互换</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · 人月神话 2/4</text>
+<text x="52" y="148" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">A. Brooks 黄金排期占比 vs 常见拍脑袋错觉</text>
+<rect x="52" y="168" width="428.56800000000004" height="64" rx="8" fill="#2B5CE6"/>
+<text x="267.784" y="205" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1/3 计划与架构设计 (33%)</text>
+<rect x="483.56800000000004" y="168" width="213.43200000000002" height="64" rx="8" fill="#0F8A6C"/>
+<text x="591.7840000000001" y="205" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1/6 编码 (17%)</text>
+<rect x="700.0" y="168" width="321.0" height="64" rx="8" fill="#B87314"/>
+<text x="862.0" y="205" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1/4 单元测试 (25%)</text>
+<rect x="1024.0" y="168" width="321.0" height="64" rx="8" fill="#D9533F"/>
+<text x="1186.0" y="205" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1/4 系统联调测试 (25%)</text>
+<text x="52" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280">常见错觉（导致必延期）：</text>
+<rect x="52" y="274" width="191.4" height="38" rx="6" fill="#94A3B8"/>
+<text x="149.2" y="298" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">需求 15%</text>
+<rect x="246.4" y="274" width="774.6" height="38" rx="6" fill="#CBD5E1"/>
+<text x="635.2" y="298" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">盲目提前编码 60%</text>
+<rect x="1024.0" y="274" width="191.4" height="38" rx="6" fill="#F87171"/>
+<text x="1121.2" y="298" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">草草联调 15%</text>
+<rect x="1218.4" y="274" width="126.6" height="38" rx="6" fill="#DC2626"/>
+<text x="1283.2" y="298" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">救火 10%</text>
+<text x="52" y="366" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">B. 四类任务的「人数 (X) × 交付月数 (Y)」曲线</text>
+<rect x="52" y="390" width="309" height="316" rx="12" fill="#FAFAF9" stroke="#9AD6C5" stroke-width="1.5"/>
+<text x="70" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C">1. 可完全并行任务</text>
+<text x="70" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280">例：批量刷数据/独立切图</text>
+<rect x="76" y="462" width="261" height="184" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<polyline points="102.1,627.6 141.2,594.5 206.5,550.3 271.8,513.5 316.1,491.4" fill="none" stroke="#0F8A6C" stroke-width="3.2" stroke-linecap="round"/>
+<rect x="70" y="658" width="273" height="32" rx="8" fill="#ECF7F4"/>
+<text x="206.5" y="679" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">人数加倍 → 工期减半</text>
+<rect x="381" y="390" width="309" height="316" rx="12" fill="#FAFAF9" stroke="#EED09D" stroke-width="1.5"/>
+<text x="399" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#B87314">2. 不可分割任务</text>
+<text x="399" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280">例：十月怀胎 / 关键单链</text>
+<rect x="405" y="462" width="261" height="184" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<polyline points="431.1,563.2 645.1,563.2" fill="none" stroke="#B87314" stroke-width="3.2" stroke-linecap="round"/>
+<rect x="399" y="658" width="273" height="32" rx="8" fill="#FEF7EB"/>
+<text x="535.5" y="679" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#B87314" text-anchor="middle">人月绝不可互换</text>
+<rect x="710" y="390" width="309" height="316" rx="12" fill="#FAFAF9" stroke="#B8C8FA" stroke-width="1.5"/>
+<text x="728" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">3. 需沟通协作任务</text>
+<text x="728" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280">例：常规业务开发</text>
+<rect x="734" y="462" width="261" height="184" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<polyline points="760.1,605.5 825.4,531.9 885.4,513.5 942.8,554.0 974.1,594.5" fill="none" stroke="#2B5CE6" stroke-width="3.2" stroke-linecap="round"/>
+<rect x="728" y="658" width="273" height="32" rx="8" fill="#EEF2FF"/>
+<text x="864.5" y="679" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">存在最佳人数拐点</text>
+<rect x="1039" y="390" width="309" height="316" rx="12" fill="#FAFAF9" stroke="#F2B6AD" stroke-width="1.5"/>
+<text x="1057" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">4. 复杂互锁任务</text>
+<text x="1057" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280">例：核心架构重写</text>
+<rect x="1063" y="462" width="261" height="184" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<polyline points="1089.1,508.0 1154.3,531.9 1219.6,572.4 1303.1,627.6" fill="none" stroke="#D9533F" stroke-width="3.2" stroke-linecap="round"/>
+<rect x="1057" y="658" width="273" height="32" rx="8" fill="#FDF2F0"/>
+<text x="1193.5" y="679" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F" text-anchor="middle">越加人反而交付越晚</text>
+<rect x="52" y="730" width="1296" height="44" rx="10" fill="#F4F5F7"/>
+<text x="700" y="757" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">名言：“九个孕妇不可能在一个月内生出一个孩子。”——在写排期表前先判断该任务属于哪一条曲线。</text>
+</svg>

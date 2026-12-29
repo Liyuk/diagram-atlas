@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liyuk.github.io/diagram-atlas/sitemap.xml

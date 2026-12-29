@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《DDIA》CAP 三角形 × PACELC 决策树 × 一致性光谱尺</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Martin Kleppmann 分布式数据经典 · 把抽象一致性理论转化为数据库与分布式缓存的真实选型</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍全集 · 12/12</text>
+<rect x="52" y="134" width="540" height="440" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="322" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. CAP 定理三角形（分区发生时三选二）</text>
+<polygon points="322,226 150,510 494,510" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="2.4"/>
+<rect x="254" y="206" width="136" height="40" rx="20" fill="#2B5CE6"/>
+<text x="322" y="231" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">C · 一致性</text>
+<rect x="82" y="490" width="136" height="40" rx="20" fill="#0F8A6C"/>
+<text x="150" y="515" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">A · 可用性</text>
+<rect x="426" y="490" width="136" height="40" rx="20" fill="#B87314"/>
+<text x="494" y="515" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">P · 分区容错</text>
+<text x="206" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6B7280" text-anchor="end">CA (单机 RDBMS)</text>
+<text x="438" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6">CP (Raft/etcd/Spanner)</text>
+<text x="322" y="544" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C" text-anchor="middle">AP (DynamoDB/Cassandra/DNS)</text>
+<rect x="618" y="134" width="730" height="440" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="983" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. PACELC 完整选型决策树（兼顾正常无分区时的延迟权衡）</text>
+<rect x="858" y="200" width="250" height="52" rx="10" fill="#0B1554"/>
+<text x="983" y="231" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">是否发生网络分区 (P) ?</text>
+<polyline points="920,252 790,298" fill="none" stroke="#B87314" stroke-width="2"/>
+<polyline points="1046,252 1176,298" fill="none" stroke="#2B5CE6" stroke-width="2"/>
+<rect x="660" y="298" width="260" height="54" rx="9" fill="#FEF7EB" stroke="#B87314" stroke-width="1.5"/>
+<text x="790" y="321" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#B87314" text-anchor="middle">YES · 在 A 与 C 间权衡</text>
+<text x="790" y="341" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">可用性 vs 强一致</text>
+<rect x="1046" y="298" width="260" height="54" rx="9" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.5"/>
+<text x="1176" y="321" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">ELSE · 在 L 与 C 间权衡</text>
+<text x="1176" y="341" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563" text-anchor="middle">低延迟 vs 强一致（日常 99.9%）</text>
+<rect x="652" y="396" width="154" height="148" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
+<rect x="652" y="396" width="154" height="36" rx="10" fill="#2B5CE6"/>
+<rect x="652" y="418" width="154" height="14" fill="#2B5CE6"/>
+<text x="729" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">PC / EC</text>
+<text x="729" y="466" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#111827" text-anchor="middle">Spanner · etcd · CRDB</text>
+<text x="729" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">宁可拒绝/慢一点，</text>
+<text x="729" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">也要绝对账平</text>
+<rect x="824" y="396" width="154" height="148" rx="10" fill="#FFFFFF" stroke="#6D4DC4" stroke-width="1.6"/>
+<rect x="824" y="396" width="154" height="36" rx="10" fill="#6D4DC4"/>
+<rect x="824" y="418" width="154" height="14" fill="#6D4DC4"/>
+<text x="901" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">PC / EL</text>
+<text x="901" y="466" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#111827" text-anchor="middle">MongoDB（默认配置）</text>
+<text x="901" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">分区保一致，平时求</text>
+<text x="901" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">快</text>
+<rect x="1002" y="396" width="154" height="148" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1.6"/>
+<rect x="1002" y="396" width="154" height="36" rx="10" fill="#B87314"/>
+<rect x="1002" y="418" width="154" height="14" fill="#B87314"/>
+<text x="1079" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">PA / EC</text>
+<text x="1079" y="466" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#111827" text-anchor="middle">Yahoo PNUTS</text>
+<text x="1079" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">分区保可用，平时保</text>
+<text x="1079" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">一致</text>
+<rect x="1174" y="396" width="154" height="148" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
+<rect x="1174" y="396" width="154" height="36" rx="10" fill="#0F8A6C"/>
+<rect x="1174" y="418" width="154" height="14" fill="#0F8A6C"/>
+<text x="1251" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">PA / EL</text>
+<text x="1251" y="466" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#111827" text-anchor="middle">DynamoDB · Cassandra</text>
+<text x="1251" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">高可用 + 极低延</text>
+<text x="1251" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">迟（电商/社交）</text>
+<rect x="52" y="600" width="1296" height="164" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="78" y="632" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#111827">C. 一致性强度光谱尺（弱 → 强：左侧延迟低/可用高，右侧编程心智最简单/代价高）</text>
+<rect x="78" y="656" width="234" height="82" rx="9" fill="#F1F5F9" stroke="#475569" stroke-width="1.5"/>
+<text x="195.0" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#475569" text-anchor="middle">最终一致 Eventual</text>
+<text x="195.0" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">DNS / CDN 缓存</text>
+<line x1="314" y1="697" x2="323" y2="697" stroke="#6B7280" stroke-width="1.6"/><polygon points="328,697 322,693.1 322,700.9" fill="#6B7280"/>
+<rect x="330" y="656" width="234" height="82" rx="9" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.5"/>
+<text x="447.0" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">读己之写 Read-Your-Writes</text>
+<text x="447.0" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">发帖后立即可见</text>
+<line x1="566" y1="697" x2="575" y2="697" stroke="#6B7280" stroke-width="1.6"/><polygon points="580,697 574,693.1 574,700.9" fill="#6B7280"/>
+<rect x="582" y="656" width="234" height="82" rx="9" fill="#FEF7EB" stroke="#B87314" stroke-width="1.5"/>
+<text x="699.0" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#B87314" text-anchor="middle">因果一致 Causal</text>
+<text x="699.0" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">评论回复保先后序</text>
+<line x1="818" y1="697" x2="827" y2="697" stroke="#6B7280" stroke-width="1.6"/><polygon points="832,697 826,693.1 826,700.9" fill="#6B7280"/>
+<rect x="834" y="656" width="234" height="82" rx="9" fill="#F3F0FC" stroke="#6D4DC4" stroke-width="1.5"/>
+<text x="951.0" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#6D4DC4" text-anchor="middle">顺序一致 Sequential</text>
+<text x="951.0" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">全局同序无时间锚</text>
+<line x1="1070" y1="697" x2="1079" y2="697" stroke="#6B7280" stroke-width="1.6"/><polygon points="1084,697 1078,693.1 1078,700.9" fill="#6B7280"/>
+<rect x="1086" y="656" width="234" height="82" rx="9" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.5"/>
+<text x="1203.0" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">线性一致 Linearizable</text>
+<text x="1203.0" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">支付余额 / 分布式锁</text>
+</svg>

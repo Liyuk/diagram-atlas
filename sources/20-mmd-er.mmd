@@ -1,0 +1,37 @@
+erDiagram
+    MERCHANT ||--o{ POI_SKU : publishes
+    POI_SKU ||--o{ ORDER_ITEM : referenced_by
+    TRADE_ORDER ||--|{ ORDER_ITEM : contains
+    TRADE_ORDER ||--o{ COUPON_GRANT : applies
+    ORDER_ITEM ||--|| REDEMPTION : creates
+
+    MERCHANT {
+        bigint merchant_id PK
+        string country_code
+        string business_mode
+    }
+    POI_SKU {
+        bigint sku_id PK
+        bigint merchant_id FK
+        bigint list_price_cents
+    }
+    TRADE_ORDER {
+        bigint order_id PK
+        bigint user_id
+        string order_status
+    }
+    ORDER_ITEM {
+        bigint item_id PK
+        bigint order_id FK
+        bigint sku_id FK
+    }
+    COUPON_GRANT {
+        bigint grant_id PK
+        bigint order_id FK
+        bigint discount_cents
+    }
+    REDEMPTION {
+        bigint redemption_id PK
+        bigint item_id FK
+        string redeem_channel
+    }

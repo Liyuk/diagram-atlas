@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Pace Layering 变化速率分层图与剪切撕裂线（Shear Lines）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">结构换镜：打破按部门分层，暴露变化快慢差 10 倍却硬耦在一起的系统撕裂点</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">STRUCTURE · #192</text>
+<rect x="48" y="136" width="1140" height="84" rx="10" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.6"/>
+<rect x="48" y="136" width="8" height="84" rx="4" fill="#D9533F"/>
+<text x="72" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="800" fill="#111827">L1 · 实时实验层（天级变更）</text>
+<text x="72" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">活动页 · 提示词 · AB 实验 · 营销策略</text>
+<rect x="936" y="160" width="228" height="36" rx="18" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.2"/>
+<text x="1050" y="183" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F" text-anchor="middle">高频试错 / 可随时回滚</text>
+<rect x="48" y="244" width="1140" height="84" rx="10" fill="#FEF7EB" stroke="#B87314" stroke-width="1.6"/>
+<rect x="48" y="244" width="8" height="84" rx="4" fill="#B87314"/>
+<text x="72" y="278" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="800" fill="#111827">L2 · 业务应用层（周/月级）</text>
+<text x="72" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">订单流程 · 商家后台 · 运营规则引擎</text>
+<rect x="936" y="268" width="228" height="36" rx="18" fill="#FFFFFF" stroke="#B87314" stroke-width="1.2"/>
+<text x="1050" y="291" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#B87314" text-anchor="middle">快速响应业务变化</text>
+<line x1="48" y1="340" x2="1188" y2="340" stroke="#D9533F" stroke-width="2" stroke-dasharray="8,5"/>
+<rect x="1208" y="318" width="264" height="44" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.4"/>
+<text x="1340" y="345" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F" text-anchor="middle">剪切带 1：必须用 BFF/配置解耦</text>
+<rect x="48" y="352" width="1140" height="84" rx="10" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.6"/>
+<rect x="48" y="352" width="8" height="84" rx="4" fill="#2B5CE6"/>
+<text x="72" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="800" fill="#111827">L3 · 领域服务层（季级演进）</text>
+<text x="72" y="414" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">账户中心 · 支付账本 · 履约状态机</text>
+<rect x="936" y="376" width="228" height="36" rx="18" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.2"/>
+<text x="1050" y="399" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">强契约 API / 版本兼容</text>
+<rect x="48" y="460" width="1140" height="84" rx="10" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.6"/>
+<rect x="48" y="460" width="8" height="84" rx="4" fill="#0F8A6C"/>
+<text x="72" y="494" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="800" fill="#111827">L4 · 数据与基础设施（年级）</text>
+<text x="72" y="522" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">核心 Schema · 多活容灾 · 身份 IAM</text>
+<rect x="936" y="484" width="228" height="36" rx="18" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.2"/>
+<text x="1050" y="507" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">变更极慎 / 高迁移成本</text>
+<line x1="48" y1="556" x2="1188" y2="556" stroke="#D9533F" stroke-width="2" stroke-dasharray="8,5"/>
+<rect x="1208" y="534" width="264" height="44" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.4"/>
+<text x="1340" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F" text-anchor="middle">剪切带 2：禁直接改核心表结构</text>
+<rect x="48" y="568" width="1140" height="84" rx="10" fill="#F1F5F9" stroke="#0F172A" stroke-width="1.6"/>
+<rect x="48" y="568" width="8" height="84" rx="4" fill="#0F172A"/>
+<text x="72" y="602" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="800" fill="#111827">L5 · 不变量与合规底座（3–10年）</text>
+<text x="72" y="630" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">借贷必平 · 数据主权 · 零越权底线</text>
+<rect x="936" y="592" width="228" height="36" rx="18" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"/>
+<text x="1050" y="615" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">绝不动摇的架构公理</text>
+<rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">最快 vs 最慢速率差</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">&gt; 100× (天 vs 十年)</text>
+<rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="409" y="690" width="4" height="74" rx="2" fill="#B87314"/>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">架构反模式</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">慢层直接依赖快层</text>
+<rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="770" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">解耦手段</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">适配器 / 事件契约 / Flag</text>
+<rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1132" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">设计收益</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">创新不被稳态拖慢</text>
+</svg>

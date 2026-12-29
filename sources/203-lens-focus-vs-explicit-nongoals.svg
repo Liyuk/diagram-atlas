@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">战略取舍与“明确不做”清单图（Focus vs Non-Goals）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">目标换镜：没有写下「刻意放弃什么」的战略都是愿望清单，直接算清省出的人力账</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">STRATEGY · #203</text>
+<rect x="48" y="132" width="690" height="538" rx="12" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.8"/>
+<text x="72" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#0F8A6C">✅ 重兵压注：本季只做这 3 件事（80% 资源）</text>
+<rect x="72" y="200" width="642" height="118" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="72" y="200" width="5" height="118" rx="2.5" fill="#0F8A6C"/>
+<text x="86" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">战役 1 · 企业版 Agent 工作流</text>
+<text x="86" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">投入：18 HC · 目标：ARR +$6M</text>
+<text x="86" y="262" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">胜负手：打通核心客户生产闭环</text>
+<rect x="72" y="344" width="642" height="118" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="72" y="344" width="5" height="118" rx="2.5" fill="#2B5CE6"/>
+<text x="86" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">战役 2 · 推理成本压降 40%</text>
+<text x="86" y="388" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">投入：8 HC · 目标：毛利 64% -&gt; 74%</text>
+<text x="86" y="406" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">胜负手：大小模型路由 + Prompt Cache</text>
+<rect x="72" y="488" width="642" height="118" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="72" y="488" width="5" height="118" rx="2.5" fill="#6D4DC4"/>
+<text x="86" y="512" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">战役 3 · SOC2 合规出海签单</text>
+<text x="86" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">投入：6 HC · 目标：解锁 12 个标杆单</text>
+<text x="86" y="550" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">胜负手：拿下北美/欧洲大单门票</text>
+<rect x="782" y="132" width="690" height="538" rx="12" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.8"/>
+<text x="806" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#D9533F">✖ 明确不做：划掉这 5 个诱人噪音（省出 14 HC）</text>
+<rect x="806" y="200" width="642" height="70" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="806" y="200" width="5" height="70" rx="2.5" fill="#D9533F"/>
+<text x="820" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1. 不做 C 端免费个人版</text>
+<text x="820" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">获客贵且不契合企业定位（省 4 HC）</text>
+<rect x="806" y="286" width="642" height="70" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="806" y="286" width="5" height="70" rx="2.5" fill="#D9533F"/>
+<text x="820" y="310" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">2. 不做全量私有化硬定制</text>
+<text x="820" y="330" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">拖垮主干版本演进（省 4 HC）</text>
+<rect x="806" y="372" width="642" height="70" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="806" y="372" width="5" height="70" rx="2.5" fill="#D9533F"/>
+<text x="820" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">3. 不自研底层基座大模型</text>
+<text x="820" y="416" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">直接调用多模型路由最优解（省 3 HC）</text>
+<rect x="806" y="458" width="642" height="70" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="806" y="458" width="5" height="70" rx="2.5" fill="#D9533F"/>
+<text x="820" y="482" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">4. 不拓第三大区域市场</text>
+<text x="820" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">先吃透 US/EU 核心盘（省 2 HC）</text>
+<rect x="806" y="544" width="642" height="70" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="806" y="544" width="5" height="70" rx="2.5" fill="#D9533F"/>
+<text x="820" y="568" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">5. 不大改旧后台 UI 皮肤</text>
+<text x="820" y="588" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">ROI 极低，保留够用即可（省 1 HC）</text>
+<rect x="48" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">重点聚焦度</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Top 3 占 80% 核心研发</text>
+<rect x="530" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="530" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="544" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">明确放弃释放人力</text>
+<text x="544" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">+14 HC 零内耗回流</text>
+<rect x="1012" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1012" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="1026" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">重评门槛</text>
+<text x="1026" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">只有新机会 ROI &gt; 3× 才准换</text>
+</svg>

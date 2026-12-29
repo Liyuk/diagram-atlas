@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<defs>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#475569"/></marker>
+<marker id="arr-ind" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#2B5CE6"/></marker>
+<marker id="arr-teal" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#0F8A6C"/></marker>
+<marker id="arr-coral" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#D9533F"/></marker>
+<marker id="arr-amber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#B87314"/></marker>
+<marker id="arr-plum" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#6D4DC4"/></marker>
+<marker id="arr-dm-blue" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#60A5FA"/></marker>
+<marker id="arr-dm-green" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#34D399"/></marker>
+<marker id="arr-dm-amber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#FBBF24"/></marker>
+<marker id="arr-dm-coral" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#F87171"/></marker>
+<marker id="arr-dm-violet" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#A78BFA"/></marker>
+<marker id="arr-dm-slate" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="820" fill="#FAFAF9"/>
+<text x="36" y="42" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#111827">90 · Whimsical Style — User Flow + Low-Fi Wireframe (Self-Serve Onboarding)</text>
+<text x="36" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#4B5563">Dual-panel product spec: decision-branch user flow (top) linked directly to annotated low-fi skeleton wireframes (bottom)</text>
+<line x1="36" y1="80" x2="1364" y2="80" stroke="#DFE3EA" stroke-width="1"/>
+<rect x="1192" y="26" width="172" height="26" rx="13.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="1278.0" y="42.6" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6">STYLE · WHIMSICAL</text>
+<rect x="36" y="98" width="1328" height="252" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="54" y="110" width="128" height="22" rx="11.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="118.0" y="124.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#2B5CE6">PART A · USER FLOW</text>
+<rect x="58" y="198" width="146" height="48" rx="24.0" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="131.0" y="218.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Marketing CTA</text>
+<text x="131.0" y="233.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Entry</text>
+<rect x="242" y="198" width="148" height="48" rx="24.0" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.4"/>
+<text x="316.0" y="218.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6">Signup Screen</text>
+<text x="316.0" y="233.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6">(Frame 1)</text>
+<polygon points="486,180 548,222 486,264 424,222" fill="#FEF7EB" stroke="#B87314" stroke-width="1.4"/>
+<text x="486" y="219.7" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#B87314">Email</text>
+<text x="486" y="232.3" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#B87314">Verified?</text>
+<rect x="426" y="290" width="120" height="36" rx="18.0" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.4"/>
+<text x="486.0" y="312.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F">Resend Link</text>
+<rect x="598" y="198" width="146" height="48" rx="24.0" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.4"/>
+<text x="671.0" y="218.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6">Plan Picker</text>
+<text x="671.0" y="233.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6">(Frame 2)</text>
+<polygon points="844,180 906,222 844,264 782,222" fill="#FEF7EB" stroke="#B87314" stroke-width="1.4"/>
+<text x="844" y="219.7" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#B87314">Free vs</text>
+<text x="844" y="232.3" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#B87314">Pro?</text>
+<rect x="960" y="152" width="166" height="46" rx="23.0" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.4"/>
+<text x="1043.0" y="171.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0F8A6C">Empty Workspace</text>
+<text x="1043.0" y="186.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#0F8A6C">+ Checklist (F3)</text>
+<rect x="960" y="248" width="166" height="46" rx="23.0" fill="#F3F0FC" stroke="#6D4DC4" stroke-width="1.4"/>
+<text x="1043.0" y="267.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#6D4DC4">Stripe Checkout</text>
+<text x="1043.0" y="282.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#6D4DC4">(14-Day Trial)</text>
+<rect x="1176" y="200" width="164" height="48" rx="24.0" fill="#0F8A6C" stroke="none"/>
+<text x="1258.0" y="220.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Activated</text>
+<text x="1258.0" y="235.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Team Hub</text>
+<line x1="204" y1="222" x2="242" y2="222" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="390" y1="222" x2="424" y2="222" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="486" y1="264" x2="486" y2="290" stroke="#D9533F" stroke-width="1.4" marker-end="url(#arr-coral)"/>
+<text x="500" y="279.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#D9533F">No</text>
+<polyline points="426,308 316,308 316,246" fill="none" stroke="#D9533F" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arr-coral)"/>
+<line x1="548" y1="222" x2="598" y2="222" stroke="#0F8A6C" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+<text x="566" y="212.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#0F8A6C">Yes</text>
+<line x1="744" y1="222" x2="782" y2="222" stroke="#6B7280" stroke-width="1.5" marker-end="url(#arr)"/>
+<polyline points="844,180 844,175 960,175" fill="none" stroke="#0F8A6C" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-teal)"/>
+<text x="874" y="168.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#0F8A6C">Free</text>
+<polyline points="844,264 844,271 960,271" fill="none" stroke="#6D4DC4" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-plum)"/>
+<text x="874" y="286.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#6D4DC4">Pro</text>
+<polyline points="1126,175 1152,175 1152,216 1176,216" fill="none" stroke="#0F8A6C" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-teal)"/>
+<polyline points="1126,271 1152,271 1152,232 1176,232" fill="none" stroke="#6D4DC4" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-plum)"/>
+<rect x="36" y="384" width="1328" height="404" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="54" y="396" width="198" height="22" rx="11.0" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="153.0" y="410.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#4B5563">PART B · LOW-FI WIREFRAMES</text>
+<line x1="316" y1="246" x2="244" y2="428" stroke="#B8C8FA" stroke-width="1.3" stroke-dasharray="4,4"/>
+<line x1="671" y1="246" x2="700" y2="428" stroke="#B8C8FA" stroke-width="1.3" stroke-dasharray="4,4"/>
+<line x1="1043" y1="198" x2="1146" y2="428" stroke="#9AD6C5" stroke-width="1.3" stroke-dasharray="4,4"/>
+<rect x="64" y="428" width="368" height="336" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.5"/>
+<rect x="64" y="428" width="368" height="28" rx="9" fill="#F1F5F9" stroke="none"/>
+<rect x="64" y="446" width="368" height="10" rx="8" fill="#F1F5F9" stroke="none"/>
+<line x1="64" y1="456" x2="432" y2="456" stroke="#DFE3EA" stroke-width="1"/>
+<circle cx="80" cy="442" r="4" fill="#FCA5A5" stroke="none"/>
+<circle cx="94" cy="442" r="4" fill="#FCD34D" stroke="none"/>
+<circle cx="108" cy="442" r="4" fill="#6EE7B7" stroke="none"/>
+<text x="248.0" y="446.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#6B7280">Frame 1 · Create Workspace</text>
+<circle cx="228" cy="480" r="5" fill="#2B5CE6" stroke="none"/>
+<circle cx="248" cy="480" r="5" fill="#CBD5E1" stroke="none"/>
+<circle cx="268" cy="480" r="5" fill="#CBD5E1" stroke="none"/>
+<text x="248.0" y="504.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#111827">Set up your team workspace</text>
+<text x="100" y="532.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#4B5563">Workspace Name</text>
+<rect x="100" y="540" width="296" height="32" rx="5" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.1"/>
+<rect x="112" y="553" width="118" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<text x="100" y="592.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#4B5563">Work Email</text>
+<rect x="100" y="600" width="296" height="32" rx="5" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.1"/>
+<rect x="112" y="613" width="154" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<rect x="100" y="648" width="140" height="32" rx="5" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.1"/>
+<text x="170" y="668.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#4B5563">Google SSO</text>
+<rect x="256" y="648" width="140" height="32" rx="5" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.1"/>
+<text x="326" y="668.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#4B5563">SAML SSO</text>
+<rect x="100" y="700" width="296" height="38" rx="6" fill="#2B5CE6" stroke="none"/>
+<text x="248.0" y="723.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Continue</text>
+<rect x="468" y="428" width="464" height="336" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.5"/>
+<rect x="468" y="428" width="464" height="28" rx="9" fill="#F1F5F9" stroke="none"/>
+<rect x="468" y="446" width="464" height="10" rx="8" fill="#F1F5F9" stroke="none"/>
+<line x1="468" y1="456" x2="932" y2="456" stroke="#DFE3EA" stroke-width="1"/>
+<circle cx="484" cy="442" r="4" fill="#FCA5A5" stroke="none"/>
+<circle cx="498" cy="442" r="4" fill="#FCD34D" stroke="none"/>
+<circle cx="512" cy="442" r="4" fill="#6EE7B7" stroke="none"/>
+<text x="700.0" y="446.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#6B7280">Frame 2 · Choose Plan</text>
+<rect x="594" y="472" width="212" height="28" rx="14" fill="#F1F5F9" stroke="#DFE3EA" stroke-width="1"/>
+<text x="646" y="490.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#6B7280">Monthly</text>
+<rect x="698" y="475" width="105" height="22" rx="11" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="750" y="490.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#2B5CE6">Annual -20%</text>
+<rect x="490" y="520" width="132" height="180" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="556" y="546.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#111827">Starter</text>
+<text x="556" y="568.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#4B5563">$0 / mo</text>
+<circle cx="508" cy="596" r="3.5" fill="#CBD5E1" stroke="none"/>
+<rect x="518" y="593" width="82" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<circle cx="508" cy="616" r="3.5" fill="#CBD5E1" stroke="none"/>
+<rect x="518" y="613" width="64" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<circle cx="508" cy="636" r="3.5" fill="#CBD5E1" stroke="none"/>
+<rect x="518" y="633" width="82" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<circle cx="508" cy="656" r="3.5" fill="#CBD5E1" stroke="none"/>
+<rect x="518" y="653" width="64" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<rect x="634" y="520" width="132" height="180" rx="8" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.6"/>
+<rect x="658" y="510" width="84" height="18" rx="9.0" fill="#2B5CE6" stroke="none"/>
+<text x="700.0" y="521.7" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8" font-weight="700" fill="#FFFFFF">RECOMMENDED</text>
+<text x="700" y="546.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#111827">Pro</text>
+<text x="700" y="568.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#2B5CE6">$24 / seat</text>
+<circle cx="652" cy="596" r="3.5" fill="#2B5CE6" stroke="none"/>
+<rect x="662" y="593" width="82" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<circle cx="652" cy="616" r="3.5" fill="#2B5CE6" stroke="none"/>
+<rect x="662" y="613" width="64" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<circle cx="652" cy="636" r="3.5" fill="#2B5CE6" stroke="none"/>
+<rect x="662" y="633" width="82" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<circle cx="652" cy="656" r="3.5" fill="#2B5CE6" stroke="none"/>
+<rect x="662" y="653" width="64" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<rect x="778" y="520" width="132" height="180" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+<text x="844" y="546.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#111827">Enterprise</text>
+<text x="844" y="568.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#4B5563">Custom</text>
+<circle cx="796" cy="596" r="3.5" fill="#CBD5E1" stroke="none"/>
+<rect x="806" y="593" width="82" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<circle cx="796" cy="616" r="3.5" fill="#CBD5E1" stroke="none"/>
+<rect x="806" y="613" width="64" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<circle cx="796" cy="636" r="3.5" fill="#CBD5E1" stroke="none"/>
+<rect x="806" y="633" width="82" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<circle cx="796" cy="656" r="3.5" fill="#CBD5E1" stroke="none"/>
+<rect x="806" y="653" width="64" height="6" rx="3" fill="#CBD5E1" stroke="none"/>
+<rect x="600" y="714" width="200" height="34" rx="6" fill="#2B5CE6" stroke="none"/>
+<text x="700" y="735.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Start 14-Day Trial</text>
+<rect x="968" y="428" width="368" height="336" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.5"/>
+<rect x="968" y="428" width="368" height="28" rx="9" fill="#F1F5F9" stroke="none"/>
+<rect x="968" y="446" width="368" height="10" rx="8" fill="#F1F5F9" stroke="none"/>
+<line x1="968" y1="456" x2="1336" y2="456" stroke="#DFE3EA" stroke-width="1"/>
+<circle cx="984" cy="442" r="4" fill="#FCA5A5" stroke="none"/>
+<circle cx="998" cy="442" r="4" fill="#FCD34D" stroke="none"/>
+<circle cx="1012" cy="442" r="4" fill="#6EE7B7" stroke="none"/>
+<text x="1152.0" y="446.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#6B7280">Frame 3 · Onboarding Hub</text>
+<rect x="969" y="457" width="64" height="306" rx="8" fill="#F8FAFC" stroke="none"/>
+<line x1="1033" y1="457" x2="1033" y2="764" stroke="#DFE3EA" stroke-width="1"/>
+<rect x="982" y="480" width="36" height="16" rx="4" fill="#EEF2FF" stroke="none"/>
+<rect x="982" y="512" width="36" height="16" rx="4" fill="#E2E8F0" stroke="none"/>
+<rect x="982" y="544" width="36" height="16" rx="4" fill="#E2E8F0" stroke="none"/>
+<rect x="982" y="576" width="36" height="16" rx="4" fill="#E2E8F0" stroke="none"/>
+<text x="1050" y="484.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#111827">Setup Progress  2 / 4</text>
+<rect x="1050" y="494" width="264" height="10" rx="5" fill="#E2E8F0" stroke="none"/>
+<rect x="1050" y="494" width="132" height="10" rx="5" fill="#0F8A6C" stroke="none"/>
+<rect x="1050" y="522" width="264" height="32" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<circle cx="1068" cy="538" r="7" fill="#0F8A6C" stroke="#0F8A6C" stroke-width="1.4"/>
+<text x="1084" y="542.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#6B7280">Connect Git repo</text>
+<rect x="1050" y="562" width="264" height="32" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<circle cx="1068" cy="578" r="7" fill="#0F8A6C" stroke="#0F8A6C" stroke-width="1.4"/>
+<text x="1084" y="582.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#6B7280">Invite team members</text>
+<rect x="1050" y="602" width="264" height="32" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<circle cx="1068" cy="618" r="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="1084" y="622.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#111827">Run first data sync</text>
+<rect x="1050" y="642" width="264" height="32" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<circle cx="1068" cy="658" r="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="1084" y="662.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#111827">Configure alert rules</text>
+<rect x="1050" y="694" width="126" height="48" rx="6" fill="#F8FAFC" stroke="#DFE3EA" stroke-width="1"/>
+<text x="1062" y="713.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#6B7280">Seats</text>
+<text x="1062" y="731.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">5 / 10</text>
+<rect x="1188" y="694" width="126" height="48" rx="6" fill="#F8FAFC" stroke="#DFE3EA" stroke-width="1"/>
+<text x="1200" y="713.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" fill="#6B7280">Syncs</text>
+<text x="1200" y="731.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Active</text>
+</svg>

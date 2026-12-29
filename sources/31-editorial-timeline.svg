@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 466" width="1200" height="466">
+<rect x="0" y="0" width="1200" height="466" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">梯度分桶让通信藏进计算，只剩最后 10 ms 露在外面</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">每桶计算 20 ms、AllReduce 10 ms；前 3 段通信落在下一桶的计算里</text>
+<rect x="40" y="129" width="14" height="14" rx="3" fill="#E4FAE1" stroke="#8EE085" stroke-width="1.5"/>
+<text x="62" y="141" font-size="13" fill="#646A73">计算</text>
+<rect x="121.6" y="129" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="143.6" y="141" font-size="13" fill="#646A73">被下一桶盖住的通信</text>
+<rect x="299.6" y="129" width="14" height="14" rx="3" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1.5"/>
+<text x="321.6" y="141" font-size="13" fill="#646A73">关键路径上的通信</text>
+<line x1="990.9" y1="186" x2="990.9" y2="366" stroke="#F54A45" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="990.9" y="180" font-size="12" fill="#D83931" font-weight="bold" text-anchor="middle">迭代结束</text>
+<text x="90" y="214" font-size="14" fill="#1F2329" text-anchor="end">桶 1</text>
+<rect x="105" y="192" width="195.1" height="34" rx="6" fill="#E4FAE1" stroke="#8EE085" stroke-width="1.5" data-role="span"/>
+<text x="202.5" y="213.5" font-size="13" fill="#2EA121" text-anchor="middle">计算</text>
+<rect x="302.1" y="192" width="96.5" height="34" rx="6" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" stroke-dasharray="6 4" data-role="span"/>
+<text x="350.4" y="213.5" font-size="13" fill="#646A73" text-anchor="middle">通信</text>
+<text x="90" y="258" font-size="14" fill="#1F2329" text-anchor="end">桶 2</text>
+<rect x="302.1" y="236" width="195.1" height="34" rx="6" fill="#E4FAE1" stroke="#8EE085" stroke-width="1.5" data-role="span"/>
+<text x="399.6" y="257.5" font-size="13" fill="#2EA121" text-anchor="middle">计算</text>
+<rect x="499.2" y="236" width="96.5" height="34" rx="6" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" stroke-dasharray="6 4" data-role="span"/>
+<text x="547.4" y="257.5" font-size="13" fill="#646A73" text-anchor="middle">通信</text>
+<text x="90" y="302" font-size="14" fill="#1F2329" text-anchor="end">桶 3</text>
+<rect x="499.2" y="280" width="195.1" height="34" rx="6" fill="#E4FAE1" stroke="#8EE085" stroke-width="1.5" data-role="span"/>
+<text x="596.7" y="301.5" font-size="13" fill="#2EA121" text-anchor="middle">计算</text>
+<rect x="696.2" y="280" width="96.5" height="34" rx="6" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" stroke-dasharray="6 4" data-role="span"/>
+<text x="744.5" y="301.5" font-size="13" fill="#646A73" text-anchor="middle">通信</text>
+<text x="90" y="346" font-size="14" fill="#1F2329" text-anchor="end">桶 4</text>
+<rect x="696.2" y="324" width="195.1" height="34" rx="6" fill="#E4FAE1" stroke="#8EE085" stroke-width="1.5" data-role="span"/>
+<text x="793.8" y="345.5" font-size="13" fill="#2EA121" text-anchor="middle">计算</text>
+<rect x="893.3" y="324" width="96.5" height="34" rx="6" fill="#FEF1F1" stroke="#F54A45" stroke-width="2" data-role="span"/>
+<text x="941.6" y="345.5" font-size="13" fill="#D83931" text-anchor="middle">暴露</text>
+<polyline points="104,376 1107.4,376" fill="none" stroke="#8F959E" stroke-width="1.5"/>
+<polygon points="1107.4,370 1117.4,376 1107.4,382" fill="#8F959E"/>
+<line x1="104" y1="372" x2="104" y2="376" stroke="#8F959E" stroke-width="1.5"/>
+<text x="104" y="396" font-size="12" fill="#646A73" text-anchor="middle">0</text>
+<line x1="301.1" y1="372" x2="301.1" y2="376" stroke="#8F959E" stroke-width="1.5"/>
+<text x="301.1" y="396" font-size="12" fill="#646A73" text-anchor="middle">20</text>
+<line x1="498.2" y1="372" x2="498.2" y2="376" stroke="#8F959E" stroke-width="1.5"/>
+<text x="498.2" y="396" font-size="12" fill="#646A73" text-anchor="middle">40</text>
+<line x1="695.2" y1="372" x2="695.2" y2="376" stroke="#8F959E" stroke-width="1.5"/>
+<text x="695.2" y="396" font-size="12" fill="#646A73" text-anchor="middle">60</text>
+<line x1="892.3" y1="372" x2="892.3" y2="376" stroke="#8F959E" stroke-width="1.5"/>
+<text x="892.3" y="396" font-size="12" fill="#646A73" text-anchor="middle">80</text>
+<line x1="1089.4" y1="372" x2="1089.4" y2="376" stroke="#8F959E" stroke-width="1.5"/>
+<text x="1089.4" y="396" font-size="12" fill="#646A73" text-anchor="middle">100</text>
+<text x="1125.4" y="380.5" font-size="12" fill="#646A73">ms</text>
+<text x="40" y="442" font-size="12" fill="#646A73" data-role="source">来源：Llama 7B 例子，4 桶合计 90 ms</text>
+</svg>

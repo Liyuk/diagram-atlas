@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《系统之美》存量-流量与因果回路图（Stock &amp; Flow + R/B Loops）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Donella Meadows 系统动力学建模 · 研发交付与技术债系统中的增强回路（R）、调节回路（B）与时间延迟（||）</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍蒸馏 · 1/6</text>
+<rect x="52" y="132" width="1296" height="232" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="76" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. 存量-流量管道（Stock &amp; Flow）</text>
+<ellipse cx="144" cy="264" rx="56" ry="34" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.5" stroke-dasharray="5,3"/>
+<text x="144" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">需求池源头</text>
+<line x1="200" y1="264" x2="435" y2="264" stroke="#2B5CE6" stroke-width="4"/><polygon points="444,264 434,257.5 434,270.5" fill="#2B5CE6"/>
+<polygon points="300,248 322,264 300,280" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.6"/>
+<polygon points="344,248 322,264 344,280" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.6"/>
+<text x="322" y="232" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">流入：快捷赶工需求</text>
+<rect x="444" y="214" width="248" height="100" rx="10" fill="#FDF2F0" stroke="#D9533F" stroke-width="2.4"/>
+<text x="568" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#D9533F" text-anchor="middle">技术债存量（Stock）</text>
+<text x="568" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">不可见耦合 · 缺失测试 · 过期依赖</text>
+<line x1="692" y1="264" x2="947" y2="264" stroke="#0F8A6C" stroke-width="4"/><polygon points="956,264 946,257.5 946,270.5" fill="#0F8A6C"/>
+<polygon points="802,248 824,264 802,280" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.6"/>
+<polygon points="846,248 824,264 846,280" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.6"/>
+<text x="824" y="232" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">流出：重构偿还与门禁</text>
+<rect x="956" y="214" width="276" height="100" rx="10" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="2.4"/>
+<text x="1094" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#0F8A6C" text-anchor="middle">健康交付能力（Stock）</text>
+<text x="1094" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">高置信发布 · 低缺陷率 · 可预测吞吐</text>
+<rect x="52" y="388" width="630" height="350" rx="12" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.5"/>
+<text x="76" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">B. R1 增强回路（恶性滚雪球）</text>
+<circle cx="367" cy="574" r="106" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="367" y="568" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#D9533F" text-anchor="middle">R1</text>
+<text x="367" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">正反馈放大</text>
+<rect x="281" y="442" width="172" height="48" rx="8" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
+<text x="367" y="471" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">赶工跳过测试 (+)</text>
+<rect x="450" y="550" width="172" height="48" rx="8" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
+<text x="536" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">技术债累积 (+)</text>
+<rect x="281" y="658" width="172" height="48" rx="8" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
+<text x="367" y="687" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">线上缺陷与返工 (+)</text>
+<rect x="112" y="550" width="172" height="48" rx="8" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
+<text x="198" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">进度压力加剧 (+)</text>
+<rect x="448" y="616" width="28" height="22" rx="4" fill="#FEF7EB" stroke="#B87314" stroke-width="1.2"/>
+<text x="462" y="632" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#B87314" text-anchor="middle">||</text>
+<text x="518" y="632" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314">延迟 1–2 季度爆发</text>
+<rect x="718" y="388" width="630" height="350" rx="12" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.5"/>
+<text x="742" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C">C. B1 调节回路（自稳平衡）</text>
+<circle cx="1033" cy="574" r="106" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="1033" y="568" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#0F8A6C" text-anchor="middle">B1</text>
+<text x="1033" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">负反馈收敛</text>
+<rect x="947" y="442" width="172" height="48" rx="8" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.5"/>
+<text x="1033" y="471" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">固定 20% 债务预算</text>
+<rect x="1116" y="550" width="172" height="48" rx="8" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.5"/>
+<text x="1202" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">自动化 CI 门禁拦截</text>
+<rect x="947" y="658" width="172" height="48" rx="8" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.5"/>
+<text x="1033" y="687" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">技术债存量下降 (-)</text>
+<rect x="778" y="550" width="172" height="48" rx="8" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.5"/>
+<text x="864" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">交付效率恢复稳定</text>
+<rect x="52" y="756" width="1296" height="36" rx="8" fill="#F4F5F7"/>
+<text x="700" y="779" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">杠杆点洞察：改变存量最有效的方法不是盯着单次 bug，而是用 CI 门禁关小“流入阀门”、用固定重构预算开大“流出阀门”，并识别 || 延迟效应。</text>
+</svg>

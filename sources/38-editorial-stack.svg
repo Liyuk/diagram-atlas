@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 583" width="1200" height="583">
+<rect x="0" y="0" width="1200" height="583" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">TP 吃机内带宽，DP 吃机间带宽，推荐配置让两者都不饱和</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">上半部分是三种并行各自的通信特征，下半部分是推荐配置的实测</text>
+<rect x="40" y="131" width="4" height="14" rx="2" fill="#BBBFC4"/>
+<text x="52" y="143" font-size="13" fill="#646A73" font-weight="bold">三种并行的通信特征</text>
+<rect x="40" y="158" width="357.3" height="187" rx="12" fill="#F0F4FF" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<text x="60" y="198.5" font-size="20" fill="#245BDB" font-weight="bold" data-role="card-title">TP</text>
+<text x="60" y="221.6" font-size="13" fill="#646A73">张量并行</text>
+<line x1="60" y1="243" x2="377.3" y2="243" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="277" font-size="14" fill="#646A73">通信</text>
+<text x="377.3" y="277" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">机内 NVLink</text>
+<line x1="60" y1="291" x2="377.3" y2="291" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="315" font-size="14" fill="#646A73">带宽</text>
+<text x="377.3" y="315" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">450 GB/s</text>
+<rect x="421.3" y="158" width="357.3" height="187" rx="12" fill="#FFF5EB" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<text x="441.3" y="198.5" font-size="20" fill="#D46B08" font-weight="bold" data-role="card-title">PP</text>
+<text x="441.3" y="221.6" font-size="13" fill="#646A73">流水线并行</text>
+<line x1="441.3" y1="243" x2="758.7" y2="243" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="277" font-size="14" fill="#646A73">通信</text>
+<text x="758.7" y="277" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">跨机点对点</text>
+<line x1="441.3" y1="291" x2="758.7" y2="291" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="315" font-size="14" fill="#646A73">带宽</text>
+<text x="758.7" y="315" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">50 GB/s</text>
+<rect x="802.7" y="158" width="357.3" height="187" rx="12" fill="#F0FBEF" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<text x="822.7" y="198.5" font-size="20" fill="#2EA121" font-weight="bold" data-role="card-title">DP</text>
+<text x="822.7" y="221.6" font-size="13" fill="#646A73">数据并行</text>
+<line x1="822.7" y1="243" x2="1140" y2="243" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="277" font-size="14" fill="#646A73">通信</text>
+<text x="1140" y="277" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">AllReduce</text>
+<line x1="822.7" y1="291" x2="1140" y2="291" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="315" font-size="14" fill="#646A73">带宽</text>
+<text x="1140" y="315" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">50 GB/s</text>
+<rect x="40" y="380" width="4" height="14" rx="2" fill="#BBBFC4"/>
+<text x="52" y="392" font-size="13" fill="#646A73" font-weight="bold">推荐配置实测</text>
+<text x="126" y="425.9" font-size="14" fill="#1F2329" text-anchor="end">TP 通信</text>
+<rect x="140" y="407" width="1020" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="140" y="407" width="599.8" height="28" rx="4" fill="#3370FF" data-role="bar"/>
+<text x="747.8" y="425.5" font-size="13" fill="#245BDB" font-weight="bold">12 ms</text>
+<text x="126" y="467.9" font-size="14" fill="#1F2329" text-anchor="end">PP 通信</text>
+<rect x="140" y="449" width="1020" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="140" y="449" width="449.8" height="28" rx="4" fill="#FF8800" data-role="bar"/>
+<text x="597.8" y="467.5" font-size="13" fill="#D46B08" font-weight="bold">9 ms</text>
+<text x="126" y="509.9" font-size="14" fill="#1F2329" text-anchor="end">DP 通信</text>
+<rect x="140" y="491" width="1020" height="28" rx="4" fill="#F2F3F5" data-role="track"/>
+<rect x="140" y="491" width="949.6" height="28" rx="4" fill="#34C724" data-role="bar"/>
+<text x="1097.6" y="509.5" font-size="13" fill="#2EA121" font-weight="bold">19 ms</text>
+<text x="40" y="559" font-size="12" fill="#646A73" data-role="source">来源：本篇 sim_parallel.py 输出</text>
+</svg>

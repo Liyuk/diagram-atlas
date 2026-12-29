@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 700">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4 L0 8 z"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1320" height="700" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#1F2329">AI 研发提效三层递进架构（战略 × 实践 × 度量）</text>
+  <text x="40" y="70" font-size="13" fill="#4E5969">L1 战略框架 → L2 超级个体实践 → L3 Outcome/Output/Input 度量体系</text>
+
+  <!-- Layer 3 Top: 度量体系 -->
+  <rect x="40" y="102" width="1240" height="106" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
+  <rect x="56" y="91" width="140" height="22" rx="4" fill="#D97706"/>
+  <text x="126" y="107" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">L3 · 度量体系</text>
+  <rect x="68" y="128" width="560" height="62" rx="8" fill="#FFFFFF" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="348" y="154" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">终极指标（Outcome）</text>
+  <text x="348" y="176" text-anchor="middle" font-size="12" fill="#4E5969">端到端交付周期缩短 · 需求吞吐率提升 · 线上质量不回退</text>
+  <rect x="668" y="128" width="584" height="62" rx="8" fill="#FFFFFF" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="960" y="154" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">过程指标（Leading）</text>
+  <text x="960" y="176" text-anchor="middle" font-size="12" fill="#4E5969">AI 需求覆盖率 · Skills 复用次数 · 知识库命中率 · AI CR 采纳率</text>
+
+  <!-- Layer 2 Middle: 打破边界（超级个体 & 前端 AI 领域） -->
+  <rect x="40" y="238" width="1240" height="196" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="56" y="227" width="210" height="22" rx="4" fill="#2563EB"/>
+  <text x="161" y="243" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">L2 · 超级个体 &amp; 领域建设</text>
+
+  <rect x="68" y="266" width="560" height="148" rx="8" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="348" y="296" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2329">超级个体前端实践（打破岗位边界）</text>
+  <rect x="88" y="316" width="114" height="44" rx="6" fill="#DBEAFE"/>
+  <text x="145" y="343" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2329">需求理解</text>
+  <line x1="202" y1="338" x2="224" y2="338" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="228" y="316" width="114" height="44" rx="6" fill="#DBEAFE"/>
+  <text x="285" y="343" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2329">AI 协同编码</text>
+  <line x1="342" y1="338" x2="364" y2="338" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="368" y="316" width="114" height="44" rx="6" fill="#DBEAFE"/>
+  <text x="425" y="343" text-anchor="middle" font-size="12" font-weight="700" fill="#1F2329">自测与门禁</text>
+  <line x1="482" y1="338" x2="504" y2="338" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="508" y="316" width="102" height="44" rx="6" fill="#16A34A"/>
+  <text x="559" y="343" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">端到端交付</text>
+  <text x="348" y="392" text-anchor="middle" font-size="11.5" fill="#4E5969">策略：先试点验证角色边界，再向 Local FE-All 扩面</text>
+
+  <rect x="668" y="266" width="584" height="148" rx="8" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.8"/>
+  <text x="960" y="296" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2329">前端 AI 领域建设</text>
+  <rect x="692" y="318" width="256" height="72" rx="6" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="820" y="346" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2329">AI-Friendly 工程专项</text>
+  <text x="820" y="370" text-anchor="middle" font-size="11.5" fill="#4E5969">规范 · 索引 · 单测 · 上下文路由</text>
+  <rect x="972" y="318" width="256" height="72" rx="6" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="1100" y="346" text-anchor="middle" font-size="13" font-weight="700" fill="#1F2329">业务场景 AI 落地</text>
+  <text x="1100" y="370" text-anchor="middle" font-size="11.5" fill="#4E5969">D2C 生成 · 自动巡检 · 智能排查</text>
+
+  <!-- Upward arrows L1 -> L2 -> L3 -->
+  <line x1="660" y1="464" x2="660" y2="438" stroke="#16A34A" stroke-width="2.6" marker-end="url(#arrow)"/>
+  <line x1="660" y1="238" x2="660" y2="212" stroke="#D97706" stroke-width="2.6" marker-end="url(#arrow)"/>
+
+  <!-- Layer 1 Bottom: 横向 AI 基建 -->
+  <rect x="40" y="464" width="1240" height="164" rx="10" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.5"/>
+  <rect x="56" y="453" width="180" height="22" rx="4" fill="#16A34A"/>
+  <text x="146" y="469" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">L1 · 基座：横向 AI 基建</text>
+
+  <rect x="68" y="494" width="376" height="110" rx="8" fill="#FFFFFF" stroke="#4ADE80" stroke-width="1.6"/>
+  <text x="256" y="532" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2329">AI Skills Labs</text>
+  <text x="256" y="562" text-anchor="middle" font-size="12" fill="#4E5969">沉淀可复用研发 / 评审 / 排障 Skill</text>
+  <text x="256" y="584" text-anchor="middle" font-size="11.5" fill="#4E5969">统一版本与效果评估</text>
+
+  <rect x="472" y="494" width="376" height="110" rx="8" fill="#FFFFFF" stroke="#4ADE80" stroke-width="1.6"/>
+  <text x="660" y="532" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2329">业务研发知识库</text>
+  <text x="660" y="562" text-anchor="middle" font-size="12" fill="#4E5969">架构文档 · 接口契约 · 历史事故沉淀</text>
+  <text x="660" y="584" text-anchor="middle" font-size="11.5" fill="#4E5969">面向 Agent 的结构化检索入口</text>
+
+  <rect x="876" y="494" width="376" height="110" rx="8" fill="#FFFFFF" stroke="#4ADE80" stroke-width="1.6"/>
+  <text x="1064" y="532" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2329">Chatbot 基建</text>
+  <text x="1064" y="562" text-anchor="middle" font-size="12" fill="#4E5969">Oncall 问答 · 诊断助手 · 自动化工作流</text>
+  <text x="1064" y="584" text-anchor="middle" font-size="11.5" fill="#4E5969">接通文档、监控与工单平台</text>
+
+  <text x="660" y="666" text-anchor="middle" font-size="12.5" fill="#4E5969">说明：本图完全由 058 文档正文标题与层级结构自动重构生成，不依赖原平台内网画板 token。</text>
+</svg>

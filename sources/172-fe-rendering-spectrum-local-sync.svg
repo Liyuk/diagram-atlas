@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 860" width="1520" height="860">
+<rect x="0" y="0" width="1520" height="860" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="828" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">现代全栈渲染光谱与端-边-云同步架构（CSR/SSR/ISR/RSC × Local-First）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">上半区 5 种渲染模式 TTFB / INP / SEO 权衡光谱 · 下半区 Edge BFF + 离线优先乐观更新与冲突同步</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">FRONTEND ARCH · #172</text>
+<rect x="48" y="132" width="1424" height="320" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. 渲染模式权衡光谱（从客户端重渲染 → 服务端流式组件）</text>
+<rect x="72" y="188" width="252" height="236" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
+<rect x="72" y="188" width="252" height="46" rx="10" fill="#475569"/>
+<rect x="72" y="218" width="252" height="16" fill="#475569"/>
+<text x="198" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">CSR</text>
+<text x="198" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">单页应用 (SPA)</text>
+<text x="198" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">TTFB 快 · 首屏慢</text>
+<text x="198" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">SEO 弱 · 后台系统首选</text>
+<line x1="324" y1="306" x2="343.5" y2="306" stroke="#475569" stroke-width="1.8"/><polygon points="348,306 342.5,302.425 342.5,309.575" fill="#475569"/>
+<rect x="348" y="188" width="252" height="236" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
+<rect x="348" y="188" width="252" height="46" rx="10" fill="#0F8A6C"/>
+<rect x="348" y="218" width="252" height="16" fill="#0F8A6C"/>
+<text x="474" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">SSG</text>
+<text x="474" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">静态预生成</text>
+<text x="474" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">TTFB 极快 (CDN)</text>
+<text x="474" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">实时性差 · 文档/博客</text>
+<line x1="600" y1="306" x2="619.5" y2="306" stroke="#0F8A6C" stroke-width="1.8"/><polygon points="624,306 618.5,302.425 618.5,309.575" fill="#0F8A6C"/>
+<rect x="624" y="188" width="252" height="236" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
+<rect x="624" y="188" width="252" height="46" rx="10" fill="#2B5CE6"/>
+<rect x="624" y="218" width="252" height="16" fill="#2B5CE6"/>
+<text x="750" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">ISR</text>
+<text x="750" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">增量静态再生</text>
+<text x="750" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">高命中 + 分钟级刷新</text>
+<text x="750" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">兼顾速度与更新</text>
+<line x1="876" y1="306" x2="895.5" y2="306" stroke="#2B5CE6" stroke-width="1.8"/><polygon points="900,306 894.5,302.425 894.5,309.575" fill="#2B5CE6"/>
+<rect x="900" y="188" width="252" height="236" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1.6"/>
+<rect x="900" y="188" width="252" height="46" rx="10" fill="#B87314"/>
+<rect x="900" y="218" width="252" height="16" fill="#B87314"/>
+<text x="1026" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">SSR</text>
+<text x="1026" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">动态服务端渲染</text>
+<text x="1026" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">SEO 强 · 需水合</text>
+<text x="1026" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">服务器算力开销高</text>
+<line x1="1152" y1="306" x2="1171.5" y2="306" stroke="#B87314" stroke-width="1.8"/><polygon points="1176,306 1170.5,302.425 1170.5,309.575" fill="#B87314"/>
+<rect x="1176" y="188" width="252" height="236" rx="10" fill="#FFFFFF" stroke="#6D4DC4" stroke-width="1.6"/>
+<rect x="1176" y="188" width="252" height="46" rx="10" fill="#6D4DC4"/>
+<rect x="1176" y="218" width="252" height="16" fill="#6D4DC4"/>
+<text x="1302" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">RSC</text>
+<text x="1302" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">React Server Comp.</text>
+<text x="1302" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">零 JS 传输流式渲染</text>
+<text x="1302" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">交互与数据最优平衡</text>
+<rect x="48" y="480" width="1424" height="336" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="72" y="512" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. 端-边-云协同：Local-First 乐观更新 × CRDT 冲突解决 × Edge BFF</text>
+<rect x="72" y="540" width="316" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="72" y="540" width="5" height="126" rx="2.5" fill="#0F8A6C"/>
+<text x="86" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1. Client Local Store</text>
+<text x="86" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">IndexedDB / SQLite WASM</text>
+<text x="86" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">0ms 乐观 UI 更新</text>
+<line x1="388" y1="603" x2="411" y2="603" stroke="#0F8A6C" stroke-width="2.0"/><polygon points="416,603 410,599.1 410,606.9" fill="#0F8A6C"/>
+<rect x="416" y="540" width="316" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="416" y="540" width="5" height="126" rx="2.5" fill="#2B5CE6"/>
+<text x="430" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">2. Sync Engine (Delta)</text>
+<text x="430" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">CRDT / OT 操作日志</text>
+<text x="430" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">断网缓存 · 指数退避重传</text>
+<line x1="732" y1="603" x2="755" y2="603" stroke="#2B5CE6" stroke-width="2.0"/><polygon points="760,603 754,599.1 754,606.9" fill="#2B5CE6"/>
+<rect x="760" y="540" width="316" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="760" y="540" width="5" height="126" rx="2.5" fill="#B87314"/>
+<text x="774" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">3. Edge BFF Gateway</text>
+<text x="774" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">CDN Worker 就近聚合</text>
+<text x="774" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">流式 SSE / 鉴权裁剪</text>
+<line x1="1076" y1="603" x2="1099" y2="603" stroke="#B87314" stroke-width="2.0"/><polygon points="1104,603 1098,599.1 1098,606.9" fill="#B87314"/>
+<rect x="1104" y="540" width="316" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1104" y="540" width="5" height="126" rx="2.5" fill="#6D4DC4"/>
+<text x="1118" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">4. Cloud Source of Truth</text>
+<text x="1118" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">Postgres / Replicache</text>
+<text x="1118" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">多端一致性广播下推</text>
+<rect x="72" y="700" width="1376" height="86" rx="10" fill="#0F172A"/>
+<text x="760" y="736" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">性能北极星：LCP ≤ 1.8s（服务端/边缘首字节） · INP ≤ 100ms（主线程不阻塞） · 交互延迟 0ms（本地乐观写入）</text>
+<text x="760" y="766" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">选型口诀：强 SEO 内容页走 ISR/RSC · 实时协作工具走 Local-First + CRDT · 内部重表单走 CSR</text>
+</svg>

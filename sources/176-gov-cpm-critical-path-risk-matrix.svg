@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">重大项目关键路径网络（CPM/PERT）× 5×5 高管风险热力阵</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">左侧 DAG 依赖网络（红色 Float=0 关键路径）· 右侧概率×影响 5×5 风险热力矩阵与缓解责任人</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">MANAGEMENT · #176</text>
+<rect x="48" y="132" width="848" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. CPM 关键路径网络（总工期 14 周 · 红线 Float=0 无缓冲）</text>
+<line x1="242" y1="384" x2="290" y2="250" stroke="#D9533F" stroke-width="2.8"/>
+<line x1="242" y1="384" x2="290" y2="518" stroke="#0F8A6C" stroke-width="1.8"/>
+<line x1="448" y1="250" x2="500" y2="250" stroke="#D9533F" stroke-width="2.8"/>
+<line x1="448" y1="518" x2="500" y2="518" stroke="#2B5CE6" stroke-width="1.8"/>
+<line x1="658" y1="250" x2="706" y2="384" stroke="#D9533F" stroke-width="2.8"/>
+<line x1="658" y1="518" x2="706" y2="384" stroke="#2B5CE6" stroke-width="1.8"/>
+<rect x="84" y="344" width="158" height="80" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
+<rect x="84" y="344" width="5" height="80" rx="2.5" fill="#D9533F"/>
+<text x="98" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">A · 需求与架构冻</text>
+<text x="98" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">结</text>
+<text x="98" y="404" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">2w · F=0 ★</text>
+<rect x="290" y="210" width="158" height="80" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
+<rect x="290" y="210" width="5" height="80" rx="2.5" fill="#D9533F"/>
+<text x="304" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">B · 多租户 DB</text>
+<text x="304" y="253" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563"> 改造</text>
+<text x="304" y="270" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">5w · F=0 ★</text>
+<rect x="290" y="478" width="158" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="290" y="478" width="5" height="80" rx="2.5" fill="#0F8A6C"/>
+<text x="304" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">C · 前端 UI </text>
+<text x="304" y="521" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">改版</text>
+<text x="304" y="538" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">3w · F=4w</text>
+<rect x="500" y="210" width="158" height="80" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
+<rect x="500" y="210" width="5" height="80" rx="2.5" fill="#D9533F"/>
+<text x="514" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">D · 灰度压测与容</text>
+<text x="514" y="253" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">灾</text>
+<text x="514" y="270" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">4w · F=0 ★</text>
+<rect x="500" y="478" width="158" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="500" y="478" width="5" height="80" rx="2.5" fill="#2B5CE6"/>
+<text x="514" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">E · 帮助文档/培</text>
+<text x="514" y="521" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">训</text>
+<text x="514" y="538" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">2w · F=5w</text>
+<rect x="706" y="344" width="158" height="80" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
+<rect x="706" y="344" width="5" height="80" rx="2.5" fill="#D9533F"/>
+<text x="720" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">F · 全量切换上线</text>
+<text x="720" y="404" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">3w · F=0 ★</text>
+<rect x="72" y="606" width="800" height="44" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.2"/>
+<text x="472" y="633" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D9533F" text-anchor="middle">关键路径：A(2w) → B(5w) → D(4w) → F(3w) = 14 周；压缩非关键路径 C/E 不会提前一天上线！</text>
+<rect x="920" y="132" width="552" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="944" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. 5×5 高管风险热力阵（概率 × 影响）</text>
+<rect x="980" y="198" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1056" y="198" width="72" height="72" rx="6" fill="#FDE68A" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1132" y="198" width="72" height="72" rx="6" fill="#FECACA" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1208" y="198" width="72" height="72" rx="6" fill="#FECACA" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1284" y="198" width="72" height="72" rx="6" fill="#FECACA" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="980" y="274" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1056" y="274" width="72" height="72" rx="6" fill="#FDE68A" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1132" y="274" width="72" height="72" rx="6" fill="#FDE68A" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1208" y="274" width="72" height="72" rx="6" fill="#FECACA" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1284" y="274" width="72" height="72" rx="6" fill="#FECACA" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="980" y="350" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1056" y="350" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1132" y="350" width="72" height="72" rx="6" fill="#FDE68A" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1208" y="350" width="72" height="72" rx="6" fill="#FDE68A" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1284" y="350" width="72" height="72" rx="6" fill="#FECACA" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="980" y="426" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1056" y="426" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1132" y="426" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1208" y="426" width="72" height="72" rx="6" fill="#FDE68A" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1284" y="426" width="72" height="72" rx="6" fill="#FDE68A" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="980" y="502" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1056" y="502" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1132" y="502" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1208" y="502" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="1284" y="502" width="72" height="72" rx="6" fill="#D1FAE5" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="964" y="240" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#4B5563" text-anchor="end">P5</text>
+<text x="964" y="316" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#4B5563" text-anchor="end">P4</text>
+<text x="964" y="392" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#4B5563" text-anchor="end">P3</text>
+<text x="964" y="468" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#4B5563" text-anchor="end">P2</text>
+<text x="964" y="544" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#4B5563" text-anchor="end">P1</text>
+<text x="1016" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#4B5563" text-anchor="middle">I1</text>
+<text x="1092" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#4B5563" text-anchor="middle">I2</text>
+<text x="1168" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#4B5563" text-anchor="middle">I3</text>
+<text x="1244" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#4B5563" text-anchor="middle">I4</text>
+<text x="1320" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#4B5563" text-anchor="middle">I5</text>
+<circle cx="1320" cy="234" r="18" fill="#D9533F"/>
+<text x="1320" y="239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">R1</text>
+<circle cx="1244" cy="310" r="18" fill="#D9533F"/>
+<text x="1244" y="315" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">R2</text>
+<circle cx="1168" cy="386" r="18" fill="#B87314"/>
+<text x="1168" y="391" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">R3</text>
+<circle cx="1092" cy="462" r="18" fill="#B87314"/>
+<text x="1092" y="467" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">R4</text>
+<circle cx="1016" cy="538" r="18" fill="#0F8A6C"/>
+<text x="1016" y="543" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">R5</text>
+<text x="944" y="640" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">R1 迁库锁表（Owner: DBA）· R2 配额（Owner: Infra）每周评审</text>
+<rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">总关键路径工期</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">14 周 (Float=0)</text>
+<rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="409" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">最大非关键缓冲</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">E · 5 周 Float</text>
+<rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="770" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">红区高危风险</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">R1 / R2 (≥15分)</text>
+<rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1132" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">缓解预案覆盖率</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">100% 实名 Owner</text>
+</svg>

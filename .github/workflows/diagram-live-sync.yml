@@ -1,0 +1,53 @@
+name: Diagram Live Sync
+
+on:
+  push:
+    paths:
+      - 'examples/**'
+      - 'docs/**'
+      - 'pipeline/**'
+      - 'sources/**'
+  schedule:
+    # 每周一北京时间 09:00 自动执行一次全量校验与增量同步
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+    inputs:
+      input_path:
+        description: 'Input Markdown / CSV / JSON / directory path'
+        required: false
+        default: 'examples/sample_input_prd.md'
+      force_push:
+        description: 'Force update ignoring hash match'
+        required: false
+        default: 'false'
+
+jobs:
+  live-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run 3-stage pipeline (Extract -> Sanitize -> IR -> Clean SVG)
+        env:
+          INPUT_PATH: ${{ github.event.inputs.input_path || 'examples/sample_input_prd.md' }}
+          FORCE_PUSH: ${{ github.event.inputs.force_push || 'false' }}
+        run: |
+          FORCE=""
+          if [ "$FORCE_PUSH" = "true" ]; then FORCE="--force"; fi
+          python3 pipeline/run_pipeline.py \
+            --input "$INPUT_PATH" \
+            --mode once \
+            --sink svg-file \
+            --out out/live-sync \
+            $FORCE
+      - name: Validate kit integrity & Golden 30 QA
+        run: |
+          python3 sync_to_feishu.py --validate
+          python3 scripts/svg_qa_check.py
+      - name: Upload Diagram IR & SVG artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: feishu-diagram-live-sync
+          path: out/live-sync/

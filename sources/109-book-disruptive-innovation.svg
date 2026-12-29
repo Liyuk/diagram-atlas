@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《创新者的窘境》颠覆性创新轨道图（Disruptive Innovation）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Clayton Christensen 经典战略曲线 · 为什么行业巨头往往输给“起初更简陋但更便宜/更易用”的新物种</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍全集 · 6/12</text>
+<rect x="112" y="150" width="900" height="520" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<line x1="112" y1="670" x2="112" y2="145" stroke="#111827" stroke-width="2.2"/><polygon points="112,138 106.8,146 117.2,146" fill="#111827"/>
+<line x1="112" y1="670" x2="1017" y2="670" stroke="#111827" stroke-width="2.2"/><polygon points="1024,670 1016,664.8 1016,675.2" fill="#111827"/>
+<text x="44" y="410.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle" transform="rotate(-90 44 410.0)">产品性能 / 满足度（低 → 高）</text>
+<text x="562.0" y="696" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">时间演进（Time →）</text>
+<line x1="132" y1="350" x2="992" y2="254" stroke="#475569" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="988" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="end">高端客户需求线</text>
+<line x1="132" y1="474" x2="992" y2="378" stroke="#0F8A6C" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="988" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#0F8A6C" text-anchor="end">主流市场需求线</text>
+<line x1="132" y1="594" x2="992" y2="498" stroke="#475569" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="988" y="488" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="end">低端 / 非消费群体需求</text>
+<line x1="202" y1="450" x2="732" y2="198" stroke="#D9533F" stroke-width="3.5"/>
+<rect x="422" y="206" width="214" height="28" rx="14" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.2"/>
+<text x="529" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F" text-anchor="middle">巨头延续性创新（性能过剩）</text>
+<path d="M 292 636 C 492 562, 672 444, 902 282" fill="none" stroke="#2B5CE6" stroke-width="3.8"/>
+<circle cx="708" cy="418" r="10" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="3"/>
+<rect x="730" y="410" width="170" height="26" rx="13" fill="#2B5CE6"/>
+<text x="815" y="427" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">⚡ 颠覆临界交叉点</text>
+<rect x="1044" y="162" width="304" height="142" rx="12" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.5"/>
+<rect x="1044" y="162" width="5" height="142" rx="2.5" fill="#D9533F"/>
+<text x="1066" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">1. 性能过剩陷阱</text>
+<text x="1066" y="228" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">巨头持续围绕高利润客户堆叠功能，</text>
+<text x="1066" y="251" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">技术曲线斜率远超主流真实需求，形</text>
+<text x="1066" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">成“过度供给”。</text>
+<rect x="1044" y="326" width="304" height="142" rx="12" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.5"/>
+<rect x="1044" y="326" width="5" height="142" rx="2.5" fill="#2B5CE6"/>
+<text x="1066" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6">2. 低端 / 新市场切入</text>
+<text x="1066" y="392" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">颠覆者初期看起来“简陋、不够专业</text>
+<text x="1066" y="415" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">”，但凭 1/10 成本或极简体</text>
+<text x="1066" y="438" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">验赢得原本被忽略的用户。</text>
+<rect x="1044" y="490" width="304" height="142" rx="12" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.5"/>
+<rect x="1044" y="490" width="5" height="142" rx="2.5" fill="#0F8A6C"/>
+<text x="1066" y="526" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C">3. 交叉点后的反转</text>
+<text x="1066" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">一旦性能越过主流市场底线，“够用</text>
+<text x="1066" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563"> + 更便宜 + 更快”立刻引发</text>
+<text x="1066" y="602" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">存量客户大规模迁移。</text>
+<rect x="52" y="726" width="1296" height="48" rx="10" fill="#F4F5F7"/>
+<text x="700" y="755" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#4B5563" text-anchor="middle">应对策略：不要用原有主业务的利润率 KPI 去考核新物种；必须设立独立团队与独立度量体系孵化潜在颠覆者。</text>
+</svg>

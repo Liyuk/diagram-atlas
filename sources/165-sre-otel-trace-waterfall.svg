@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">OpenTelemetry 分布式链路追踪 Span 瀑布图与关键路径拆解</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">单请求毫秒时间轴 · 嵌套父子 Span · 并行扇出 / 锁等待 / 重试风暴 · 红色关键路径高亮</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">SRE FLOW · #165</text>
+<rect x="44" y="130" width="1432" height="536" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<line x1="420.0" y1="168" x2="420.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="420.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">0ms</text>
+<line x1="522.0" y1="168" x2="522.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="522.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">50ms</text>
+<line x1="624.0" y1="168" x2="624.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="624.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">100ms</text>
+<line x1="726.0" y1="168" x2="726.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="726.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">150ms</text>
+<line x1="828.0" y1="168" x2="828.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="828.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">200ms</text>
+<line x1="930.0" y1="168" x2="930.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="930.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">250ms</text>
+<line x1="1032.0" y1="168" x2="1032.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="1032.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">300ms</text>
+<line x1="1134.0" y1="168" x2="1134.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="1134.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">350ms</text>
+<line x1="1236.0" y1="168" x2="1236.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="1236.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">400ms</text>
+<line x1="1338.0" y1="168" x2="1338.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="1338.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">450ms</text>
+<line x1="1440.0" y1="168" x2="1440.0" y2="646" stroke="#DFE3EA" stroke-width="1"/>
+<text x="1440.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280" text-anchor="middle">500ms</text>
+<text x="64" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Service / Operation (Span)</text>
+<text x="64" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">api-gateway · POST /checkout</text>
+<rect x="420.0" y="186" width="979.2" height="24" rx="5" fill="#D9533F"/>
+<text x="412.0" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#D9533F" text-anchor="end">480ms · ROOT ★</text>
+<rect x="52" y="223" width="1416" height="40" rx="6" fill="#FFFFFF"/>
+<text x="82" y="247" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="500" fill="#111827">auth-svc · VerifyJWT (Cache)</text>
+<rect x="440.4" y="231" width="36.72" height="24" rx="5" fill="#0F8A6C"/>
+<text x="485.12" y="247" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#0F8A6C" text-anchor="start">18ms</text>
+<text x="82" y="292" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">order-svc · CreateOrder</text>
+<rect x="489.36" y="276" width="885.36" height="24" rx="5" fill="#D9533F"/>
+<text x="481.36" y="292" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#D9533F" text-anchor="end">434ms ★</text>
+<rect x="52" y="313" width="1416" height="40" rx="6" fill="#FFFFFF"/>
+<text x="100" y="337" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="500" fill="#111827">catalog-svc · BatchPrice</text>
+<rect x="509.76" y="321" width="138.72" height="24" rx="5" fill="#2B5CE6"/>
+<text x="656.48" y="337" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6" text-anchor="start">68ms</text>
+<text x="100" y="382" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="500" fill="#111827">promo-svc · EvalCoupon</text>
+<rect x="509.76" y="366" width="106.08" height="24" rx="5" fill="#2B5CE6"/>
+<text x="623.84" y="382" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6" text-anchor="start">52ms</text>
+<rect x="52" y="403" width="1416" height="40" rx="6" fill="#FFFFFF"/>
+<text x="100" y="427" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="500" fill="#111827">inv-svc · ReserveStock (Attempt #1)</text>
+<rect x="664.8" y="411" width="244.8" height="24" rx="5" fill="#B87314"/>
+<text x="917.5999999999999" y="427" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#B87314" text-anchor="start">120ms timeout</text>
+<text x="100" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">inv-svc · ReserveStock (Retry #2)</text>
+<rect x="921.8399999999999" y="456" width="306.0" height="24" rx="5" fill="#D9533F"/>
+<text x="1235.84" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#D9533F" text-anchor="start">150ms LOCK ★</text>
+<rect x="52" y="493" width="1416" height="40" rx="6" fill="#FFFFFF"/>
+<text x="118" y="517" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">pg-inv · SELECT FOR UPDATE</text>
+<rect x="938.16" y="501" width="269.28" height="24" rx="5" fill="#D9533F"/>
+<text x="1215.44" y="517" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#D9533F" text-anchor="start">132ms wait ★</text>
+<text x="100" y="562" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="500" fill="#111827">pay-svc · ChargeCard</text>
+<rect x="1236.0" y="546" width="122.4" height="24" rx="5" fill="#6D4DC4"/>
+<text x="1228.0" y="562" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#6D4DC4" text-anchor="end">60ms</text>
+<rect x="52" y="583" width="1416" height="40" rx="6" fill="#FFFFFF"/>
+<text x="100" y="607" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="500" fill="#111827">kafka · EmitOrderEvent (async)</text>
+<rect x="1362.48" y="591" width="32.64" height="24" rx="5" fill="#0F8A6C"/>
+<text x="1354.48" y="607" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#0F8A6C" text-anchor="end">16ms</text>
+<rect x="44" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="44" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="58" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Critical Path (关键路径)</text>
+<text x="58" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">inv-svc Retry + Lock</text>
+<rect x="408" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="408" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="422" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">并行扇出节省</text>
+<text x="422" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">52ms (promo//catalog)</text>
+<rect x="772" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="772" y="690" width="4" height="74" rx="2" fill="#B87314"/>
+<text x="786" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">无谓重试浪费</text>
+<text x="786" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">120ms (25% 总延迟)</text>
+<rect x="1136" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1136" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="1150" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">P99 修复目标</text>
+<text x="1150" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">480ms -&gt; 195ms</text>
+</svg>

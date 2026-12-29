@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《人月神话》布鲁克斯定律恶性闭环（Loop · 沟通路径爆炸）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Brooks's Law：“向进度落后的项目中增加人手，只会使它更加落后”</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · 人月神话 3/4</text>
+<rect x="52" y="136" width="760" height="580" rx="12" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.5"/>
+<text x="432" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#D9533F" text-anchor="middle">A. 布鲁克斯定律正反馈恶性循环（R）</text>
+<circle cx="432" cy="434" r="152" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="2" stroke-dasharray="7,4"/>
+<text x="432" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="28" font-weight="700" fill="#D9533F" text-anchor="middle">R</text>
+<text x="432" y="456" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">越加越慢</text>
+<rect x="308" y="242" width="248" height="80" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.8"/>
+<text x="432" y="276" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">1. 项目进度延期</text>
+<text x="432" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">老板焦虑施压保节点</text>
+<rect x="496" y="394" width="248" height="80" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.8"/>
+<text x="620" y="428" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">2. 紧急增派新人</text>
+<text x="620" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">试图靠人头填坑</text>
+<rect x="308" y="546" width="248" height="80" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.8"/>
+<text x="432" y="580" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">3. 培训损耗 + 沟通爆炸</text>
+<text x="432" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">老手停工带人 · n(n-1)/2</text>
+<rect x="120" y="394" width="248" height="80" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.8"/>
+<text x="244" y="428" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">4. 短期净产出骤降</text>
+<text x="244" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">合并冲突与返工激增</text>
+<rect x="840" y="136" width="508" height="270" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="868" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#111827">B. 沟通路径爆炸公式：n(n-1)/2</text>
+<rect x="868" y="194" width="452" height="38" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="890" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">n = 3 人</text>
+<text x="1080" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#0F8A6C" text-anchor="middle">3 条边</text>
+<text x="1296" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="end">极速对齐</text>
+<rect x="868" y="242" width="452" height="38" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="890" y="266" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">n = 5 人</text>
+<text x="1080" y="266" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#0F8A6C" text-anchor="middle">10 条边</text>
+<text x="1296" y="266" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="end">最佳小队</text>
+<rect x="868" y="290" width="452" height="38" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="890" y="314" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">n = 8 人</text>
+<text x="1080" y="314" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#B87314" text-anchor="middle">28 条边</text>
+<text x="1296" y="314" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="end">明显变慢</text>
+<rect x="868" y="338" width="452" height="38" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="890" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">n = 12 人</text>
+<text x="1080" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#D9533F" text-anchor="middle">66 条边</text>
+<text x="1296" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="end">沟通瘫痪</text>
+<rect x="840" y="426" width="508" height="290" rx="12" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.5"/>
+<text x="868" y="460" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#0F8A6C">C. 延期项目的 3 条正确解药</text>
+<rect x="868" y="486" width="452" height="58" rx="9" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
+<text x="890" y="510" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C">1. 砍范围（保核心 MVP）</text>
+<text x="890" y="531" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">把非关键特性切到 Release 2</text>
+<rect x="868" y="558" width="452" height="58" rx="9" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
+<text x="890" y="582" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C">2. 重新排期（面对现实）</text>
+<text x="890" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">“没有哪项大延期不是一天天拖出来的”</text>
+<rect x="868" y="630" width="452" height="58" rx="9" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
+<text x="890" y="654" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C">3. 解耦边界后再并行</text>
+<text x="890" y="675" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">拆出独立模块/接口契约后再加人</text>
+<rect x="52" y="736" width="1296" height="40" rx="8" fill="#F4F5F7"/>
+<text x="700" y="761" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">只有当新增人员可以接手“完全独立的后序/外围模块”且培训成本低于收益时，加人才能提速。</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 17</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.2" font-weight="700" fill="#0F172A">Survey Taxonomy Tree: LLM Agent Architectures (2023–2026)</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.6" fill="#64748B">Hierarchical literature organization with representative citations [n] — classic Survey/SoK Fig. 1</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">ACADEMIC · SURVEY · #225</text>
+<rect x="44" y="344" width="236" height="98" rx="5" fill="#F1F5F9" stroke="#0F172A" stroke-width="2.0"/>
+<text x="162.0" y="389.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">LLM Agents</text>
+<text x="162.0" y="408.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">Survey Taxonomy</text>
+<text x="162.0" y="337" font-family="Menlo, Consolas, monospace" font-size="9.3" font-weight="600" fill="#0F172A" text-anchor="middle">Root</text>
+<line x1="280" y1="393" x2="340" y2="393" stroke="#1E293B" stroke-width="1.8"/>
+<line x1="340" y1="189" x2="340" y2="533" stroke="#1E293B" stroke-width="1.8"/>
+<line x1="340" y1="189" x2="391" y2="189" stroke="#0072B2" stroke-width="1.8"/><polygon points="396,189 390,185.4 390,192.6" fill="#0072B2"/>
+<rect x="396" y="140" width="250" height="98" rx="5" fill="#EFF6FF" stroke="#0072B2" stroke-width="1.7"/>
+<text x="521.0" y="185.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">1. Planning</text>
+<text x="521.0" y="204.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">3 paradigms</text>
+<line x1="646" y1="189" x2="704" y2="189" stroke="#0072B2" stroke-width="1.5"/>
+<line x1="704" y1="142" x2="704" y2="236" stroke="#0072B2" stroke-width="1.5"/>
+<line x1="704" y1="142" x2="752.5" y2="142" stroke="#0072B2" stroke-width="1.3"/><polygon points="756,142 751.5,139.3 751.5,144.7" fill="#0072B2"/>
+<rect x="756" y="124" width="690" height="36" rx="4" fill="#FFFFFF" stroke="#0072B2" stroke-width="1.1"/>
+<text x="774" y="146" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Chain-of-Thought [12]</text>
+<text x="1428" y="146" font-family="Menlo, Consolas, monospace" font-size="10" fill="#64748B" text-anchor="end">2023</text>
+<line x1="704" y1="188" x2="752.5" y2="188" stroke="#0072B2" stroke-width="1.3"/><polygon points="756,188 751.5,185.3 751.5,190.7" fill="#0072B2"/>
+<rect x="756" y="170" width="690" height="36" rx="4" fill="#FFFFFF" stroke="#0072B2" stroke-width="1.1"/>
+<text x="774" y="192" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Tree-of-Thoughts [18]</text>
+<text x="1428" y="192" font-family="Menlo, Consolas, monospace" font-size="10" fill="#64748B" text-anchor="end">2024</text>
+<line x1="704" y1="234" x2="752.5" y2="234" stroke="#0072B2" stroke-width="1.3"/><polygon points="756,234 751.5,231.3 751.5,236.7" fill="#0072B2"/>
+<rect x="756" y="216" width="690" height="36" rx="4" fill="#FFFFFF" stroke="#0072B2" stroke-width="1.1"/>
+<text x="774" y="238" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">MCTS / Search [31]</text>
+<text x="1428" y="238" font-family="Menlo, Consolas, monospace" font-size="10" fill="#64748B" text-anchor="end">2025–26</text>
+<line x1="340" y1="361" x2="391" y2="361" stroke="#009E73" stroke-width="1.8"/><polygon points="396,361 390,357.4 390,364.6" fill="#009E73"/>
+<rect x="396" y="312" width="250" height="98" rx="5" fill="#ECFDF5" stroke="#009E73" stroke-width="1.7"/>
+<text x="521.0" y="357.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">2. Memory</text>
+<text x="521.0" y="376.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">3 paradigms</text>
+<line x1="646" y1="361" x2="704" y2="361" stroke="#009E73" stroke-width="1.5"/>
+<line x1="704" y1="314" x2="704" y2="408" stroke="#009E73" stroke-width="1.5"/>
+<line x1="704" y1="314" x2="752.5" y2="314" stroke="#009E73" stroke-width="1.3"/><polygon points="756,314 751.5,311.3 751.5,316.7" fill="#009E73"/>
+<rect x="756" y="296" width="690" height="36" rx="4" fill="#FFFFFF" stroke="#009E73" stroke-width="1.1"/>
+<text x="774" y="318" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Sliding Context [7]</text>
+<text x="1428" y="318" font-family="Menlo, Consolas, monospace" font-size="10" fill="#64748B" text-anchor="end">2023</text>
+<line x1="704" y1="360" x2="752.5" y2="360" stroke="#009E73" stroke-width="1.3"/><polygon points="756,360 751.5,357.3 751.5,362.7" fill="#009E73"/>
+<rect x="756" y="342" width="690" height="36" rx="4" fill="#FFFFFF" stroke="#009E73" stroke-width="1.1"/>
+<text x="774" y="364" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Vector Episodic [22]</text>
+<text x="1428" y="364" font-family="Menlo, Consolas, monospace" font-size="10" fill="#64748B" text-anchor="end">2024</text>
+<line x1="704" y1="406" x2="752.5" y2="406" stroke="#009E73" stroke-width="1.3"/><polygon points="756,406 751.5,403.3 751.5,408.7" fill="#009E73"/>
+<rect x="756" y="388" width="690" height="36" rx="4" fill="#FFFFFF" stroke="#009E73" stroke-width="1.1"/>
+<text x="774" y="410" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Structured Graph [44]</text>
+<text x="1428" y="410" font-family="Menlo, Consolas, monospace" font-size="10" fill="#64748B" text-anchor="end">2025–26</text>
+<line x1="340" y1="533" x2="391" y2="533" stroke="#D55E00" stroke-width="1.8"/><polygon points="396,533 390,529.4 390,536.6" fill="#D55E00"/>
+<rect x="396" y="484" width="250" height="98" rx="5" fill="#FFF7ED" stroke="#D55E00" stroke-width="1.7"/>
+<text x="521.0" y="529.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">3. Tool Use &amp;amp; MCP</text>
+<text x="521.0" y="548.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">3 paradigms</text>
+<line x1="646" y1="533" x2="704" y2="533" stroke="#D55E00" stroke-width="1.5"/>
+<line x1="704" y1="486" x2="704" y2="580" stroke="#D55E00" stroke-width="1.5"/>
+<line x1="704" y1="486" x2="752.5" y2="486" stroke="#D55E00" stroke-width="1.3"/><polygon points="756,486 751.5,483.3 751.5,488.7" fill="#D55E00"/>
+<rect x="756" y="468" width="690" height="36" rx="4" fill="#FFFFFF" stroke="#D55E00" stroke-width="1.1"/>
+<text x="774" y="490" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Function Calling [9]</text>
+<text x="1428" y="490" font-family="Menlo, Consolas, monospace" font-size="10" fill="#64748B" text-anchor="end">2023</text>
+<line x1="704" y1="532" x2="752.5" y2="532" stroke="#D55E00" stroke-width="1.3"/><polygon points="756,532 751.5,529.3 751.5,534.7" fill="#D55E00"/>
+<rect x="756" y="514" width="690" height="36" rx="4" fill="#FFFFFF" stroke="#D55E00" stroke-width="1.1"/>
+<text x="774" y="536" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">MCP Standard Bus [51]</text>
+<text x="1428" y="536" font-family="Menlo, Consolas, monospace" font-size="10" fill="#64748B" text-anchor="end">2024</text>
+<line x1="704" y1="578" x2="752.5" y2="578" stroke="#D55E00" stroke-width="1.3"/><polygon points="756,578 751.5,575.3 751.5,580.7" fill="#D55E00"/>
+<rect x="756" y="560" width="690" height="36" rx="4" fill="#FFFFFF" stroke="#D55E00" stroke-width="1.1"/>
+<text x="774" y="582" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Code Sandbox [38]</text>
+<text x="1428" y="582" font-family="Menlo, Consolas, monospace" font-size="10" fill="#64748B" text-anchor="end">2025–26</text>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.6" fill="#334155">Figure 17. Literature taxonomy organizing LLM agent research into Planning, Memory, and Tool Use with representative citation keys [n].</text>
+</svg>

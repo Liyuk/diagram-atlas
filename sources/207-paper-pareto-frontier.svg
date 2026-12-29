@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 2</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.5" font-weight="700" fill="#0F172A">Pareto Frontier: Accuracy vs. Inference Compute (FLOPs)</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" fill="#64748B">Upper-left dominates; solid frontier connects Pareto-optimal models (★ = Ours, grayscale-safe markers)</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">ACADEMIC · HIGH · #207</text>
+<line x1="140" y1="148.0" x2="1060" y2="148.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="128" y="152.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">90%</text>
+<line x1="140" y1="252.0" x2="1060" y2="252.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="128" y="256.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">84%</text>
+<line x1="140" y1="356.0" x2="1060" y2="356.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="128" y="360.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">78%</text>
+<line x1="140" y1="460.0" x2="1060" y2="460.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="128" y="464.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">72%</text>
+<line x1="140" y1="564.0" x2="1060" y2="564.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="128" y="568.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">66%</text>
+<line x1="140" y1="668.0" x2="1060" y2="668.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="128" y="672.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">60%</text>
+<line x1="140.0" y1="148" x2="140.0" y2="668" stroke="#E2E8F0" stroke-width="1"/>
+<text x="140.0" y="690" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">1T</text>
+<line x1="324.0" y1="148" x2="324.0" y2="668" stroke="#E2E8F0" stroke-width="1"/>
+<text x="324.0" y="690" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">2T</text>
+<line x1="508.0" y1="148" x2="508.0" y2="668" stroke="#E2E8F0" stroke-width="1"/>
+<text x="508.0" y="690" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">5T</text>
+<line x1="692.0" y1="148" x2="692.0" y2="668" stroke="#E2E8F0" stroke-width="1"/>
+<text x="692.0" y="690" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">10T</text>
+<line x1="876.0" y1="148" x2="876.0" y2="668" stroke="#E2E8F0" stroke-width="1"/>
+<text x="876.0" y="690" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">20T</text>
+<line x1="1060.0" y1="148" x2="1060.0" y2="668" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1060.0" y="690" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">50T</text>
+<line x1="140" y1="668" x2="1060" y2="668" stroke="#1E293B" stroke-width="1.8"/>
+<line x1="140" y1="148" x2="140" y2="668" stroke="#1E293B" stroke-width="1.8"/>
+<text x="600.0" y="718" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">Inference Compute (FLOPs per query, log scale)</text>
+<text x="58" y="408.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle" transform="rotate(-90 58 408.0)">Benchmark Accuracy (%)</text>
+<rect x="560" y="408" width="470" height="220" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-dasharray="4,4"/>
+<text x="795" y="522" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#64748B" text-anchor="middle">Dominated Region (higher cost, lower accuracy)</text>
+<polyline points="250,488 380,358 550,258 760,216" fill="none" stroke="#D55E00" stroke-width="2.6"/>
+<polygon points="250,477 260,488 250,499 240,488" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="264" y="478" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#D55E00">Ours-S</text>
+<polygon points="380,347 390,358 380,369 370,358" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="394" y="348" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#D55E00">Ours-M</text>
+<polygon points="550,247 560,258 550,269 540,258" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="564" y="248" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#D55E00">Ours-L ★</text>
+<polygon points="760,205 770,216 760,227 750,216" fill="#D55E00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="774" y="206" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#D55E00">Ours-XL</text>
+<circle cx="360" cy="538" r="7.5" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="372" y="542" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Base-A</text>
+<circle cx="520" cy="418" r="7.5" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="532" y="422" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Base-B</text>
+<circle cx="700" cy="333" r="7.5" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="712" y="337" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Base-C</text>
+<rect x="623" y="436" width="14" height="14" fill="#009E73" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="642" y="447" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Dense-7B</text>
+<rect x="873" y="286" width="14" height="14" fill="#009E73" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="892" y="297" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Dense-32B</text>
+<polygon points="790,364 798,380 782,380" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="802" y="377" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">MoE-Prev</text>
+<rect x="1110" y="148" width="366" height="520" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="1134" y="182" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Legend &amp; Key Takeaway</text>
+<text x="1134" y="218" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#D55E00">◆ Ours (Pareto Frontier, solid line)</text>
+<text x="1134" y="248" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0072B2">● Open Baseline Family A–C</text>
+<text x="1134" y="278" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#009E73">■ Dense Transformer (7B / 32B)</text>
+<text x="1134" y="308" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#E69F00">▲ Prior Sparse MoE</text>
+<line x1="1134" y1="348" x2="1452" y2="348" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1134" y="382" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#D55E00">★ 3.1× Compute Reduction</text>
+<text x="1134" y="408" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" fill="#334155">Ours-L matches Dense-32B accuracy</text>
+<text x="1134" y="428" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" fill="#334155">at 32% of the inference FLOPs.</text>
+<text x="1134" y="476" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#0072B2">Iso-Accuracy Gain</text>
+<text x="1134" y="502" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" fill="#334155">+6.4 pts over Base-C under the</text>
+<text x="1134" y="522" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" fill="#334155">same 10T FLOPs latency budget.</text>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Figure 2. Pareto frontier comparison across compute budgets (log x-axis). Distinct marker shapes ensure legibility when printed in black and white.</text>
+</svg>

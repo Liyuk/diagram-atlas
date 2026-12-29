@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《团队拓扑》3 种交互模式切换触发矩阵（Compare · 决策表）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">团队交互不是一成不变的——按“探索不确定性 × 持续时长 × 退出条件”精准切换协作形态</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · 团队拓扑 4/4</text>
+<rect x="52" y="148" width="414" height="528" rx="12" fill="#FAFAF9" stroke="#6D4DC4" stroke-width="1.8"/>
+<rect x="52" y="148" width="414" height="54" rx="12" fill="#6D4DC4"/>
+<rect x="52" y="180" width="414" height="22" fill="#6D4DC4"/>
+<text x="259.0" y="182" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Collaboration 协作</text>
+<rect x="70" y="220" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
+<text x="84" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6D4DC4">适用场景</text>
+<text x="84" y="272" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">探索未知领域、新架构联调</text>
+<rect x="70" y="308" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
+<text x="84" y="334" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6D4DC4">典型组合</text>
+<text x="84" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">Stream ↔ Subsystem / Platform</text>
+<rect x="70" y="396" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
+<text x="84" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6D4DC4">建议时长</text>
+<text x="84" y="448" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">短期（2–6 周，明确截止日）</text>
+<rect x="70" y="484" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
+<text x="84" y="510" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6D4DC4">退出信号</text>
+<text x="84" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">API 稳定、双方心智达成一致</text>
+<rect x="70" y="572" width="378" height="74" rx="8" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.2"/>
+<text x="84" y="598" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#D9533F">常见反模式</text>
+<text x="84" y="624" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">常态化开会不拆分，效率瘫痪</text>
+<rect x="493" y="148" width="414" height="528" rx="12" fill="#FAFAF9" stroke="#2B5CE6" stroke-width="1.8"/>
+<rect x="493" y="148" width="414" height="54" rx="12" fill="#2B5CE6"/>
+<rect x="493" y="180" width="414" height="22" fill="#2B5CE6"/>
+<text x="700.0" y="182" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">X-as-a-Service 即服务</text>
+<rect x="511" y="220" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
+<text x="525" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6">适用场景</text>
+<text x="525" y="272" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">需求明确、标准化底座消费</text>
+<rect x="511" y="308" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
+<text x="525" y="334" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6">典型组合</text>
+<text x="525" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">Stream → Platform / Subsystem</text>
+<rect x="511" y="396" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
+<text x="525" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6">建议时长</text>
+<text x="525" y="448" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">长期稳态（默认首选模式）</text>
+<rect x="511" y="484" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
+<text x="525" y="510" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6">退出信号</text>
+<text x="525" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">业务大改导致接口频繁突破边界</text>
+<rect x="511" y="572" width="378" height="74" rx="8" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.2"/>
+<text x="525" y="598" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#D9533F">常见反模式</text>
+<text x="525" y="624" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">工单制人工代劳、无自助文档</text>
+<rect x="934" y="148" width="414" height="528" rx="12" fill="#FAFAF9" stroke="#0F8A6C" stroke-width="1.8"/>
+<rect x="934" y="148" width="414" height="54" rx="12" fill="#0F8A6C"/>
+<rect x="934" y="180" width="414" height="22" fill="#0F8A6C"/>
+<text x="1141.0" y="182" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Facilitating 赋能</text>
+<rect x="952" y="220" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
+<text x="966" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">适用场景</text>
+<text x="966" y="272" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">弥合新技能缺口（SRE/AI/安全）</text>
+<rect x="952" y="308" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
+<text x="966" y="334" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">典型组合</text>
+<text x="966" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">Enabling → Stream / Platform</text>
+<rect x="952" y="396" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
+<text x="966" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">建议时长</text>
+<text x="966" y="448" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">中短期（4–12 周赋能周期）</text>
+<rect x="952" y="484" width="378" height="74" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
+<text x="966" y="510" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">退出信号</text>
+<text x="966" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">目标团队已独立掌握且无阻塞</text>
+<rect x="952" y="572" width="378" height="74" rx="8" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.2"/>
+<text x="966" y="598" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#D9533F">常见反模式</text>
+<text x="966" y="624" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#111827">赋能组直接下场替业务写需求</text>
+<rect x="52" y="704" width="1296" height="62" rx="10" fill="#F4F5F7"/>
+<text x="700" y="741" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#4B5563" text-anchor="middle">《团队拓扑》四图完结：#99 四形态拓扑（骨架） → #138 认知负荷演化（流） → #139 平台闭环（环） → #140 交互切换矩阵（决策）</text>
+</svg>

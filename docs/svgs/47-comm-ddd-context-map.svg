@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 640">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 z" fill="#475569"/></marker></defs>
+<rect x="0" y="0" width="1320" height="640" fill="#FAFAF9"/>
+<text x="44" y="46" font-size="22" font-weight="700" fill="#111827">DDD 限界上下文映射图（Bounded Context Map）</text>
+<text x="44" y="72" font-size="13" fill="#4B5563">清晰定义上游/下游（U/D）、防腐层（ACL）、开放主机服务（OHS）与共享内核边界</text>
+<rect x="60" y="128" width="300" height="160" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
+<rect x="60" y="128" width="300" height="5" rx="2" fill="#2B5CE6"/>
+<text x="210.0" y="192.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">内容与 POI 上下文</text>
+<text x="210.0" y="236.2" text-anchor="middle" font-size="11" fill="#4B5563">Upstream · 权威源</text>
+<text x="210.0" y="250.2" text-anchor="middle" font-size="11" fill="#4B5563">定义 POI、评分、榜单</text>
+<rect x="510" y="128" width="300" height="160" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.4"/>
+<rect x="510" y="128" width="300" height="5" rx="2" fill="#0F172A"/>
+<text x="660.0" y="192.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">交易订单上下文（核心域）</text>
+<text x="660.0" y="236.2" text-anchor="middle" font-size="11" fill="#4B5563">Core Domain · Single Owner</text>
+<text x="660.0" y="250.2" text-anchor="middle" font-size="11" fill="#4B5563">Order / PriceSnapshot / Lock</text>
+<rect x="960" y="128" width="300" height="160" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.4"/>
+<rect x="960" y="128" width="300" height="5" rx="2" fill="#B87314"/>
+<text x="1110.0" y="192.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">营销权益上下文</text>
+<text x="1110.0" y="236.2" text-anchor="middle" font-size="11" fill="#4B5563">Generic Subdomain</text>
+<text x="1110.0" y="250.2" text-anchor="middle" font-size="11" fill="#4B5563">Coupon / Campaign / Budget</text>
+<rect x="60" y="390" width="300" height="160" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
+<rect x="60" y="390" width="300" height="5" rx="2" fill="#0F8A6C"/>
+<text x="210.0" y="454.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">商户与供给上下文</text>
+<text x="210.0" y="498.2" text-anchor="middle" font-size="11" fill="#4B5563">OHS / Published Language</text>
+<text x="210.0" y="512.2" text-anchor="middle" font-size="11" fill="#4B5563">Merchant / SKU / Stock</text>
+<rect x="510" y="390" width="300" height="160" rx="8" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.4"/>
+<rect x="510" y="390" width="300" height="5" rx="2" fill="#6D4DC4"/>
+<text x="660.0" y="454.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">履约核销上下文</text>
+<text x="660.0" y="498.2" text-anchor="middle" font-size="11" fill="#4B5563">Downstream</text>
+<text x="660.0" y="512.2" text-anchor="middle" font-size="11" fill="#4B5563">Voucher / Redemption</text>
+<rect x="960" y="390" width="300" height="160" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
+<rect x="960" y="390" width="300" height="5" rx="2" fill="#64748B"/>
+<text x="1110.0" y="454.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">三方 OTA 开环系统</text>
+<text x="1110.0" y="498.2" text-anchor="middle" font-size="11" fill="#4B5563">External Legacy</text>
+<text x="1110.0" y="512.2" text-anchor="middle" font-size="11" fill="#4B5563">异构协议与状态码</text>
+<line x1="360" y1="208" x2="506" y2="208" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="385.0" y="195.0" width="96" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="433.0" y="212.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">U / D · OHS</text>
+<line x1="960" y1="208" x2="814" y2="208" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="839.0" y="195.0" width="96" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="887.0" y="212.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">U / D · 算价</text>
+<line x1="360" y1="440" x2="506" y2="250" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="385.0" y="332.0" width="96" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="433.0" y="349.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">U / D · 快照</text>
+<line x1="660" y1="288" x2="660" y2="386" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="612.0" y="324.0" width="96" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="660.0" y="341.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Domain Event</text>
+<line x1="810" y1="470" x2="956" y2="470" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="835.0" y="457.0" width="96" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="883.0" y="474.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">ACL 防腐层</text>
+<rect x="60" y="576" width="1200" height="42" rx="6" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+<text x="660" y="602.0" text-anchor="middle" font-size="12.5" fill="#4B5563">铁律：外部开环字段变更只允许修改 ACL 适配层，禁止污染交易核心域的实体与状态机。</text>
+</svg>

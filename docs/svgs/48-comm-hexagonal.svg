@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 660">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 z" fill="#475569"/></marker></defs>
+<rect x="0" y="0" width="1320" height="660" fill="#FAFAF9"/>
+<text x="44" y="46" font-size="22" font-weight="700" fill="#111827">六边形 / 端口与适配器架构（Hexagonal Architecture）</text>
+<text x="44" y="72" font-size="13" fill="#4B5563">业务核心零外部依赖；所有 Web / MQ / DB / 三方 SDK 都通过端口与适配器热插拔</text>
+<rect x="44" y="128" width="300" height="460" rx="12" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.5"/>
+<text x="194" y="160.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Driving Adapters（输入端）</text>
+<rect x="72" y="194" width="244" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="72" y="194" width="244" height="5" rx="2" fill="#2B5CE6"/>
+<text x="194.0" y="222.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">HTTP / REST Controller</text>
+<text x="194.0" y="245.8" text-anchor="middle" font-size="11" fill="#4B5563">Gin / Next.js Route</text>
+<rect x="72" y="290" width="244" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="72" y="290" width="244" height="5" rx="2" fill="#2B5CE6"/>
+<text x="194.0" y="318.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">gRPC Server</text>
+<text x="194.0" y="341.8" text-anchor="middle" font-size="11" fill="#4B5563">内部微服务 RPC</text>
+<rect x="72" y="386" width="244" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="72" y="386" width="244" height="5" rx="2" fill="#2B5CE6"/>
+<text x="194.0" y="414.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Kafka Consumer</text>
+<text x="194.0" y="437.8" text-anchor="middle" font-size="11" fill="#4B5563">领域事件驱动</text>
+<rect x="72" y="482" width="244" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="72" y="482" width="244" height="5" rx="2" fill="#2B5CE6"/>
+<text x="194.0" y="510.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">CLI / Cron Job</text>
+<text x="194.0" y="533.8" text-anchor="middle" font-size="11" fill="#4B5563">定时对账与补偿</text>
+<rect x="410" y="128" width="500" height="460" rx="16" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="2"/>
+<text x="660" y="162.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Application Layer（Inbound / Outbound Ports）</text>
+<rect x="470" y="206" width="380" height="310" rx="14" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.4"/>
+<text x="660" y="246.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">Domain Core（纯业务核心）</text>
+<rect x="502" y="274" width="316" height="60" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="502" y="274" width="316" height="5" rx="2" fill="#0F172A"/>
+<text x="660.0" y="298.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Entities &amp; Aggregates</text>
+<text x="660.0" y="317.2" text-anchor="middle" font-size="11" fill="#4B5563">Order · Price · Inventory</text>
+<rect x="502" y="348" width="316" height="60" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="502" y="348" width="316" height="5" rx="2" fill="#0F172A"/>
+<text x="660.0" y="372.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Domain Services &amp; Rules</text>
+<text x="660.0" y="391.2" text-anchor="middle" font-size="11" fill="#4B5563">算价 · 校验 · 状态迁移</text>
+<rect x="502" y="422" width="316" height="60" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="502" y="422" width="316" height="5" rx="2" fill="#0F172A"/>
+<text x="660.0" y="446.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Domain Events</text>
+<text x="660.0" y="465.2" text-anchor="middle" font-size="11" fill="#4B5563">OrderPaid · StockReleased</text>
+<text x="660" y="554.0" text-anchor="middle" font-size="12" font-weight="700" fill="#4B5563">依赖方向永远指向内部（Dependency Inversion）</text>
+<rect x="976" y="128" width="300" height="460" rx="12" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.5"/>
+<text x="1126" y="160.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Driven Adapters（输出端）</text>
+<rect x="1004" y="194" width="244" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="1004" y="194" width="244" height="5" rx="2" fill="#0F8A6C"/>
+<text x="1126.0" y="222.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">MySQL Repository</text>
+<text x="1126.0" y="245.8" text-anchor="middle" font-size="11" fill="#4B5563">GORM / SQL Adapter</text>
+<rect x="1004" y="290" width="244" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="1004" y="290" width="244" height="5" rx="2" fill="#0F8A6C"/>
+<text x="1126.0" y="318.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Redis Cache Adapter</text>
+<text x="1126.0" y="341.8" text-anchor="middle" font-size="11" fill="#4B5563">热点缓存 / 分布式锁</text>
+<rect x="1004" y="386" width="244" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="1004" y="386" width="244" height="5" rx="2" fill="#0F8A6C"/>
+<text x="1126.0" y="414.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Payment SDK Adapter</text>
+<text x="1126.0" y="437.8" text-anchor="middle" font-size="11" fill="#4B5563">Stripe / 钱包网关</text>
+<rect x="1004" y="482" width="244" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.4"/>
+<rect x="1004" y="482" width="244" height="5" rx="2" fill="#0F8A6C"/>
+<text x="1126.0" y="510.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Kafka Producer</text>
+<text x="1126.0" y="533.8" text-anchor="middle" font-size="11" fill="#4B5563">Outbox 事件投递</text>
+<line x1="316" y1="230" x2="406" y2="230" stroke="#2B5CE6" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="914" y1="230" x2="1000" y2="230" stroke="#0F8A6C" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="316" y1="326" x2="406" y2="326" stroke="#2B5CE6" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="914" y1="326" x2="1000" y2="326" stroke="#0F8A6C" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="316" y1="422" x2="406" y2="422" stroke="#2B5CE6" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="914" y1="422" x2="1000" y2="422" stroke="#0F8A6C" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="316" y1="518" x2="406" y2="518" stroke="#2B5CE6" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="914" y1="518" x2="1000" y2="518" stroke="#0F8A6C" stroke-width="1.8" marker-end="url(#arr)"/>
+</svg>

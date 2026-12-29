@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">红队攻击树（Attack Tree · AND/OR 门控与最短打穿路径）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">架构换镜：从对手/黑客视角倒推「花最少成本击穿核心资产」的路径并定点设防</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">SECURITY · #196</text>
+<rect x="460" y="132" width="600" height="64" rx="12" fill="#D93829"/>
+<text x="716" y="162" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">攻击目标：窃取生产全量用户 PII 与资金权限</text>
+<text x="716" y="183" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#FECDD3" text-anchor="middle">任一子路径打穿即沦陷（优先封死低成本 · 高概率叶节点）</text>
+<rect x="944" y="149" width="96" height="30" rx="15" fill="#7F1D1D" stroke="#FCA5A5" stroke-width="1.2"/>
+<text x="992" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">OR 门控</text>
+<line x1="760" y1="196" x2="760" y2="222" stroke="#D9533F" stroke-width="2.6"/>
+<line x1="272" y1="222" x2="1248" y2="222" stroke="#94A3B8" stroke-width="2"/>
+<line x1="272" y1="222" x2="760" y2="222" stroke="#D9533F" stroke-width="2.6"/>
+<line x1="272" y1="222" x2="272" y2="260.5" stroke="#D9533F" stroke-width="2.6"/><polygon points="272,266 267.775,259.5 276.225,259.5" fill="#D9533F"/>
+<line x1="760" y1="222" x2="760" y2="261" stroke="#94A3B8" stroke-width="2.0"/><polygon points="760,266 756.1,260 763.9,260" fill="#94A3B8"/>
+<line x1="1248" y1="222" x2="1248" y2="261" stroke="#94A3B8" stroke-width="2.0"/><polygon points="1248,266 1244.1,260 1251.9,260" fill="#94A3B8"/>
+<rect x="734" y="210" width="52" height="24" rx="12" fill="#D9533F" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="760" y="226" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">OR</text>
+<rect x="72" y="266" width="400" height="96" rx="10" fill="#FDF2F0" stroke="#D9533F" stroke-width="2.2"/>
+<rect x="72" y="266" width="5" height="96" rx="2.5" fill="#D9533F"/>
+<text x="90" y="298" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="800" fill="#111827">路径 A · 凭证窃取</text>
+<text x="90" y="324" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.2" fill="#4B5563">直接绕过应用层边界，直达核心库</text>
+<text x="90" y="346" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="700" fill="#D9533F">子门控：OR（任一打穿）</text>
+<rect x="348" y="280" width="108" height="26" rx="13" fill="#D9533F" stroke="#D9533F" stroke-width="1"/>
+<text x="402" y="297" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">$2K · 高危 ★</text>
+<rect x="560" y="266" width="400" height="96" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.4"/>
+<rect x="560" y="266" width="5" height="96" rx="2.5" fill="#B87314"/>
+<text x="578" y="298" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="800" fill="#111827">路径 B · 应用漏洞提权</text>
+<text x="578" y="324" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.2" fill="#4B5563">需串联两处应用漏洞方可完成提权</text>
+<text x="578" y="346" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="700" fill="#6B7280">子门控：AND（需同时满足）</text>
+<rect x="836" y="280" width="108" height="26" rx="13" fill="#F1F5F9" stroke="#C4CBD7" stroke-width="1"/>
+<text x="890" y="297" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="700" fill="#4B5563" text-anchor="middle">$15K · 中</text>
+<rect x="1048" y="266" width="400" height="96" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.4"/>
+<rect x="1048" y="266" width="5" height="96" rx="2.5" fill="#2B5CE6"/>
+<text x="1066" y="298" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="800" fill="#111827">路径 C · 供应链投毒</text>
+<text x="1066" y="324" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.2" fill="#4B5563">周期长且需同时突破依赖与发布链</text>
+<text x="1066" y="346" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="700" fill="#6B7280">子门控：AND（需同时满足）</text>
+<rect x="1324" y="280" width="108" height="26" rx="13" fill="#F1F5F9" stroke="#C4CBD7" stroke-width="1"/>
+<text x="1378" y="297" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="700" fill="#4B5563" text-anchor="middle">$50K · 低</text>
+<line x1="272" y1="362" x2="272" y2="390" stroke="#D9533F" stroke-width="2.4"/>
+<line x1="168" y1="390" x2="376" y2="390" stroke="#94A3B8" stroke-width="1.8"/>
+<line x1="272" y1="390" x2="376" y2="390" stroke="#D9533F" stroke-width="2.6"/>
+<line x1="168" y1="390" x2="168" y2="419.5" stroke="#94A3B8" stroke-width="1.8"/><polygon points="168,424 164.425,418.5 171.575,418.5" fill="#94A3B8"/>
+<line x1="376" y1="390" x2="376" y2="419.0" stroke="#D9533F" stroke-width="2.6"/><polygon points="376,424 372.1,418.0 379.9,418.0" fill="#D9533F"/>
+<rect x="248" y="378" width="48" height="24" rx="12" fill="#D9533F" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="272" y="394" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">OR</text>
+<line x1="760" y1="362" x2="760" y2="390" stroke="#94A3B8" stroke-width="1.8"/>
+<line x1="656" y1="390" x2="864" y2="390" stroke="#94A3B8" stroke-width="1.8"/>
+<line x1="656" y1="390" x2="656" y2="419.5" stroke="#94A3B8" stroke-width="1.8"/><polygon points="656,424 652.425,418.5 659.575,418.5" fill="#94A3B8"/>
+<line x1="864" y1="390" x2="864" y2="419.0" stroke="#94A3B8" stroke-width="1.8"/><polygon points="864,424 860.1,418.0 867.9,418.0" fill="#94A3B8"/>
+<rect x="736" y="378" width="48" height="24" rx="12" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="760" y="394" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">AND</text>
+<line x1="1248" y1="362" x2="1248" y2="390" stroke="#94A3B8" stroke-width="1.8"/>
+<line x1="1144" y1="390" x2="1352" y2="390" stroke="#94A3B8" stroke-width="1.8"/>
+<line x1="1144" y1="390" x2="1144" y2="419.5" stroke="#94A3B8" stroke-width="1.8"/><polygon points="1144,424 1140.425,418.5 1147.575,418.5" fill="#94A3B8"/>
+<line x1="1352" y1="390" x2="1352" y2="419.0" stroke="#94A3B8" stroke-width="1.8"/><polygon points="1352,424 1348.1,418.0 1355.9,418.0" fill="#94A3B8"/>
+<rect x="1224" y="378" width="48" height="24" rx="12" fill="#475569" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1248" y="394" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="800" fill="#FFFFFF" text-anchor="middle">AND</text>
+<rect x="72" y="424" width="192" height="172" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="72" y="424" width="4" height="172" rx="2" fill="#B87314"/>
+<text x="86" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#111827">A1 钓鱼拿管理员</text>
+<text x="86" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#4B5563">高危凭证密钥</text>
+<rect x="84" y="520" width="168" height="62" rx="7" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.1"/>
+<text x="94" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" font-weight="700" fill="#0F8A6C">🛡 防御截断</text>
+<text x="94" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.4" font-weight="700" fill="#111827">Passkey + 硬件 MFA</text>
+<text x="94" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280">投入 $1K · 降险 70%</text>
+<rect x="280" y="424" width="192" height="172" rx="10" fill="#FDF2F0" stroke="#D9533F" stroke-width="2.2"/>
+<rect x="280" y="424" width="4" height="172" rx="2" fill="#D9533F"/>
+<rect x="374" y="412" width="90" height="22" rx="11" fill="#D9533F"/>
+<text x="419" y="427" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" font-weight="800" fill="#FFFFFF" text-anchor="middle">★ 最短打穿</text>
+<text x="294" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#111827">A2 公开仓库泄露</text>
+<text x="294" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#4B5563">硬编码 AK/SK 直连</text>
+<rect x="292" y="520" width="168" height="62" rx="7" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.1"/>
+<text x="302" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" font-weight="700" fill="#0F8A6C">🛡 防御截断</text>
+<text x="302" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.4" font-weight="700" fill="#111827">Secret 扫描 + STS</text>
+<text x="302" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280">投入 $2K · 降险 85%</text>
+<rect x="560" y="424" width="192" height="172" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="560" y="424" width="4" height="172" rx="2" fill="#B87314"/>
+<text x="574" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#111827">B1 未授权越权</text>
+<text x="574" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#4B5563">核心 API (IDOR)</text>
+<rect x="572" y="520" width="168" height="62" rx="7" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.1"/>
+<text x="582" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" font-weight="700" fill="#0F8A6C">🛡 防御截断</text>
+<text x="582" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.4" font-weight="700" fill="#111827">RLS + 鉴权单测</text>
+<text x="582" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280">门禁拦截 100%</text>
+<rect x="768" y="424" width="192" height="172" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="768" y="424" width="4" height="172" rx="2" fill="#B87314"/>
+<text x="782" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#111827">B2 SSRF 偷取</text>
+<text x="782" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#4B5563">云实例元数据接口</text>
+<rect x="780" y="520" width="168" height="62" rx="7" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.1"/>
+<text x="790" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" font-weight="700" fill="#0F8A6C">🛡 防御截断</text>
+<text x="790" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.4" font-weight="700" fill="#111827">IMDSv2 + Egress</text>
+<text x="790" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280">隔离元数据面</text>
+<rect x="1048" y="424" width="192" height="172" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="1048" y="424" width="4" height="172" rx="2" fill="#2B5CE6"/>
+<text x="1062" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#111827">C1 恶意依赖包</text>
+<text x="1062" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#4B5563">NPM / PyPI 投毒</text>
+<rect x="1060" y="520" width="168" height="62" rx="7" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.1"/>
+<text x="1070" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" font-weight="700" fill="#0F8A6C">🛡 防御截断</text>
+<text x="1070" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.4" font-weight="700" fill="#111827">锁版本 + SBOM 审计</text>
+<text x="1070" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280">哈希校验阻断</text>
+<rect x="1256" y="424" width="192" height="172" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="1256" y="424" width="4" height="172" rx="2" fill="#2B5CE6"/>
+<text x="1270" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#111827">C2 CI/CD 滥用</text>
+<text x="1270" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#4B5563">长效发布 Token 泄露</text>
+<rect x="1268" y="520" width="168" height="62" rx="7" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.1"/>
+<text x="1278" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" font-weight="700" fill="#0F8A6C">🛡 防御截断</text>
+<text x="1278" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.4" font-weight="700" fill="#111827">OIDC 零长钥签发</text>
+<text x="1278" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280">短时效 15m 失效</text>
+<rect x="48" y="624" width="1424" height="46" rx="9" fill="#0F172A"/>
+<text x="760" y="652" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FDA4AF" text-anchor="middle">最短打穿路径：Root (OR) → 路径 A · 凭证窃取 (OR) → A2 公开仓库泄露 AK/SK  |  优先封死 OR 门上「低成本 · 高概率」叶节点</text>
+<rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">红队第一优先级</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">堵死 A1/A2 凭证面</text>
+<rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="409" y="690" width="4" height="74" rx="2" fill="#B87314"/>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">OR 门脆弱性</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">短板决定整体安全</text>
+<rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="770" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">AND 门纵深</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">迫使攻击者多点突破</text>
+<rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1132" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">最小投入回报</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Passkey+STS 降险 85%</text>
+</svg>

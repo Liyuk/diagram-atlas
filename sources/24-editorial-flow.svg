@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+<rect x="0" y="0" width="1200" height="420" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">一次推理请求要过四道关，排队占了 60% 的时间</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">从网关到返回首 token，大号数字是各段 p50 耗时</text>
+<rect x="40" y="164.8" width="223.8" height="136" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="step"/>
+<circle cx="239.8" cy="190.8" r="13" fill="#F5F6F7" stroke="#BBBFC4" stroke-width="2"/>
+<text x="239.8" y="195.3" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">1</text>
+<text x="60" y="205.1" font-size="18" fill="#1F2329" font-weight="bold">网关鉴权</text>
+<text x="60" y="241.9" font-size="26" fill="#646A73" font-weight="bold">3 ms</text>
+<text x="60" y="274.7" font-size="14" fill="#646A73">限流 + token 校验</text>
+<rect x="338.7" y="164.8" width="223.8" height="136" rx="12" fill="#FEF1F1" stroke="#F54A45" stroke-width="2" data-role="step"/>
+<circle cx="538.6" cy="190.8" r="13" fill="#FEF1F1" stroke="#F54A45" stroke-width="2"/>
+<text x="538.6" y="195.3" font-size="13" fill="#D83931" font-weight="bold" text-anchor="middle">2</text>
+<text x="358.7" y="205.1" font-size="18" fill="#1F2329" font-weight="bold">调度排队</text>
+<text x="358.7" y="241.9" font-size="26" fill="#D83931" font-weight="bold">120 ms</text>
+<text x="358.7" y="274.7" font-size="14" fill="#646A73">等空闲 GPU 槽位</text>
+<rect x="637.4" y="164.8" width="223.8" height="136" rx="12" fill="#FFFFFF" stroke="#DEE0E3" stroke-width="1.5" data-role="step"/>
+<circle cx="837.3" cy="190.8" r="13" fill="#F5F6F7" stroke="#BBBFC4" stroke-width="2"/>
+<text x="837.3" y="195.3" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">3</text>
+<text x="657.4" y="205.1" font-size="18" fill="#1F2329" font-weight="bold">Prefill</text>
+<text x="657.4" y="241.9" font-size="26" fill="#646A73" font-weight="bold">45 ms</text>
+<text x="657.4" y="274.7" font-size="14" fill="#646A73">整段 prompt 一次前向</text>
+<rect x="936.2" y="164.8" width="223.8" height="136" rx="12" fill="#F0FBEF" stroke="#8EE085" stroke-width="1.5" data-role="step"/>
+<circle cx="1136" cy="190.8" r="13" fill="#E4FAE1" stroke="#34C724" stroke-width="2"/>
+<text x="1136" y="195.3" font-size="13" fill="#2EA121" font-weight="bold" text-anchor="middle">4</text>
+<text x="956.2" y="205.1" font-size="18" fill="#1F2329" font-weight="bold">首 token 返回</text>
+<text x="956.2" y="241.9" font-size="26" fill="#2EA121" font-weight="bold">30 ms</text>
+<text x="956.2" y="274.7" font-size="14" fill="#646A73">流式输出开始</text>
+<polyline points="269.8,232.8 322.7,232.8" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="322.7,226.8 332.7,232.8 322.7,238.8" fill="#8F959E"/>
+<polyline points="568.6,232.8 621.4,232.8" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="621.4,226.8 631.4,232.8 621.4,238.8" fill="#8F959E"/>
+<text x="600" y="223.8" font-size="12" fill="#646A73" text-anchor="middle">分到槽位</text>
+<polyline points="867.3,232.8 920.2,232.8" fill="none" stroke="#8F959E" stroke-width="2"/>
+<polygon points="920.2,226.8 930.2,232.8 920.2,238.8" fill="#8F959E"/>
+<text x="40" y="396" font-size="12" fill="#646A73" data-role="source">来源：线上 trace 抽样 1 万条</text>
+</svg>

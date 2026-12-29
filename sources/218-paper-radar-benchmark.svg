@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 10</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.2" font-weight="700" fill="#0F172A">Multi-Benchmark Capability Radar (Spider Chart)</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.6" fill="#64748B">Normalized performance across 7 core benchmarks comparing Ours vs. Dense and Open-Weight baselines</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">ACADEMIC · AI/ML · #218</text>
+<polygon points="520.0,355.8 564.0,376.9 574.8,424.5 544.4,462.7 495.6,462.7 465.2,424.5 476.0,376.9" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="526" y="359.8" font-family="Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">25</text>
+<polygon points="520.0,299.5 608.0,341.9 629.7,437.0 568.8,513.4 471.2,513.4 410.3,437.0 432.0,341.9" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="526" y="303.5" font-family="Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">50</text>
+<polygon points="520.0,243.2 651.9,306.8 684.5,449.6 593.2,564.0 446.8,564.0 355.5,449.6 388.1,306.8" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="526" y="247.2" font-family="Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">75</text>
+<polygon points="520.0,187.0 695.9,271.7 739.4,462.1 617.6,614.7 422.4,614.7 300.6,462.1 344.1,271.7" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="526" y="191.0" font-family="Menlo, Consolas, monospace" font-size="9.2" fill="#64748B">100</text>
+<line x1="520" y1="412" x2="520.0" y2="187.0" stroke="#CBD5E1" stroke-width="1"/>
+<text x="520.0" y="163.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">MMLU</text>
+<line x1="520" y1="412" x2="695.9" y2="271.7" stroke="#CBD5E1" stroke-width="1"/>
+<text x="719.4" y="258.3" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">GSM8K</text>
+<line x1="520" y1="412" x2="739.4" y2="462.1" stroke="#CBD5E1" stroke-width="1"/>
+<text x="768.6" y="472.3" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">HumanEval</text>
+<line x1="520" y1="412" x2="617.6" y2="614.7" stroke="#CBD5E1" stroke-width="1"/>
+<text x="630.6" y="643.9" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">BBH</text>
+<line x1="520" y1="412" x2="422.4" y2="614.7" stroke="#CBD5E1" stroke-width="1"/>
+<text x="409.4" y="643.9" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">LongCtx</text>
+<line x1="520" y1="412" x2="300.6" y2="462.1" stroke="#CBD5E1" stroke-width="1"/>
+<text x="271.4" y="472.3" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">IFEval</text>
+<line x1="520" y1="412" x2="344.1" y2="271.7" stroke="#CBD5E1" stroke-width="1"/>
+<text x="320.6" y="258.3" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Safety</text>
+<polygon points="520.0,268.0 622.0,330.6 634.1,438.0 573.7,523.5 477.0,501.2 386.2,442.5 398.6,315.2" fill="none" stroke="#64748B" stroke-width="1.8" stroke-dasharray="4,4"/>
+<circle cx="520.0" cy="268.0" r="4.5" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="622.0" cy="330.6" r="4.5" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="634.1" cy="438.0" r="4.5" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="573.7" cy="523.5" r="4.5" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="477.0" cy="501.2" r="4.5" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="386.2" cy="442.5" r="4.5" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="398.6" cy="315.2" r="4.5" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<polygon points="520.0,241.0 650.2,308.2 669.2,446.0 590.3,558.0 458.5,539.7 357.7,449.0 382.8,302.6" fill="none" stroke="#0072B2" stroke-width="2.2" stroke-dasharray="7,3"/>
+<circle cx="520.0" cy="241.0" r="4.5" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="650.2" cy="308.2" r="4.5" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="669.2" cy="446.0" r="4.5" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="590.3" cy="558.0" r="4.5" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="458.5" cy="539.7" r="4.5" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="357.7" cy="449.0" r="4.5" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="382.8" cy="302.6" r="4.5" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<polygon points="520.0,214.0 676.6,287.1 704.3,454.1 603.0,584.3 435.1,588.4 331.4,455.1 359.9,284.3" fill="none" stroke="#D55E00" stroke-width="2.8"/>
+<circle cx="520.0" cy="214.0" r="4.5" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="676.6" cy="287.1" r="4.5" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="704.3" cy="454.1" r="4.5" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="603.0" cy="584.3" r="4.5" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="435.1" cy="588.4" r="4.5" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="331.4" cy="455.1" r="4.5" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="359.9" cy="284.3" r="4.5" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="900" y="148" width="570" height="516" rx="6" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="926" y="182" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Normalized Scores (0–100) &amp; Legend</text>
+<text x="926" y="220" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#334155">Benchmark</text>
+<text x="1120" y="220" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#334155">Dense-7B</text>
+<text x="1245" y="220" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#334155">MoE-16B</text>
+<text x="1375" y="220" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#334155">Ours ★</text>
+<line x1="920" y1="230" x2="1450" y2="230" stroke="#1E293B" stroke-width="1.2"/>
+<text x="926" y="262" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">MMLU</text>
+<text x="1120" y="262" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">64</text>
+<text x="1245" y="262" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#0072B2">76</text>
+<text x="1375" y="262" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D55E00">88 (+12)</text>
+<text x="926" y="304" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">GSM8K</text>
+<text x="1120" y="304" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">57</text>
+<text x="1245" y="304" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#0072B2">74</text>
+<text x="1375" y="304" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D55E00">89 (+15)</text>
+<text x="926" y="346" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">HumanEval</text>
+<text x="1120" y="346" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">52</text>
+<text x="1245" y="346" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#0072B2">68</text>
+<text x="1375" y="346" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D55E00">84 (+15)</text>
+<text x="926" y="388" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">BBH</text>
+<text x="1120" y="388" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">55</text>
+<text x="1245" y="388" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#0072B2">72</text>
+<text x="1375" y="388" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D55E00">85 (+13)</text>
+<text x="926" y="430" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">LongCtx</text>
+<text x="1120" y="430" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">44</text>
+<text x="1245" y="430" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#0072B2">63</text>
+<text x="1375" y="430" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D55E00">87 (+24)</text>
+<text x="926" y="472" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">IFEval</text>
+<text x="1120" y="472" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">61</text>
+<text x="1245" y="472" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#0072B2">74</text>
+<text x="1375" y="472" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D55E00">86 (+12)</text>
+<text x="926" y="514" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Safety</text>
+<text x="1120" y="514" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#64748B">69</text>
+<text x="1245" y="514" font-family="Menlo, Consolas, monospace" font-size="11.5" fill="#0072B2">78</text>
+<text x="1375" y="514" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D55E00">91 (+13)</text>
+<line x1="920" y1="548" x2="1450" y2="548" stroke="#CBD5E1"/>
+<text x="926" y="582" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#D55E00">── Ours (solid)  ·  Mean = 87.4 (+14.3 vs MoE-16B)</text>
+<text x="926" y="610" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" fill="#0072B2">- - Open-MoE-16B (dashed)  ·  Mean = 73.1</text>
+<text x="926" y="636" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" fill="#64748B">··· Dense-7B Baseline (dotted)  ·  Mean = 57.6</text>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.6" fill="#334155">Figure 10. Seven-axis radar comparison across reasoning, coding, long-context, instruction following, and safety. Line styles distinguish curves in grayscale.</text>
+</svg>

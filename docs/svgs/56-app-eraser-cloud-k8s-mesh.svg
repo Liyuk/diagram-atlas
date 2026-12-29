@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" width="1400" height="800">
+<defs>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#475569"/></marker>
+<marker id="arr-ind" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#2B5CE6"/></marker>
+<marker id="arr-teal" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#0F8A6C"/></marker>
+<marker id="arr-coral" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#D9533F"/></marker>
+<marker id="arr-amber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#B87314"/></marker>
+<marker id="arr-plum" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#6D4DC4"/></marker>
+<marker id="arr-dm-blue" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#60A5FA"/></marker>
+<marker id="arr-dm-green" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#34D399"/></marker>
+<marker id="arr-dm-amber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#FBBF24"/></marker>
+<marker id="arr-dm-coral" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#F87171"/></marker>
+<marker id="arr-dm-violet" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#A78BFA"/></marker>
+<marker id="arr-dm-slate" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="800" fill="#FAFAF9"/>
+<text x="36" y="42" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#111827">87 · Eraser.io Style — Production AWS EKS Service Mesh (us-west-2)</text>
+<text x="36" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#4B5563">Payment &amp; Checkout Platform · Multi-AZ VPC, Istio mTLS STRICT sidecar mesh, managed data plane, and OpenTelemetry stack</text>
+<line x1="36" y1="80" x2="1364" y2="80" stroke="#DFE3EA" stroke-width="1"/>
+<rect x="1196" y="26" width="168" height="26" rx="13.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="1280.0" y="42.6" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6">STYLE · ERASER.IO</text>
+<rect x="36" y="108" width="210" height="490" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="50" y="96" width="114" height="22" rx="11.0" fill="#FEF7EB" stroke="#EED09D" stroke-width="1"/>
+<text x="107.0" y="110.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#B87314">EDGE &amp; INGRESS</text>
+<rect x="54" y="152" width="174" height="96" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.3"/>
+<rect x="66" y="164" width="34" height="22" rx="4" fill="#B87314" stroke="none"/>
+<text x="83" y="178.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">DNS</text>
+<text x="108" y="178.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#111827">Route 53</text>
+<text x="68" y="204.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">GeoDNS + Health Check</text>
+<text x="68" y="219.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">active-active failover</text>
+<rect x="54" y="294" width="174" height="96" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.3"/>
+<rect x="66" y="306" width="34" height="22" rx="4" fill="#B87314" stroke="none"/>
+<text x="83" y="320.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">CDN</text>
+<text x="108" y="320.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#111827">CloudFront + WAF</text>
+<text x="68" y="346.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">TLS edge caching</text>
+<text x="68" y="361.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">OWASP rule group</text>
+<rect x="54" y="436" width="174" height="96" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.3"/>
+<rect x="66" y="448" width="34" height="22" rx="4" fill="#B87314" stroke="none"/>
+<text x="83" y="462.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">NLB</text>
+<text x="108" y="462.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#111827">Network LB</text>
+<text x="68" y="488.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">TLS 1.3 termination</text>
+<text x="68" y="503.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Cross-zone L4 proxy</text>
+<line x1="141" y1="248" x2="141" y2="294" stroke="#B87314" stroke-width="1.6" marker-end="url(#arr-amber)"/>
+<line x1="141" y1="390" x2="141" y2="436" stroke="#B87314" stroke-width="1.6" marker-end="url(#arr-amber)"/>
+<rect x="278" y="108" width="760" height="490" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="6,4"/>
+<rect x="294" y="96" width="224" height="22" rx="11.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+<text x="406.0" y="110.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#334155">VPC  vpc-prod-usw2 · 10.20.0.0/16</text>
+<rect x="298" y="134" width="720" height="46" rx="7" fill="#0F172A" stroke="none"/>
+<rect x="310" y="146" width="74" height="22" rx="11.0" fill="#2B5CE6" stroke="none"/>
+<text x="347.0" y="160.1" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">CONTROL</text>
+<text x="398" y="161.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">EKS 1.30 + Istiod Control Plane  ·  mTLS STRICT  ·  SPIFFE Identity  ·  Canary Traffic Shifting</text>
+<rect x="298" y="198" width="350" height="382" rx="8" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.1" stroke-dasharray="4,4"/>
+<text x="312" y="217.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#6B7280">us-west-2a  (Private Subnet 10.20.10.0/24)</text>
+<rect x="668" y="198" width="350" height="382" rx="8" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.1" stroke-dasharray="4,4"/>
+<text x="682" y="217.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#6B7280">us-west-2b (10.20.20.0/24)</text>
+<rect x="314" y="232" width="688" height="86" rx="7" fill="#FEFCE8" stroke="#EED09D" stroke-width="1.1" stroke-dasharray="3,3"/>
+<rect x="326" y="240" width="88" height="18" rx="9.0" fill="#FEF7EB" stroke="#EED09D" stroke-width="1"/>
+<text x="370.0" y="252.1" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#B87314">ns-ingress</text>
+<rect x="328" y="264" width="304" height="44" rx="6" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<text x="342" y="283.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Envoy Ingress Gateway (AZ-2a)</text>
+<text x="342" y="298.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#6B7280">JWT verify · Rate limit · TLS passthrough</text>
+<rect x="684" y="264" width="304" height="44" rx="6" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<text x="698" y="283.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Envoy Ingress Gateway (AZ-2b)</text>
+<text x="698" y="298.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.8" fill="#6B7280">Active replica · Connection pooling</text>
+<rect x="314" y="336" width="688" height="228" rx="7" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1" stroke-dasharray="3,3"/>
+<rect x="326" y="344" width="168" height="18" rx="9.0" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="410.0" y="356.1" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.6" font-weight="700" fill="#2B5CE6">ns-checkout · Mesh</text>
+<rect x="332" y="388" width="198" height="134" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.4"/>
+<rect x="344" y="400" width="32" height="20" rx="4" fill="#2B5CE6" stroke="none"/>
+<text x="360" y="413.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.8" font-weight="700" fill="#FFFFFF">API</text>
+<text x="384" y="413.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">checkout-api</text>
+<text x="346" y="436.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#2B5CE6">Go 1.23 · 6 pods</text>
+<text x="346" y="454.8" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Cart validation</text>
+<text x="346" y="469.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Idempotency keys</text>
+<text x="346" y="483.2" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Order creation</text>
+<rect x="464" y="496" width="56" height="18" rx="9.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="492.0" y="508.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.8" font-weight="700" fill="#2B5CE6">envoy</text>
+<rect x="562" y="388" width="194" height="134" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.4"/>
+<rect x="574" y="400" width="32" height="20" rx="4" fill="#2B5CE6" stroke="none"/>
+<text x="590" y="413.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.8" font-weight="700" fill="#FFFFFF">PRC</text>
+<text x="614" y="413.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">pricing-svc</text>
+<text x="576" y="436.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#2B5CE6">Rust · 4 pods</text>
+<text x="576" y="454.8" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Promo evaluation</text>
+<text x="576" y="469.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Tax calculation</text>
+<text x="576" y="483.2" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">FX rate lookup</text>
+<rect x="690" y="496" width="56" height="18" rx="9.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="718.0" y="508.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.8" font-weight="700" fill="#2B5CE6">envoy</text>
+<rect x="788" y="388" width="198" height="134" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.4"/>
+<rect x="800" y="400" width="32" height="20" rx="4" fill="#2B5CE6" stroke="none"/>
+<text x="816" y="413.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.8" font-weight="700" fill="#FFFFFF">PAY</text>
+<text x="840" y="413.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">payment-orch</text>
+<text x="802" y="436.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#2B5CE6">Go 1.23 · 4 pods</text>
+<text x="802" y="454.8" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">PSP routing</text>
+<text x="802" y="469.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">3DS orchestration</text>
+<text x="802" y="483.2" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Refund saga</text>
+<rect x="920" y="496" width="56" height="18" rx="9.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="948.0" y="508.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.8" font-weight="700" fill="#2B5CE6">envoy</text>
+<polyline points="228,484 264,484 264,286 328,286" fill="none" stroke="#B87314" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arr-amber)"/>
+<rect x="232" y="376" width="62" height="18" rx="9.0" fill="#FFFFFF" stroke="#EED09D" stroke-width="1"/>
+<text x="263.0" y="387.9" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="700" fill="#B87314">TLS 1.3</text>
+<line x1="431" y1="308" x2="431" y2="388" stroke="#2B5CE6" stroke-width="1.6" marker-end="url(#arr-ind)"/>
+<rect x="390" y="364" width="82" height="18" rx="9.0" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="431.0" y="375.9" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="700" fill="#2B5CE6">gRPC / mTLS</text>
+<line x1="836" y1="308" x2="836" y2="388" stroke="#2B5CE6" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arr-ind)"/>
+<line x1="530" y1="455" x2="562" y2="455" stroke="#2B5CE6" stroke-width="1.6" marker-end="url(#arr-ind)"/>
+<line x1="756" y1="455" x2="788" y2="455" stroke="#2B5CE6" stroke-width="1.6" marker-end="url(#arr-ind)"/>
+<rect x="512" y="530" width="92" height="18" rx="9.0" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="558.0" y="541.9" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="700" fill="#2B5CE6">mTLS STRICT</text>
+<rect x="734" y="530" width="92" height="18" rx="9.0" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="780.0" y="541.9" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="700" fill="#2B5CE6">mTLS STRICT</text>
+<line x1="431" y1="180" x2="431" y2="232" stroke="#64748B" stroke-width="1.1" stroke-dasharray="3,3"/>
+<line x1="836" y1="180" x2="836" y2="232" stroke="#64748B" stroke-width="1.1" stroke-dasharray="3,3"/>
+<rect x="560" y="198" width="104" height="18" rx="9.0" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="612.0" y="210.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.8" font-weight="700" fill="#475569">xDS config push</text>
+<rect x="1072" y="108" width="292" height="490" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.3" stroke-dasharray="5,4"/>
+<rect x="1088" y="96" width="152" height="22" rx="11.0" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
+<text x="1164.0" y="110.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#0F8A6C">MANAGED DATA PLANE</text>
+<rect x="1092" y="146" width="252" height="92" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.3"/>
+<rect x="1104" y="158" width="36" height="22" rx="4" fill="#0F8A6C" stroke="none"/>
+<text x="1122" y="172.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">SQL</text>
+<text x="1148" y="172.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#111827">Aurora PostgreSQL 16</text>
+<text x="1106" y="196.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Writer (az-2a) · Reader (az-2b)</text>
+<text x="1106" y="211.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Orders &amp; ledger ACID state</text>
+<rect x="1092" y="258" width="252" height="92" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.3"/>
+<rect x="1104" y="270" width="36" height="22" rx="4" fill="#0F8A6C" stroke="none"/>
+<text x="1122" y="284.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">KV</text>
+<text x="1148" y="284.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#111827">ElastiCache Redis Cluster</text>
+<text x="1106" y="308.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">3 shards · Multi-AZ</text>
+<text x="1106" y="323.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Idempotency &amp; rate quotas</text>
+<rect x="1092" y="370" width="252" height="92" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.3"/>
+<rect x="1104" y="382" width="36" height="22" rx="4" fill="#0F8A6C" stroke="none"/>
+<text x="1122" y="396.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">BUS</text>
+<text x="1148" y="396.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#111827">MSK Kafka Cluster</text>
+<text x="1106" y="420.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">3 brokers · TLS + IAM auth</text>
+<text x="1106" y="435.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">payment.authorized / settled</text>
+<rect x="1092" y="482" width="252" height="92" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.3"/>
+<rect x="1104" y="494" width="36" height="22" rx="4" fill="#0F8A6C" stroke="none"/>
+<text x="1122" y="508.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#FFFFFF">KMS</text>
+<text x="1148" y="508.5" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#111827">Secrets Manager &amp; KMS</text>
+<text x="1106" y="532.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Envelope encryption</text>
+<text x="1106" y="547.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Auto-rotated DB credentials</text>
+<polyline points="986,412 1050,412 1050,192 1092,192" fill="none" stroke="#0F8A6C" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-teal)"/>
+<rect x="1012" y="290" width="68" height="18" rx="9.0" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1"/>
+<text x="1046.0" y="301.9" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="700" fill="#0F8A6C">SQL/TLS</text>
+<polyline points="986,434 1060,434 1060,304 1092,304" fill="none" stroke="#0F8A6C" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#arr-teal)"/>
+<line x1="986" y1="456" x2="1092" y2="416" stroke="#0F8A6C" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+<rect x="1002" y="434" width="80" height="18" rx="9.0" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1"/>
+<text x="1042.0" y="445.9" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="8.5" font-weight="700" fill="#0F8A6C">Async Event</text>
+<polyline points="986,488 1048,488 1048,528 1092,528" fill="none" stroke="#64748B" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+<rect x="36" y="626" width="1328" height="138" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.3"/>
+<rect x="52" y="614" width="158" height="22" rx="11.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="131.0" y="628.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#475569">OBSERVABILITY PIPELINE</text>
+<rect x="60" y="656" width="208" height="82" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="60" y="656" width="5" height="82" rx="2" fill="#334155" stroke="none"/>
+<text x="76" y="684.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">OTel Collector</text>
+<text x="76" y="704.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">DaemonSet + Gateway</text>
+<text x="76" y="719.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Tail-based sampling 10%</text>
+<rect x="332" y="656" width="198" height="82" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="332" y="656" width="5" height="82" rx="2" fill="#B87314" stroke="none"/>
+<text x="348" y="684.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Prometheus</text>
+<text x="348" y="704.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Red/Gold metrics</text>
+<text x="348" y="719.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">SLI burn-rate rules</text>
+<rect x="586" y="656" width="198" height="82" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="586" y="656" width="5" height="82" rx="2" fill="#2B5CE6" stroke="none"/>
+<text x="602" y="684.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Tempo (Traces)</text>
+<text x="602" y="704.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Distributed spans</text>
+<text x="602" y="719.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Cross-mesh waterfall</text>
+<rect x="840" y="656" width="198" height="82" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="840" y="656" width="5" height="82" rx="2" fill="#0F8A6C" stroke="none"/>
+<text x="856" y="684.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Loki (Logs)</text>
+<text x="856" y="704.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Structured JSON logs</text>
+<text x="856" y="719.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">TraceID correlation</text>
+<rect x="1106" y="656" width="234" height="82" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="1106" y="656" width="5" height="82" rx="2" fill="#0F172A" stroke="none"/>
+<text x="1122" y="684.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Grafana Unified UI</text>
+<text x="1122" y="704.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Golden signals · P99 SLA</text>
+<text x="1122" y="719.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">PagerDuty alert routing</text>
+<line x1="268" y1="697" x2="332" y2="697" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+<polyline points="268,697 300,697 300,646 685,646 685,656" fill="none" stroke="#475569" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<polyline points="300,646 939,646 939,656" fill="none" stroke="#475569" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<line x1="1038" y1="697" x2="1106" y2="697" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="658" y1="564" x2="658" y2="626" stroke="#64748B" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+<rect x="670" y="586" width="128" height="20" rx="10.0" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="734.0" y="599.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#475569">OTLP gRPC :4317</text>
+</svg>

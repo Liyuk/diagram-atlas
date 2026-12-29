@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 880" width="1520" height="880">
+<rect x="0" y="0" width="1520" height="880" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="848" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">Draw.io / diagrams.net · 经典云原生多可用区 VPC 架构</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">嵌套容器范式：Region → VPC → AZ-a / AZ-b → Public / Private / Data Subnets → 托管网关与灾备</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">COMMUNITY TOOL · #164</text>
+<rect x="44" y="134" width="240" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="44" y="134" width="5" height="74" rx="2.5" fill="#0F172A"/>
+<text x="58" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Users &amp; Mobile Clients</text>
+<text x="58" y="177" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">HTTPS / HTTP/3</text>
+<text x="58" y="194" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Global Traffic</text>
+<rect x="336" y="134" width="260" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="336" y="134" width="5" height="74" rx="2.5" fill="#2563EB"/>
+<text x="350" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Route 53 / Cloud DNS</text>
+<text x="350" y="177" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Geo-Routing + HealthCheck</text>
+<text x="350" y="194" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Anycast Edge</text>
+<rect x="648" y="134" width="260" height="74" rx="8" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.3"/>
+<rect x="648" y="134" width="5" height="74" rx="2.5" fill="#E11D48"/>
+<text x="662" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">WAF &amp; CDN Edge Shield</text>
+<text x="662" y="177" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">DDoS / Bot Protection</text>
+<text x="662" y="194" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">TLS 1.3 Offload</text>
+<rect x="960" y="134" width="260" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="960" y="134" width="5" height="74" rx="2.5" fill="#4F46E5"/>
+<text x="974" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">API Gateway / ALB</text>
+<text x="974" y="177" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">JWT Auth · Rate Limit</text>
+<text x="974" y="194" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Multi-AZ Entry</text>
+<rect x="1272" y="134" width="204" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1272" y="134" width="5" height="74" rx="2.5" fill="#D97706"/>
+<text x="1286" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">SIEM / OTel Ops</text>
+<text x="1286" y="177" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Metrics · Logs · Trace</text>
+<text x="1286" y="194" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">CloudWatch / Prom</text>
+<line x1="284" y1="171" x2="331" y2="171" stroke="#2563EB" stroke-width="2.0"/><polygon points="336,171 330,167.1 330,174.9" fill="#2563EB"/>
+<line x1="596" y1="171" x2="643" y2="171" stroke="#2563EB" stroke-width="2.0"/><polygon points="648,171 642,167.1 642,174.9" fill="#2563EB"/>
+<line x1="908" y1="171" x2="955" y2="171" stroke="#2563EB" stroke-width="2.0"/><polygon points="960,171 954,167.1 954,174.9" fill="#2563EB"/>
+<rect x="44" y="246" width="1432" height="588" rx="14" fill="#F8FAFC" stroke="#2563EB" stroke-width="2" stroke-dasharray="10,5"/>
+<rect x="64" y="232" width="320" height="28" rx="6" fill="#2563EB"/>
+<text x="224" y="251" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Cloud Region · Production VPC (10.0.0.0/16)</text>
+<line x1="1090" y1="208" x2="1090" y2="280.5" stroke="#4F46E5" stroke-width="2.0"/><polygon points="1090,286 1085.775,279.5 1094.225,279.5" fill="#4F46E5"/>
+<rect x="74" y="286" width="664" height="516" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="96" y="316" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">Availability Zone A (Primary)</text>
+<rect x="94" y="336" width="624" height="118" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.3"/>
+<text x="110" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#059669">Public Subnet (10.0.1.0/24)</text>
+<rect x="110" y="374" width="280" height="64" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="110" y="374" width="5" height="64" rx="2.5" fill="#059669"/>
+<text x="124" y="398" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">NAT Gateway</text>
+<text x="124" y="417" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Egress Elastic IP</text>
+<rect x="418" y="374" width="280" height="64" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="418" y="374" width="5" height="64" rx="2.5" fill="#059669"/>
+<text x="432" y="398" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Ingress NLB Node</text>
+<text x="432" y="417" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">TCP/TLS Passthrough</text>
+<rect x="94" y="476" width="624" height="148" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
+<text x="110" y="500" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2563EB">Private App Subnet · EKS / K8s Cluster (10.0.2.0/24)</text>
+<rect x="110" y="518" width="184" height="84" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="110" y="518" width="5" height="84" rx="2.5" fill="#2563EB"/>
+<text x="124" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Core API Pods</text>
+<text x="124" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">HPA 4–32 Replicas</text>
+<text x="124" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Go / Java gRPC</text>
+<rect x="314" y="518" width="184" height="84" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="314" y="518" width="5" height="84" rx="2.5" fill="#2563EB"/>
+<text x="328" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Worker &amp; Async</text>
+<text x="328" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Kafka Consumers</text>
+<text x="328" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Idempotent Jobs</text>
+<rect x="518" y="518" width="180" height="84" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="518" y="518" width="5" height="84" rx="2.5" fill="#4F46E5"/>
+<text x="532" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Service Mesh</text>
+<text x="532" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">mTLS / Sidecar</text>
+<text x="532" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Envoy / Istio</text>
+<rect x="94" y="646" width="624" height="134" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.3"/>
+<text x="110" y="670" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D97706">Isolated Data Subnet · No Direct Internet (10.0.3.0/24)</text>
+<rect x="110" y="688" width="280" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="110" y="688" width="5" height="74" rx="2.5" fill="#D97706"/>
+<text x="124" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">RDS Primary · Sync Write</text>
+<text x="124" y="731" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">PostgreSQL 16 · Multi-AZ</text>
+<text x="124" y="748" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Encrypted KMS</text>
+<rect x="418" y="688" width="280" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="418" y="688" width="5" height="74" rx="2.5" fill="#0D9488"/>
+<text x="432" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Redis Cluster Node</text>
+<text x="432" y="731" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Sub-ms Session / Cache</text>
+<text x="432" y="748" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">TLS In-Transit</text>
+<line x1="558" y1="438" x2="558" y2="471" stroke="#059669" stroke-width="1.8"/><polygon points="558,476 554.1,470 561.9,470" fill="#059669"/>
+<line x1="250" y1="602" x2="250" y2="683" stroke="#D97706" stroke-width="1.8"/><polygon points="250,688 246.1,682 253.9,682" fill="#D97706"/>
+<line x1="558" y1="602" x2="558" y2="683" stroke="#0D9488" stroke-width="1.8"/><polygon points="558,688 554.1,682 561.9,682" fill="#0D9488"/>
+<rect x="782" y="286" width="664" height="516" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.6" stroke-dasharray="6,4"/>
+<text x="804" y="316" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#4F46E5">Availability Zone B (Standby)</text>
+<rect x="802" y="336" width="624" height="118" rx="10" fill="#ECFDF5" stroke="#059669" stroke-width="1.3"/>
+<text x="818" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#059669">Public Subnet (10.0.11.0/24)</text>
+<rect x="818" y="374" width="280" height="64" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="818" y="374" width="5" height="64" rx="2.5" fill="#059669"/>
+<text x="832" y="398" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">NAT Gateway</text>
+<text x="832" y="417" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Egress Elastic IP</text>
+<rect x="1126" y="374" width="280" height="64" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1126" y="374" width="5" height="64" rx="2.5" fill="#059669"/>
+<text x="1140" y="398" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Ingress NLB Node</text>
+<text x="1140" y="417" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">TCP/TLS Passthrough</text>
+<rect x="802" y="476" width="624" height="148" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
+<text x="818" y="500" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2563EB">Private App Subnet · EKS / K8s Cluster (10.0.12.0/24)</text>
+<rect x="818" y="518" width="184" height="84" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="818" y="518" width="5" height="84" rx="2.5" fill="#2563EB"/>
+<text x="832" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Core API Pods</text>
+<text x="832" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">HPA 4–32 Replicas</text>
+<text x="832" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Go / Java gRPC</text>
+<rect x="1022" y="518" width="184" height="84" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1022" y="518" width="5" height="84" rx="2.5" fill="#2563EB"/>
+<text x="1036" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Worker &amp; Async</text>
+<text x="1036" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Kafka Consumers</text>
+<text x="1036" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Idempotent Jobs</text>
+<rect x="1226" y="518" width="180" height="84" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1226" y="518" width="5" height="84" rx="2.5" fill="#4F46E5"/>
+<text x="1240" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Service Mesh</text>
+<text x="1240" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">mTLS / Sidecar</text>
+<text x="1240" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Envoy / Istio</text>
+<rect x="802" y="646" width="624" height="134" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.3"/>
+<text x="818" y="670" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D97706">Isolated Data Subnet · No Direct Internet (10.0.13.0/24)</text>
+<rect x="818" y="688" width="280" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="818" y="688" width="5" height="74" rx="2.5" fill="#D97706"/>
+<text x="832" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">RDS Standby · Auto Failover</text>
+<text x="832" y="731" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">PostgreSQL 16 · Multi-AZ</text>
+<text x="832" y="748" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Encrypted KMS</text>
+<rect x="1126" y="688" width="280" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1126" y="688" width="5" height="74" rx="2.5" fill="#0D9488"/>
+<text x="1140" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Redis Cluster Node</text>
+<text x="1140" y="731" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Sub-ms Session / Cache</text>
+<text x="1140" y="748" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">TLS In-Transit</text>
+<line x1="1266" y1="438" x2="1266" y2="471" stroke="#059669" stroke-width="1.8"/><polygon points="1266,476 1262.1,470 1269.9,470" fill="#059669"/>
+<line x1="958" y1="602" x2="958" y2="683" stroke="#D97706" stroke-width="1.8"/><polygon points="958,688 954.1,682 961.9,682" fill="#D97706"/>
+<line x1="1266" y1="602" x2="1266" y2="683" stroke="#0D9488" stroke-width="1.8"/><polygon points="1266,688 1262.1,682 1269.9,682" fill="#0D9488"/>
+<line x1="718" y1="725" x2="796.5" y2="725" stroke="#E11D48" stroke-width="2.2"/><polygon points="802,725 795.5,720.775 795.5,729.225" fill="#E11D48"/>
+<rect x="720" y="692" width="80" height="22" rx="11" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/>
+<text x="760" y="707" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#E11D48" text-anchor="middle">Sync WAL</text>
+</svg>

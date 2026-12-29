@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800">
+<defs>
+<marker id="arr-slate" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#475569"/></marker>
+<marker id="arr-indigo" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2B5CE6"/></marker>
+<marker id="arr-teal" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#0F8A6C"/></marker>
+<marker id="arr-coral" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#D9533F"/></marker>
+<marker id="arr-amber" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#B87314"/></marker>
+<marker id="arr-plum" markerWidth="9" markerHeight="9" refX="7.5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#6D4DC4"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="800" fill="#FAFAF9"/>
+<rect x="0" y="0" width="1400" height="6" fill="#0F172A"/>
+<text x="40" y="46" font-size="22" font-weight="700" fill="#111827">商业闭环全景与供需变现增长飞轮</text>
+<text x="40" y="72" font-size="13" fill="#4B5563">获客 → 转化 → 履约 → 复购 → 变现五段主链路，叠加双边飞轮与流失风控阀门</text>
+<line x1="40" y1="86" x2="1360" y2="86" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="40" y="108" width="1320" height="240" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="40" y="108" width="1320" height="4" rx="2" fill="#2B5CE6"/>
+<text x="58" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">主交易链路（5-Stage Commercial Spine）</text>
+<rect x="64" y="154" width="228" height="148" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.5"/>
+<rect x="64" y="154" width="228" height="6" rx="3" fill="#2B5CE6"/>
+<text x="178.0" y="186.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">1. 获客 Acquire</text>
+<text x="178.0" y="210.0" text-anchor="middle" font-size="11.2" fill="#4B5563">Paid / SEO / 达人种草</text>
+<rect x="90" y="228" width="176" height="26" rx="13.0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
+<text x="178.0" y="245.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2B5CE6">CAC $14.2</text>
+<text x="178.0" y="278.0" text-anchor="middle" font-size="10.8" fill="#6B7280">自然内容占比 &gt;55%</text>
+<line x1="295" y1="228.0" x2="319" y2="228.0" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="322" y="154" width="228" height="148" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.5"/>
+<rect x="322" y="154" width="228" height="6" rx="3" fill="#6D4DC4"/>
+<text x="436.0" y="186.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">2. 转化 Convert</text>
+<text x="436.0" y="210.0" text-anchor="middle" font-size="11.2" fill="#4B5563">落地页 → 加购 → 支付</text>
+<rect x="348" y="228" width="176" height="26" rx="13.0" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.1"/>
+<text x="436.0" y="245.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6D4DC4">CVR 4.8%</text>
+<text x="436.0" y="278.0" text-anchor="middle" font-size="10.8" fill="#6B7280">价格力 + 即时核销券</text>
+<line x1="553" y1="228.0" x2="577" y2="228.0" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="580" y="154" width="228" height="148" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.5"/>
+<rect x="580" y="154" width="228" height="6" rx="3" fill="#0F8A6C"/>
+<text x="694.0" y="186.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">3. 履约 Fulfill</text>
+<text x="694.0" y="210.0" text-anchor="middle" font-size="11.2" fill="#4B5563">到店扫码 / 服务 SLA</text>
+<rect x="606" y="228" width="176" height="26" rx="13.0" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="694.0" y="245.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F8A6C">Redeem 84%</text>
+<text x="694.0" y="278.0" text-anchor="middle" font-size="10.8" fill="#6B7280">无摩擦二维码 + 锁库存</text>
+<line x1="811" y1="228.0" x2="835" y2="228.0" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="838" y="154" width="228" height="148" rx="8" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.5"/>
+<rect x="838" y="154" width="228" height="6" rx="3" fill="#B87314"/>
+<text x="952.0" y="186.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">4. 复购 Retain</text>
+<text x="952.0" y="210.0" text-anchor="middle" font-size="11.2" fill="#4B5563">Push / 会员 / 评价</text>
+<rect x="864" y="228" width="176" height="26" rx="13.0" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
+<text x="952.0" y="245.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B87314">M3 Repeat 41%</text>
+<text x="952.0" y="278.0" text-anchor="middle" font-size="10.8" fill="#6B7280">频次阶梯与习惯回路</text>
+<line x1="1069" y1="228.0" x2="1093" y2="228.0" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
+<rect x="1096" y="154" width="228" height="148" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+<rect x="1096" y="154" width="228" height="6" rx="3" fill="#0B1554"/>
+<text x="1210.0" y="186.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">5. 变现 Monetize</text>
+<text x="1210.0" y="210.0" text-anchor="middle" font-size="11.2" fill="#4B5563">佣金 + 广告 + SaaS</text>
+<rect x="1122" y="228" width="176" height="26" rx="13.0" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.1"/>
+<text x="1210.0" y="245.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0B1554">ARPU $38/qtr</text>
+<text x="1210.0" y="278.0" text-anchor="middle" font-size="10.8" fill="#6B7280">综合 Take Rate 11.7%</text>
+<line x1="694.0" y1="302" x2="694.0" y2="368" stroke="#D9533F" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-coral)"/>
+<rect x="466" y="368" width="280" height="28" rx="14.0" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.1"/>
+<text x="606.0" y="386.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#D9533F">Leak 1: 高退款率 / 预约未到店（No-show）</text>
+<line x1="952.0" y1="302" x2="952.0" y2="368" stroke="#D9533F" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-coral)"/>
+<rect x="790" y="368" width="326" height="28" rx="14.0" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.1"/>
+<text x="953.0" y="386.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#D9533F">Leak 2: 过度依赖补贴、缺乏自然复购</text>
+<rect x="40" y="420" width="1320" height="344" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="40" y="420" width="1320" height="4" rx="2" fill="#0F8A6C"/>
+<text x="58" y="446.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">双边正反馈飞轮（Supply · Demand · Monetization Reinforcing Hub）</text>
+<circle cx="700" cy="588" r="76" fill="#0F172A" stroke="#2B5CE6" stroke-width="2.5"/>
+<text x="700" y="578.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">商业飞轮核心</text>
+<text x="700" y="602.0" text-anchor="middle" font-size="10.8" fill="#CBD5E1">密度 × 流动性 × 收益</text>
+<rect x="96" y="480" width="330" height="132" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
+<rect x="96" y="480" width="330" height="5" rx="2" fill="#0F8A6C"/>
+<text x="261.0" y="520.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">供给端 · Supply Density</text>
+<text x="261.0" y="560.2" text-anchor="middle" font-size="11.8" fill="#4B5563">更多优质商户与独家 SKU 入驻</text>
+<text x="261.0" y="575.8" text-anchor="middle" font-size="11.8" fill="#4B5563">→ 丰富度提升、折扣更具吸引力</text>
+<rect x="974" y="480" width="330" height="132" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
+<rect x="974" y="480" width="330" height="5" rx="2" fill="#2B5CE6"/>
+<text x="1139.0" y="520.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">需求端 · Demand Liquidity</text>
+<text x="1139.0" y="560.2" text-anchor="middle" font-size="11.8" fill="#4B5563">高转化率与复购形成稳定客流</text>
+<text x="1139.0" y="575.8" text-anchor="middle" font-size="11.8" fill="#4B5563">→ 可预期订单量增强商户留存</text>
+<rect x="480" y="682" width="440" height="68" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.4"/>
+<rect x="480" y="682" width="440" height="5" rx="2" fill="#B87314"/>
+<text x="700.0" y="708.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">变现端 · Monetization Yield</text>
+<text x="700.0" y="732.0" text-anchor="middle" font-size="11.2" fill="#4B5563">佣金与广告收入反哺商户工具、精准补贴与自然获客</text>
+<polyline points="426,514 560,466 840,466 970,514" fill="none" stroke="#0F8A6C" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arr-teal)"/>
+<rect x="580" y="452" width="240" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="700.0" y="469.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0F8A6C">优质供给吸引高意图流量</text>
+<polyline points="1139,612 1139,716 924,716" fill="none" stroke="#2B5CE6" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arr-indigo)"/>
+<rect x="982" y="698" width="220" height="26" rx="13.0" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.1"/>
+<text x="1092.0" y="715.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#2B5CE6">交易规模放大变现效率</text>
+<polyline points="480,716 261,716 261,616" fill="none" stroke="#B87314" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#arr-amber)"/>
+<rect x="116" y="698" width="300" height="26" rx="13.0" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.1"/>
+<text x="266.0" y="715.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#B87314">Reinvest: 30% 毛利投入高毛利供给</text>
+</svg>

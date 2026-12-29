@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 4</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.5" font-weight="700" fill="#0F172A">End-to-End Request Latency Breakdown (Stacked Bar)</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" fill="#64748B">Stage-by-stage millisecond decomposition comparing baseline systems vs. Ours (lower is better)</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">SYSTEMS · HIGH · #209</text>
+<line x1="140" y1="178.0" x2="1160" y2="178.0" stroke="#E2E8F0"/>
+<text x="128" y="182.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">500ms</text>
+<line x1="140" y1="270.0" x2="1160" y2="270.0" stroke="#E2E8F0"/>
+<text x="128" y="274.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">400ms</text>
+<line x1="140" y1="362.0" x2="1160" y2="362.0" stroke="#E2E8F0"/>
+<text x="128" y="366.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">300ms</text>
+<line x1="140" y1="454.0" x2="1160" y2="454.0" stroke="#E2E8F0"/>
+<text x="128" y="458.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">200ms</text>
+<line x1="140" y1="546.0" x2="1160" y2="546.0" stroke="#E2E8F0"/>
+<text x="128" y="550.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">100ms</text>
+<line x1="140" y1="638.0" x2="1160" y2="638.0" stroke="#E2E8F0"/>
+<text x="128" y="642.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">0ms</text>
+<rect x="208" y="580.96" width="112" height="57.04" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="264.0" y="613.48" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">62</text>
+<rect x="208" y="398.80000000000007" width="112" height="182.16" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<text x="264.0" y="493.88000000000005" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">198</text>
+<rect x="208" y="265.4000000000001" width="112" height="133.4" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<text x="264.0" y="336.1000000000001" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">145</text>
+<rect x="208" y="212.04000000000008" width="112" height="53.36" fill="#E69F00" stroke="#FFFFFF" stroke-width="1"/>
+<text x="264.0" y="242.72000000000008" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">58</text>
+<rect x="208" y="191.80000000000007" width="112" height="20.240000000000002" fill="#009E73" stroke="#FFFFFF" stroke-width="1"/>
+<text x="264.0" y="182.80000000000007" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">485ms</text>
+<text x="264.0" y="662" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="500" fill="#0F172A" text-anchor="middle">vLLM-Base</text>
+<rect x="402" y="588.32" width="112" height="49.68" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="458.0" y="617.1600000000001" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">54</text>
+<rect x="402" y="448.48" width="112" height="139.84" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<text x="458.0" y="522.4" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">152</text>
+<rect x="402" y="339.92" width="112" height="108.56" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<text x="458.0" y="398.20000000000005" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">118</text>
+<rect x="402" y="299.44" width="112" height="40.480000000000004" fill="#E69F00" stroke="#FFFFFF" stroke-width="1"/>
+<text x="458.0" y="323.68" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">44</text>
+<rect x="402" y="282.88" width="112" height="16.560000000000002" fill="#009E73" stroke="#FFFFFF" stroke-width="1"/>
+<text x="458.0" y="273.88" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">386ms</text>
+<text x="458.0" y="662" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="500" fill="#0F172A" text-anchor="middle">TRT-LLM</text>
+<rect x="596" y="593.84" width="112" height="44.160000000000004" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="652.0" y="619.9200000000001" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">48</text>
+<rect x="596" y="470.56000000000006" width="112" height="123.28" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<text x="652.0" y="536.2" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">134</text>
+<rect x="596" y="385.9200000000001" width="112" height="84.64" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<text x="652.0" y="432.24000000000007" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">92</text>
+<rect x="596" y="352.80000000000007" width="112" height="33.120000000000005" fill="#E69F00" stroke="#FFFFFF" stroke-width="1"/>
+<text x="652.0" y="373.36000000000007" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">36</text>
+<rect x="596" y="338.08000000000004" width="112" height="14.72" fill="#009E73" stroke="#FFFFFF" stroke-width="1"/>
+<text x="652.0" y="329.08000000000004" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">326ms</text>
+<text x="652.0" y="662" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="500" fill="#0F172A" text-anchor="middle">SGLang</text>
+<rect x="790" y="597.52" width="112" height="40.480000000000004" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="846.0" y="621.76" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">44</text>
+<rect x="790" y="498.15999999999997" width="112" height="99.36" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<text x="846.0" y="551.8399999999999" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">108</text>
+<rect x="790" y="430.08" width="112" height="68.08" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<text x="846.0" y="468.12" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">74</text>
+<rect x="790" y="404.32" width="112" height="25.76" fill="#E69F00" stroke="#FFFFFF" stroke-width="1"/>
+<text x="846.0" y="421.2" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">28</text>
+<rect x="790" y="391.44" width="112" height="12.88" fill="#009E73" stroke="#FFFFFF" stroke-width="1"/>
+<text x="846.0" y="382.44" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">268ms</text>
+<text x="846.0" y="662" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="500" fill="#0F172A" text-anchor="middle">Ours (NoKV)</text>
+<rect x="984" y="603.04" width="112" height="34.96" fill="#64748B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1040.0" y="624.52" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">38</text>
+<rect x="984" y="536.8" width="112" height="66.24000000000001" fill="#0072B2" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1040.0" y="573.92" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">72</text>
+<rect x="984" y="494.47999999999996" width="112" height="42.32" fill="#D55E00" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1040.0" y="519.64" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">46</text>
+<rect x="984" y="476.08" width="112" height="18.400000000000002" fill="#E69F00" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="984" y="465.96" width="112" height="10.120000000000001" fill="#009E73" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1040.0" y="456.96" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D55E00" text-anchor="middle">187ms</text>
+<text x="1040.0" y="662" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Ours (Full)</text>
+<line x1="140" y1="638" x2="1160" y2="638" stroke="#1E293B" stroke-width="1.8"/>
+<line x1="140" y1="178" x2="140" y2="638" stroke="#1E293B" stroke-width="1.8"/>
+<rect x="1196" y="178" width="280" height="310" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="1220" y="210" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Latency Stages</text>
+<rect x="1220" y="230" width="18" height="18" rx="2" fill="#64748B"/>
+<text x="1248" y="244" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">Queueing</text>
+<rect x="1220" y="266" width="18" height="18" rx="2" fill="#0072B2"/>
+<text x="1248" y="280" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">Prefill Compute</text>
+<rect x="1220" y="302" width="18" height="18" rx="2" fill="#D55E00"/>
+<text x="1248" y="316" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">KV Transfer</text>
+<rect x="1220" y="338" width="18" height="18" rx="2" fill="#E69F00"/>
+<text x="1248" y="352" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">Decode Attn</text>
+<rect x="1220" y="374" width="18" height="18" rx="2" fill="#009E73"/>
+<text x="1248" y="388" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">Serialize/Net</text>
+<line x1="1220" y1="422" x2="1452" y2="422" stroke="#CBD5E1"/>
+<text x="1220" y="452" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="700" fill="#D55E00">2.6× P99 Speedup</text>
+<text x="1220" y="472" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">485ms → 187ms (KV transfer -68%)</text>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Figure 4. Stacked P99 latency breakdown across 5 serving stacks (2K prompt / 512 decode tokens, 8×H100). Lower bars indicate better tail latency.</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+<rect x="0" y="0" width="1440" height="900" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1408" height="868" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1408" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1408" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">等距 3D 爆炸系统解剖图（Isometric Exploded-View System Teardown）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">纯平面多边形 30° 等距三面体着色：沿垂直 Z 轴拆解 5 层 AI 基础设施平台，两侧引线精准标注职责与 SLA</text>
+<rect x="1172" y="42" width="220" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1282" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">Architecture · #178</text>
+<polygon points="720,696 952,788 720,880 488,788" fill="#E2E8F0"/>
+<line x1="720" y1="150" x2="720" y2="795" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5,5"/>
+<polygon points="510,710 720,792 720,814 510,732" fill="#94A3B8" stroke="#0F172A" stroke-width="1"/>
+<polygon points="720,792 930,710 930,732 720,814" fill="#475569" stroke="#0F172A" stroke-width="1"/>
+<polygon points="720,628 930,710 720,792 510,710" fill="#E2E8F0" stroke="#475569" stroke-width="1.6"/>
+<line x1="615.0" y1="669.0" x2="825.0" y2="751.0" stroke="#475569" stroke-width="0.9" stroke-dasharray="3,3"/>
+<line x1="825.0" y1="669.0" x2="615.0" y2="751.0" stroke="#475569" stroke-width="0.9" stroke-dasharray="3,3"/>
+<polygon points="720,690 766,708 720,726 674,708" fill="#FFFFFF" stroke="#475569" stroke-width="1.2"/>
+<text x="720" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#111827" text-anchor="middle">L1</text>
+<text x="720" y="746" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#111827" text-anchor="middle">NETWORK &amp; ZERO-TRUST</text>
+<polyline points="522,710 456,710 456,710 398,710" fill="none" stroke="#475569" stroke-width="1.8"/>
+<circle cx="522" cy="710" r="4" fill="#475569"/>
+<circle cx="398" cy="710" r="3.5" fill="#475569"/>
+<rect x="54" y="668" width="344" height="88" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="54" y="668" width="5" height="88" rx="2.5" fill="#475569"/>
+<text x="72" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">L1 网络、身份与零信任底座</text>
+<text x="72" y="717" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">SPIFFE/mTLS · VPC 隔离 · WAF/DDoS</text>
+<rect x="72" y="727" width="268" height="20" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="0.9"/>
+<text x="84" y="741" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="700" fill="#475569">SLA 99.99% · East-West &lt; 0.8ms</text>
+<polygon points="510,584 720,666 720,688 510,606" fill="#5EEAD4" stroke="#0F172A" stroke-width="1"/>
+<polygon points="720,666 930,584 930,606 720,688" fill="#0F8A6C" stroke="#0F172A" stroke-width="1"/>
+<polygon points="720,502 930,584 720,666 510,584" fill="#CCFBF1" stroke="#0F8A6C" stroke-width="1.6"/>
+<line x1="615.0" y1="543.0" x2="825.0" y2="625.0" stroke="#0F8A6C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<line x1="825.0" y1="543.0" x2="615.0" y2="625.0" stroke="#0F8A6C" stroke-width="0.9" stroke-dasharray="3,3"/>
+<polygon points="720,564 766,582 720,600 674,582" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.2"/>
+<text x="720" y="586" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#111827" text-anchor="middle">L2</text>
+<text x="720" y="620" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#111827" text-anchor="middle">STORAGE &amp; VECTOR DB</text>
+<polyline points="918,584 984,584 1042,584" fill="none" stroke="#0F8A6C" stroke-width="1.8"/>
+<circle cx="918" cy="584" r="4" fill="#0F8A6C"/>
+<circle cx="1042" cy="584" r="3.5" fill="#0F8A6C"/>
+<rect x="1042" y="542" width="344" height="88" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="1042" y="542" width="5" height="88" rx="2.5" fill="#0F8A6C"/>
+<text x="1060" y="569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">L2 湖仓存储与向量检索引擎</text>
+<text x="1060" y="591" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">HNSW 索引 · 对象存储 · 分片副本</text>
+<rect x="1060" y="601" width="268" height="20" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="0.9"/>
+<text x="1072" y="615" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="700" fill="#0F8A6C">P99 Recall@10 = 96.4% · 12ms</text>
+<polygon points="510,458 720,540 720,562 510,480" fill="#FCA5A5" stroke="#0F172A" stroke-width="1"/>
+<polygon points="720,540 930,458 930,480 720,562" fill="#D9533F" stroke="#0F172A" stroke-width="1"/>
+<polygon points="720,376 930,458 720,540 510,458" fill="#FEE2E2" stroke="#D9533F" stroke-width="1.6"/>
+<line x1="615.0" y1="417.0" x2="825.0" y2="499.0" stroke="#D9533F" stroke-width="0.9" stroke-dasharray="3,3"/>
+<line x1="825.0" y1="417.0" x2="615.0" y2="499.0" stroke="#D9533F" stroke-width="0.9" stroke-dasharray="3,3"/>
+<polygon points="720,438 766,456 720,474 674,456" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.2"/>
+<text x="720" y="460" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#111827" text-anchor="middle">L3</text>
+<text x="720" y="494" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#111827" text-anchor="middle">COMPUTE &amp; GPU FABRIC</text>
+<polyline points="522,458 456,458 456,458 398,458" fill="none" stroke="#D9533F" stroke-width="1.8"/>
+<circle cx="522" cy="458" r="4" fill="#D9533F"/>
+<circle cx="398" cy="458" r="3.5" fill="#D9533F"/>
+<rect x="54" y="416" width="344" height="88" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="54" y="416" width="5" height="88" rx="2.5" fill="#D9533F"/>
+<text x="72" y="443" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">L3 算力调度与 GPU 推理集群</text>
+<text x="72" y="465" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">NVLink / RDMA · PD 分离 · KV 缓存</text>
+<rect x="72" y="475" width="268" height="20" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="0.9"/>
+<text x="84" y="489" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="700" fill="#D9533F">MFU 54% · TTFT &lt; 180ms</text>
+<polygon points="510,332 720,414 720,436 510,354" fill="#C4B5FD" stroke="#0F172A" stroke-width="1"/>
+<polygon points="720,414 930,332 930,354 720,436" fill="#6D4DC4" stroke="#0F172A" stroke-width="1"/>
+<polygon points="720,250 930,332 720,414 510,332" fill="#EDE9FE" stroke="#6D4DC4" stroke-width="1.6"/>
+<line x1="615.0" y1="291.0" x2="825.0" y2="373.0" stroke="#6D4DC4" stroke-width="0.9" stroke-dasharray="3,3"/>
+<line x1="825.0" y1="291.0" x2="615.0" y2="373.0" stroke="#6D4DC4" stroke-width="0.9" stroke-dasharray="3,3"/>
+<polygon points="720,312 766,330 720,348 674,330" fill="#FFFFFF" stroke="#6D4DC4" stroke-width="1.2"/>
+<text x="720" y="334" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#111827" text-anchor="middle">L4</text>
+<text x="720" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#111827" text-anchor="middle">AGENT ORCHESTRATION</text>
+<polyline points="918,332 984,332 1042,332" fill="none" stroke="#6D4DC4" stroke-width="1.8"/>
+<circle cx="918" cy="332" r="4" fill="#6D4DC4"/>
+<circle cx="1042" cy="332" r="3.5" fill="#6D4DC4"/>
+<rect x="1042" y="290" width="344" height="88" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="1042" y="290" width="5" height="88" rx="2.5" fill="#6D4DC4"/>
+<text x="1060" y="317" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">L4 多智能体编排与 MCP 总线</text>
+<text x="1060" y="339" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">工作流状态机 · 上下文记忆 · 工具路由</text>
+<rect x="1060" y="349" width="268" height="20" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="0.9"/>
+<text x="1072" y="363" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="700" fill="#6D4DC4">并发 2,400 Tasks · 自动回滚</text>
+<polygon points="510,206 720,288 720,310 510,228" fill="#93C5FD" stroke="#0F172A" stroke-width="1"/>
+<polygon points="720,288 930,206 930,228 720,310" fill="#2B5CE6" stroke="#0F172A" stroke-width="1"/>
+<polygon points="720,124 930,206 720,288 510,206" fill="#DBEAFE" stroke="#2B5CE6" stroke-width="1.6"/>
+<line x1="615.0" y1="165.0" x2="825.0" y2="247.0" stroke="#2B5CE6" stroke-width="0.9" stroke-dasharray="3,3"/>
+<line x1="825.0" y1="165.0" x2="615.0" y2="247.0" stroke="#2B5CE6" stroke-width="0.9" stroke-dasharray="3,3"/>
+<polygon points="720,186 766,204 720,222 674,204" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.2"/>
+<text x="720" y="208" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="800" fill="#111827" text-anchor="middle">L5</text>
+<text x="720" y="242" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#111827" text-anchor="middle">CLIENT &amp; API GATEWAY</text>
+<polyline points="522,206 456,206 456,206 398,206" fill="none" stroke="#2B5CE6" stroke-width="1.8"/>
+<circle cx="522" cy="206" r="4" fill="#2B5CE6"/>
+<circle cx="398" cy="206" r="3.5" fill="#2B5CE6"/>
+<rect x="54" y="164" width="344" height="88" rx="10" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="54" y="164" width="5" height="88" rx="2.5" fill="#2B5CE6"/>
+<text x="72" y="191" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">L5 终端交互与智能 API 网关</text>
+<text x="72" y="213" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">SSE 流式输出 · 语义限流 · 鉴权审计</text>
+<rect x="72" y="223" width="268" height="20" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="0.9"/>
+<text x="84" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" font-weight="700" fill="#2B5CE6">QPS 18K · Edge POP &lt; 25ms</text>
+<rect x="646" y="128" width="148" height="24" rx="12" fill="#0F172A"/>
+<text x="720" y="144" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Z-AXIS · 爆炸拆解视图</text>
+<rect x="48" y="828" width="1344" height="36" rx="8" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+<text x="68" y="851" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563">渲染规范：每层采用「浅顶面 / 中左面 / 深右面」三阶实色多边形模拟 3D 体积感，零渐变/零滤镜，飞书白板 100% 原生可拖拽编辑。</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+<rect x="0" y="0" width="1200" height="420" rx="16" fill="#FAFBFD" stroke="#DEE0E3" stroke-width="1" data-role="frame"/>
+<text x="40" y="58" font-size="28" fill="#1F2329" font-weight="bold" data-role="title">同样 64 卡，TP8×PP2×DP4 比纯数据并行省 98% 显存</text>
+<text x="40" y="92" font-size="14" fill="#646A73" data-role="subtitle">三种切法的单卡显存、每步通信和 MFU；✗ = 旧方案，✓ = 推荐</text>
+<rect x="40" y="129.2" width="357.3" height="225" rx="12" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="291.7" y="149.2" width="85.6" height="24" rx="12" fill="#F5F6F7" stroke="#DEE0E3" stroke-width="1" data-role="pill"/>
+<text x="334.5" y="165.4" font-size="12" fill="#646A73" text-anchor="middle" data-role="pill">显存放不下</text>
+<circle cx="71" cy="158.2" r="11" fill="#FFFFFF" stroke="#BBBFC4" stroke-width="2" data-role="card-id"/>
+<text x="71" y="163.2" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">①</text>
+<text x="90" y="169.7" font-size="20" fill="#646A73" font-weight="bold" data-role="card-title">✗ 纯 DP</text>
+<text x="90" y="192.8" font-size="13" fill="#646A73">DP=64</text>
+<line x1="60" y1="214.2" x2="377.3" y2="214.2" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="248.2" font-size="14" fill="#646A73">显存 / 卡</text>
+<rect x="306.5" y="233.2" width="70.9" height="24" rx="8" fill="#FEF1F1" stroke="#F98E8B" stroke-width="1" data-role="value-chip"/>
+<text x="369.3" y="248.2" font-size="14" fill="#D83931" font-weight="bold" text-anchor="end">90 GB</text>
+<line x1="60" y1="262.2" x2="377.3" y2="262.2" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="286.2" font-size="14" fill="#646A73">通信 / 步</text>
+<text x="377.3" y="286.2" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">160 ms</text>
+<line x1="60" y1="300.2" x2="377.3" y2="300.2" stroke="#EFF0F1" stroke-width="1"/>
+<text x="60" y="324.2" font-size="14" fill="#646A73">MFU</text>
+<text x="377.3" y="324.2" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">24%</text>
+<rect x="421.3" y="129.2" width="357.3" height="225" rx="12" fill="#F0FBEF" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="433.3" y="128.2" width="333.3" height="3" rx="1.5" fill="#34C724" data-role="colorline"/>
+<rect x="711.2" y="149.2" width="47.4" height="24" rx="12" fill="#E4FAE1" stroke="#8EE085" stroke-width="1" data-role="pill"/>
+<text x="734.9" y="165.4" font-size="12" fill="#2EA121" text-anchor="middle" data-role="pill">推荐</text>
+<circle cx="452.3" cy="158.2" r="11" fill="#FFFFFF" stroke="#34C724" stroke-width="2" data-role="card-id"/>
+<text x="452.3" y="163.2" font-size="13" fill="#2EA121" font-weight="bold" text-anchor="middle">②</text>
+<text x="471.3" y="167.5" font-size="18" fill="#2EA121" font-weight="bold" data-role="card-title">✓ TP8 · PP2 · DP4</text>
+<text x="471.3" y="189.8" font-size="13" fill="#646A73">机内切张量，机间切流水</text>
+<line x1="441.3" y1="214.2" x2="758.7" y2="214.2" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="248.2" font-size="14" fill="#646A73">显存 / 卡</text>
+<text x="758.7" y="248.2" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">1.5 GB</text>
+<line x1="441.3" y1="262.2" x2="758.7" y2="262.2" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="286.2" font-size="14" fill="#646A73">通信 / 步</text>
+<text x="758.7" y="286.2" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">40 ms</text>
+<line x1="441.3" y1="300.2" x2="758.7" y2="300.2" stroke="#EFF0F1" stroke-width="1"/>
+<text x="441.3" y="324.2" font-size="14" fill="#646A73">MFU</text>
+<text x="758.7" y="324.2" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">35–45%</text>
+<rect x="802.7" y="129.2" width="357.3" height="225" rx="12" fill="#FFFFFF" stroke="#C9CDD4" stroke-width="1.5" data-role="card"/>
+<rect x="1079.8" y="149.2" width="60.2" height="24" rx="12" fill="#F5F6F7" stroke="#DEE0E3" stroke-width="1" data-role="pill"/>
+<text x="1109.9" y="165.4" font-size="12" fill="#646A73" text-anchor="middle" data-role="pill">气泡大</text>
+<circle cx="833.7" cy="158.2" r="11" fill="#FFFFFF" stroke="#BBBFC4" stroke-width="2" data-role="card-id"/>
+<text x="833.7" y="163.2" font-size="13" fill="#646A73" font-weight="bold" text-anchor="middle">③</text>
+<text x="852.7" y="169.7" font-size="20" fill="#646A73" font-weight="bold" data-role="card-title">✗ PP8</text>
+<text x="852.7" y="192.8" font-size="13" fill="#646A73">只切流水线</text>
+<line x1="822.7" y1="214.2" x2="1140" y2="214.2" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="248.2" font-size="14" fill="#646A73">显存 / 卡</text>
+<text x="1140" y="248.2" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">11 GB</text>
+<line x1="822.7" y1="262.2" x2="1140" y2="262.2" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="286.2" font-size="14" fill="#646A73">通信 / 步</text>
+<text x="1140" y="286.2" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">25 ms</text>
+<line x1="822.7" y1="300.2" x2="1140" y2="300.2" stroke="#EFF0F1" stroke-width="1"/>
+<text x="822.7" y="324.2" font-size="14" fill="#646A73">MFU</text>
+<text x="1140" y="324.2" font-size="14" fill="#1F2329" font-weight="bold" text-anchor="end">18%</text>
+<text x="40" y="396" font-size="12" fill="#646A73" data-role="source">来源：本篇 sim_parallel.py 输出</text>
+</svg>

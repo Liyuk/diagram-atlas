@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">竞争博弈支付矩阵 × 二阶反制树（Nash 均衡推演）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">利益换镜：出招前先算清对手的理性反制——别只推演「我们降价对手不动的童话」</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">GAME THEORY · #202</text>
+<rect x="48" y="132" width="700" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. 价格战 2×2 支付矩阵（我方利润, 对手利润）</text>
+<text x="398" y="210" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#4B5563" text-anchor="middle">对手：维持原价</text>
+<text x="618" y="210" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#D9533F" text-anchor="middle">对手：跟进降价</text>
+<text x="150" y="340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#4B5563" text-anchor="middle">我方：维持原价</text>
+<text x="150" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#D9533F" text-anchor="middle">我方：发起降价</text>
+<rect x="260" y="236" width="210" height="160" rx="10" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.4"/>
+<text x="365" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F8A6C" text-anchor="middle">(+10, +10)</text>
+<text x="365" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563" text-anchor="middle">默契共存（双赢）</text>
+<rect x="486" y="236" width="210" height="160" rx="10" fill="#FEF7EB" stroke="#B87314" stroke-width="1.4"/>
+<text x="591" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#B87314" text-anchor="middle">(+2, +14)</text>
+<text x="591" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563" text-anchor="middle">我方失守丢份额</text>
+<rect x="260" y="416" width="210" height="160" rx="10" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.4"/>
+<text x="365" y="488" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#2B5CE6" text-anchor="middle">(+14, +2)</text>
+<text x="365" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563" text-anchor="middle">童话幻想（不可持久）</text>
+<rect x="486" y="416" width="210" height="160" rx="10" fill="#FDF2F0" stroke="#D9533F" stroke-width="2.2"/>
+<text x="591" y="488" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#D9533F" text-anchor="middle">(+4, +4) ★</text>
+<text x="591" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563" text-anchor="middle">纳什均衡（囚徒困境）</text>
+<rect x="772" y="132" width="700" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="796" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. 二阶反制决策树（破局差异化路径）</text>
+<rect x="800" y="198" width="280" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="800" y="198" width="5" height="74" rx="2.5" fill="#2B5CE6"/>
+<text x="814" y="222" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">我方出招：开源核心引擎</text>
+<text x="814" y="242" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">降低试错门槛 · 吸引开发者</text>
+<line x1="940" y1="272" x2="940" y2="311.5" stroke="#2B5CE6" stroke-width="1.8"/><polygon points="940,316 936.425,310.5 943.575,310.5" fill="#2B5CE6"/>
+<rect x="800" y="316" width="644" height="84" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="800" y="316" width="5" height="84" rx="2.5" fill="#0F8A6C"/>
+<text x="814" y="340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">对手反制 1：抄袭跟进</text>
+<text x="814" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">消耗对手 6m 研发 · 仍落后生态</text>
+<text x="814" y="378" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">非对称博弈：让对手「跟也不是，不跟也不是」</text>
+<rect x="800" y="424" width="644" height="84" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="800" y="424" width="5" height="84" rx="2.5" fill="#B87314"/>
+<text x="814" y="448" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">对手反制 2：大幅降价</text>
+<text x="814" y="468" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">摧毁对手自己毛利 · 我方云端变现</text>
+<text x="814" y="486" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">非对称博弈：让对手「跟也不是，不跟也不是」</text>
+<rect x="800" y="532" width="644" height="84" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="800" y="532" width="5" height="84" rx="2.5" fill="#6D4DC4"/>
+<text x="814" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">对手反制 3：绑定大客户</text>
+<text x="814" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">我方用 PLG 底部农村包围城市</text>
+<text x="814" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">非对称博弈：让对手「跟也不是，不跟也不是」</text>
+<rect x="48" y="690" width="700" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">核心推演警示</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">降价前假设对手 24h 内 100% 跟降</text>
+<rect x="772" y="690" width="700" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="772" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="786" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">最优破局</text>
+<text x="786" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">用商业模式差异化跳出同维度囚徒困境</text>
+</svg>

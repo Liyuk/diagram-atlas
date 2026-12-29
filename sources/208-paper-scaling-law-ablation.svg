@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 3</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.5" font-weight="700" fill="#0F172A">Scaling Law (Log-Log) &amp;amp; Component Ablation Dual Panel</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" fill="#64748B">(a) Power-law test loss scaling across compute; (b) Incremental ablation delta with error bars</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">ACADEMIC · HIGH · #208</text>
+<text x="110" y="142" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">(a) Scaling Law: L(C) = (C_0 / C)^α</text>
+<line x1="110" y1="168.0" x2="710" y2="168.0" stroke="#E2E8F0"/>
+<text x="100" y="172.0" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="end">3.2</text>
+<line x1="110" y1="288.0" x2="710" y2="288.0" stroke="#E2E8F0"/>
+<text x="100" y="292.0" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="end">2.7</text>
+<line x1="110" y1="408.0" x2="710" y2="408.0" stroke="#E2E8F0"/>
+<text x="100" y="412.0" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="end">2.3</text>
+<line x1="110" y1="528.0" x2="710" y2="528.0" stroke="#E2E8F0"/>
+<text x="100" y="532.0" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="end">1.9</text>
+<line x1="110" y1="648.0" x2="710" y2="648.0" stroke="#E2E8F0"/>
+<text x="100" y="652.0" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="end">1.6</text>
+<line x1="110.0" y1="168" x2="110.0" y2="648" stroke="#E2E8F0"/>
+<text x="110.0" y="668" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">10^19</text>
+<line x1="260.0" y1="168" x2="260.0" y2="648" stroke="#E2E8F0"/>
+<text x="260.0" y="668" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">10^20</text>
+<line x1="410.0" y1="168" x2="410.0" y2="648" stroke="#E2E8F0"/>
+<text x="410.0" y="668" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">10^21</text>
+<line x1="560.0" y1="168" x2="560.0" y2="648" stroke="#E2E8F0"/>
+<text x="560.0" y="668" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">10^22</text>
+<line x1="710.0" y1="168" x2="710.0" y2="648" stroke="#E2E8F0"/>
+<text x="710.0" y="668" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">10^23</text>
+<line x1="110" y1="648" x2="710" y2="648" stroke="#1E293B" stroke-width="1.6"/>
+<line x1="110" y1="168" x2="110" y2="648" stroke="#1E293B" stroke-width="1.6"/>
+<text x="410.0" y="696" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Training Compute (FLOPs, log scale)</text>
+<polyline points="150,228 290,318 450,413 610,498 685,538" fill="none" stroke="#0072B2" stroke-width="2.2" stroke-dasharray="6,4"/>
+<polyline points="150,263 290,366 450,473 610,568 685,610" fill="none" stroke="#D55E00" stroke-width="2.6"/>
+<circle cx="150" cy="228" r="4.5" fill="#0072B2"/>
+<circle cx="290" cy="318" r="4.5" fill="#0072B2"/>
+<circle cx="450" cy="413" r="4.5" fill="#0072B2"/>
+<circle cx="610" cy="498" r="4.5" fill="#0072B2"/>
+<circle cx="685" cy="538" r="4.5" fill="#0072B2"/>
+<rect x="145.5" y="258.5" width="9" height="9" fill="#D55E00"/>
+<rect x="285.5" y="361.5" width="9" height="9" fill="#D55E00"/>
+<rect x="445.5" y="468.5" width="9" height="9" fill="#D55E00"/>
+<rect x="605.5" y="563.5" width="9" height="9" fill="#D55E00"/>
+<rect x="680.5" y="605.5" width="9" height="9" fill="#D55E00"/>
+<text x="500" y="378" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#0072B2">Dense (α = 0.051)</text>
+<text x="450" y="553" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#D55E00">Ours (α = 0.068, steeper)</text>
+<text x="810" y="142" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">(b) Ablation Study (Mean ± Std, 3 seeds)</text>
+<line x1="990" y1="168" x2="990" y2="648" stroke="#E2E8F0"/>
+<text x="990" y="668" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">65%</text>
+<line x1="1105" y1="168" x2="1105" y2="648" stroke="#E2E8F0"/>
+<text x="1105" y="668" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">70%</text>
+<line x1="1220" y1="168" x2="1220" y2="648" stroke="#E2E8F0"/>
+<text x="1220" y="668" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">75%</text>
+<line x1="1335" y1="168" x2="1335" y2="648" stroke="#E2E8F0"/>
+<text x="1335" y="668" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">80%</text>
+<line x1="1450" y1="168" x2="1450" y2="648" stroke="#E2E8F0"/>
+<text x="1450" y="668" font-family="Menlo, Consolas, monospace" font-size="10" fill="#334155" text-anchor="middle">85%</text>
+<text x="978" y="230" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="end">Full Method (Ours)</text>
+<rect x="990" y="208" width="400.20000000000016" height="34" rx="3" fill="#D55E00"/>
+<line x1="1381.0000000000002" y1="225" x2="1399.4000000000003" y2="225" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="1381.0000000000002" y1="218" x2="1381.0000000000002" y2="232" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="1399.4000000000003" y1="218" x2="1399.4000000000003" y2="232" stroke="#0F172A" stroke-width="1.6"/>
+<text x="1407.4000000000003" y="230" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#D55E00">82.4%</text>
+<text x="978" y="316" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A" text-anchor="end">w/o Sparse Router</text>
+<rect x="990" y="294" width="324.29999999999984" height="34" rx="3" fill="#0072B2"/>
+<line x1="1300.4999999999998" y1="311" x2="1328.0999999999997" y2="311" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="1300.4999999999998" y1="304" x2="1300.4999999999998" y2="318" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="1328.0999999999997" y1="304" x2="1328.0999999999997" y2="318" stroke="#0F172A" stroke-width="1.6"/>
+<text x="1336.0999999999997" y="316" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0072B2">79.1%</text>
+<text x="978" y="402" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A" text-anchor="end">w/o Balance Loss</text>
+<rect x="990" y="380" width="294.3999999999999" height="34" rx="3" fill="#E69F00"/>
+<line x1="1265.9999999999998" y1="397" x2="1302.8" y2="397" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="1265.9999999999998" y1="390" x2="1265.9999999999998" y2="404" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="1302.8" y1="390" x2="1302.8" y2="404" stroke="#0F172A" stroke-width="1.6"/>
+<text x="1310.8" y="402" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#E69F00">77.8%</text>
+<text x="978" y="488" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A" text-anchor="end">w/o Cross-Modal Attn</text>
+<rect x="990" y="466" width="220.79999999999987" height="34" rx="3" fill="#009E73"/>
+<line x1="1194.7" y1="483" x2="1226.8999999999999" y2="483" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="1194.7" y1="476" x2="1194.7" y2="490" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="1226.8999999999999" y1="476" x2="1226.8999999999999" y2="490" stroke="#0F172A" stroke-width="1.6"/>
+<text x="1234.8999999999999" y="488" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#009E73">74.6%</text>
+<text x="978" y="574" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="500" fill="#0F172A" text-anchor="end">Baseline (Dense)</text>
+<rect x="990" y="552" width="161.0" height="34" rx="3" fill="#64748B"/>
+<line x1="1139.5" y1="569" x2="1162.5" y2="569" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="1139.5" y1="562" x2="1139.5" y2="576" stroke="#0F172A" stroke-width="1.6"/>
+<line x1="1162.5" y1="562" x2="1162.5" y2="576" stroke="#0F172A" stroke-width="1.6"/>
+<text x="1170.5" y="574" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#64748B">72.0%</text>
+<line x1="990" y1="168" x2="990" y2="648" stroke="#1E293B" stroke-width="1.6"/>
+<line x1="990" y1="648" x2="1470" y2="648" stroke="#1E293B" stroke-width="1.6"/>
+<text x="1220" y="696" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">Score (%) — Each removed component degrades performance</text>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Figure 3. (a) Log-log power-law fit showing steeper scaling exponent α for Ours. (b) Ablation deltas across 3 random seeds with ±1 std error bars.</text>
+</svg>

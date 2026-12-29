@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《Google SRE》黄金四信号 × SLI / SLO / SLA 三层契约（Structure）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">把模糊的“系统要稳定”拆解为可测量、可告警、可谈判赔付的三层递进指标体系</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · SRE 2/4</text>
+<text x="52" y="148" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">A. 监控黄金四信号（Four Golden Signals）</text>
+<rect x="52" y="168" width="309" height="122" rx="10" fill="#FAFAF9" stroke="#2B5CE6" stroke-width="1.6"/>
+<rect x="52" y="168" width="5" height="122" rx="2.5" fill="#2B5CE6"/>
+<text x="72" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6">Latency 延迟</text>
+<text x="72" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">区分“成功请求延迟”与“错误延迟”</text>
+<text x="72" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">避免慢报错掩盖真实 P99</text>
+<rect x="381" y="168" width="309" height="122" rx="10" fill="#FAFAF9" stroke="#0F8A6C" stroke-width="1.6"/>
+<rect x="381" y="168" width="5" height="122" rx="2.5" fill="#0F8A6C"/>
+<text x="401" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C">Traffic 流量</text>
+<text x="401" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">衡量系统真实负载压力</text>
+<text x="401" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">如 HTTP QPS / 并发会话 / TPS</text>
+<rect x="710" y="168" width="309" height="122" rx="10" fill="#FAFAF9" stroke="#D9533F" stroke-width="1.6"/>
+<rect x="710" y="168" width="5" height="122" rx="2.5" fill="#D9533F"/>
+<text x="730" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">Errors 错误率</text>
+<text x="730" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">显式 5xx + 隐式 200 但返回空/超时</text>
+<text x="730" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">直接对应用户体验受损</text>
+<rect x="1039" y="168" width="309" height="122" rx="10" fill="#FAFAF9" stroke="#B87314" stroke-width="1.6"/>
+<rect x="1039" y="168" width="5" height="122" rx="2.5" fill="#B87314"/>
+<text x="1059" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#B87314">Saturation 饱和度</text>
+<text x="1059" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">最紧缺资源的占用率</text>
+<text x="1059" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">CPU / 内存 / 连接池 / 队列堆积</text>
+<text x="52" y="346" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">B. SLI → SLO → SLA 三层可靠性契约（严禁混为一谈）</text>
+<rect x="52" y="372" width="1296" height="90" rx="12" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.8"/>
+<rect x="52" y="372" width="268" height="90" rx="12" fill="#0F8A6C"/>
+<rect x="280" y="372" width="40" height="90" fill="#0F8A6C"/>
+<text x="186" y="412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">SLI · 服务等级指标</text>
+<text x="186" y="436" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#E2E8F0" text-anchor="middle">定量测量值</text>
+<text x="348" y="410" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">例：成功且延迟 ≤ 300ms 的请求占比（实测 99.94%）</text>
+<text x="348" y="438" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280">回答：系统现在表现怎么样？</text>
+<line x1="700" y1="462" x2="700" y2="482.5" stroke="#6B7280" stroke-width="1.8"/><polygon points="700,488 695.775,481.5 704.225,481.5" fill="#6B7280"/>
+<rect x="52" y="488" width="1296" height="90" rx="12" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.8"/>
+<rect x="52" y="488" width="268" height="90" rx="12" fill="#2B5CE6"/>
+<rect x="280" y="488" width="40" height="90" fill="#2B5CE6"/>
+<text x="186" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">SLO · 服务等级目标</text>
+<text x="186" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#E2E8F0" text-anchor="middle">内部工程目标</text>
+<text x="348" y="526" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">例：滚动 30 天内 SLI ≥ 99.90%（允许 43.2m 错误预算）</text>
+<text x="348" y="554" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280">回答：我们承诺做到什么水位？</text>
+<line x1="700" y1="578" x2="700" y2="598.5" stroke="#6B7280" stroke-width="1.8"/><polygon points="700,604 695.775,597.5 704.225,597.5" fill="#6B7280"/>
+<rect x="52" y="604" width="1296" height="90" rx="12" fill="#FFFFFF" stroke="#0B1554" stroke-width="1.8"/>
+<rect x="52" y="604" width="268" height="90" rx="12" fill="#0B1554"/>
+<rect x="280" y="604" width="40" height="90" fill="#0B1554"/>
+<text x="186" y="644" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">SLA · 服务等级协议</text>
+<text x="186" y="668" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#E2E8F0" text-anchor="middle">对外商业合同</text>
+<text x="348" y="642" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">例：月度可用性 &lt; 99.50% 按比例赔付代金券（留足安全垫）</text>
+<text x="348" y="670" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280">回答：打破底线后怎么赔？</text>
+<rect x="52" y="726" width="1296" height="44" rx="10" fill="#F4F5F7"/>
+<text x="700" y="753" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">黄金法则：SLO 必须比 SLA 更严格（如 SLO 99.9% vs SLA 99.5%），这样在真正触发商业赔付之前，内部就已提前报警止血。</text>
+</svg>

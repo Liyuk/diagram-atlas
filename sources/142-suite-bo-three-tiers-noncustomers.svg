@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《蓝海战略》非客户三层同心圆拓展路径（Flow · 市场扩张）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">打破“只在存量红海抢老客户”的局限，按由近及远 3 个圈层挖掘 10× 规模的未开发非客户群体</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · 蓝海战略 3/4</text>
+<circle cx="410" cy="444" r="270" fill="#FEF7EB" stroke="#B87314" stroke-width="2"/>
+<circle cx="410" cy="444" r="200" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="2"/>
+<circle cx="410" cy="444" r="130" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="2"/>
+<circle cx="410" cy="444" r="62" fill="#0B1554"/>
+<text x="410" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">现有客户</text>
+<text x="410" y="460" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#93C5FD" text-anchor="middle">红海存量</text>
+<text x="410" y="352" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">第 1 层 · 准非客户</text>
+<text x="410" y="284" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">第 2 层 · 拒绝者</text>
+<text x="410" y="216" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#B87314" text-anchor="middle">第 3 层 · 未开发层</text>
+<rect x="748" y="186" width="600" height="142" rx="12" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
+<rect x="748" y="186" width="6" height="142" rx="3" fill="#2B5CE6"/>
+<text x="774" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#2B5CE6">第 1 层 · 即将流失的准非客户（Soon-to-be）</text>
+<text x="774" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">勉强在用现有方案，一有更好选择立刻跳槽；</text>
+<text x="774" y="284" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">切入点：抓住他们最厌烦的 1 个摩擦点。</text>
+<rect x="748" y="354" width="600" height="142" rx="12" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
+<rect x="748" y="354" width="6" height="142" rx="3" fill="#0F8A6C"/>
+<text x="774" y="392" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#0F8A6C">第 2 层 · 主动拒绝的非客户（Refusing）</text>
+<text x="774" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">了解本行业方案，但因价格太高或太复杂拒绝使用；</text>
+<text x="774" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">切入点：用 1/5 成本与零配置门槛重新激活。</text>
+<rect x="748" y="522" width="600" height="142" rx="12" fill="#FFFFFF" stroke="#B87314" stroke-width="1.6"/>
+<rect x="748" y="522" width="6" height="142" rx="3" fill="#B87314"/>
+<text x="774" y="560" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#B87314">第 3 层 · 从未想过的未开发非客户（Unexplored）</text>
+<text x="774" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">距离最远但体量最大，从未认为自己是目标客户；</text>
+<text x="774" y="620" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">切入点：跨界重定义品类（如 AI 自动生成替代专业外包）。</text>
+<rect x="52" y="736" width="1296" height="40" rx="8" fill="#F4F5F7"/>
+<text x="700" y="761" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">关键原则：不要去迎合非客户的“差异”，而要聚焦三层非客户共同的“最大公约数需求”。</text>
+</svg>

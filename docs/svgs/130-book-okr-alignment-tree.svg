@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《OKR 工作法》组织级 OKR 纵向对齐 × 横向依赖与 CFR 闭环</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">John Doerr 目标管理架构 · 用透明对齐替代命令控制，明确标注跨部门依赖与季度复盘节奏</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">书籍模型扩展 · 5/6</text>
+<rect x="330" y="136" width="740" height="86" rx="12" fill="#0B1554"/>
+<text x="700" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">COMPANY OKR（公司级北极星）</text>
+<text x="700" y="196" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">O：成为区域增速第一的 AI 协作平台  ｜  KR1 ARR $61M · KR2 NDR 118%</text>
+<polyline points="700,222 700,254 256,254 256,276" fill="none" stroke="#C4CBD7" stroke-width="1.8"/>
+<rect x="70" y="276" width="372" height="106" rx="10" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.7"/>
+<text x="256" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">产品域 O：缩短首次价值时间</text>
+<text x="256" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">KR1 激活率 38%→58%</text>
+<text x="256" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">KR2 AI 采纳率 ≥ 65%</text>
+<polyline points="700,222 700,254 700,254 700,276" fill="none" stroke="#C4CBD7" stroke-width="1.8"/>
+<rect x="514" y="276" width="372" height="106" rx="10" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.7"/>
+<text x="700" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">研发域 O：守住极速与稳态底线</text>
+<text x="700" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">KR1 首屏 P95 ≤ 1.8s</text>
+<text x="700" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">KR2 核心可用性 99.95%</text>
+<polyline points="700,222 700,254 1144,254 1144,276" fill="none" stroke="#C4CBD7" stroke-width="1.8"/>
+<rect x="958" y="276" width="372" height="106" rx="10" fill="#FEF7EB" stroke="#B87314" stroke-width="1.7"/>
+<text x="1144" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#B87314" text-anchor="middle">商业域 O：提升高价值客群占比</text>
+<text x="1144" y="338" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">KR1 Ent 签约 +40 家</text>
+<text x="1144" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">KR2 销售周期 -20%</text>
+<line x1="442" y1="329" x2="514" y2="329" stroke="#D9533F" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="478" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#D9533F" text-anchor="middle">横向依赖</text>
+<line x1="886" y1="329" x2="958" y2="329" stroke="#D9533F" stroke-width="2" stroke-dasharray="5,3"/>
+<text x="922" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#D9533F" text-anchor="middle">横向依赖</text>
+<polyline points="256,382 256,414 156,414 156,438" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
+<rect x="66" y="438" width="180" height="86" rx="9" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="156" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">引导体验组</text>
+<text x="156" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">SSO 自动检测 · 80%</text>
+<polyline points="256,382 256,414 356,414 356,438" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
+<rect x="266" y="438" width="180" height="86" rx="9" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="356" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">AI 应用组</text>
+<text x="356" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">引用准确率 ≥ 94%</text>
+<polyline points="700,382 700,414 600,414 600,438" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
+<rect x="510" y="438" width="180" height="86" rx="9" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="600" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">前端性能组</text>
+<text x="600" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">CI 门禁 100% 覆盖</text>
+<polyline points="700,382 700,414 800,414 800,438" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
+<rect x="710" y="438" width="180" height="86" rx="9" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="800" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">SRE 稳定性组</text>
+<text x="800" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">5min 告警召回 ≥ 85%</text>
+<polyline points="1144,382 1144,414 1044,414 1044,438" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
+<rect x="954" y="438" width="180" height="86" rx="9" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="1044" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">解决方案组</text>
+<text x="1044" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">SOC2 安全包就绪</text>
+<polyline points="1144,382 1144,414 1244,414 1244,438" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
+<rect x="1154" y="438" width="180" height="86" rx="9" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="1244" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">PLG 增长组</text>
+<text x="1244" y="498" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">免登分享转化 ≥ 18%</text>
+<rect x="52" y="566" width="1296" height="154" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="78" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#111827">CFR 持续管理闭环（让 OKR 活起来，而非年初写完年底打分）</text>
+<rect x="78" y="620" width="398" height="80" rx="9" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.4"/>
+<rect x="78" y="620" width="5" height="80" rx="2.5" fill="#2B5CE6"/>
+<text x="98" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#2B5CE6">C · Conversations 持续对话</text>
+<text x="98" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">双周 1-on-1 对齐进展、风险与阻塞，及时校准优先级。</text>
+<rect x="501" y="620" width="398" height="80" rx="9" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
+<rect x="501" y="620" width="5" height="80" rx="2.5" fill="#0F8A6C"/>
+<text x="521" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#0F8A6C">F · Feedback 双向反馈</text>
+<text x="521" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">基于事实与数据实时纠偏，强化横向协同透明。</text>
+<rect x="924" y="620" width="398" height="80" rx="9" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.4"/>
+<rect x="924" y="620" width="5" height="80" rx="2.5" fill="#B87314"/>
+<text x="944" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#B87314">R · Recognition 认可激励</text>
+<text x="944" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">公开复盘并表彰攻克高难度 KR 的跨团队协作。</text>
+<rect x="52" y="738" width="1296" height="36" rx="8" fill="#F4F5F7"/>
+<text x="700" y="761" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">打分黄金区：0.6–0.7 表示既有挑战又扎实推进；全员 1.0 说明目标定保守了，不能直接挂钩绩效考核。</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 680">
+  <rect x="0" y="0" width="1320" height="680" fill="#FFFFFF"/>
+
+  <text x="40" y="44" font-size="24" font-weight="700" fill="#1F2329">五层能力与价值金字塔（阶梯原生矩形 · 100% 可编辑）</text>
+  <text x="40" y="70" font-size="13.5" fill="#4E5969">自下而上逐层承托：下层不稳，上层增长动作都会漏水</text>
+
+  <!-- Stepped Pyramid (5 levels, centered at x=430) -->
+  <!-- Level 5 Top -->
+  <rect x="290" y="114" width="280" height="84" rx="10" fill="#7C3AED"/>
+  <text x="430" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">L5 用户心智与 LT</text>
+  <text x="430" y="176" text-anchor="middle" font-size="12.5" fill="#FFFFFF">主动搜索 · 复购 · 品牌信赖</text>
+
+  <!-- Level 4 -->
+  <rect x="220" y="212" width="420" height="84" rx="10" fill="#2563EB"/>
+  <text x="430" y="248" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">L4 业务增长与变现</text>
+  <text x="430" y="274" text-anchor="middle" font-size="12.5" fill="#FFFFFF">导购效率 · 交易转化 · 营销玩法</text>
+
+  <!-- Level 3 -->
+  <rect x="150" y="310" width="560" height="84" rx="10" fill="#0891B2"/>
+  <text x="430" y="346" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">L3 平台效率与 AI 杠杆</text>
+  <text x="430" y="372" text-anchor="middle" font-size="12.5" fill="#FFFFFF">配置化搭建 · 跨国复用 · AI D2C / 智能运维</text>
+
+  <!-- Level 2 -->
+  <rect x="90" y="408" width="680" height="84" rx="10" fill="#059669"/>
+  <text x="430" y="444" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">L2 性能与体验底盘</text>
+  <text x="430" y="470" text-anchor="middle" font-size="12.5" fill="#FFFFFF">秒开率 · 支付成功率 · 弱网与低端机体验</text>
+
+  <!-- Level 1 Base -->
+  <rect x="40" y="506" width="780" height="88" rx="10" fill="#334155"/>
+  <text x="430" y="544" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">L1 稳定性与安全基石</text>
+  <text x="430" y="570" text-anchor="middle" font-size="12.5" fill="#FFFFFF">变更管控 · 监控告警 · 快速回滚 · 资金与数据合规</text>
+
+  <!-- Right side quantitative thresholds -->
+  <text x="1068" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">验收门槛（示意）</text>
+
+  <rect x="856" y="114" width="424" height="84" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+  <text x="880" y="150" font-size="14" font-weight="700" fill="#1F2329">结果层：30日复访率 / LTV 提升</text>
+  <text x="880" y="176" font-size="12.5" fill="#4E5969">需与渠道来源构成拆解同步观察</text>
+
+  <rect x="856" y="212" width="424" height="84" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+  <text x="880" y="248" font-size="14" font-weight="700" fill="#1F2329">转化层：货架 CTR / 提单率 / 核销率</text>
+  <text x="880" y="274" font-size="12.5" fill="#4E5969">通过 A/B 实验确认增量而非抢量</text>
+
+  <rect x="856" y="310" width="424" height="84" rx="8" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.4"/>
+  <text x="880" y="346" font-size="14" font-weight="700" fill="#1F2329">效率层：搭建 ≤ 2 人日 · 复用率 ≥ 70%</text>
+  <text x="880" y="372" font-size="12.5" fill="#4E5969">衡量“新增一个国家/活动”的边际成本</text>
+
+  <rect x="856" y="408" width="424" height="84" rx="8" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.4"/>
+  <text x="880" y="444" font-size="14" font-weight="700" fill="#1F2329">体验层：C端秒开 ≥ 90% · P90 ≤ 1.2s</text>
+  <text x="880" y="470" font-size="12.5" fill="#4E5969">B端运营工作台 2 秒打开率 ≥ 95%</text>
+
+  <rect x="856" y="506" width="424" height="88" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="880" y="544" font-size="14" font-weight="700" fill="#1F2329">底线层：MTTR ≤ 15min · 资损 0 容忍</text>
+  <text x="880" y="570" font-size="12.5" fill="#4E5969">任何效率工具不能绕过灰度与回滚门禁</text>
+
+  <!-- Connector dashes -->
+  <line x1="570" y1="156" x2="856" y2="156" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="640" y1="254" x2="856" y2="254" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="710" y1="352" x2="856" y2="352" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="770" y1="450" x2="856" y2="450" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="820" y1="550" x2="856" y2="550" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <text x="660" y="642" text-anchor="middle" font-size="12.5" fill="#4E5969">用法：年度/半年技术规划汇报时，用来解释“为什么必须先投底座再承诺上层增长”。</text>
+</svg>

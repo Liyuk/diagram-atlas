@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 620">
+  <rect x="0" y="0" width="1320" height="620" fill="#FFFFFF"/>
+
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#1F2329">单轴小倍数仪表盘：C 端秒开率达标，B 端仍差 4.2pp（feishu-cli dataviz 规范）</text>
+  <text x="40" y="70" font-size="13" fill="#4E5969">严守单 Y 轴（禁止双轴）、文字穿中性色、只标端点/极值不逐点标数（示例数据）</text>
+
+  <!-- Left Chart: Line Trend -->
+  <rect x="40" y="96" width="606" height="480" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+  <text x="68" y="132" font-size="16" font-weight="700" fill="#1F2329">月度页面秒开率趋势（%）</text>
+  <rect x="406" y="116" width="12" height="12" rx="2" fill="#2563EB"/>
+  <text x="424" y="127" font-size="12" fill="#1F2329">C端商详</text>
+  <rect x="498" y="116" width="12" height="12" rx="2" fill="#D97706"/>
+  <text x="516" y="127" font-size="12" fill="#1F2329">B端工作台</text>
+
+  <!-- Horizontal Gridlines (70, 80, 90, 100) -->
+  <line x1="92" y1="490" x2="606" y2="490" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="82" y="494" text-anchor="end" font-size="11.5" fill="#4E5969">70%</text>
+  <line x1="92" y1="390" x2="606" y2="390" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="82" y="394" text-anchor="end" font-size="11.5" fill="#4E5969">80%</text>
+  <line x1="92" y1="290" x2="606" y2="290" stroke="#16A34A" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="82" y="294" text-anchor="end" font-size="11.5" fill="#1F2329">90%</text>
+  <text x="606" y="282" text-anchor="end" font-size="11" fill="#4E5969">目标线 90%</text>
+  <line x1="92" y1="190" x2="606" y2="190" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="82" y="194" text-anchor="end" font-size="11.5" fill="#4E5969">100%</text>
+
+  <!-- X-axis labels -->
+  <text x="120" y="514" text-anchor="middle" font-size="11.5" fill="#4E5969">Jul</text>
+  <text x="212" y="514" text-anchor="middle" font-size="11.5" fill="#4E5969">Aug</text>
+  <text x="304" y="514" text-anchor="middle" font-size="11.5" fill="#4E5969">Sep</text>
+  <text x="396" y="514" text-anchor="middle" font-size="11.5" fill="#4E5969">Oct</text>
+  <text x="488" y="514" text-anchor="middle" font-size="11.5" fill="#4E5969">Nov</text>
+  <text x="580" y="514" text-anchor="middle" font-size="11.5" fill="#4E5969">Dec</text>
+
+  <!-- C-end series -->
+  <polyline points="120,412 212,380 304,344 396,312 488,286 580,268" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="120" cy="412" r="4" fill="#2563EB"/>
+  <circle cx="580" cy="268" r="5" fill="#2563EB"/>
+  <text x="120" y="400" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2329">77.8%</text>
+  <text x="580" y="256" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2329">92.2%</text>
+
+  <!-- B-end series -->
+  <polyline points="120,456 212,442 304,418 396,386 488,354 580,332" fill="none" stroke="#D97706" stroke-width="2.5"/>
+  <circle cx="120" cy="456" r="4" fill="#D97706"/>
+  <circle cx="580" cy="332" r="5" fill="#D97706"/>
+  <text x="120" y="476" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2329">73.4%</text>
+  <text x="580" y="320" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F2329">85.8%</text>
+
+  <text x="68" y="550" font-size="12" fill="#4E5969">口径：同采样率端到端 FMP ≤ 1000ms 占比</text>
+
+  <!-- Right Chart: Horizontal Bars -->
+  <rect x="674" y="96" width="606" height="480" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.4"/>
+  <text x="702" y="132" font-size="16" font-weight="700" fill="#1F2329">各业务域季度线上问题分布（按归属数降序）</text>
+
+  <!-- Bars -->
+  <text x="826" y="206" text-anchor="end" font-size="13" fill="#1F2329">交易导购</text>
+  <rect x="842" y="188" width="320" height="24" rx="4" fill="#2563EB"/>
+  <text x="1174" y="206" font-size="12.5" font-weight="700" fill="#1F2329">42</text>
+
+  <text x="826" y="264" text-anchor="end" font-size="13" fill="#1F2329">商家平台</text>
+  <rect x="842" y="246" width="244" height="24" rx="4" fill="#2563EB"/>
+  <text x="1098" y="264" font-size="12.5" font-weight="700" fill="#1F2329">32</text>
+
+  <text x="826" y="322" text-anchor="end" font-size="13" fill="#1F2329">线下核销</text>
+  <rect x="842" y="304" width="198" height="24" rx="4" fill="#D97706"/>
+  <text x="1052" y="322" font-size="12.5" font-weight="700" fill="#1F2329">26</text>
+
+  <text x="826" y="380" text-anchor="end" font-size="13" fill="#1F2329">内容生态</text>
+  <rect x="842" y="362" width="144" height="24" rx="4" fill="#64748B"/>
+  <text x="998" y="380" font-size="12.5" font-weight="700" fill="#1F2329">19</text>
+
+  <text x="826" y="438" text-anchor="end" font-size="13" fill="#1F2329">达人联盟</text>
+  <rect x="842" y="420" width="98" height="24" rx="4" fill="#64748B"/>
+  <text x="952" y="438" font-size="12.5" font-weight="700" fill="#1F2329">13</text>
+
+  <text x="826" y="496" text-anchor="end" font-size="13" fill="#1F2329">运营平台</text>
+  <rect x="842" y="478" width="60" height="24" rx="4" fill="#64748B"/>
+  <text x="914" y="496" font-size="12.5" font-weight="700" fill="#1F2329">8</text>
+
+  <text x="702" y="550" font-size="12" fill="#4E5969">口径：已打标有效问题工单（不含监控误报与三方外部故障）</text>
+</svg>

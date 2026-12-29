@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">分层正交 A/B 实验平台与因果决策架构（Orthogonal Layer × SRM × CUPED）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">流量哈希分层正交域（互斥层 vs 正交层）→ 指标口径 → SRM 护栏 → CUPED 方差缩减 → 上线决策</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">DATA-MLOPS · #170</text>
+<rect x="48" y="132" width="540" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. 流量分层与正交哈希（独立随机种子）</text>
+<text x="72" y="206" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#4B5563">Layer 1 · UI 交互层 (hash_seed_1)</text>
+<rect x="72" y="218" width="241" height="48" rx="7" fill="#2B5CE6" stroke="#C4CBD7" stroke-width="1.2"/>
+<text x="192" y="247" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">A1 50%</text>
+<rect x="323" y="218" width="241" height="48" rx="7" fill="#EEF2FF" stroke="#C4CBD7" stroke-width="1.2"/>
+<text x="443" y="247" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">B1 50%</text>
+<text x="72" y="312" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#4B5563">Layer 2 · 召回策略层 (hash_seed_2)</text>
+<rect x="72" y="324" width="157" height="48" rx="7" fill="#0F8A6C" stroke="#C4CBD7" stroke-width="1.2"/>
+<text x="150" y="353" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Ctrl 33%</text>
+<rect x="239" y="324" width="157" height="48" rx="7" fill="#ECF7F4" stroke="#C4CBD7" stroke-width="1.2"/>
+<text x="317" y="353" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">T1 33%</text>
+<rect x="406" y="324" width="157" height="48" rx="7" fill="#ECF7F4" stroke="#C4CBD7" stroke-width="1.2"/>
+<text x="484" y="353" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">T2 34%</text>
+<text x="72" y="418" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#4B5563">Layer 3 · 排序模型层 (hash_seed_3)</text>
+<rect x="72" y="430" width="241" height="48" rx="7" fill="#6D4DC4" stroke="#C4CBD7" stroke-width="1.2"/>
+<text x="192" y="459" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Base 80%</text>
+<rect x="323" y="430" width="241" height="48" rx="7" fill="#F3F0FC" stroke="#C4CBD7" stroke-width="1.2"/>
+<text x="443" y="459" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">New 20%</text>
+<text x="72" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#4B5563">Layer 4 · 定价互斥域 (Mutual Excl.)</text>
+<rect x="72" y="536" width="157" height="48" rx="7" fill="#B87314" stroke="#C4CBD7" stroke-width="1.2"/>
+<text x="150" y="565" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Exp X 20%</text>
+<rect x="239" y="536" width="157" height="48" rx="7" fill="#FDF2F0" stroke="#C4CBD7" stroke-width="1.2"/>
+<text x="317" y="565" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">Exp Y 20%</text>
+<rect x="406" y="536" width="157" height="48" rx="7" fill="#F1F5F9" stroke="#C4CBD7" stroke-width="1.2"/>
+<text x="484" y="565" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">Holdout 10%</text>
+<text x="72" y="636" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">正交性：层间哈希独立，流量复用率 100%；同层实验互斥防耦合污染。</text>
+<line x1="588" y1="398" x2="622.5" y2="398" stroke="#2B5CE6" stroke-width="2.2"/><polygon points="628,398 621.5,393.775 621.5,402.225" fill="#2B5CE6"/>
+<rect x="628" y="132" width="844" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="652" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. 统计检验与因果决策流水线</text>
+<rect x="652" y="190" width="796" height="68" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="652" y="190" width="5" height="68" rx="2.5" fill="#2B5CE6"/>
+<text x="666" y="214" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1. 曝光日志与归因口径</text>
+<text x="666" y="233" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">User-level 统一分流单元 · 去重机器人流量</text>
+<line x1="1050" y1="258" x2="1050" y2="277.5" stroke="#2B5CE6" stroke-width="1.8"/><polygon points="1050,282 1046.425,276.5 1053.575,276.5" fill="#2B5CE6"/>
+<rect x="652" y="282" width="796" height="68" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
+<rect x="652" y="282" width="5" height="68" rx="2.5" fill="#D9533F"/>
+<text x="666" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">2. SRM 样本比例失衡检查</text>
+<text x="666" y="325" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">χ² 检验 p &lt; 0.001 立即判无效，禁止看收益</text>
+<line x1="1050" y1="350" x2="1050" y2="369.5" stroke="#D9533F" stroke-width="1.8"/><polygon points="1050,374 1046.425,368.5 1053.575,368.5" fill="#D9533F"/>
+<rect x="652" y="374" width="796" height="68" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="652" y="374" width="5" height="68" rx="2.5" fill="#0F8A6C"/>
+<text x="666" y="398" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">3. CUPED 方差缩减</text>
+<text x="666" y="417" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">用实验前 14 天协变量回归降噪，灵敏度提升 30–50%</text>
+<line x1="1050" y1="442" x2="1050" y2="461.5" stroke="#0F8A6C" stroke-width="1.8"/><polygon points="1050,466 1046.425,460.5 1053.575,460.5" fill="#0F8A6C"/>
+<rect x="652" y="466" width="796" height="68" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="652" y="466" width="5" height="68" rx="2.5" fill="#B87314"/>
+<text x="666" y="490" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">4. OEC 核心指标 + 护栏矩阵</text>
+<text x="666" y="509" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">主指标显著正向（α=0.05）且性能/投诉护栏不劣化</text>
+<line x1="1050" y1="534" x2="1050" y2="553.5" stroke="#B87314" stroke-width="1.8"/><polygon points="1050,558 1046.425,552.5 1053.575,552.5" fill="#B87314"/>
+<rect x="652" y="558" width="796" height="68" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="652" y="558" width="5" height="68" rx="2.5" fill="#6D4DC4"/>
+<text x="666" y="582" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">5. 上线 / 迭代 / 回滚决策</text>
+<text x="666" y="601" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">全量前做 14 天新奇效应观察 &amp; 长期 Holdout 校准</text>
+<rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">SRM 误报拦截</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">p &lt; 0.001 阻断</text>
+<rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="409" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">CUPED 方差缩减</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">省 35% 样本量</text>
+<rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="770" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">实验并发吞吐</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">200+ 并行/月</text>
+<rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1132" y="690" width="4" height="74" rx="2" fill="#475569"/>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">长期 Holdout 比例</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">1%–5% 基准线</text>
+</svg>

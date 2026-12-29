@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Cynefin 复杂性决策五域框架（Sense-Making Framework）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Dave Snowden 经典决策地图 · 先判断问题所处的因果域，再匹配对应的行动序列与治理机制</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍全集 · 7/12</text>
+<rect x="52" y="138" width="626" height="274" rx="12" fill="#F3F0FC" stroke="#6D4DC4" stroke-width="1.8"/>
+<text x="80" y="180" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#6D4DC4">复杂域 Complex（未知的未知）</text>
+<rect x="80" y="196" width="570" height="32" rx="16" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
+<text x="365.0" y="217" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">探测 → 感知 → 响应（Probe - Sense - Respond）</text>
+<text x="80" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  因果只能事后回顾，无法事前完整预测</text>
+<text x="80" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  例：新业务 PMF 探索、AI 产品交互范式、组织变革</text>
+<text x="80" y="332" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  打法：小步快跑安全试错，放大有效涌现</text>
+<rect x="722" y="138" width="626" height="274" rx="12" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.8"/>
+<text x="750" y="180" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#2B5CE6">繁杂域 Complicated（已知的未知）</text>
+<rect x="750" y="196" width="570" height="32" rx="16" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
+<text x="1035.0" y="217" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">感知 → 分析 → 响应（Sense - Analyze - Respond）</text>
+<text x="750" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  存在正确解，但需要专家与数据分析才能找到</text>
+<text x="750" y="300" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  例：高并发容量规划、数据库分片架构设计</text>
+<text x="750" y="332" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  打法：引入领域专家、架构评审与基准测试</text>
+<rect x="52" y="434" width="626" height="274" rx="12" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.8"/>
+<text x="80" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#D9533F">混乱域 Chaotic（无因果秩序）</text>
+<rect x="80" y="492" width="570" height="32" rx="16" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.2"/>
+<text x="365.0" y="513" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">行动 → 感知 → 响应（Act - Sense - Respond）</text>
+<text x="80" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  危机突发、系统失控，没有时间做完整分析</text>
+<text x="80" y="596" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  例：全站 P0 宕机、数据泄露、极端流量雪崩</text>
+<text x="80" y="628" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  打法：立刻止血回滚降级，稳定局势后再复盘</text>
+<rect x="722" y="434" width="626" height="274" rx="12" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.8"/>
+<text x="750" y="476" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#0F8A6C">清晰域 Clear（已知的已知）</text>
+<rect x="750" y="492" width="570" height="32" rx="16" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
+<text x="1035.0" y="513" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">感知 → 分类 → 响应（Sense - Categorize - Respond）</text>
+<text x="750" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  因果关系显而易见，拥有标准最佳实践（SOP）</text>
+<text x="750" y="596" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  例：常规账单开票、标准 CI/CD 发版、账号权限开通</text>
+<text x="750" y="628" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">•  打法：自动化流水线与制度化模板，释放人力</text>
+<polygon points="700,348 794,424 700,500 606,424" fill="#0B1554" stroke="#FFFFFF" stroke-width="3"/>
+<text x="700" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">混淆域</text>
+<text x="700" y="440" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">Confused</text>
+<rect x="52" y="728" width="1296" height="46" rx="10" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.3"/>
+<text x="700" y="756" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#D9533F" text-anchor="middle">⚠ 悬崖警示（Complacency Cliff）：把复杂/繁杂问题错当成“清晰域”硬套老 SOP，会导致组织毫无防备地坠入“混乱域”。</text>
+</svg>

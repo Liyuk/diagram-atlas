@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<defs>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#475569"/></marker>
+<marker id="arr-ind" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#2B5CE6"/></marker>
+<marker id="arr-teal" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#0F8A6C"/></marker>
+<marker id="arr-coral" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#D9533F"/></marker>
+<marker id="arr-amber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#B87314"/></marker>
+<marker id="arr-plum" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#6D4DC4"/></marker>
+<marker id="arr-dm-blue" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#60A5FA"/></marker>
+<marker id="arr-dm-green" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#34D399"/></marker>
+<marker id="arr-dm-amber" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#FBBF24"/></marker>
+<marker id="arr-dm-coral" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#F87171"/></marker>
+<marker id="arr-dm-violet" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#A78BFA"/></marker>
+<marker id="arr-dm-slate" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0.5 L7.5 3.5 L0 6.5 z" fill="#94A3B8"/></marker>
+</defs>
+<rect x="0" y="0" width="1400" height="820" fill="#FAFAF9"/>
+<text x="36" y="42" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700" fill="#111827">92 · ArchiMate 3.2 Style — 3-Layer Enterprise Quote-to-Cash Architecture</text>
+<text x="36" y="66" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#4B5563">Formal horizontal layer bands (Business / Application / Technology) with vertical realization traceability &amp; Motivation strip</text>
+<line x1="36" y1="80" x2="1364" y2="80" stroke="#DFE3EA" stroke-width="1"/>
+<rect x="1182" y="26" width="182" height="26" rx="13.0" fill="#FEF7EB" stroke="#EED09D" stroke-width="1"/>
+<text x="1273.0" y="42.6" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" font-weight="700" fill="#B87314">STYLE · ARCHIMATE 3.2</text>
+<rect x="36" y="106" width="1328" height="178" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.3"/>
+<rect x="36" y="106" width="118" height="178" rx="7" fill="#B87314" stroke="none"/>
+<rect x="136" y="106" width="18" height="178" rx="8" fill="#B87314" stroke="none"/>
+<text x="95" y="187.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">BUSINESS</text>
+<text x="95" y="207.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#FFFFFF">Layer 1 · Value</text>
+<text x="172" y="127.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#B87314">Business Actors</text>
+<rect x="172" y="136" width="168" height="58" rx="5" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<circle cx="326" cy="148" r="3.5" fill="none" stroke="#B87314" stroke-width="1.1"/>
+<line x1="326" y1="151.5" x2="326" y2="157" stroke="#B87314" stroke-width="1.1"/>
+<line x1="322" y1="154" x2="330" y2="154" stroke="#B87314" stroke-width="1.1"/>
+<text x="184" y="161.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Enterprise Buyer</text>
+<text x="184" y="180.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Contract signatory</text>
+<rect x="356" y="136" width="168" height="58" rx="5" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<circle cx="510" cy="148" r="3.5" fill="none" stroke="#B87314" stroke-width="1.1"/>
+<line x1="510" y1="151.5" x2="510" y2="157" stroke="#B87314" stroke-width="1.1"/>
+<line x1="506" y1="154" x2="514" y2="154" stroke="#B87314" stroke-width="1.1"/>
+<text x="368" y="161.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Account Exec</text>
+<text x="368" y="180.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Deal desk owner</text>
+<rect x="540" y="136" width="168" height="58" rx="5" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<circle cx="694" cy="148" r="3.5" fill="none" stroke="#B87314" stroke-width="1.1"/>
+<line x1="694" y1="151.5" x2="694" y2="157" stroke="#B87314" stroke-width="1.1"/>
+<line x1="690" y1="154" x2="698" y2="154" stroke="#B87314" stroke-width="1.1"/>
+<text x="552" y="161.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Finance Ops</text>
+<text x="552" y="180.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">AR &amp; reconciliation</text>
+<text x="742" y="127.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#B87314">Business Services</text>
+<rect x="742" y="136" width="286" height="58" rx="5" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<rect x="1008" y="146" width="12" height="9" rx="4" fill="none" stroke="#B87314" stroke-width="1.1"/>
+<text x="754" y="161.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Contracted Pricing Service</text>
+<text x="754" y="180.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">SLA tiers &amp; volume discounts</text>
+<rect x="1046" y="136" width="294" height="58" rx="5" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<rect x="1320" y="146" width="12" height="9" rx="4" fill="none" stroke="#B87314" stroke-width="1.1"/>
+<text x="1058" y="161.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Automated Billing Service</text>
+<text x="1058" y="180.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Multi-currency invoicing</text>
+<text x="172" y="211.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#B87314">Core Business Processes</text>
+<rect x="172" y="218" width="268" height="52" rx="5" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<rect x="420" y="228" width="12" height="9" rx="4" fill="none" stroke="#B87314" stroke-width="1.1"/>
+<text x="184" y="243.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Quote-to-Cash</text>
+<text x="184" y="262.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">End-to-end SLA tracked</text>
+<line x1="440" y1="244" x2="472" y2="244" stroke="#B87314" stroke-width="1.5" marker-end="url(#arr-amber)"/>
+<rect x="472" y="218" width="268" height="52" rx="5" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<rect x="720" y="228" width="12" height="9" rx="4" fill="none" stroke="#B87314" stroke-width="1.1"/>
+<text x="484" y="243.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Credit Approval</text>
+<text x="484" y="262.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">End-to-end SLA tracked</text>
+<line x1="740" y1="244" x2="772" y2="244" stroke="#B87314" stroke-width="1.5" marker-end="url(#arr-amber)"/>
+<rect x="772" y="218" width="268" height="52" rx="5" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<rect x="1020" y="228" width="12" height="9" rx="4" fill="none" stroke="#B87314" stroke-width="1.1"/>
+<text x="784" y="243.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Invoice Reconciliation</text>
+<text x="784" y="262.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">End-to-end SLA tracked</text>
+<line x1="1040" y1="244" x2="1072" y2="244" stroke="#B87314" stroke-width="1.5" marker-end="url(#arr-amber)"/>
+<rect x="1072" y="218" width="268" height="52" rx="5" fill="#FFFFFF" stroke="#B87314" stroke-width="1.3"/>
+<rect x="1320" y="228" width="12" height="9" rx="4" fill="none" stroke="#B87314" stroke-width="1.1"/>
+<text x="1084" y="243.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Renewal Management</text>
+<text x="1084" y="262.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">End-to-end SLA tracked</text>
+<rect x="36" y="318" width="1328" height="198" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.3"/>
+<rect x="36" y="318" width="118" height="198" rx="7" fill="#2B5CE6" stroke="none"/>
+<rect x="136" y="318" width="18" height="198" rx="8" fill="#2B5CE6" stroke="none"/>
+<text x="95" y="409.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">APPLICATION</text>
+<text x="95" y="429.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#FFFFFF">Layer 2 · Systems</text>
+<text x="172" y="339.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#2B5CE6">Application Components</text>
+<rect x="172" y="348" width="224" height="62" rx="5" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
+<rect x="378" y="358" width="11" height="10" rx="1" fill="none" stroke="#2B5CE6" stroke-width="1.1"/>
+<rect x="376" y="360" width="4" height="3" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<rect x="376" y="364" width="4" height="3" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<text x="184" y="373.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">CRM Platform</text>
+<text x="184" y="392.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Accounts &amp; opps</text>
+<rect x="408" y="348" width="224" height="62" rx="5" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
+<rect x="614" y="358" width="11" height="10" rx="1" fill="none" stroke="#2B5CE6" stroke-width="1.1"/>
+<rect x="612" y="360" width="4" height="3" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<rect x="612" y="364" width="4" height="3" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<text x="420" y="373.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">CPQ Pricing Engine</text>
+<text x="420" y="392.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Rules &amp; approvals</text>
+<rect x="644" y="348" width="224" height="62" rx="5" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
+<rect x="850" y="358" width="11" height="10" rx="1" fill="none" stroke="#2B5CE6" stroke-width="1.1"/>
+<rect x="848" y="360" width="4" height="3" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<rect x="848" y="364" width="4" height="3" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<text x="656" y="373.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Order Management</text>
+<text x="656" y="392.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Contract lifecycle</text>
+<rect x="880" y="348" width="224" height="62" rx="5" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
+<rect x="1086" y="358" width="11" height="10" rx="1" fill="none" stroke="#2B5CE6" stroke-width="1.1"/>
+<rect x="1084" y="360" width="4" height="3" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<rect x="1084" y="364" width="4" height="3" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<text x="892" y="373.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">ERP Ledger Sync</text>
+<text x="892" y="392.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">GL posting &amp; AR</text>
+<rect x="1116" y="348" width="224" height="62" rx="5" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
+<rect x="1322" y="358" width="11" height="10" rx="1" fill="none" stroke="#2B5CE6" stroke-width="1.1"/>
+<rect x="1320" y="360" width="4" height="3" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<rect x="1320" y="364" width="4" height="3" rx="8" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1"/>
+<text x="1128" y="373.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Customer Portal</text>
+<text x="1128" y="392.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Self-serve invoices</text>
+<text x="172" y="434.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#2B5CE6">Application Interfaces &amp; Data Objects</text>
+<rect x="172" y="444" width="244" height="54" rx="5" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
+<rect x="396" y="454" width="12" height="9" rx="4" fill="none" stroke="#2B5CE6" stroke-width="1.1"/>
+<text x="184" y="469.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">REST / Webhook API</text>
+<text x="184" y="488.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">External ERP &amp; PSP hooks</text>
+<rect x="436" y="444" width="244" height="54" rx="5" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
+<rect x="660" y="454" width="12" height="9" rx="4" fill="none" stroke="#2B5CE6" stroke-width="1.1"/>
+<text x="448" y="469.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">GraphQL BFF</text>
+<text x="448" y="488.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Portal &amp; internal UI</text>
+<rect x="704" y="444" width="200" height="54" rx="5" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
+<rect x="885" y="454" width="11" height="10" rx="1" fill="none" stroke="#2B5CE6" stroke-width="1.1"/>
+<line x1="885" y1="457" x2="896" y2="457" stroke="#2B5CE6" stroke-width="1"/>
+<text x="716" y="469.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Data: Quote</text>
+<text x="716" y="488.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Versioned pricing</text>
+<rect x="922" y="444" width="204" height="54" rx="5" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
+<rect x="1107" y="454" width="11" height="10" rx="1" fill="none" stroke="#2B5CE6" stroke-width="1.1"/>
+<line x1="1107" y1="457" x2="1118" y2="457" stroke="#2B5CE6" stroke-width="1"/>
+<text x="934" y="469.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Data: Subscription</text>
+<text x="934" y="488.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Entitlement state</text>
+<rect x="1144" y="444" width="196" height="54" rx="5" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
+<rect x="1321" y="454" width="11" height="10" rx="1" fill="none" stroke="#2B5CE6" stroke-width="1.1"/>
+<line x1="1321" y1="457" x2="1332" y2="457" stroke="#2B5CE6" stroke-width="1"/>
+<text x="1156" y="469.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Data: Invoice</text>
+<text x="1156" y="488.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Immutable ledger</text>
+<rect x="36" y="550" width="1328" height="146" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.3"/>
+<rect x="36" y="550" width="118" height="146" rx="7" fill="#0F8A6C" stroke="none"/>
+<rect x="136" y="550" width="18" height="146" rx="8" fill="#0F8A6C" stroke="none"/>
+<text x="95" y="615.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">TECHNOLOGY</text>
+<text x="95" y="635.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#FFFFFF">Layer 3 · Infra</text>
+<text x="172" y="571.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" font-weight="700" fill="#0F8A6C">Nodes, System Software &amp; Security Artifacts</text>
+<rect x="172" y="582" width="222" height="92" rx="5" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="375" y="593" width="10" height="9" rx="1" fill="none" stroke="#0F8A6C" stroke-width="1.1"/>
+<polyline points="375,593 378,590 388,590 388,599 385,602" fill="none" stroke="#0F8A6C" stroke-width="1" stroke-linejoin="round"/>
+<text x="184" y="607.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">K8s Prod Cluster</text>
+<text x="184" y="626.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Multi-AZ EKS runtime</text>
+<rect x="412" y="582" width="222" height="92" rx="5" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="615" y="593" width="10" height="9" rx="1" fill="none" stroke="#0F8A6C" stroke-width="1.1"/>
+<polyline points="615,593 618,590 628,590 628,599 625,602" fill="none" stroke="#0F8A6C" stroke-width="1" stroke-linejoin="round"/>
+<text x="424" y="607.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Multi-AZ Postgres</text>
+<text x="424" y="626.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">ACID OLTP store</text>
+<rect x="652" y="582" width="222" height="92" rx="5" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="855" y="593" width="10" height="9" rx="1" fill="none" stroke="#0F8A6C" stroke-width="1.1"/>
+<polyline points="855,593 858,590 868,590 868,599 865,602" fill="none" stroke="#0F8A6C" stroke-width="1" stroke-linejoin="round"/>
+<text x="664" y="607.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">API Gateway Mesh</text>
+<text x="664" y="626.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">mTLS + rate limits</text>
+<rect x="892" y="582" width="152" height="92" rx="5" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="1025" y="592" width="11" height="10" rx="1" fill="none" stroke="#0F8A6C" stroke-width="1.1"/>
+<line x1="1025" y1="595" x2="1036" y2="595" stroke="#0F8A6C" stroke-width="1"/>
+<text x="904" y="607.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Kafka Bus</text>
+<text x="904" y="626.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Async events</text>
+<rect x="1062" y="582" width="134" height="92" rx="5" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="1177" y="592" width="11" height="10" rx="1" fill="none" stroke="#0F8A6C" stroke-width="1.1"/>
+<line x1="1177" y1="595" x2="1188" y2="595" stroke="#0F8A6C" stroke-width="1"/>
+<text x="1074" y="607.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">Redis Cluster</text>
+<text x="1074" y="626.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">Cache / locks</text>
+<rect x="1214" y="582" width="126" height="92" rx="5" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="1321" y="592" width="11" height="10" rx="1" fill="none" stroke="#0F8A6C" stroke-width="1.1"/>
+<line x1="1321" y1="595" x2="1332" y2="595" stroke="#0F8A6C" stroke-width="1"/>
+<text x="1226" y="607.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="700" fill="#111827">KMS / Vault</text>
+<text x="1226" y="626.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#4B5563">SOC2 Audit</text>
+<line x1="284" y1="582" x2="284" y2="410" stroke="#334155" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arr-teal)"/>
+<line x1="524" y1="582" x2="524" y2="410" stroke="#334155" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arr-teal)"/>
+<line x1="756" y1="582" x2="756" y2="410" stroke="#334155" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arr-teal)"/>
+<line x1="968" y1="582" x2="968" y2="410" stroke="#334155" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arr-teal)"/>
+<line x1="306" y1="348" x2="306" y2="270" stroke="#334155" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arr-ind)"/>
+<line x1="606" y1="348" x2="606" y2="270" stroke="#334155" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arr-ind)"/>
+<line x1="906" y1="348" x2="906" y2="270" stroke="#334155" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arr-ind)"/>
+<line x1="1206" y1="348" x2="1206" y2="270" stroke="#334155" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#arr-ind)"/>
+<rect x="696" y="286" width="120" height="20" rx="10.0" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1"/>
+<text x="756.0" y="299.1" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#334155">serves / realizes ↑</text>
+<rect x="696" y="518" width="120" height="20" rx="10.0" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1"/>
+<text x="756.0" y="531.1" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9" font-weight="700" fill="#334155">realizes ↑</text>
+<rect x="36" y="720" width="1328" height="66" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="54" y="738" width="112" height="26" rx="13.0" fill="#0F172A" stroke="none"/>
+<text x="110.0" y="754.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">MOTIVATION</text>
+<text x="184" y="755.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="700" fill="#111827">Driver: Reduce billing errors &lt; 0.1%   ·   Goal: Automated quote-to-cash cycle &lt; 4h   ·   Constraint: SOC2 Type II &amp; GDPR residency</text>
+</svg>

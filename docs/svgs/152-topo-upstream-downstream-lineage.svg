@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">上下游血缘与变更影响面拓扑图（Upstream / Downstream Lineage）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">以核心服务/数据表为锚点展开 2 跳上下游：左侧标明“强/弱依赖”，右侧标明“爆炸半径影响分级”</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">拓扑 / 血缘招牌图</text>
+<rect x="52" y="136" width="344" height="568" rx="12" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.4"/>
+<text x="224.0" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#2B5CE6" text-anchor="middle">上游依赖 UPSTREAM（输入源）</text>
+<rect x="424" y="136" width="552" height="568" rx="12" fill="#F1F5F9" stroke="#0B1554" stroke-width="1.4"/>
+<text x="700.0" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#0B1554" text-anchor="middle">焦点核心对象 FOCUS NODE</text>
+<rect x="1004" y="136" width="344" height="568" rx="12" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.4"/>
+<text x="1176.0" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#0F8A6C" text-anchor="middle">下游消费者 DOWNSTREAM（影响面）</text>
+<rect x="524" y="346" width="352" height="148" rx="14" fill="#0B1554"/>
+<text x="700" y="394" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">★ 变更评审锚点（CORE）</text>
+<text x="700" y="428" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">order_core（订单中心）</text>
+<text x="700" y="460" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">owner: trade-team  ·  SLA 99.99%  ·  Tier-0</text>
+<rect x="80" y="210" width="288" height="82" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.8"/>
+<text x="100" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">支付网关 Payment Core</text>
+<text x="100" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#D9533F">强依赖（同步 gRPC）</text>
+<polyline points="368,251 472,251 472,420 524,420" fill="none" stroke="#D9533F" stroke-width="2.2"/>
+<line x1="512" y1="420" x2="519" y2="420" stroke="#D9533F" stroke-width="2"/><polygon points="524,420 518,416.1 518,423.9" fill="#D9533F"/>
+<rect x="80" y="322" width="288" height="82" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.8"/>
+<text x="100" y="356" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">库存服务 Inventory Svc</text>
+<text x="100" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#D9533F">强依赖（分布式锁）</text>
+<polyline points="368,363 472,363 472,420 524,420" fill="none" stroke="#D9533F" stroke-width="2.2"/>
+<line x1="512" y1="420" x2="519" y2="420" stroke="#D9533F" stroke-width="2"/><polygon points="524,420 518,416.1 518,423.9" fill="#D9533F"/>
+<rect x="80" y="434" width="288" height="82" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="100" y="468" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">用户中心 User Profile</text>
+<text x="100" y="492" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#2B5CE6">弱依赖（本地缓存兜底）</text>
+<polyline points="368,475 472,475 472,420 524,420" fill="none" stroke="#2B5CE6" stroke-width="1.5" stroke-dasharray="5,3"/>
+<line x1="512" y1="420" x2="519" y2="420" stroke="#2B5CE6" stroke-width="2"/><polygon points="524,420 518,416.1 518,423.9" fill="#2B5CE6"/>
+<rect x="80" y="546" width="288" height="82" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="100" y="580" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">风控引擎 Fraud Scorer</text>
+<text x="100" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#B87314">弱依赖（超时默认放行）</text>
+<polyline points="368,587 472,587 472,420 524,420" fill="none" stroke="#B87314" stroke-width="1.5" stroke-dasharray="5,3"/>
+<line x1="512" y1="420" x2="519" y2="420" stroke="#B87314" stroke-width="2"/><polygon points="524,420 518,416.1 518,423.9" fill="#B87314"/>
+<rect x="1032" y="196" width="288" height="76" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.6"/>
+<text x="1052" y="230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">履约与通知中心</text>
+<rect x="1190" y="218" width="114" height="24" rx="12" fill="#FDF2F0"/>
+<text x="1247" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#D9533F" text-anchor="middle">P0 · 核心阻断</text>
+<polyline points="876,420 946,420 946,234 1032,234" fill="none" stroke="#D9533F" stroke-width="1.8"/>
+<line x1="1020" y1="234" x2="1027" y2="234" stroke="#D9533F" stroke-width="1.8"/><polygon points="1032,234 1026,230.1 1026,237.9" fill="#D9533F"/>
+<rect x="1032" y="296" width="288" height="76" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.6"/>
+<text x="1052" y="330" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">财务清结算台账</text>
+<rect x="1190" y="318" width="114" height="24" rx="12" fill="#FDF2F0"/>
+<text x="1247" y="334" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#D9533F" text-anchor="middle">P0 · 账平强一致</text>
+<polyline points="876,420 946,420 946,334 1032,334" fill="none" stroke="#D9533F" stroke-width="1.8"/>
+<line x1="1020" y1="334" x2="1027" y2="334" stroke="#D9533F" stroke-width="1.8"/><polygon points="1032,334 1026,330.1 1026,337.9" fill="#D9533F"/>
+<rect x="1032" y="396" width="288" height="76" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1.6"/>
+<text x="1052" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">实时监控大盘</text>
+<rect x="1190" y="418" width="114" height="24" rx="12" fill="#FEF7EB"/>
+<text x="1247" y="434" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#B87314" text-anchor="middle">P1 · 延迟容忍 &lt;1m</text>
+<polyline points="876,420 946,420 946,434 1032,434" fill="none" stroke="#B87314" stroke-width="1.8"/>
+<line x1="1020" y1="434" x2="1027" y2="434" stroke="#B87314" stroke-width="1.8"/><polygon points="1032,434 1026,430.1 1026,437.9" fill="#B87314"/>
+<rect x="1032" y="496" width="288" height="76" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
+<text x="1052" y="530" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">推荐特征管道</text>
+<rect x="1190" y="518" width="114" height="24" rx="12" fill="#ECF7F4"/>
+<text x="1247" y="534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">P2 · 离线异步消费</text>
+<polyline points="876,420 946,420 946,534 1032,534" fill="none" stroke="#0F8A6C" stroke-width="1.8"/>
+<line x1="1020" y1="534" x2="1027" y2="534" stroke="#0F8A6C" stroke-width="1.8"/><polygon points="1032,534 1026,530.1 1026,537.9" fill="#0F8A6C"/>
+<rect x="1032" y="596" width="288" height="76" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
+<text x="1052" y="630" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">客服工单检索</text>
+<rect x="1190" y="618" width="114" height="24" rx="12" fill="#ECF7F4"/>
+<text x="1247" y="634" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">P2 · 最终一致</text>
+<polyline points="876,420 946,420 946,634 1032,634" fill="none" stroke="#0F8A6C" stroke-width="1.8"/>
+<line x1="1020" y1="634" x2="1027" y2="634" stroke="#0F8A6C" stroke-width="1.8"/><polygon points="1032,634 1026,630.1 1026,637.9" fill="#0F8A6C"/>
+<rect x="52" y="724" width="1296" height="44" rx="10" fill="#F4F5F7"/>
+<text x="700" y="751" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">变更评审 SOP：改字段/接口前必拉此图——实线代表故障必炸，虚线验证降级预案；提前通知全部 P0/P1 下游 Owner 签字。</text>
+</svg>

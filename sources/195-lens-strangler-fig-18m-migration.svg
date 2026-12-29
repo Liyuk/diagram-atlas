@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">绞杀者模式（Strangler Fig）18 个月新旧双轨切流迁移桥</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">架构换镜：补齐静态 Before/After 盲区——旧系统如何逐季萎缩、双写校验与回切门</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">ARCH FLOW · #195</text>
+<rect x="48" y="132" width="1424" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="86" y="206" width="230" height="285" rx="6" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.4"/>
+<text x="201" y="353" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D9533F" text-anchor="middle">Legacy 95%</text>
+<rect x="86" y="491" width="230" height="15" rx="6" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="1"/>
+<text x="201" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#475569" text-anchor="middle">M1–M3 · 拦截代理</text>
+<rect x="86" y="532" width="230" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="86" y="532" width="5" height="108" rx="2.5" fill="#475569"/>
+<text x="100" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">部署网关/路由门面</text>
+<text x="100" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">新流量仅镜像旁路</text>
+<text x="100" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Go/No-Go 门禁评审</text>
+<line x1="324" y1="356" x2="353" y2="356" stroke="#475569" stroke-width="2.0"/><polygon points="358,356 352,352.1 352,359.9" fill="#475569"/>
+<rect x="366" y="206" width="230" height="240" rx="6" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.4"/>
+<text x="481" y="331" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D9533F" text-anchor="middle">Legacy 80%</text>
+<rect x="366" y="446" width="230" height="60" rx="6" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="1"/>
+<text x="481" y="481" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">New 20%</text>
+<text x="481" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#B87314" text-anchor="middle">M4–M6 · 影子双写</text>
+<rect x="366" y="532" width="230" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="366" y="532" width="5" height="108" rx="2.5" fill="#B87314"/>
+<text x="380" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">双写校验差异 &lt;0.01%</text>
+<text x="380" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">旧库仍为主真源</text>
+<text x="380" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Go/No-Go 门禁评审</text>
+<line x1="604" y1="356" x2="633" y2="356" stroke="#B87314" stroke-width="2.0"/><polygon points="638,356 632,352.1 632,359.9" fill="#B87314"/>
+<rect x="646" y="206" width="230" height="135" rx="6" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.4"/>
+<text x="761" y="278" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D9533F" text-anchor="middle">Legacy 45%</text>
+<rect x="646" y="341" width="230" height="165" rx="6" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="1"/>
+<text x="761" y="428" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">New 55%</text>
+<text x="761" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#2B5CE6" text-anchor="middle">M7–M12 · 灰度切读</text>
+<rect x="646" y="532" width="230" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="646" y="532" width="5" height="108" rx="2.5" fill="#2B5CE6"/>
+<text x="660" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">按租户/尾号切流</text>
+<text x="660" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">保留一键回切开关</text>
+<text x="660" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Go/No-Go 门禁评审</text>
+<line x1="884" y1="356" x2="913" y2="356" stroke="#2B5CE6" stroke-width="2.0"/><polygon points="918,356 912,352.1 912,359.9" fill="#2B5CE6"/>
+<rect x="926" y="206" width="230" height="45" rx="6" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.4"/>
+<text x="1041" y="233" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D9533F" text-anchor="middle">Legacy 15%</text>
+<rect x="926" y="251" width="230" height="255" rx="6" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1041" y="383" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">New 85%</text>
+<text x="1041" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#6D4DC4" text-anchor="middle">M13–M15 · 主写切换</text>
+<rect x="926" y="532" width="230" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="926" y="532" width="5" height="108" rx="2.5" fill="#6D4DC4"/>
+<text x="940" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">新系统接管主写</text>
+<text x="940" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">旧系统仅留冷备</text>
+<text x="940" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Go/No-Go 门禁评审</text>
+<line x1="1164" y1="356" x2="1193" y2="356" stroke="#6D4DC4" stroke-width="2.0"/><polygon points="1198,356 1192,352.1 1192,359.9" fill="#6D4DC4"/>
+<rect x="1206" y="206" width="230" height="300" rx="6" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="1"/>
+<text x="1321" y="361" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">New 100%</text>
+<text x="1321" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#0F8A6C" text-anchor="middle">M16–M18 · 安全退役</text>
+<rect x="1206" y="532" width="230" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1206" y="532" width="5" height="108" rx="2.5" fill="#0F8A6C"/>
+<text x="1220" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">下线旧表/旧服务</text>
+<text x="1220" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">归档审计快照</text>
+<text x="1220" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Go/No-Go 门禁评审</text>
+<rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">严禁反模式</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">禁止停机大爆炸重写</text>
+<rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="409" y="690" width="4" height="74" rx="2" fill="#B87314"/>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">双写对账门禁</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">连续 14 天零差异</text>
+<rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="770" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">回切 RTO 上限</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">&lt; 60 秒开关回退</text>
+<rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1132" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">退役验收</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">旧资源账单清零</text>
+</svg>

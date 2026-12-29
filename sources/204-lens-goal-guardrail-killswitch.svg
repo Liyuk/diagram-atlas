@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">目标-护栏-止损熔断决策树（Kill-Switch Tree）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">目标换镜：开局前把「加注 / 修正 / 停手止损」的客观红线写死，专治沉没成本硬扛</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">STRATEGY · #204</text>
+<rect x="520" y="142" width="480" height="92" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="520" y="142" width="5" height="92" rx="2.5" fill="#2B5CE6"/>
+<text x="534" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">新项目投入：AI 自动营销副驾</text>
+<text x="534" y="186" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">试错预算：$300K · 观察周期：90 天</text>
+<text x="534" y="204" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">北极星：付费客户激活率 ≥ 35%</text>
+<line x1="760" y1="234" x2="760" y2="281" stroke="#2B5CE6" stroke-width="2.0"/><polygon points="760,286 756.1,280 763.9,280" fill="#2B5CE6"/>
+<rect x="520" y="286" width="480" height="62" rx="10" fill="#0F172A"/>
+<text x="760" y="322" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Day 90 客观评审门（数据说话，禁凭感觉延期）</text>
+<line x1="760" y1="348" x2="760" y2="374" stroke="#64748B" stroke-width="2"/>
+<line x1="272" y1="374" x2="1248" y2="374" stroke="#64748B" stroke-width="2"/>
+<line x1="272" y1="374" x2="272" y2="407" stroke="#0F8A6C" stroke-width="2.2"/><polygon points="272,412 268.1,406 275.9,406" fill="#0F8A6C"/>
+<rect x="240" y="362" width="64" height="22" rx="11" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="272" y="377" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">≥35%</text>
+<rect x="72" y="412" width="400" height="240" rx="12" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.8"/>
+<rect x="72" y="412" width="400" height="46" rx="12" fill="#0F8A6C"/>
+<rect x="72" y="442" width="400" height="16" fill="#0F8A6C"/>
+<text x="272" y="441" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">🟢 达标加注（Scale）</text>
+<text x="96" y="508" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">激活率 ≥ 35% 且留存 ≥ 60%</text>
+<text x="96" y="554" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="500" fill="#111827">动作：预算×3 · 扩建专职小队</text>
+<text x="96" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="500" fill="#111827">护栏：毛利不低于 65%</text>
+<line x1="760" y1="374" x2="760" y2="407" stroke="#B87314" stroke-width="2.2"/><polygon points="760,412 756.1,406 763.9,406" fill="#B87314"/>
+<rect x="728" y="362" width="64" height="22" rx="11" fill="#B87314" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="760" y="377" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">15–34%</text>
+<rect x="560" y="412" width="400" height="240" rx="12" fill="#FEF7EB" stroke="#B87314" stroke-width="1.8"/>
+<rect x="560" y="412" width="400" height="46" rx="12" fill="#B87314"/>
+<rect x="560" y="442" width="400" height="16" fill="#B87314"/>
+<text x="760" y="441" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">🟡 修正重测（Pivot）</text>
+<text x="584" y="508" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">激活率 15%–34% · 痛点成立</text>
+<text x="584" y="554" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="500" fill="#111827">动作：限期 45 天重做 Onboarding</text>
+<text x="584" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="500" fill="#111827">禁止：严禁同时扩招人手</text>
+<line x1="1248" y1="374" x2="1248" y2="407" stroke="#D9533F" stroke-width="2.2"/><polygon points="1248,412 1244.1,406 1251.9,406" fill="#D9533F"/>
+<rect x="1216" y="362" width="64" height="22" rx="11" fill="#D9533F" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="1248" y="377" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="800" fill="#FFFFFF" text-anchor="middle">&lt;15%</text>
+<rect x="1048" y="412" width="400" height="240" rx="12" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.8"/>
+<rect x="1048" y="412" width="400" height="46" rx="12" fill="#D9533F"/>
+<rect x="1048" y="442" width="400" height="16" fill="#D9533F"/>
+<text x="1248" y="441" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">🔴 触发熔断（Kill-Switch）</text>
+<text x="1072" y="508" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">激活率 &lt; 15% 或获客 &gt; 18m 回本</text>
+<text x="1072" y="554" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="500" fill="#111827">动作：7 天内关停归档 · 团队回流</text>
+<text x="1072" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="500" fill="#111827">收获：沉淀失败复盘文档</text>
+<rect x="48" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">心理防呆价值</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">开局签好止损线，消除面子包袱</text>
+<rect x="530" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="530" y="690" width="4" height="74" rx="2" fill="#B87314"/>
+<text x="544" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">护栏底线</text>
+<text x="544" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">不能为指标 A 牺牲系统安全/毛利</text>
+<rect x="1012" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1012" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="1026" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">资本效率</text>
+<text x="1026" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">把试错失败成本锁死在 90 天内</text>
+</svg>

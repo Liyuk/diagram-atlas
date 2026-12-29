@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 920" width="1600" height="920">
+<rect x="0" y="0" width="1600" height="920" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1568" height="888" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="16" y="16" width="1568" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1568" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">Modern Multi-Process Browser &amp; V8 JS Engine Internals</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Chromium / Blink / V8 — Process Isolation, 120Hz Rendering Pipeline &amp; Speculative JIT Compilation</text>
+<rect x="1344" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1448" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">NANO REPRO · #160</text>
+<rect x="44" y="132" width="290" height="310" rx="12" fill="#FAFAF9" stroke="#2563EB" stroke-width="1.6"/>
+<text x="64" y="162" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Browser Process (Privileged)</text>
+<rect x="60" y="180" width="258" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="60" y="180" width="5" height="40" rx="2.5" fill="#2563EB"/>
+<text x="74" y="204" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">UI / Chrome Shell</text>
+<rect x="60" y="230" width="258" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="60" y="230" width="5" height="40" rx="2.5" fill="#2563EB"/>
+<text x="74" y="254" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Omnibox &amp; Tab Manager</text>
+<rect x="60" y="280" width="258" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="60" y="280" width="5" height="40" rx="2.5" fill="#2563EB"/>
+<text x="74" y="304" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Navigation &amp; Site Isolation</text>
+<rect x="60" y="330" width="258" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="60" y="330" width="5" height="40" rx="2.5" fill="#2563EB"/>
+<text x="74" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Cookie Jar &amp; Permissions</text>
+<rect x="60" y="380" width="258" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="60" y="380" width="5" height="40" rx="2.5" fill="#2563EB"/>
+<text x="74" y="404" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Storage Manager (Quota)</text>
+<rect x="44" y="476" width="290" height="288" rx="12" fill="#FAFAF9" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="64" y="506" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Network &amp; Utility Processes</text>
+<rect x="60" y="526" width="258" height="44" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="60" y="526" width="5" height="44" rx="2.5" fill="#7C3AED"/>
+<text x="74" y="550" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">HTTP/3 QUIC Stack</text>
+<rect x="60" y="582" width="258" height="44" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="60" y="582" width="5" height="44" rx="2.5" fill="#7C3AED"/>
+<text x="74" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">DNS / TLS 1.3 Cache</text>
+<rect x="60" y="638" width="258" height="44" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="60" y="638" width="5" height="44" rx="2.5" fill="#7C3AED"/>
+<text x="74" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Service Worker Router</text>
+<rect x="60" y="694" width="258" height="44" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="60" y="694" width="5" height="44" rx="2.5" fill="#7C3AED"/>
+<text x="74" y="718" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Audio &amp; Media Decode Sandbox</text>
+<line x1="189" y1="442" x2="189" y2="472" stroke="#475569" stroke-width="1.5" stroke-dasharray="5,4"/><polygon points="189,476 185.75,471 192.25,471" fill="#475569"/>
+<text x="200" y="463" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="600" fill="#64748B">Mojo IPC</text>
+<rect x="400" y="132" width="800" height="632" rx="12" fill="#FFF7F5" stroke="#E11D48" stroke-width="1.8" stroke-dasharray="7,4"/>
+<text x="422" y="162" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Renderer Process (Sandboxed · Per-Origin Site Isolation)</text>
+<rect x="422" y="180" width="756" height="240" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="422" y="180" width="6" height="240" rx="3" fill="#0D9488"/>
+<text x="442" y="208" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Rendering Pipeline (120Hz / 8.3ms Frame Budget)</text>
+<rect x="442" y="234" width="128" height="62" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="442" y="234" width="5" height="62" rx="2.5" fill="#0D9488"/>
+<text x="456" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">HTML -&gt; DOM</text>
+<line x1="571" y1="265" x2="583" y2="265" stroke="#0D9488" stroke-width="1.5"/><polygon points="587,265 582,261.75 582,268.25" fill="#0D9488"/>
+<rect x="588" y="234" width="128" height="62" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="588" y="234" width="5" height="62" rx="2.5" fill="#0D9488"/>
+<text x="602" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">CSS -&gt; CSSOM</text>
+<line x1="717" y1="265" x2="729" y2="265" stroke="#0D9488" stroke-width="1.5"/><polygon points="733,265 728,261.75 728,268.25" fill="#0D9488"/>
+<rect x="734" y="234" width="128" height="62" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="734" y="234" width="5" height="62" rx="2.5" fill="#0D9488"/>
+<text x="748" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Style -&gt; Layout</text>
+<line x1="863" y1="265" x2="875" y2="265" stroke="#0D9488" stroke-width="1.5"/><polygon points="879,265 874,261.75 874,268.25" fill="#0D9488"/>
+<rect x="880" y="234" width="128" height="62" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="880" y="234" width="5" height="62" rx="2.5" fill="#0D9488"/>
+<text x="894" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Layer Tree</text>
+<line x1="1009" y1="265" x2="1021" y2="265" stroke="#0D9488" stroke-width="1.5"/><polygon points="1025,265 1020,261.75 1020,268.25" fill="#0D9488"/>
+<rect x="1026" y="234" width="128" height="62" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1026" y="234" width="5" height="62" rx="2.5" fill="#0D9488"/>
+<text x="1040" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Paint List</text>
+<rect x="442" y="324" width="716" height="64" rx="8" fill="#FAFAF9" stroke="#E2E8F0" stroke-width="1.2"/>
+<rect x="442" y="324" width="6" height="64" rx="3" fill="#E11D48"/>
+<text x="800" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">Main Thread Event Loop (Tasks · Microtasks · requestAnimationFrame)</text>
+<rect x="422" y="444" width="756" height="298" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="422" y="444" width="6" height="298" rx="3" fill="#D97706"/>
+<text x="442" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">V8 JavaScript Engine (4-Tier Speculative JIT)</text>
+<rect x="442" y="498" width="128" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="442" y="498" width="5" height="72" rx="2.5" fill="#0F172A"/>
+<text x="456" y="522" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Parser &amp; AST</text>
+<text x="456" y="541" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Syntax/Scope</text>
+<line x1="571" y1="534" x2="583" y2="534" stroke="#475569" stroke-width="1.5"/><polygon points="587,534 582,530.75 582,537.25" fill="#475569"/>
+<rect x="588" y="498" width="128" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="588" y="498" width="5" height="72" rx="2.5" fill="#2563EB"/>
+<text x="602" y="522" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Ignition</text>
+<text x="602" y="541" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Bytecode Interp</text>
+<line x1="717" y1="534" x2="729" y2="534" stroke="#475569" stroke-width="1.5"/><polygon points="733,534 728,530.75 728,537.25" fill="#475569"/>
+<rect x="734" y="498" width="128" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="734" y="498" width="5" height="72" rx="2.5" fill="#4F46E5"/>
+<text x="748" y="522" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Sparkplug</text>
+<text x="748" y="541" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Fast Non-Opt</text>
+<line x1="863" y1="534" x2="875" y2="534" stroke="#475569" stroke-width="1.5"/><polygon points="879,534 874,530.75 874,537.25" fill="#475569"/>
+<rect x="880" y="498" width="128" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="880" y="498" width="5" height="72" rx="2.5" fill="#D97706"/>
+<text x="894" y="522" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Maglev</text>
+<text x="894" y="541" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Mid-Tier SSA</text>
+<line x1="1009" y1="534" x2="1021" y2="534" stroke="#475569" stroke-width="1.5"/><polygon points="1025,534 1020,530.75 1020,537.25" fill="#475569"/>
+<rect x="1026" y="498" width="128" height="72" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1026" y="498" width="5" height="72" rx="2.5" fill="#E11D48"/>
+<text x="1040" y="522" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">TurboFan</text>
+<text x="1040" y="541" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Opt Speculative</text>
+<rect x="680" y="630" width="210" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="680" y="630" width="5" height="74" rx="2.5" fill="#4F46E5"/>
+<text x="694" y="654" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Feedback Vector &amp; ICs</text>
+<text x="694" y="673" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Type Profile / Call Sites</text>
+<text x="694" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Drives Speculation</text>
+<rect x="916" y="630" width="236" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="916" y="630" width="5" height="74" rx="2.5" fill="#7C3AED"/>
+<text x="930" y="654" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Orinoco GC</text>
+<text x="930" y="673" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Scavenge + Mark-Compact</text>
+<text x="930" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Concurrent Sweeping</text>
+<polyline points="1090,570 1090,606 652,606 652,576" fill="none" stroke="#E11D48" stroke-width="2.2"/>
+<line x1="652" y1="584" x2="652" y2="576" stroke="#E11D48" stroke-width="2.2"/><polygon points="652,571 648.1,577 655.9,577" fill="#E11D48"/>
+<rect x="716" y="592" width="188" height="24" rx="12" fill="#FFF1F2" stroke="#E11D48" stroke-width="1"/>
+<text x="810" y="608" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#E11D48" text-anchor="middle">Deoptimization Bailout</text>
+<rect x="1266" y="132" width="290" height="632" rx="12" fill="#FAFAF9" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="1286" y="162" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">GPU &amp; Compositor Process</text>
+<rect x="1286" y="192" width="250" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1286" y="192" width="5" height="74" rx="2.5" fill="#7C3AED"/>
+<text x="1300" y="216" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Compositor Thread</text>
+<text x="1300" y="235" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Tiling &amp; Raster Pool</text>
+<line x1="1411" y1="266" x2="1411" y2="299.5" stroke="#7C3AED" stroke-width="1.5"/><polygon points="1411,304 1407.425,298.5 1414.575,298.5" fill="#7C3AED"/>
+<rect x="1286" y="304" width="250" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1286" y="304" width="5" height="74" rx="2.5" fill="#7C3AED"/>
+<text x="1300" y="328" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Display List -&gt; Tiles</text>
+<text x="1300" y="347" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Texture Upload</text>
+<line x1="1411" y1="378" x2="1411" y2="411.5" stroke="#7C3AED" stroke-width="1.5"/><polygon points="1411,416 1407.425,410.5 1414.575,410.5" fill="#7C3AED"/>
+<rect x="1286" y="416" width="250" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1286" y="416" width="5" height="74" rx="2.5" fill="#4F46E5"/>
+<text x="1300" y="440" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Skia / Ganesh / Graphite</text>
+<text x="1300" y="459" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">GPU Acceleration</text>
+<line x1="1411" y1="490" x2="1411" y2="523.5" stroke="#7C3AED" stroke-width="1.5"/><polygon points="1411,528 1407.425,522.5 1414.575,522.5" fill="#7C3AED"/>
+<rect x="1286" y="528" width="250" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1286" y="528" width="5" height="74" rx="2.5" fill="#2563EB"/>
+<text x="1300" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Viz Frame Aggregator</text>
+<text x="1300" y="571" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Surface Composition</text>
+<line x1="1411" y1="602" x2="1411" y2="635.5" stroke="#7C3AED" stroke-width="1.5"/><polygon points="1411,640 1407.425,634.5 1414.575,634.5" fill="#7C3AED"/>
+<rect x="1286" y="640" width="250" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
+<rect x="1286" y="640" width="5" height="74" rx="2.5" fill="#0D9488"/>
+<text x="1300" y="664" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Swapchain -&gt; 120Hz</text>
+<text x="1300" y="683" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Vulkan / Metal / DX12</text>
+<line x1="334" y1="290" x2="395.5" y2="290" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4"/><polygon points="400,290 394.5,286.425 394.5,293.575" fill="#475569"/>
+<text x="367" y="280" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Mojo IPC</text>
+<line x1="334" y1="620" x2="395.5" y2="620" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4"/><polygon points="400,620 394.5,616.425 394.5,623.575" fill="#475569"/>
+<text x="367" y="610" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Mojo IPC</text>
+<line x1="1200" y1="448" x2="1261.5" y2="448" stroke="#475569" stroke-width="1.6" stroke-dasharray="5,4"/><polygon points="1266,448 1260.5,444.425 1260.5,451.575" fill="#475569"/>
+<text x="1233" y="438" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="600" fill="#64748B" text-anchor="middle">Mojo IPC</text>
+<rect x="44" y="792" width="360" height="86" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="44" y="792" width="5" height="86" rx="2.5" fill="#0D9488"/>
+<text x="60" y="818" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">Frame Budget</text>
+<text x="60" y="848" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">8.3ms @ 120Hz</text>
+<rect x="428" y="792" width="360" height="86" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="428" y="792" width="5" height="86" rx="2.5" fill="#2563EB"/>
+<text x="444" y="818" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">Site Isolation</text>
+<text x="444" y="848" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">Per-Origin Process</text>
+<rect x="812" y="792" width="360" height="86" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="812" y="792" width="5" height="86" rx="2.5" fill="#D97706"/>
+<text x="828" y="818" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">V8 Tiers</text>
+<text x="828" y="848" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">4 (Ignition -&gt; TurboFan)</text>
+<rect x="1196" y="792" width="360" height="86" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="1196" y="792" width="5" height="86" rx="2.5" fill="#E11D48"/>
+<text x="1212" y="818" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">Sandbox</text>
+<text x="1212" y="848" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">Seccomp / Seatbelt</text>
+</svg>

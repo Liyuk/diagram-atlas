@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">高管向上管理与跨部门对齐作战板（1 页汇报模板）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">上班 · 高效沟通：金字塔结论先行 → 红黄绿进度灯 → 3 个需老板拍板的决策与资源请求</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">MGMT · #191</text>
+<rect x="48" y="132" width="1424" height="84" rx="12" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.6"/>
+<rect x="48" y="132" width="8" height="84" rx="4" fill="#2B5CE6"/>
+<text x="76" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#2B5CE6">TL;DR 一句话结论（30 秒让高管抓重点）</text>
+<text x="76" y="196" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">Q3 核心目标整体黄灯可控：增长指标超预期 +18%，但多租户迁库延迟 2 周，今日需您拍板下方 3 个资源/取舍决策。</text>
+<rect x="48" y="242" width="880" height="428" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="72" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. 四大核心工作流红黄绿进度灯（RAG Status）</text>
+<rect x="72" y="296" width="832" height="74" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="72" y="296" width="5" height="74" rx="2.5" fill="#0F8A6C"/>
+<text x="86" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">● 绿灯 · AI Copilot 商业化</text>
+<text x="86" y="340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">进展：付费率 14%（目标 12%）· 毛利 70%</text>
+<text x="86" y="359" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">下一步：Q4 扩充至企业版年框</text>
+<rect x="72" y="386" width="832" height="74" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="72" y="386" width="5" height="74" rx="2.5" fill="#0F8A6C"/>
+<text x="86" y="410" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">● 绿灯 · 稳定性与降本</text>
+<text x="86" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">进展：可用性 99.98% · 云账单降 -19%</text>
+<text x="86" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">下一步：固化月度 FinOps 审计</text>
+<rect x="72" y="476" width="832" height="74" rx="8" fill="#FEF7EB" stroke="#B87314" stroke-width="1.3"/>
+<rect x="72" y="476" width="5" height="74" rx="2.5" fill="#B87314"/>
+<text x="86" y="500" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">● 黄灯 · 多租户 DB 迁移</text>
+<text x="86" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">阻塞：老客户大表锁表风险 · 滞后 2 周</text>
+<text x="86" y="539" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">对策：切双写影子校验 · 需 DBA 增援</text>
+<rect x="72" y="566" width="832" height="74" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
+<rect x="72" y="566" width="5" height="74" rx="2.5" fill="#D9533F"/>
+<text x="86" y="590" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">● 红灯 · 海外 EU 合规上线</text>
+<text x="86" y="610" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">阻塞：DPA 条款未过法务终审</text>
+<text x="86" y="629" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">对策：申请外部律师加速 · 影响 3 个大单</text>
+<rect x="954" y="242" width="518" height="428" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="978" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. 今日需高管拍板的 3 个决策（Ask）</text>
+<rect x="978" y="296" width="470" height="98" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="978" y="296" width="5" height="98" rx="2.5" fill="#2B5CE6"/>
+<text x="992" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">决策 1 · DBA 跨部借调</text>
+<text x="992" y="340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">申请借调 2 名资深 DBA 支持 3 周</text>
+<text x="992" y="359" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">推荐选项 A：保 Q3 底前全量迁完</text>
+<rect x="978" y="412" width="470" height="98" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="978" y="412" width="5" height="98" rx="2.5" fill="#D9533F"/>
+<text x="992" y="436" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">决策 2 · 外部合规预算</text>
+<text x="992" y="456" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">批 $25K 外聘 EU 法务加急审 DPA</text>
+<text x="992" y="475" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">推荐选项 A：保住 $1.2M 在途大单</text>
+<rect x="978" y="528" width="470" height="98" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="978" y="528" width="5" height="98" rx="2.5" fill="#6D4DC4"/>
+<text x="992" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">决策 3 · Q4 路线图取舍</text>
+<text x="992" y="572" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">砍掉低活旧功能，集中人手做 Agent</text>
+<text x="992" y="591" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">推荐选项 A：避免多线分散火力</text>
+<rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">汇报黄金结构</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">结论 → 事实 → Ask</text>
+<rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="409" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">红灯事项透明度</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">提前暴露不粉饰</text>
+<rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="770" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">每个 Ask 必带</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">2 选项 + 1 推荐</text>
+<rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1132" y="690" width="4" height="74" rx="2" fill="#6D4DC4"/>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">会后闭环</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">24h 内发出纪要 Owner</text>
+</svg>

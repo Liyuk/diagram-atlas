@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 760">
+  <rect x="0" y="0" width="1320" height="760" fill="#FFFFFF" rx="14"/>
+
+  <text x="36" y="42" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="22" font-weight="700" fill="#1F2329">核心交易域 ER 图与数据模型（跨领域边界与主外键归属）</text>
+  <text x="36" y="66" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#4E5969">按领域色块隔离写入权（Single Owner）；实线箭头标注基数关系（1:N / 1:1）</text>
+
+  <!-- Domain 1: 商品与供给域 -->
+  <rect x="36" y="96" width="380" height="620" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.6"/>
+  <rect x="52" y="86" width="130" height="24" rx="6" fill="#2563EB"/>
+  <text x="117" y="103" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">商品与供给域</text>
+
+  <!-- Entity: Merchant -->
+  <rect x="64" y="138" width="324" height="210" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="64" y="138" width="324" height="38" rx="8" fill="#DBEAFE"/>
+  <text x="226" y="162" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1F2329">Merchant（客户主体）</text>
+  <text x="84" y="200" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" font-weight="700" fill="#1F2329">[PK] merchant_id</text>
+  <text x="368" y="200" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="84" y="232" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">country_code</text>
+  <text x="368" y="232" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">varchar(8)</text>
+  <text x="84" y="264" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">business_mode</text>
+  <text x="368" y="264" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">enum(闭环/开环)</text>
+  <text x="84" y="296" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">settlement_account</text>
+  <text x="368" y="296" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">varchar(64)</text>
+  <text x="84" y="328" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">status</text>
+  <text x="368" y="328" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">tinyint</text>
+
+  <!-- Entity: POI_SKU -->
+  <rect x="64" y="426" width="324" height="248" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
+  <rect x="64" y="426" width="324" height="38" rx="8" fill="#DBEAFE"/>
+  <text x="226" y="450" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1F2329">POI_SKU（站点商品）</text>
+  <text x="84" y="488" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" font-weight="700" fill="#1F2329">[PK] sku_id</text>
+  <text x="368" y="488" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="84" y="520" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">[FK] merchant_id</text>
+  <text x="368" y="520" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="84" y="552" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">poi_id</text>
+  <text x="368" y="552" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="84" y="584" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">list_price_cents</text>
+  <text x="368" y="584" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="84" y="616" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">stock_available</text>
+  <text x="368" y="616" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">int</text>
+  <text x="84" y="648" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">snapshot_version</text>
+  <text x="368" y="648" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">int</text>
+
+  <!-- Domain 2: 交易订单域 -->
+  <rect x="466" y="96" width="388" height="620" rx="12" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.6"/>
+  <rect x="482" y="86" width="120" height="24" rx="6" fill="#059669"/>
+  <text x="542" y="103" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">交易订单域</text>
+
+  <!-- Entity: Order -->
+  <rect x="498" y="138" width="324" height="246" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+  <rect x="498" y="138" width="324" height="38" rx="8" fill="#D1FAE5"/>
+  <text x="660" y="162" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1F2329">TradeOrder（主订单）</text>
+  <text x="518" y="200" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" font-weight="700" fill="#1F2329">[PK] order_id</text>
+  <text x="802" y="200" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="518" y="232" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">user_id</text>
+  <text x="802" y="232" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="518" y="264" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">pay_amount_cents</text>
+  <text x="802" y="264" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="518" y="296" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">order_status</text>
+  <text x="802" y="296" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">enum</text>
+  <text x="518" y="328" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">idempotent_key</text>
+  <text x="802" y="328" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">varchar(64)</text>
+  <text x="518" y="360" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">created_at</text>
+  <text x="802" y="360" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">timestamp</text>
+
+  <!-- Entity: OrderItem -->
+  <rect x="498" y="454" width="324" height="220" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.8"/>
+  <rect x="498" y="454" width="324" height="38" rx="8" fill="#D1FAE5"/>
+  <text x="660" y="478" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1F2329">OrderItem（订单明细）</text>
+  <text x="518" y="516" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" font-weight="700" fill="#1F2329">[PK] item_id</text>
+  <text x="802" y="516" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="518" y="548" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">[FK] order_id</text>
+  <text x="802" y="548" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="518" y="580" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">[FK] sku_id</text>
+  <text x="802" y="580" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="518" y="612" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">unit_price_snapshot</text>
+  <text x="802" y="612" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="518" y="644" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">quantity</text>
+  <text x="802" y="644" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">int</text>
+
+  <!-- Domain 3: 营销权益域 -->
+  <rect x="904" y="96" width="380" height="296" rx="12" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.6"/>
+  <rect x="920" y="86" width="120" height="24" rx="6" fill="#D97706"/>
+  <text x="980" y="103" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">营销权益域</text>
+
+  <rect x="932" y="138" width="324" height="222" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="932" y="138" width="324" height="38" rx="8" fill="#FEF3C7"/>
+  <text x="1094" y="162" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1F2329">CouponGrant（券发放）</text>
+  <text x="952" y="200" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" font-weight="700" fill="#1F2329">[PK] grant_id</text>
+  <text x="1236" y="200" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="952" y="232" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">[FK] order_id (nullable)</text>
+  <text x="1236" y="232" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="952" y="264" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">campaign_id</text>
+  <text x="1236" y="264" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="952" y="296" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">discount_cents</text>
+  <text x="1236" y="296" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="952" y="328" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">grant_status</text>
+  <text x="1236" y="328" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">enum</text>
+
+  <!-- Domain 4: 履约核销域 -->
+  <rect x="904" y="420" width="380" height="296" rx="12" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.6"/>
+  <rect x="920" y="410" width="120" height="24" rx="6" fill="#7C3AED"/>
+  <text x="980" y="427" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">履约结算域</text>
+
+  <rect x="932" y="454" width="324" height="220" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8"/>
+  <rect x="932" y="454" width="324" height="38" rx="8" fill="#EDE9FE"/>
+  <text x="1094" y="478" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#1F2329">Redemption（结算单）</text>
+  <text x="952" y="516" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" font-weight="700" fill="#1F2329">[PK] redemption_id</text>
+  <text x="1236" y="516" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="952" y="548" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">[FK] item_id</text>
+  <text x="1236" y="548" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">bigint</text>
+  <text x="952" y="580" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">voucher_code_hash</text>
+  <text x="1236" y="580" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">varchar(64)</text>
+  <text x="952" y="612" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">redeem_channel</text>
+  <text x="1236" y="612" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">enum(扫码/POS)</text>
+  <text x="952" y="644" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12.5" fill="#1F2329">redeemed_at</text>
+  <text x="1236" y="644" text-anchor="end" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">timestamp</text>
+
+  <!-- Connectors with cardinality labels -->
+  <!-- Merchant 1:N POI_SKU -->
+  <line x1="226" y1="348" x2="226" y2="426" stroke="#64748B" stroke-width="2"/>
+  <rect x="234" y="374" width="42" height="22" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="255" y="390" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#1F2329">1 : N</text>
+
+  <!-- Order 1:N OrderItem -->
+  <line x1="660" y1="384" x2="660" y2="454" stroke="#64748B" stroke-width="2"/>
+  <rect x="668" y="408" width="42" height="22" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="689" y="424" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#1F2329">1 : N</text>
+
+  <!-- POI_SKU 1:N OrderItem -->
+  <line x1="388" y1="572" x2="498" y2="572" stroke="#64748B" stroke-width="2"/>
+  <rect x="422" y="544" width="44" height="22" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="444" y="560" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#1F2329">1 : N</text>
+
+  <!-- Order 1:N CouponGrant -->
+  <line x1="822" y1="224" x2="932" y2="224" stroke="#64748B" stroke-width="2" stroke-dasharray="5,3"/>
+  <rect x="854" y="196" width="48" height="22" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="878" y="212" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#1F2329">1 : 0..N</text>
+
+  <!-- OrderItem 1:1 Redemption -->
+  <line x1="822" y1="544" x2="932" y2="544" stroke="#64748B" stroke-width="2"/>
+  <rect x="856" y="516" width="44" height="22" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="878" y="532" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#1F2329">1 : 1</text>
+</svg>

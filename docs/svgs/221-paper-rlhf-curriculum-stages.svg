@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 13</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.2" font-weight="700" fill="#0F172A">Multi-Stage Post-Training Curriculum (PT → SFT → RM → GRPO)</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.6" fill="#64748B">Explicit visual encoding of frozen vs. trainable parameters, data mixtures, and reward signals per stage</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">ACADEMIC · LLM · #221</text>
+<rect x="48" y="152" width="326" height="458" rx="6" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="48" y="152" width="326" height="58" rx="6" fill="#D55E00"/>
+<text x="211" y="178" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 1 · Pre-Training</text>
+<text x="211" y="199" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#FFFFFF" text-anchor="middle">2T web + code tokens</text>
+<rect x="72" y="240" width="278" height="72" rx="5" fill="#FFF7ED" stroke="#D55E00" stroke-width="1.5"/>
+<text x="211.0" y="272.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Backbone</text>
+<text x="211.0" y="291.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[TRAIN]</text>
+<rect x="72" y="338" width="278" height="72" rx="5" fill="#FFF7ED" stroke="#D55E00" stroke-width="1.5"/>
+<text x="211.0" y="370.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Embed</text>
+<text x="211.0" y="389.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[TRAIN]</text>
+<rect x="72" y="436" width="278" height="72" rx="5" fill="#FFF7ED" stroke="#D55E00" stroke-width="1.5"/>
+<text x="211.0" y="468.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">LM Head</text>
+<text x="211.0" y="487.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[TRAIN]</text>
+<rect x="68" y="544" width="286" height="46" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="211" y="571" font-family="Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="middle">Loss: Next-Token CE</text>
+<line x1="374" y1="381" x2="409" y2="381" stroke="#1E293B" stroke-width="2.0"/><polygon points="414,381 408,377.4 408,384.6" fill="#1E293B"/>
+<rect x="414" y="152" width="326" height="458" rx="6" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="414" y="152" width="326" height="58" rx="6" fill="#0072B2"/>
+<text x="577" y="178" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 2 · SFT</text>
+<text x="577" y="199" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#FFFFFF" text-anchor="middle">120K verified traces</text>
+<rect x="438" y="240" width="278" height="72" rx="5" fill="#EFF6FF" stroke="#0072B2" stroke-width="1.5"/>
+<text x="577.0" y="272.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Backbone</text>
+<text x="577.0" y="291.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[TRAIN]</text>
+<rect x="438" y="338" width="278" height="72" rx="5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5,3"/>
+<text x="577.0" y="370.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Embed</text>
+<text x="577.0" y="389.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[FROZEN]</text>
+<rect x="438" y="436" width="278" height="72" rx="5" fill="#EFF6FF" stroke="#0072B2" stroke-width="1.5"/>
+<text x="577.0" y="468.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">LM Head</text>
+<text x="577.0" y="487.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[TRAIN]</text>
+<rect x="434" y="544" width="286" height="46" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="577" y="571" font-family="Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="middle">Loss: Masked CE (LoRA/Full)</text>
+<line x1="740" y1="381" x2="775" y2="381" stroke="#1E293B" stroke-width="2.0"/><polygon points="780,381 774,377.4 774,384.6" fill="#1E293B"/>
+<rect x="780" y="152" width="326" height="458" rx="6" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="780" y="152" width="326" height="58" rx="6" fill="#E69F00"/>
+<text x="943" y="178" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 3 · Reward Model</text>
+<text x="943" y="199" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#FFFFFF" text-anchor="middle">80K pref pairs (y+ &gt; y-)</text>
+<rect x="804" y="240" width="278" height="72" rx="5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5,3"/>
+<text x="943.0" y="272.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Backbone</text>
+<text x="943.0" y="291.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[FROZEN]</text>
+<rect x="804" y="338" width="278" height="72" rx="5" fill="#FEFCE8" stroke="#E69F00" stroke-width="1.5"/>
+<text x="943.0" y="370.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">RM Proj</text>
+<text x="943.0" y="389.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[TRAIN]</text>
+<rect x="804" y="436" width="278" height="72" rx="5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5,3"/>
+<text x="943.0" y="468.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Ref Policy</text>
+<text x="943.0" y="487.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[FROZEN]</text>
+<rect x="800" y="544" width="286" height="46" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="943" y="571" font-family="Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="middle">Loss: Bradley-Terry Rank</text>
+<line x1="1106" y1="381" x2="1141" y2="381" stroke="#1E293B" stroke-width="2.0"/><polygon points="1146,381 1140,377.4 1140,384.6" fill="#1E293B"/>
+<rect x="1146" y="152" width="326" height="458" rx="6" fill="#F8FAFC" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="1146" y="152" width="326" height="58" rx="6" fill="#009E73"/>
+<text x="1309" y="178" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Stage 4 · GRPO / RL</text>
+<text x="1309" y="199" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#FFFFFF" text-anchor="middle">Online rollouts (G=8)</text>
+<rect x="1170" y="240" width="278" height="72" rx="5" fill="#ECFDF5" stroke="#009E73" stroke-width="1.5"/>
+<text x="1309.0" y="272.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Policy π_θ</text>
+<text x="1309.0" y="291.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[TRAIN]</text>
+<rect x="1170" y="338" width="278" height="72" rx="5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5,3"/>
+<text x="1309.0" y="370.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Ref π_ref</text>
+<text x="1309.0" y="389.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[FROZEN]</text>
+<rect x="1170" y="436" width="278" height="72" rx="5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5" stroke-dasharray="5,3"/>
+<text x="1309.0" y="468.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A" text-anchor="middle">Verifier</text>
+<text x="1309.0" y="487.0" font-family="Menlo, Consolas, monospace" font-size="9.8" fill="#334155" text-anchor="middle">[FROZEN]</text>
+<rect x="1166" y="544" width="286" height="46" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="1309" y="571" font-family="Menlo, Consolas, monospace" font-size="10.2" font-weight="700" fill="#0F172A" text-anchor="middle">Obj: Clipped Adv − β·KL</text>
+<rect x="48" y="636" width="1424" height="48" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="760" y="665" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">Solid colored box = Trainable parameters (updated via AdamW)    |    Dashed gray box = Frozen parameters (stop-gradient / inference only)</text>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.6" fill="#334155">Figure 13. Four-stage training curriculum explicitly separating trainable (solid) and frozen (dashed) modules across PT, SFT, RM, and GRPO.</text>
+</svg>

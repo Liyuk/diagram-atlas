@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">激励错配与道德风险三角图（成本 / 收益 / 事故分离）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">利益换镜：一秒讲清「为什么一个技术上完全正确的方案，在公司里就是推不动」</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">INTEREST · #201</text>
+<rect x="48" y="132" width="1424" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<line x1="760" y1="216" x2="310" y2="540" stroke="#D9533F" stroke-width="3"/>
+<line x1="760" y1="216" x2="1210" y2="540" stroke="#B87314" stroke-width="3"/>
+<line x1="310" y1="540" x2="1210" y2="540" stroke="#2B5CE6" stroke-width="3"/>
+<rect x="560" y="160" width="400" height="112" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.3"/>
+<rect x="560" y="160" width="5" height="112" rx="2.5" fill="#0F8A6C"/>
+<text x="574" y="184" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">B 方 · 拿走短期收益</text>
+<text x="574" y="204" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">例：销售靠承诺定制功能签大单</text>
+<text x="574" y="222" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">KPI：本季新签 GMV / 提成</text>
+<rect x="96" y="488" width="420" height="112" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="96" y="488" width="5" height="112" rx="2.5" fill="#2B5CE6"/>
+<text x="110" y="512" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">A 方 · 承担改造与维护成本</text>
+<text x="110" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">例：平台研发加班硬扛非标定制</text>
+<text x="110" y="550" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">KPI：交付速度（被拖垮）</text>
+<rect x="1004" y="488" width="420" height="112" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
+<rect x="1004" y="488" width="5" height="112" rx="2.5" fill="#D9533F"/>
+<text x="1018" y="512" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">C 方 · 背负长期事故与债</text>
+<text x="1018" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">例：运维/客服承受故障与退订</text>
+<text x="1018" y="550" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">KPI：SLA / 客户投诉率</text>
+<rect x="590" y="376" width="340" height="84" rx="12" fill="#0F172A"/>
+<text x="760" y="410" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="800" fill="#FDA4AF" text-anchor="middle">激励错配 = 外部性失灵</text>
+<text x="760" y="438" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">收益私有化 · 成本与风险公有化</text>
+<rect x="48" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">纠偏机制 1 · 成本内化</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">非标定制费用扣回发起方预算</text>
+<rect x="530" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="530" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="544" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">纠偏机制 2 · 提成递延</text>
+<text x="544" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">按首年留存与毛利发奖金</text>
+<rect x="1012" y="690" width="460" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="1012" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<text x="1026" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">纠偏机制 3 · 谁开发谁值班</text>
+<text x="1026" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">You Build It, You Run It</text>
+</svg>

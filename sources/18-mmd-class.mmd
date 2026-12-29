@@ -1,0 +1,29 @@
+classDiagram
+    class TradeOrder {
+        +bigint orderId
+        +bigint userId
+        +bigint payAmountCents
+        +OrderStatus status
+        +create()
+        +cancel()
+    }
+    class OrderItem {
+        +bigint itemId
+        +bigint skuId
+        +int quantity
+        +bigint unitPriceSnapshot
+    }
+    class CouponGrant {
+        +bigint grantId
+        +bigint discountCents
+        +applyToOrder()
+        +release()
+    }
+    class Redemption {
+        +bigint redemptionId
+        +string voucherHash
+        +redeem()
+    }
+    TradeOrder "1" *-- "1..*" OrderItem : contains
+    TradeOrder "1" o-- "0..*" CouponGrant : uses
+    OrderItem "1" -- "1" Redemption : fulfills

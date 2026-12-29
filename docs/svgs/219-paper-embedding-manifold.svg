@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 11</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.2" font-weight="700" fill="#0F172A">Embedding Manifold Separation (t-SNE / UMAP Before vs. After)</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.6" fill="#64748B">Contrastive representation alignment transforms entangled latent clusters into linearly separable classes</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">ACADEMIC · AI/ML · #219</text>
+<rect x="56" y="138" width="672" height="534" rx="5" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+<text x="80" y="168" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">(a) Before Alignment (Pre-trained Baseline)</text>
+<text x="80" y="190" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#64748B">Silhouette = 0.21  ·  Overlap = High</text>
+<rect x="88" y="208" width="608" height="428" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="792" y="138" width="672" height="534" rx="5" fill="#F8FAFC" stroke="#009E73" stroke-width="1.5"/>
+<text x="816" y="168" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">(b) After Contrastive Fine-Tuning (Ours)</text>
+<text x="816" y="190" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="600" fill="#009E73">Silhouette = 0.78  ·  Margin = Clear</text>
+<rect x="824" y="208" width="608" height="428" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<line x1="1128" y1="220" x2="1128" y2="624" stroke="#1E293B" stroke-width="1.3" stroke-dasharray="6,4"/>
+<line x1="836" y1="422" x2="1420" y2="422" stroke="#1E293B" stroke-width="1.3" stroke-dasharray="6,4"/>
+<circle cx="968" cy="315" r="62" fill="none" stroke="#0072B2" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="968" y="245" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="700" fill="#0072B2" text-anchor="middle">Class A</text>
+<circle cx="1265" cy="320" r="62" fill="none" stroke="#D55E00" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="1265" y="250" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="700" fill="#D55E00" text-anchor="middle">Class B</text>
+<circle cx="978" cy="530" r="62" fill="none" stroke="#009E73" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="978" y="460" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="700" fill="#009E73" text-anchor="middle">Class C</text>
+<circle cx="1272" cy="535" r="62" fill="none" stroke="#E69F00" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="1272" y="465" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="700" fill="#E69F00" text-anchor="middle">Class D</text>
+<circle cx="240" cy="360" r="6.5" fill="#0072B2"/>
+<rect x="284" y="404" width="12" height="12" fill="#D55E00"/>
+<polygon points="330,342.5 337,356 323,356" fill="#009E73"/>
+<polygon points="380,412 387,420 380,428 373,420" fill="#E69F00"/>
+<circle cx="420" cy="380" r="6.5" fill="#0072B2"/>
+<rect x="444" y="444" width="12" height="12" fill="#D55E00"/>
+<polygon points="310,462.5 317,476 303,476" fill="#009E73"/>
+<polygon points="490,332 497,340 490,348 483,340" fill="#E69F00"/>
+<rect x="354" y="304" width="12" height="12" fill="#D55E00"/>
+<circle cx="410" cy="480" r="6.5" fill="#0072B2"/>
+<polygon points="270,472 277,480 270,488 263,480" fill="#E69F00"/>
+<polygon points="460,392.5 467,406 453,406" fill="#009E73"/>
+<circle cx="350" cy="410" r="6.5" fill="#0072B2"/>
+<rect x="389" y="349" width="12" height="12" fill="#D55E00"/>
+<polygon points="440,312.5 447,326 433,326" fill="#009E73"/>
+<polygon points="325,507 332,515 325,523 318,515" fill="#E69F00"/>
+<circle cx="510" cy="435" r="6.5" fill="#0072B2"/>
+<rect x="219" y="429" width="12" height="12" fill="#D55E00"/>
+<polygon points="530,382.5 537,396 523,396" fill="#009E73"/>
+<polygon points="475,497 482,505 475,513 468,505" fill="#E69F00"/>
+<circle cx="945" cy="305" r="6.5" fill="#0072B2"/>
+<circle cx="980" cy="285" r="6.5" fill="#0072B2"/>
+<circle cx="965" cy="335" r="6.5" fill="#0072B2"/>
+<circle cx="1010" cy="315" r="6.5" fill="#0072B2"/>
+<circle cx="935" cy="340" r="6.5" fill="#0072B2"/>
+<rect x="1239" y="294" width="12" height="12" fill="#D55E00"/>
+<rect x="1279" y="314" width="12" height="12" fill="#D55E00"/>
+<rect x="1254" y="342" width="12" height="12" fill="#D55E00"/>
+<rect x="1304" y="289" width="12" height="12" fill="#D55E00"/>
+<rect x="1219" y="329" width="12" height="12" fill="#D55E00"/>
+<polygon points="955,512.5 962,526 948,526" fill="#009E73"/>
+<polygon points="995,492.5 1002,506 988,506" fill="#009E73"/>
+<polygon points="975,544.5 982,558 968,558" fill="#009E73"/>
+<polygon points="1020,527.5 1027,541 1013,541" fill="#009E73"/>
+<polygon points="940,552.5 947,566 933,566" fill="#009E73"/>
+<polygon points="1250,507 1257,515 1250,523 1243,515" fill="#E69F00"/>
+<polygon points="1290,527 1297,535 1290,543 1283,535" fill="#E69F00"/>
+<polygon points="1265,557 1272,565 1265,573 1258,565" fill="#E69F00"/>
+<polygon points="1315,502 1322,510 1315,518 1308,510" fill="#E69F00"/>
+<polygon points="1235,542 1242,550 1235,558 1228,550" fill="#E69F00"/>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.6" fill="#334155">Figure 11. 2D UMAP projections of 4 semantic classes before (a) and after (b) contrastive alignment. Distinct marker shapes preserve class identity in grayscale.</text>
+</svg>

@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1290">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 z" fill="#0B1554"/></marker>
+<marker id="arrW" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z" fill="#FFFFFF"/></marker></defs>
+<rect x="0" y="0" width="2000" height="1290" fill="#FFFFFF"/>
+<rect x="24.0" y="24.0" width="178.0" height="250.0" rx="14" fill="#0B1554" stroke="none" stroke-width="0"/>
+<text x="113.0" y="72.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Ultimate Goal</text>
+<line x1="52.0" y1="88.0" x2="174.0" y2="88.0" stroke="#3B4D9B" stroke-width="1.2"/>
+<text x="113.0" y="109.1" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Build an AI-Native</text>
+<text x="113.0" y="128.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Engineering</text>
+<text x="113.0" y="146.9" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Organization</text>
+<text x="113.0" y="188.7" text-anchor="middle" font-size="11.5" fill="#CBD5E1">Where Human + AI</text>
+<text x="113.0" y="204.2" text-anchor="middle" font-size="11.5" fill="#CBD5E1">teams build software</text>
+<text x="113.0" y="219.8" text-anchor="middle" font-size="11.5" fill="#CBD5E1">faster, smarter and</text>
+<text x="113.0" y="235.3" text-anchor="middle" font-size="11.5" fill="#CBD5E1">continuously evolve.</text>
+<rect x="24.0" y="286.0" width="178.0" height="560.0" rx="14" fill="#0B1554" stroke="none" stroke-width="0"/>
+<text x="113.0" y="316.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">5 Core Capability Chain</text>
+<line x1="44.0" y1="330.0" x2="182.0" y2="330.0" stroke="#3B4D9B" stroke-width="1.2"/>
+<rect x="38.0" y="350.0" width="36.0" height="48.0" rx="8" fill="#0F8A6C" stroke="none" stroke-width="0"/>
+<text x="56.0" y="380.0" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">1</text>
+<text x="84.0" y="370.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#FFFFFF">Knowledge</text>
+<text x="84.0" y="390.0" text-anchor="start" font-size="10.5" fill="#CBD5E1">(What we know)</text>
+<line x1="113.0" y1="408.0" x2="113.0" y2="438.0" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arrW)"/>
+<rect x="38.0" y="446.0" width="36.0" height="48.0" rx="8" fill="#2B5CE6" stroke="none" stroke-width="0"/>
+<text x="56.0" y="476.0" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">2</text>
+<text x="84.0" y="466.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#FFFFFF">Understanding</text>
+<text x="84.0" y="486.0" text-anchor="start" font-size="10.5" fill="#CBD5E1">(How it works)</text>
+<line x1="113.0" y1="504.0" x2="113.0" y2="534.0" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arrW)"/>
+<rect x="38.0" y="542.0" width="36.0" height="48.0" rx="8" fill="#6D4DC4" stroke="none" stroke-width="0"/>
+<text x="56.0" y="572.0" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">3</text>
+<text x="84.0" y="562.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#FFFFFF">Memory</text>
+<text x="84.0" y="582.0" text-anchor="start" font-size="10.5" fill="#CBD5E1">(Why we did it)</text>
+<line x1="113.0" y1="600.0" x2="113.0" y2="630.0" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arrW)"/>
+<rect x="38.0" y="638.0" width="36.0" height="48.0" rx="8" fill="#B87314" stroke="none" stroke-width="0"/>
+<text x="56.0" y="668.0" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">4</text>
+<text x="84.0" y="658.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#FFFFFF">Learning</text>
+<text x="84.0" y="678.0" text-anchor="start" font-size="10.5" fill="#CBD5E1">(How we improve)</text>
+<line x1="113.0" y1="696.0" x2="113.0" y2="726.0" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arrW)"/>
+<rect x="38.0" y="734.0" width="36.0" height="48.0" rx="8" fill="#2563EB" stroke="none" stroke-width="0"/>
+<text x="56.0" y="764.0" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">5</text>
+<text x="84.0" y="754.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#FFFFFF">Execution</text>
+<text x="84.0" y="774.0" text-anchor="start" font-size="10.5" fill="#CBD5E1">(Can we act safely)</text>
+<rect x="24.0" y="860.0" width="178.0" height="124.0" rx="10" fill="#EEF2F8" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="113.0" y="898.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E293B">This chain enables AI</text>
+<text x="113.0" y="914.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E293B">to become a true</text>
+<text x="113.0" y="929.9" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E293B">engineering contributor,</text>
+<text x="113.0" y="945.8" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E293B">not just a task executor.</text>
+<rect x="24.0" y="1002.0" width="178.0" height="132.0" rx="12" fill="#0B1554" stroke="none" stroke-width="0"/>
+<text x="113.0" y="1057.2" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">AI Capability</text>
+<text x="113.0" y="1078.8" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Evolution</text>
+<text x="1010.0" y="62.0" text-anchor="middle" font-size="38" font-weight="700" fill="#0B1554">AI-Native Engineering System</text>
+<text x="1010.0" y="98.0" text-anchor="middle" font-size="16.5" font-weight="700" fill="#1E3A8A">An AI-Native Foundation that Enables AI to Understand, Remember, Learn and Act Across the Entire SDLC</text>
+<text x="1010.0" y="126.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#111827">Core Capability Chain:  Knowledge  →  Understanding  →  Memory  →  Self-Evolution  →  Execution</text>
+<rect x="226.0" y="150.0" width="1502.0" height="166.0" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+<rect x="226.0" y="150.0" width="1502.0" height="34.0" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="977.0" y="172.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0B1554">AI-ENHANCED SDLC  (AI Agents Participate at Every Stage)</text>
+<rect x="248.0" y="194.0" width="180.0" height="108.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="338.0" y="218.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0B1554">PRD</text>
+<text x="338.0" y="239.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Requirement</text>
+<text x="338.0" y="253.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Definition</text>
+<text x="338.0" y="275.3" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">Why are we</text>
+<text x="338.0" y="288.7" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">building this?</text>
+<line x1="431.0" y1="248.0" x2="455.0" y2="248.0" stroke="#0B1554" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="460.0" y="194.0" width="180.0" height="108.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="550.0" y="218.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0B1554">Design</text>
+<text x="550.0" y="239.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Solution</text>
+<text x="550.0" y="253.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Design</text>
+<text x="550.0" y="275.3" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">What is the best</text>
+<text x="550.0" y="288.7" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">solution?</text>
+<line x1="643.0" y1="248.0" x2="667.0" y2="248.0" stroke="#0B1554" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="672.0" y="194.0" width="180.0" height="108.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="762.0" y="218.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0B1554">ERD</text>
+<text x="762.0" y="239.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Data Modeling</text>
+<text x="762.0" y="253.0" text-anchor="middle" font-size="11.5" fill="#4B5563">&amp; ERD</text>
+<text x="762.0" y="275.3" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">How is the data</text>
+<text x="762.0" y="288.7" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">structured?</text>
+<line x1="855.0" y1="248.0" x2="879.0" y2="248.0" stroke="#0B1554" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="884.0" y="194.0" width="180.0" height="108.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="974.0" y="218.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0B1554">Coding</text>
+<text x="974.0" y="239.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Implementation</text>
+<text x="974.0" y="253.0" text-anchor="middle" font-size="11.5" fill="#4B5563">(AI Coding)</text>
+<text x="974.0" y="275.3" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">How do we</text>
+<text x="974.0" y="288.7" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">build it?</text>
+<line x1="1067.0" y1="248.0" x2="1091.0" y2="248.0" stroke="#0B1554" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="1096.0" y="194.0" width="180.0" height="108.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1186.0" y="218.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0B1554">Testing</text>
+<text x="1186.0" y="239.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Test &amp; Quality</text>
+<text x="1186.0" y="253.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Assurance</text>
+<text x="1186.0" y="275.3" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">Does it work</text>
+<text x="1186.0" y="288.7" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">correctly?</text>
+<line x1="1279.0" y1="248.0" x2="1303.0" y2="248.0" stroke="#0B1554" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="1308.0" y="194.0" width="180.0" height="108.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1398.0" y="218.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0B1554">Deploy</text>
+<text x="1398.0" y="239.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Release &amp;</text>
+<text x="1398.0" y="253.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Deployment</text>
+<text x="1398.0" y="275.3" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">How do we release</text>
+<text x="1398.0" y="288.7" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">safely?</text>
+<line x1="1491.0" y1="248.0" x2="1515.0" y2="248.0" stroke="#0B1554" stroke-width="1.8" marker-end="url(#arr)"/>
+<rect x="1520.0" y="194.0" width="180.0" height="108.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1610.0" y="218.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0B1554">Operate</text>
+<text x="1610.0" y="239.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Monitoring &amp;</text>
+<text x="1610.0" y="253.0" text-anchor="middle" font-size="11.5" fill="#4B5563">Optimization</text>
+<text x="1610.0" y="275.3" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">How is it</text>
+<text x="1610.0" y="288.7" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">performing?</text>
+<rect x="680.0" y="306.0" width="594.0" height="24.0" rx="12" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<text x="977.0" y="322.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0B1554">AI Agents enhance Input / Output / Decision at every stage</text>
+<rect x="1752.0" y="344.0" width="224.0" height="622.0" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="1752.0" y="344.0" width="224.0" height="42.0" rx="10" fill="#0B1554" stroke="none" stroke-width="0"/>
+<text x="1864.0" y="370.0" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">Expected Outcomes</text>
+<rect x="1766.0" y="404.0" width="196.0" height="78.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="1766.0" y="404.0" width="6.0" height="78.0" rx="3" fill="#2B5CE6" stroke="none" stroke-width="0"/>
+<text x="1786.0" y="430.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Higher Efficiency</text>
+<text x="1786.0" y="451.0" text-anchor="start" font-size="11.2" fill="#4B5563">Accelerate delivery</text>
+<text x="1786.0" y="465.0" text-anchor="start" font-size="11.2" fill="#4B5563">and productivity</text>
+<rect x="1766.0" y="496.0" width="196.0" height="78.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="1766.0" y="496.0" width="6.0" height="78.0" rx="3" fill="#0F8A6C" stroke="none" stroke-width="0"/>
+<text x="1786.0" y="522.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Better Quality</text>
+<text x="1786.0" y="543.0" text-anchor="start" font-size="11.2" fill="#4B5563">Reduce defects and</text>
+<text x="1786.0" y="557.0" text-anchor="start" font-size="11.2" fill="#4B5563">improve quality</text>
+<rect x="1766.0" y="588.0" width="196.0" height="78.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="1766.0" y="588.0" width="6.0" height="78.0" rx="3" fill="#6D4DC4" stroke="none" stroke-width="0"/>
+<text x="1786.0" y="614.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Knowledge Asset</text>
+<text x="1786.0" y="635.0" text-anchor="start" font-size="11.2" fill="#4B5563">Reusable and</text>
+<text x="1786.0" y="649.0" text-anchor="start" font-size="11.2" fill="#4B5563">iterative knowledge</text>
+<rect x="1766.0" y="680.0" width="196.0" height="78.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="1766.0" y="680.0" width="6.0" height="78.0" rx="3" fill="#B87314" stroke="none" stroke-width="0"/>
+<text x="1786.0" y="706.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Full Traceability</text>
+<text x="1786.0" y="727.0" text-anchor="start" font-size="11.2" fill="#4B5563">Decisions, changes</text>
+<text x="1786.0" y="741.0" text-anchor="start" font-size="11.2" fill="#4B5563">and impact traceable</text>
+<rect x="1766.0" y="772.0" width="196.0" height="78.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="1766.0" y="772.0" width="6.0" height="78.0" rx="3" fill="#2563EB" stroke="none" stroke-width="0"/>
+<text x="1786.0" y="798.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Continuous Evolution</text>
+<text x="1786.0" y="819.0" text-anchor="start" font-size="11.2" fill="#4B5563">Data-driven learning</text>
+<text x="1786.0" y="833.0" text-anchor="start" font-size="11.2" fill="#4B5563">and self-improvement</text>
+<rect x="1766.0" y="864.0" width="196.0" height="78.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<rect x="1766.0" y="864.0" width="6.0" height="78.0" rx="3" fill="#475569" stroke="none" stroke-width="0"/>
+<text x="1786.0" y="890.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Stable &amp; Scalable</text>
+<text x="1786.0" y="911.0" text-anchor="start" font-size="11.2" fill="#4B5563">More stable, reliable</text>
+<text x="1786.0" y="925.0" text-anchor="start" font-size="11.2" fill="#4B5563">and efficient</text>
+<text x="977.0" y="348.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0B1554">AI-NATIVE ENGINEERING FOUNDATION  (CORE CAPABILITIES)</text>
+<rect x="226.0" y="366.0" width="286.0" height="480.0" rx="12" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.8"/>
+<rect x="226.0" y="366.0" width="286.0" height="6.0" rx="3" fill="#0F8A6C" stroke="none" stroke-width="0"/>
+<circle cx="256" cy="400" r="14" fill="#0F8A6C"/>
+<text x="256.0" y="405.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+<text x="278.0" y="405.0" text-anchor="start" font-size="16" font-weight="700" fill="#111827">Knowledge Layer</text>
+<text x="369.0" y="428.0" text-anchor="middle" font-size="12" font-weight="700" fill="#4B5563">(What we know)</text>
+<text x="369.0" y="452.8" text-anchor="middle" font-size="11.2" fill="#4B5563">Provide AI with high-quality, structured,</text>
+<text x="369.0" y="467.2" text-anchor="middle" font-size="11.2" fill="#4B5563">up-to-date organizational knowledge.</text>
+<rect x="238.0" y="792.0" width="262.0" height="42.0" rx="8" fill="#ECF7F4" stroke="none" stroke-width="0"/>
+<text x="369.0" y="807.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Make knowledge easy to access,</text>
+<text x="369.0" y="821.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">easy to understand, easy to reuse.</text>
+<rect x="240.0" y="494.0" width="258.0" height="166.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="369.0" y="514.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0F8A6C">Knowledge Hub Knowledge Cycle</text>
+<rect x="252.0" y="530.0" width="72.0" height="34.0" rx="6" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="288.0" y="551.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Capture</text>
+<rect x="332.0" y="530.0" width="72.0" height="34.0" rx="6" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="368.0" y="551.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Learn</text>
+<rect x="412.0" y="530.0" width="72.0" height="34.0" rx="6" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="448.0" y="551.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Decide</text>
+<rect x="252.0" y="574.0" width="72.0" height="34.0" rx="6" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="288.0" y="595.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Execute</text>
+<rect x="332.0" y="574.0" width="72.0" height="34.0" rx="6" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="368.0" y="595.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Feedback</text>
+<rect x="412.0" y="574.0" width="72.0" height="34.0" rx="6" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.1"/>
+<text x="448.0" y="595.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Re-learn</text>
+<text x="369.0" y="640.0" text-anchor="middle" font-size="9.6" fill="#4B5563">Domain · Standards · Best Practices · Arch · History</text>
+<rect x="240.0" y="678.0" width="122.0" height="88.0" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.2"/>
+<text x="301.0" y="712.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Knowledge Hub</text>
+<text x="301.0" y="736.0" text-anchor="middle" font-size="10.5" fill="#4B5563">Knowledge Base</text>
+<rect x="372.0" y="678.0" width="126.0" height="88.0" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<text x="435.0" y="712.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Feishu</text>
+<text x="435.0" y="736.0" text-anchor="middle" font-size="10.5" fill="#4B5563">Docs / Wiki / PRD</text>
+<rect x="530.0" y="366.0" width="286.0" height="480.0" rx="12" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.8"/>
+<rect x="530.0" y="366.0" width="286.0" height="6.0" rx="3" fill="#2B5CE6" stroke="none" stroke-width="0"/>
+<circle cx="560" cy="400" r="14" fill="#2B5CE6"/>
+<text x="560.0" y="405.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">2</text>
+<text x="582.0" y="405.0" text-anchor="start" font-size="16" font-weight="700" fill="#111827">Understanding Layer</text>
+<text x="673.0" y="428.0" text-anchor="middle" font-size="12" font-weight="700" fill="#4B5563">(How it works)</text>
+<text x="673.0" y="452.8" text-anchor="middle" font-size="11.2" fill="#4B5563">Enable AI to understand systems,</text>
+<text x="673.0" y="467.2" text-anchor="middle" font-size="11.2" fill="#4B5563">codebases and dependencies accurately.</text>
+<rect x="542.0" y="792.0" width="262.0" height="42.0" rx="8" fill="#EEF2FF" stroke="none" stroke-width="0"/>
+<text x="673.0" y="807.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Understand complex systems</text>
+<text x="673.0" y="821.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">like an experienced engineer.</text>
+<rect x="544.0" y="494.0" width="258.0" height="126.0" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<text x="673.0" y="516.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#2B5CE6">AI Friendly (SE Model)</text>
+<rect x="556.0" y="530.0" width="74.0" height="36.0" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="593.0" y="542.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">Repo</text>
+<text x="593.0" y="553.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">Discovery</text>
+<rect x="638.0" y="530.0" width="74.0" height="36.0" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="675.0" y="542.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">Dep</text>
+<text x="675.0" y="553.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">Analysis</text>
+<rect x="720.0" y="530.0" width="74.0" height="36.0" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="757.0" y="542.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">Arch</text>
+<text x="757.0" y="553.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">Model</text>
+<rect x="596.0" y="572.0" width="74.0" height="36.0" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="633.0" y="584.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">API</text>
+<text x="633.0" y="595.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">Discovery</text>
+<rect x="678.0" y="572.0" width="74.0" height="36.0" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="715.0" y="584.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">Context</text>
+<text x="715.0" y="595.5" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">Graph</text>
+<text x="550.0" y="652.0" text-anchor="start" font-size="11" fill="#374151">• Unified code repos (GitHub / GitLab)</text>
+<text x="550.0" y="677.0" text-anchor="start" font-size="11" fill="#374151">• Unified standards &amp; conventions</text>
+<text x="550.0" y="702.0" text-anchor="start" font-size="11" fill="#374151">• Centralized dependency registry</text>
+<text x="550.0" y="727.0" text-anchor="start" font-size="11" fill="#374151">• Cross-domain recognition &amp; mapping</text>
+<text x="550.0" y="752.0" text-anchor="start" font-size="11" fill="#374151">• Multi-team / domain collaboration</text>
+<rect x="834.0" y="366.0" width="286.0" height="480.0" rx="12" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.8"/>
+<rect x="834.0" y="366.0" width="286.0" height="6.0" rx="3" fill="#6D4DC4" stroke="none" stroke-width="0"/>
+<circle cx="864" cy="400" r="14" fill="#6D4DC4"/>
+<text x="864.0" y="405.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+<text x="886.0" y="405.0" text-anchor="start" font-size="16" font-weight="700" fill="#111827">Memory Layer</text>
+<text x="977.0" y="428.0" text-anchor="middle" font-size="12" font-weight="700" fill="#4B5563">(Why we did it)</text>
+<text x="977.0" y="452.8" text-anchor="middle" font-size="11.2" fill="#4B5563">Record, organize and retrieve all engineering</text>
+<text x="977.0" y="467.2" text-anchor="middle" font-size="11.2" fill="#4B5563">decisions, changes and reasoning.</text>
+<rect x="846.0" y="792.0" width="262.0" height="42.0" rx="8" fill="#F3F0FC" stroke="none" stroke-width="0"/>
+<text x="977.0" y="807.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Preserve engineering context &amp; reasoning.</text>
+<text x="977.0" y="821.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Findable, reusable and trustworthy.</text>
+<rect x="848.0" y="494.0" width="258.0" height="88.0" rx="8" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.2"/>
+<text x="977.0" y="514.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6D4DC4">Story (AI Git / Eng Memory)</text>
+<rect x="856.0" y="528.0" width="44.0" height="42.0" rx="5" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1"/>
+<text x="878.0" y="550.0" text-anchor="middle" font-size="8.8" font-weight="700" fill="#111827">Decision</text>
+<rect x="905.0" y="528.0" width="44.0" height="42.0" rx="5" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1"/>
+<text x="927.0" y="550.0" text-anchor="middle" font-size="8.8" font-weight="700" fill="#111827">Change</text>
+<rect x="954.0" y="528.0" width="44.0" height="42.0" rx="5" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1"/>
+<text x="976.0" y="550.0" text-anchor="middle" font-size="8.8" font-weight="700" fill="#111827">Action</text>
+<rect x="1003.0" y="528.0" width="44.0" height="42.0" rx="5" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1"/>
+<text x="1025.0" y="550.0" text-anchor="middle" font-size="8.8" font-weight="700" fill="#111827">Impact</text>
+<rect x="1052.0" y="528.0" width="44.0" height="42.0" rx="5" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1"/>
+<text x="1074.0" y="550.0" text-anchor="middle" font-size="8.8" font-weight="700" fill="#111827">Version</text>
+<text x="977.0" y="602.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6D4DC4">What It Captures</text>
+<text x="854.0" y="626.0" text-anchor="start" font-size="10.6" fill="#374151">• Why a decision was made</text>
+<text x="854.0" y="647.0" text-anchor="start" font-size="10.6" fill="#374151">• What alternatives were considered</text>
+<text x="854.0" y="668.0" text-anchor="start" font-size="10.6" fill="#374151">• What changes were made &amp; by whom</text>
+<text x="854.0" y="689.0" text-anchor="start" font-size="10.6" fill="#374151">• Expected vs actual outcome</text>
+<text x="854.0" y="710.0" text-anchor="start" font-size="10.6" fill="#374151">• Why we rolled back or iterated</text>
+<text x="854.0" y="731.0" text-anchor="start" font-size="10.6" fill="#374151">• What we learned</text>
+<rect x="848.0" y="750.0" width="258.0" height="28.0" rx="6" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1"/>
+<text x="977.0" y="768.0" text-anchor="middle" font-size="9.6" font-weight="700" fill="#111827">Structured · Long-term · Queryable · Auditable</text>
+<rect x="1138.0" y="366.0" width="286.0" height="480.0" rx="12" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.8"/>
+<rect x="1138.0" y="366.0" width="286.0" height="6.0" rx="3" fill="#B87314" stroke="none" stroke-width="0"/>
+<circle cx="1168" cy="400" r="14" fill="#B87314"/>
+<text x="1168.0" y="405.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">4</text>
+<text x="1190.0" y="405.0" text-anchor="start" font-size="16" font-weight="700" fill="#111827">Self-Evolution Layer</text>
+<text x="1281.0" y="428.0" text-anchor="middle" font-size="12" font-weight="700" fill="#4B5563">(How we improve)</text>
+<text x="1281.0" y="452.8" text-anchor="middle" font-size="11.2" fill="#4B5563">Continuously evaluate, learn and</text>
+<text x="1281.0" y="467.2" text-anchor="middle" font-size="11.2" fill="#4B5563">optimize based on outcomes.</text>
+<rect x="1150.0" y="792.0" width="262.0" height="42.0" rx="8" fill="#FEF7EB" stroke="none" stroke-width="0"/>
+<text x="1281.0" y="807.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Close the loop and continuously</text>
+<text x="1281.0" y="821.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">improve engineering outcomes.</text>
+<rect x="1154.0" y="498.0" width="254.0" height="48.0" rx="6" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
+<text x="1166.0" y="517.0" text-anchor="start" font-size="11.6" font-weight="700" fill="#111827">Quality Metrics</text>
+<text x="1166.0" y="535.0" text-anchor="start" font-size="9.8" fill="#4B5563">Code quality, test coverage, defect rate</text>
+<rect x="1154.0" y="554.0" width="254.0" height="48.0" rx="6" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
+<text x="1166.0" y="573.0" text-anchor="start" font-size="11.6" font-weight="700" fill="#111827">Efficiency Metrics</text>
+<text x="1166.0" y="591.0" text-anchor="start" font-size="9.8" fill="#4B5563">Cycle time, lead time, automation rate</text>
+<rect x="1154.0" y="610.0" width="254.0" height="48.0" rx="6" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
+<text x="1166.0" y="629.0" text-anchor="start" font-size="11.6" font-weight="700" fill="#111827">Impact Metrics</text>
+<text x="1166.0" y="647.0" text-anchor="start" font-size="9.8" fill="#4B5563">Business impact, CSAT, adoption rate</text>
+<rect x="1154.0" y="666.0" width="254.0" height="48.0" rx="6" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
+<text x="1166.0" y="685.0" text-anchor="start" font-size="11.6" font-weight="700" fill="#111827">Verification &amp; Validation</text>
+<text x="1166.0" y="703.0" text-anchor="start" font-size="9.8" fill="#4B5563">AI output check, human-in-the-loop</text>
+<rect x="1154.0" y="722.0" width="254.0" height="48.0" rx="6" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
+<text x="1166.0" y="741.0" text-anchor="start" font-size="11.6" font-weight="700" fill="#111827">Feedback Loop</text>
+<text x="1166.0" y="759.0" text-anchor="start" font-size="9.8" fill="#4B5563">Data-driven continuous optimization</text>
+<rect x="1442.0" y="366.0" width="286.0" height="480.0" rx="12" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.8"/>
+<rect x="1442.0" y="366.0" width="286.0" height="6.0" rx="3" fill="#0B1554" stroke="none" stroke-width="0"/>
+<circle cx="1472" cy="400" r="14" fill="#0B1554"/>
+<text x="1472.0" y="405.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">5</text>
+<text x="1494.0" y="405.0" text-anchor="start" font-size="16" font-weight="700" fill="#111827">Execution Layer</text>
+<text x="1585.0" y="428.0" text-anchor="middle" font-size="12" font-weight="700" fill="#4B5563">(Can we act safely)</text>
+<text x="1585.0" y="452.8" text-anchor="middle" font-size="11.2" fill="#4B5563">Enable AI to execute securely with</text>
+<text x="1585.0" y="467.2" text-anchor="middle" font-size="11.2" fill="#4B5563">permissions, governance &amp; observability.</text>
+<rect x="1454.0" y="792.0" width="262.0" height="42.0" rx="8" fill="#EEF2FF" stroke="none" stroke-width="0"/>
+<text x="1585.0" y="807.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Execute safely at scale with</text>
+<text x="1585.0" y="821.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">enterprise-grade security &amp; governance.</text>
+<rect x="1456.0" y="494.0" width="258.0" height="102.0" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1585.0" y="514.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#0B1554">Cloud Platform Deployment &amp; Auth</text>
+<rect x="1464.0" y="530.0" width="56.0" height="54.0" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="1492.0" y="551.8" text-anchor="middle" font-size="8.6" font-weight="700" fill="#111827">Cloud</text>
+<text x="1492.0" y="562.2" text-anchor="middle" font-size="8.6" font-weight="700" fill="#111827">Deploy</text>
+<rect x="1525.0" y="530.0" width="56.0" height="54.0" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="1553.0" y="551.8" text-anchor="middle" font-size="8.6" font-weight="700" fill="#111827">Multi-tenant</text>
+<text x="1553.0" y="562.2" text-anchor="middle" font-size="8.6" font-weight="700" fill="#111827">Isolation</text>
+<rect x="1586.0" y="530.0" width="56.0" height="54.0" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="1614.0" y="551.8" text-anchor="middle" font-size="8.6" font-weight="700" fill="#111827">Scalable</text>
+<text x="1614.0" y="562.2" text-anchor="middle" font-size="8.6" font-weight="700" fill="#111827">Infra</text>
+<rect x="1647.0" y="530.0" width="56.0" height="54.0" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1"/>
+<text x="1675.0" y="551.8" text-anchor="middle" font-size="8.6" font-weight="700" fill="#111827">Observability</text>
+<text x="1675.0" y="562.2" text-anchor="middle" font-size="8.6" font-weight="700" fill="#111827">&amp; Monitor</text>
+<rect x="1456.0" y="612.0" width="258.0" height="166.0" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<text x="1585.0" y="634.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0B1554">Platform CLI &amp; Authorization</text>
+<text x="1468.0" y="660.0" text-anchor="start" font-size="10.6" fill="#111827">• Unified Identity &amp; SSO</text>
+<text x="1468.0" y="680.0" text-anchor="start" font-size="10.6" fill="#111827">• Fine-grained Permission</text>
+<text x="1468.0" y="700.0" text-anchor="start" font-size="10.6" fill="#111827">• Resource-level Access Control</text>
+<text x="1468.0" y="720.0" text-anchor="start" font-size="10.6" fill="#111827">• API / Tool Authorization</text>
+<text x="1468.0" y="740.0" text-anchor="start" font-size="10.6" fill="#111827">• Audit &amp; Access Log</text>
+<text x="1468.0" y="760.0" text-anchor="start" font-size="10.6" fill="#111827">• Agentic Authorization Service</text>
+<rect x="226.0" y="866.0" width="1502.0" height="118.0" rx="12" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="977.0" y="892.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0B1554">CROSS-LAYER SUPPORT CAPABILITIES  (ENABLING ALL LAYERS)</text>
+<rect x="240.0" y="908.0" width="198.0" height="66.0" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="339.0" y="925.8" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Unified Knowledge</text>
+<text x="339.0" y="938.2" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Model</text>
+<text x="339.0" y="954.7" text-anchor="middle" font-size="9.5" fill="#4B5563">Structured org</text>
+<text x="339.0" y="965.3" text-anchor="middle" font-size="9.5" fill="#4B5563">knowledge</text>
+<rect x="452.0" y="908.0" width="198.0" height="66.0" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="551.0" y="925.8" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Intelligent</text>
+<text x="551.0" y="938.2" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Retrieval</text>
+<text x="551.0" y="954.7" text-anchor="middle" font-size="9.5" fill="#4B5563">Semantic search</text>
+<text x="551.0" y="965.3" text-anchor="middle" font-size="9.5" fill="#4B5563">&amp; context</text>
+<rect x="664.0" y="908.0" width="198.0" height="66.0" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="763.0" y="925.8" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Data &amp;</text>
+<text x="763.0" y="938.2" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Metrics</text>
+<text x="763.0" y="954.7" text-anchor="middle" font-size="9.5" fill="#4B5563">Quality, monitor</text>
+<text x="763.0" y="965.3" text-anchor="middle" font-size="9.5" fill="#4B5563">&amp; evaluation</text>
+<rect x="876.0" y="908.0" width="198.0" height="66.0" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="975.0" y="925.8" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Integration &amp;</text>
+<text x="975.0" y="938.2" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Open</text>
+<text x="975.0" y="954.7" text-anchor="middle" font-size="9.5" fill="#4B5563">API / SDK / Plugin</text>
+<text x="975.0" y="965.3" text-anchor="middle" font-size="9.5" fill="#4B5563">open arch</text>
+<rect x="1088.0" y="908.0" width="198.0" height="66.0" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1187.0" y="925.8" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Multi-Modal</text>
+<text x="1187.0" y="938.2" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Support</text>
+<text x="1187.0" y="954.7" text-anchor="middle" font-size="9.5" fill="#4B5563">Code / Doc /</text>
+<text x="1187.0" y="965.3" text-anchor="middle" font-size="9.5" fill="#4B5563">Diagram / Flow</text>
+<rect x="1300.0" y="908.0" width="198.0" height="66.0" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1399.0" y="925.8" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Governance &amp;</text>
+<text x="1399.0" y="938.2" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Quality</text>
+<text x="1399.0" y="954.7" text-anchor="middle" font-size="9.5" fill="#4B5563">Quality control</text>
+<text x="1399.0" y="965.3" text-anchor="middle" font-size="9.5" fill="#4B5563">&amp; standards</text>
+<rect x="1512.0" y="908.0" width="198.0" height="66.0" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+<text x="1611.0" y="925.8" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Security &amp;</text>
+<text x="1611.0" y="938.2" text-anchor="middle" font-size="10.8" font-weight="700" fill="#0B1554">Compliance</text>
+<text x="1611.0" y="954.7" text-anchor="middle" font-size="9.5" fill="#4B5563">Data security &amp;</text>
+<text x="1611.0" y="965.3" text-anchor="middle" font-size="9.5" fill="#4B5563">compliance audit</text>
+<rect x="226.0" y="1002.0" width="1750.0" height="132.0" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="250.0" y="1020.0" width="294.0" height="96.0" rx="10" fill="#F4F5F7" stroke="#94A3B8" stroke-width="1.6"/>
+<text x="397.0" y="1046.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#111827">AI Assistant</text>
+<text x="397.0" y="1068.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4B5563">(Task-Level)</text>
+<text x="397.0" y="1094.0" text-anchor="middle" font-size="11" fill="#4B5563">AI assists single tasks</text>
+<line x1="548.0" y1="1068.0" x2="588.0" y2="1068.0" stroke="#0B1554" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="594.0" y="1020.0" width="294.0" height="96.0" rx="10" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.6"/>
+<text x="741.0" y="1046.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#111827">AI Contributor</text>
+<text x="741.0" y="1068.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4B5563">(Project-Level)</text>
+<text x="741.0" y="1087.4" text-anchor="middle" font-size="11" fill="#4B5563">Completes E2E tasks</text>
+<text x="741.0" y="1100.6" text-anchor="middle" font-size="11" fill="#4B5563">with autonomy</text>
+<line x1="892.0" y1="1068.0" x2="932.0" y2="1068.0" stroke="#0B1554" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="938.0" y="1020.0" width="294.0" height="96.0" rx="10" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.6"/>
+<text x="1085.0" y="1046.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#111827">AI Team Member</text>
+<text x="1085.0" y="1068.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4B5563">(Team-Level)</text>
+<text x="1085.0" y="1087.4" text-anchor="middle" font-size="11" fill="#4B5563">Collaborates across</text>
+<text x="1085.0" y="1100.6" text-anchor="middle" font-size="11" fill="#4B5563">teams &amp; projects</text>
+<line x1="1236.0" y1="1068.0" x2="1276.0" y2="1068.0" stroke="#0B1554" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="1282.0" y="1020.0" width="294.0" height="96.0" rx="10" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.6"/>
+<text x="1429.0" y="1046.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#111827">AI Engineering Team</text>
+<text x="1429.0" y="1068.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4B5563">(System-Level)</text>
+<text x="1429.0" y="1087.4" text-anchor="middle" font-size="11" fill="#4B5563">Agents collaborate &amp;</text>
+<text x="1429.0" y="1100.6" text-anchor="middle" font-size="11" fill="#4B5563">orchestrate complex work</text>
+<line x1="1580.0" y1="1068.0" x2="1620.0" y2="1068.0" stroke="#0B1554" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="1626.0" y="1020.0" width="294.0" height="96.0" rx="10" fill="#0B1554" stroke="#0B1554" stroke-width="1.6"/>
+<text x="1773.0" y="1046.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">AI-Native Org</text>
+<text x="1773.0" y="1068.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#CBD5E1">(Org-Level)</text>
+<text x="1773.0" y="1087.4" text-anchor="middle" font-size="11" fill="#CBD5E1">Human + AI co-build,</text>
+<text x="1773.0" y="1100.6" text-anchor="middle" font-size="11" fill="#CBD5E1">co-learn, self-evolve</text>
+<rect x="24.0" y="1154.0" width="1952.0" height="106.0" rx="14" fill="#0B1554" stroke="none" stroke-width="0"/>
+<text x="124.0" y="1196.0" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">Our Value</text>
+<text x="124.0" y="1218.0" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">Proposition</text>
+<line x1="224.0" y1="1174.0" x2="224.0" y2="1240.0" stroke="#3B4D9B" stroke-width="1.5"/>
+<text x="1100.0" y="1192.0" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">Knowledge (Know)  +  Understanding (Understand)  +  Memory (Remember)  +  Self-Evolution (Learn)  +  Execution (Act Safely)  =  AI-Native Engineering System</text>
+<text x="1100.0" y="1228.0" text-anchor="middle" font-size="14" fill="#CBD5E1">Drive E2E development workflow transformation, ultimately achieve higher efficiency, stability and smarter software development.</text>
+</svg>

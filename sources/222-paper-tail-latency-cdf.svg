@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 14</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.2" font-weight="700" fill="#0F172A">Tail-Latency Cumulative Distribution Function (CDF)</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.6" fill="#64748B">SOSP/OSDI standard view highlighting P50, P95, and P99 tail reduction across concurrent loads</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">SYSTEMS · OSDI · #222</text>
+<line x1="140" y1="152.0" x2="1120" y2="152.0" stroke="#E2E8F0"/>
+<text x="128" y="156.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">100%</text>
+<line x1="140" y1="252.0" x2="1120" y2="252.0" stroke="#E2E8F0"/>
+<text x="128" y="256.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">80%</text>
+<line x1="140" y1="352.0" x2="1120" y2="352.0" stroke="#E2E8F0"/>
+<text x="128" y="356.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">60%</text>
+<line x1="140" y1="452.0" x2="1120" y2="452.0" stroke="#E2E8F0"/>
+<text x="128" y="456.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">40%</text>
+<line x1="140" y1="552.0" x2="1120" y2="552.0" stroke="#E2E8F0"/>
+<text x="128" y="556.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">20%</text>
+<line x1="140" y1="652.0" x2="1120" y2="652.0" stroke="#E2E8F0"/>
+<text x="128" y="656.0" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="end">0%</text>
+<line x1="140.0" y1="152" x2="140.0" y2="652" stroke="#E2E8F0"/>
+<text x="140.0" y="674" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">0ms</text>
+<line x1="336.0" y1="152" x2="336.0" y2="652" stroke="#E2E8F0"/>
+<text x="336.0" y="674" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">100ms</text>
+<line x1="532.0" y1="152" x2="532.0" y2="652" stroke="#E2E8F0"/>
+<text x="532.0" y="674" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">200ms</text>
+<line x1="728.0" y1="152" x2="728.0" y2="652" stroke="#E2E8F0"/>
+<text x="728.0" y="674" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">300ms</text>
+<line x1="924.0" y1="152" x2="924.0" y2="652" stroke="#E2E8F0"/>
+<text x="924.0" y="674" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">400ms</text>
+<line x1="1120.0" y1="152" x2="1120.0" y2="652" stroke="#E2E8F0"/>
+<text x="1120.0" y="674" font-family="Menlo, Consolas, monospace" font-size="10.5" fill="#334155" text-anchor="middle">500ms</text>
+<line x1="140" y1="402.0" x2="1120" y2="402.0" stroke="#64748B" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="1130" y="406.0" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#334155">P50</text>
+<line x1="140" y1="177.00000000000003" x2="1120" y2="177.00000000000003" stroke="#64748B" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="1130" y="181.00000000000003" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#334155">P95</text>
+<line x1="140" y1="157.0" x2="1120" y2="157.0" stroke="#64748B" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="1130" y="161.0" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#334155">P99</text>
+<polyline points="140.0,652.0 228.2,592.0 316.4,482.0 414.4,392.0 551.6,282.0 728.0,212.0 904.4,177.0 1061.2,157.0 1120.0,152.0" fill="none" stroke="#0072B2" stroke-width="2.4" stroke-dasharray="6,4"/>
+<polyline points="140.0,652.0 198.8,542.0 267.4,392.0 336.0,272.0 424.2,197.0 502.6,177.0 581.0,157.0 708.4,152.0 1120.0,152.0" fill="none" stroke="#D55E00" stroke-width="2.8"/>
+<line x1="581.0" y1="183.0" x2="1056.2" y2="183.0" stroke="#D55E00" stroke-width="1.8"/><polygon points="1061.2,183.0 1055.2,179.4 1055.2,186.6" fill="#D55E00"/>
+<text x="820.1" y="205.0" font-family="Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#D55E00" text-anchor="middle">−52% P99 Tail (470→225ms)</text>
+<line x1="140" y1="652" x2="1120" y2="652" stroke="#1E293B" stroke-width="1.8"/>
+<line x1="140" y1="152" x2="140" y2="652" stroke="#1E293B" stroke-width="1.8"/>
+<text x="630.0" y="702" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">Request Latency (ms)</text>
+<text x="56" y="402.0" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle" transform="rotate(-90 56 402.0)">CDF — Fraction of Requests</text>
+<rect x="1186" y="152" width="290" height="320" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="1208" y="186" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Tail Metrics</text>
+<text x="1208" y="228" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D55E00">── Ours (solid)</text>
+<text x="1208" y="270" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#0072B2">- - Baseline (dashed)</text>
+<text x="1208" y="312" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#334155">P50: 65ms vs 136ms</text>
+<text x="1208" y="354" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#334155">P95: 185ms vs 390ms</text>
+<text x="1208" y="396" font-family="Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D55E00">P99: 225ms vs 470ms</text>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.6" fill="#334155">Figure 14. End-to-end latency CDF under 1,000 RPS sustained load. Left-shifted solid curve confirms lower median and tail latency.</text>
+</svg>

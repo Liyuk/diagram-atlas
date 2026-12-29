@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">组织四权错位图（背 KPI / 出钱 / 干活 / 否决权）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">立场换镜：比 RACI 更直白——直接标红「有权无责」与「有责无权」的组织扯皮区</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">STANCE · #200</text>
+<rect x="48" y="146" width="338" height="220" rx="12" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.8"/>
+<rect x="48" y="146" width="338" height="44" rx="12" fill="#2B5CE6"/>
+<rect x="48" y="174" width="338" height="16" fill="#2B5CE6"/>
+<text x="217" y="175" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">背 KPI（担结果）</text>
+<text x="217" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#111827" text-anchor="middle">业务 VP</text>
+<text x="217" y="294" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">结果指标：ARR +28%</text>
+<rect x="410" y="146" width="338" height="220" rx="12" fill="#FFFFFF" stroke="#B87314" stroke-width="1.8"/>
+<rect x="410" y="146" width="338" height="44" rx="12" fill="#B87314"/>
+<rect x="410" y="174" width="338" height="16" fill="#B87314"/>
+<text x="579" y="175" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">出钱（握预算）</text>
+<text x="579" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#111827" text-anchor="middle">财务 / CIO</text>
+<text x="579" y="294" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">审批阈值：&gt;$50K 会签</text>
+<rect x="772" y="146" width="338" height="220" rx="12" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.8"/>
+<rect x="772" y="146" width="338" height="44" rx="12" fill="#0F8A6C"/>
+<rect x="772" y="174" width="338" height="16" fill="#0F8A6C"/>
+<text x="941" y="175" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">干活（付人力）</text>
+<text x="941" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#111827" text-anchor="middle">中台研发组</text>
+<text x="941" y="294" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">痛点：不算自己绩效</text>
+<rect x="1134" y="146" width="338" height="220" rx="12" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.8"/>
+<rect x="1134" y="146" width="338" height="44" rx="12" fill="#D9533F"/>
+<rect x="1134" y="174" width="338" height="16" fill="#D9533F"/>
+<text x="1303" y="175" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">否决权（踩刹车）</text>
+<text x="1303" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#111827" text-anchor="middle">安全 / 法务</text>
+<text x="1303" y="294" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">有权说 NO，不背上线延误</text>
+<rect x="48" y="406" width="1424" height="260" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
+<text x="72" y="440" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#D9533F">三类典型错位症状与解法（权责对齐原则）</text>
+<rect x="72" y="466" width="444" height="168" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="72" y="466" width="5" height="168" rx="2.5" fill="#2B5CE6"/>
+<text x="86" y="490" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1. 背 KPI 但无预算/人力</text>
+<text x="86" y="510" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">业务急得跳脚，中台排期到下季度</text>
+<text x="86" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">解法：设联合虚拟小队，共享 OKR</text>
+<rect x="540" y="466" width="444" height="168" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="540" y="466" width="5" height="168" rx="2.5" fill="#0F8A6C"/>
+<text x="554" y="490" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">2. 干活但无话语权/收益</text>
+<text x="554" y="510" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">中台被当外包使唤，积极性极低</text>
+<text x="554" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">解法：平台服务化，内部计价或挂钩采纳率</text>
+<rect x="1008" y="466" width="444" height="168" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
+<rect x="1008" y="466" width="5" height="168" rx="2.5" fill="#D9533F"/>
+<text x="1022" y="490" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">3. 有否决权但不担延误责</text>
+<text x="1022" y="510" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">安全/法务最稳策略就是永远说 NO</text>
+<text x="1022" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">解法：绑定联合 SLA，给替代过审路径</text>
+<rect x="48" y="690" width="700" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="48" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">健康组织黄金律</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">谁背 KPI，谁对预算和关键人力有配置权</text>
+<rect x="772" y="690" width="700" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="772" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<text x="786" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">排查口诀</text>
+<text x="786" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">项目推不动时，先画四权图再谈执行力</text>
+</svg>

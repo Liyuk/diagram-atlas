@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《蓝海战略》战略布局图（Strategy Canvas）+ ERRC 四步动作</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">W. Chan Kim &amp; Renée Mauborgne · 用价值曲线差异化跳出红海价格战，重构客户价值要素</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍全集 · 1/12</text>
+<rect x="112" y="148" width="1216" height="360" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<line x1="112" y1="436.0" x2="1328" y2="436.0" stroke="#DFE3EA" stroke-width="1" stroke-dasharray="4,4"/>
+<line x1="112" y1="364.0" x2="1328" y2="364.0" stroke="#DFE3EA" stroke-width="1" stroke-dasharray="4,4"/>
+<line x1="112" y1="292.0" x2="1328" y2="292.0" stroke="#DFE3EA" stroke-width="1" stroke-dasharray="4,4"/>
+<line x1="112" y1="220.0" x2="1328" y2="220.0" stroke="#DFE3EA" stroke-width="1" stroke-dasharray="4,4"/>
+<line x1="112" y1="508" x2="112" y2="144" stroke="#111827" stroke-width="2"/><polygon points="112,138 107.45,145 116.55,145" fill="#111827"/>
+<text x="46" y="328.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle" transform="rotate(-90 46 328.0)">供给水平（低 → 高）</text>
+<polyline points="208.0,202.0 354.3,220.0 500.6,191.2 646.9,212.8 793.1,227.2 939.4,400.0 1085.7,443.2 1232.0,407.2" fill="none" stroke="#D9533F" stroke-width="3" stroke-dasharray="6,3"/>
+<polyline points="208.0,382.0 354.3,428.8 500.6,436.0 646.9,346.0 793.1,212.8 939.4,191.2 1085.7,176.8 1232.0,198.4" fill="none" stroke="#2B5CE6" stroke-width="3.5"/>
+<circle cx="208.0" cy="202.0" r="6" fill="#D9533F" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="208.0" cy="382.0" r="7" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
+<text x="208.0" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">许可价格</text>
+<circle cx="354.2857142857143" cy="220.0" r="6" fill="#D9533F" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="354.2857142857143" cy="428.8" r="7" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
+<text x="354.2857142857143" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">部署复杂度</text>
+<circle cx="500.57142857142856" cy="191.2" r="6" fill="#D9533F" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="500.57142857142856" cy="436.0" r="7" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
+<text x="500.57142857142856" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">销售周期</text>
+<circle cx="646.8571428571429" cy="212.8" r="6" fill="#D9533F" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="646.8571428571429" cy="346.0" r="7" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
+<text x="646.8571428571429" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">传统报表</text>
+<circle cx="793.1428571428571" cy="227.2" r="6" fill="#D9533F" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="793.1428571428571" cy="212.8" r="7" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
+<text x="793.1428571428571" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">基础稳定性</text>
+<circle cx="939.4285714285713" cy="400.0" r="6" fill="#D9533F" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="939.4285714285713" cy="191.2" r="7" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
+<text x="939.4285714285713" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">开箱即用</text>
+<circle cx="1085.7142857142858" cy="443.20000000000005" r="6" fill="#D9533F" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="1085.7142857142858" cy="176.79999999999998" r="7" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1085.7142857142858" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">AI 自动洞见</text>
+<circle cx="1232.0" cy="407.2" r="6" fill="#D9533F" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="1232.0" cy="198.4" r="7" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1232.0" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">协作嵌入</text>
+<rect x="980" y="164" width="328" height="36" rx="18" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
+<line x1="998" y1="182" x2="1028" y2="182" stroke="#D9533F" stroke-width="3" stroke-dasharray="6,3"/>
+<text x="1036" y="187" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#D9533F">传统红海巨头</text>
+<line x1="1150" y1="182" x2="1180" y2="182" stroke="#2B5CE6" stroke-width="3.5"/>
+<text x="1188" y="187" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6">蓝海新锐（本品）</text>
+<text x="52" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#111827">ERRC 四步动作框架（Eliminate · Reduce · Raise · Create）</text>
+<rect x="52" y="592" width="309" height="176" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.5"/>
+<rect x="52" y="592" width="309" height="40" rx="10" fill="#FDF2F0"/>
+<rect x="52" y="616" width="309" height="16" fill="#FDF2F0"/>
+<text x="70" y="618" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">剔除 Eliminate</text>
+<text x="70" y="654" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">不再提供的行业惯例</text>
+<text x="70" y="688" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">•  重型本地实施顾问团队</text>
+<text x="70" y="718" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">•  冗长的年度 RFP 招投标</text>
+<rect x="381" y="592" width="309" height="176" rx="10" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.5"/>
+<rect x="381" y="592" width="309" height="40" rx="10" fill="#FEF7EB"/>
+<rect x="381" y="616" width="309" height="16" fill="#FEF7EB"/>
+<text x="399" y="618" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#B87314">减少 Reduce</text>
+<text x="399" y="654" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">显著低于行业标准</text>
+<text x="399" y="688" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">•  初始配置步骤与学习成本</text>
+<text x="399" y="718" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">•  按模块捆绑的冗余授权费</text>
+<rect x="710" y="592" width="309" height="176" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.5"/>
+<rect x="710" y="592" width="309" height="40" rx="10" fill="#ECF7F4"/>
+<rect x="710" y="616" width="309" height="16" fill="#ECF7F4"/>
+<text x="728" y="618" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C">增加 Raise</text>
+<text x="728" y="654" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">显著高于行业标准</text>
+<text x="728" y="688" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">•  5 分钟自助接入体验</text>
+<text x="728" y="718" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">•  核心链路稳定性与透明定价</text>
+<rect x="1039" y="592" width="309" height="176" rx="10" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.5"/>
+<rect x="1039" y="592" width="309" height="40" rx="10" fill="#EEF2FF"/>
+<rect x="1039" y="616" width="309" height="16" fill="#EEF2FF"/>
+<text x="1057" y="618" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">创造 Create</text>
+<text x="1057" y="654" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">行业从未提供的新价值</text>
+<text x="1057" y="688" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">•  自然语言一键分析与洞见</text>
+<text x="1057" y="718" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">•  嵌入日常 IM 流的协作闭环</text>
+</svg>

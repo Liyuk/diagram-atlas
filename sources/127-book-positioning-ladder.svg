@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《定位》心智阶梯 (Mind Ladder) × 认知感知定位图</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Al Ries &amp; Jack Trout 经典心智模型 · 每个品类在用户脑海只装得下前两名，必须寻找未占据的心智空位</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">书籍模型扩展 · 2/6</text>
+<rect x="52" y="136" width="520" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="312" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. 消费者心智阶梯（品类记忆法则）</text>
+<rect x="92" y="198" width="440" height="84" rx="10" fill="#0B1554" stroke="#C4CBD7" stroke-width="1.4"/>
+<text x="120" y="232" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">第 1 梯级 · 龙头</text>
+<text x="120" y="258" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#FFFFFF">默认首选 · 占据核心词</text>
+<text x="506" y="245" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="end">品牌份额 ≈ 50%</text>
+<rect x="92" y="306" width="440" height="84" rx="10" fill="#2B5CE6" stroke="#C4CBD7" stroke-width="1.4"/>
+<text x="120" y="340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">第 2 梯级 · 对立者</text>
+<text x="120" y="366" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#FFFFFF">“不是老大，但更快/更便宜”</text>
+<text x="506" y="353" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="end">品牌份额 ≈ 25%</text>
+<rect x="92" y="414" width="440" height="84" rx="10" fill="#0F8A6C" stroke="#C4CBD7" stroke-width="1.4"/>
+<text x="120" y="448" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">第 3 梯级 · 细分王</text>
+<text x="120" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#FFFFFF">锁定垂直场景开创新品类</text>
+<text x="506" y="461" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="end">高毛利生态位</text>
+<rect x="92" y="522" width="440" height="84" rx="10" fill="#F4F5F7" stroke="#C4CBD7" stroke-width="1.4"/>
+<text x="120" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#6B7280">第 4+ 梯级 · 不可见</text>
+<text x="120" y="582" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280">被遗忘的长尾 · 买量极贵</text>
+<text x="506" y="569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#6B7280" text-anchor="end">必须跳出重建梯子</text>
+<rect x="92" y="632" width="440" height="58" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.2"/>
+<text x="312" y="666" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#B87314" text-anchor="middle">打法：与其在别人的阶梯上争第 4，不如重新切出一条新阶梯当第 1。</text>
+<rect x="600" y="136" width="748" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
+<text x="974" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. 认知感知定位图（寻找空白心智生态位）</text>
+<rect x="668" y="212" width="620" height="444" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.4"/>
+<line x1="978.0" y1="656" x2="978.0" y2="210" stroke="#111827" stroke-width="2"/><polygon points="978.0,204 973.45,211 982.55,211" fill="#111827"/>
+<line x1="668" y1="434.0" x2="1290" y2="434.0" stroke="#111827" stroke-width="2"/><polygon points="1296,434.0 1289,429.45 1289,438.55" fill="#111827"/>
+<text x="978.0" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">高度自动化 / AI 自治</text>
+<text x="978.0" y="678" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">重人工配置 / 传统操作</text>
+<text x="676" y="424.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">轻量易用 (SMB)</text>
+<text x="1280" y="424.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="end">企业级治理 (Ent)</text>
+<circle cx="1142.0" cy="322.0" r="76" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="2.2" stroke-dasharray="6,4"/>
+<text x="1142.0" y="316.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#2B5CE6" text-anchor="middle">★ 空白战略位</text>
+<text x="1142.0" y="338.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#2B5CE6" text-anchor="middle">本品锚定区</text>
+<circle cx="1174.0" cy="542.0" r="14" fill="#475569" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1174.0" y="570.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">传统巨头 A</text>
+<circle cx="1098.0" cy="580.0" r="14" fill="#475569" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1098.0" y="608.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">老牌 ERP B</text>
+<circle cx="830.0" cy="324.0" r="14" fill="#B87314" stroke="#FFFFFF" stroke-width="2"/>
+<text x="830.0" y="352.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">轻 AI 插件 C</text>
+<circle cx="796.0" cy="372.0" r="14" fill="#B87314" stroke="#FFFFFF" stroke-width="2"/>
+<text x="796.0" y="400.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">个人效率工具 D</text>
+<circle cx="828.0" cy="536.0" r="14" fill="#6B7280" stroke="#FFFFFF" stroke-width="2"/>
+<text x="828.0" y="564.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#4B5563" text-anchor="middle">开源小脚本 E</text>
+<rect x="52" y="736" width="1296" height="40" rx="8" fill="#F4F5F7"/>
+<text x="700" y="761" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">定位一句话模板：为【某细分客群】提供【独特品类词】，相比【竞争参照】，做到【唯一可验证差异】。</text>
+</svg>

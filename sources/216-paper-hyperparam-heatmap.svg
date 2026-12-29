@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 8</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.5" font-weight="700" fill="#0F172A">Hyperparameter Sensitivity Heatmap (Top-K × Balance Weight λ)</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" fill="#64748B">Cell values denote validation accuracy (%); bold bordered cell indicates selected default configuration</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">ACADEMIC · MID · #216</text>
+<text x="308.0" y="162" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">λ=0.001</text>
+<text x="484.0" y="162" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">λ=0.005</text>
+<text x="660.0" y="162" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">λ=0.01</text>
+<text x="836.0" y="162" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">λ=0.05</text>
+<text x="1012.0" y="162" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">λ=0.1</text>
+<text x="200" y="231.0" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="end">k=1</text>
+<rect x="220" y="178" width="172" height="94" rx="4" fill="#F1F5F9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="306.0" y="232.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#334155" text-anchor="middle">76.2%</text>
+<rect x="396" y="178" width="172" height="94" rx="4" fill="#F1F5F9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="482.0" y="232.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#334155" text-anchor="middle">78.0%</text>
+<rect x="572" y="178" width="172" height="94" rx="4" fill="#F0F9FF" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="658.0" y="232.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">78.8%</text>
+<rect x="748" y="178" width="172" height="94" rx="4" fill="#F1F5F9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="834.0" y="232.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#334155" text-anchor="middle">77.5%</text>
+<rect x="924" y="178" width="172" height="94" rx="4" fill="#F1F5F9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1010.0" y="232.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#334155" text-anchor="middle">74.1%</text>
+<text x="200" y="329.0" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="end">k=2</text>
+<rect x="220" y="276" width="172" height="94" rx="4" fill="#F0F9FF" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="306.0" y="330.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">79.4%</text>
+<rect x="396" y="276" width="172" height="94" rx="4" fill="#56B4E9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="482.0" y="330.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">81.2%</text>
+<rect x="572" y="276" width="172" height="94" rx="4" fill="#0072B2" stroke="#D55E00" stroke-width="3.2"/>
+<text x="658.0" y="330.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">82.4%</text>
+<text x="658.0" y="360" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="9.8" font-weight="700" fill="#FEFCE8" text-anchor="middle">★ DEFAULT</text>
+<rect x="748" y="276" width="172" height="94" rx="4" fill="#56B4E9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="834.0" y="330.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">80.9%</text>
+<rect x="924" y="276" width="172" height="94" rx="4" fill="#F1F5F9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1010.0" y="330.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#334155" text-anchor="middle">77.8%</text>
+<text x="200" y="427.0" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="end">k=3</text>
+<rect x="220" y="374" width="172" height="94" rx="4" fill="#F0F9FF" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="306.0" y="428.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">79.1%</text>
+<rect x="396" y="374" width="172" height="94" rx="4" fill="#56B4E9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="482.0" y="428.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">80.8%</text>
+<rect x="572" y="374" width="172" height="94" rx="4" fill="#56B4E9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="658.0" y="428.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">81.9%</text>
+<rect x="748" y="374" width="172" height="94" rx="4" fill="#F0F9FF" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="834.0" y="428.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">80.3%</text>
+<rect x="924" y="374" width="172" height="94" rx="4" fill="#F1F5F9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1010.0" y="428.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#334155" text-anchor="middle">77.2%</text>
+<text x="200" y="525.0" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F172A" text-anchor="end">k=4</text>
+<rect x="220" y="472" width="172" height="94" rx="4" fill="#F1F5F9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="306.0" y="526.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#334155" text-anchor="middle">78.0%</text>
+<rect x="396" y="472" width="172" height="94" rx="4" fill="#F0F9FF" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="482.0" y="526.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">79.5%</text>
+<rect x="572" y="472" width="172" height="94" rx="4" fill="#F0F9FF" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="658.0" y="526.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">80.2%</text>
+<rect x="748" y="472" width="172" height="94" rx="4" fill="#F0F9FF" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="834.0" y="526.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">78.9%</text>
+<rect x="924" y="472" width="172" height="94" rx="4" fill="#F1F5F9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1010.0" y="526.0" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#334155" text-anchor="middle">76.0%</text>
+<rect x="1156" y="178" width="318" height="390" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="1180" y="212" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Sensitivity Analysis</text>
+<text x="1180" y="252" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">• Flat plateau around k∈{2,3},</text>
+<text x="1180" y="280" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">  λ∈[0.005, 0.01] confirms</text>
+<text x="1180" y="308" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">  strong robustness.</text>
+<text x="1180" y="336" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">• Too large λ=0.1 forces</text>
+<text x="1180" y="364" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">  uniform routing (-4.6 pts).</text>
+<text x="1180" y="392" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">• Default (k=2, λ=0.01)</text>
+<text x="1180" y="420" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">  selected for best accuracy</text>
+<text x="1180" y="448" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" fill="#334155">  per FLOPs trade-off.</text>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Figure 8. Grid sensitivity over active experts k and auxiliary balance weight λ (colorblind-safe sequential blue scale).</text>
+</svg>

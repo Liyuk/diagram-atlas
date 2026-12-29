@@ -1,0 +1,27 @@
+sequenceDiagram
+    autonumber
+    actor User as C端用户
+    participant FE as App / 跨端前端
+    participant GW as 交易网关
+    participant Ord as 订单服务
+    participant Pay as 支付中心
+    participant Ful as 履约核销
+
+    User->>FE: 点击立即下单
+    FE->>GW: POST /orders (idempotent_key)
+    GW->>Ord: 校验幂等 + 锁价 + 预扣库存
+    alt 库存充足 & 风控通过
+        Ord-->>GW: 返回待支付 order_id
+        GW-->>FE: 拉起收银台参数
+        FE->>Pay: 发起支付
+        Pay-->>Ord: 异步支付成功回调
+        Ord->>Ful: 发放核销码 (at-least-once)
+        Ful-->>FE: 推送核销凭证
+        FE-->>User: 展示可用凭证
+    else 失败或风控拦截
+        Ord-->>GW: 返回错误码与原因
+        GW-->>FE: 降级/友好提示
+        opt 已预扣库存
+            Ord->>Ord: 异步释放库存与锁定券
+        end
+    end

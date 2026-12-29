@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 640">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4 L0 8 z"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1320" height="640" fill="#FFFFFF"/>
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#1F2329">年度技术规划三段式蓝图（复盘 → 蓝图 → 规划）</text>
+  <text x="40" y="70" font-size="13" fill="#4E5969">结构复刻：年度复盘与挑战 → 业务能力蓝图 → 下一年度规划主线</text>
+
+  <!-- Left: 2023 Review & Challenges -->
+  <rect x="40" y="106" width="320" height="480" rx="10" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.5"/>
+  <rect x="56" y="95" width="146" height="22" rx="4" fill="#DC2626"/>
+  <text x="129" y="111" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">2023 Review 与挑战</text>
+
+  <rect x="64" y="138" width="272" height="122" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.3"/>
+  <text x="200" y="168" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">H2 OKR 总结</text>
+  <text x="200" y="198" text-anchor="middle" font-size="12" fill="#4E5969">Highlight：核心业务交付与架构沉淀</text>
+  <text x="200" y="224" text-anchor="middle" font-size="12" fill="#4E5969">Lowlight：质量、稳定性与复用短板</text>
+
+  <rect x="64" y="280" width="272" height="282" rx="8" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.3"/>
+  <text x="200" y="314" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">关键挑战输入</text>
+  <text x="200" y="352" text-anchor="middle" font-size="12.5" fill="#4E5969">• 多国家快速扩张与合规（Privacy）</text>
+  <text x="200" y="390" text-anchor="middle" font-size="12.5" fill="#4E5969">• 搜索 / 增长 / 内容多线并行</text>
+  <text x="200" y="428" text-anchor="middle" font-size="12.5" fill="#4E5969">• 桌面/外部渠道体验一致性</text>
+  <text x="200" y="466" text-anchor="middle" font-size="12.5" fill="#4E5969">• 跨端质量与稳定性兜底</text>
+  <text x="200" y="504" text-anchor="middle" font-size="12.5" fill="#4E5969">• 团队规模增长后的协作效率</text>
+
+  <line x1="360" y1="346" x2="412" y2="346" stroke="#475569" stroke-width="2.4" marker-end="url(#arrow)"/>
+
+  <!-- Middle: Biz Planning (5 domains) -->
+  <rect x="420" y="106" width="460" height="480" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="436" y="95" width="160" height="22" rx="4" fill="#2563EB"/>
+  <text x="516" y="111" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">2024 Biz 五大业务线</text>
+
+  <rect x="444" y="138" width="412" height="72" rx="8" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.4"/>
+  <text x="650" y="168" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1F2329">Growth（增长）</text>
+  <text x="650" y="192" text-anchor="middle" font-size="12" fill="#4E5969">获客 / 投放 / SEO / 回流与外部渠道承接</text>
+
+  <rect x="444" y="226" width="412" height="72" rx="8" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.4"/>
+  <text x="650" y="256" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1F2329">Search（搜索）</text>
+  <text x="650" y="280" text-anchor="middle" font-size="12" fill="#4E5969">搜索体验 / 混排卡片 / 容器与性能</text>
+
+  <rect x="444" y="314" width="412" height="72" rx="8" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.4"/>
+  <text x="650" y="344" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1F2329">Content（内容）</text>
+  <text x="650" y="368" text-anchor="middle" font-size="12" fill="#4E5969">消费体验 / 发现页 / 话题与互动</text>
+
+  <rect x="444" y="402" width="412" height="72" rx="8" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.4"/>
+  <text x="650" y="432" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1F2329">User Product - Creation（创作）</text>
+  <text x="650" y="456" text-anchor="middle" font-size="12" fill="#4E5969">模板玩法 / 创作效率 / 活动工具</text>
+
+  <rect x="444" y="490" width="412" height="72" rx="8" fill="#FFFFFF" stroke="#60A5FA" stroke-width="1.4"/>
+  <text x="650" y="520" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1F2329">Privacy（合规与隐私）</text>
+  <text x="650" y="544" text-anchor="middle" font-size="12" fill="#4E5969">多区域数据合规与授权边界</text>
+
+  <line x1="880" y1="346" x2="932" y2="346" stroke="#475569" stroke-width="2.4" marker-end="url(#arrow)"/>
+
+  <!-- Right: Infra & OKR -->
+  <rect x="940" y="106" width="340" height="480" rx="10" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.5"/>
+  <rect x="956" y="95" width="146" height="22" rx="4" fill="#16A34A"/>
+  <text x="1029" y="111" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Infra 与年度 OKR</text>
+
+  <rect x="964" y="138" width="292" height="194" rx="8" fill="#FFFFFF" stroke="#4ADE80" stroke-width="1.4"/>
+  <text x="1110" y="172" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1F2329">Quality &amp; Stability</text>
+  <text x="1110" y="206" text-anchor="middle" font-size="12" fill="#4E5969">监控告警与白屏治理</text>
+  <text x="1110" y="236" text-anchor="middle" font-size="12" fill="#4E5969">变更管控与故障演练</text>
+  <text x="1110" y="266" text-anchor="middle" font-size="12" fill="#4E5969">跨端回归与自动化测试</text>
+  <text x="1110" y="296" text-anchor="middle" font-size="12" fill="#4E5969">性能防劣化基线</text>
+
+  <rect x="964" y="352" width="292" height="210" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="1110" y="392" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1F2329">2024 Annual OKR 落点</text>
+  <text x="1110" y="428" text-anchor="middle" font-size="12.5" fill="#1F2329">1. 业务目标按线拆解可验收</text>
+  <text x="1110" y="462" text-anchor="middle" font-size="12.5" fill="#1F2329">2. 架构与复用率持续收敛</text>
+  <text x="1110" y="496" text-anchor="middle" font-size="12.5" fill="#1F2329">3. 人员安排与 Timeline 闭环</text>
+</svg>

@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+<rect x="0" y="0" width="1440" height="900" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1408" height="868" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1408" height="90" rx="14" fill="#0F172A"/>
+<rect x="16" y="70" width="1408" height="36" fill="#0F172A"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Bento Grid 高管一页速查看板（Executive Bento Cheat Sheet）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">非对称 12 列模块化栅格：将核心指标、趋势微图、细分矩阵、行动清单与风险警示浓缩至一页高管简报</text>
+<rect x="1172" y="42" width="220" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1282" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">Market-Product · #177</text>
+<rect x="48" y="128" width="664" height="238" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+<rect x="48" y="128" width="6" height="238" rx="3" fill="#38BDF8"/>
+<rect x="74" y="150" width="118" height="24" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+<text x="133" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#38BDF8" text-anchor="middle">FY26 Q4 SNAPSHOT</text>
+<text x="74" y="208" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">年度经常性收入（ARR · SaaS + AI Usage 混合）</text>
+<text x="74" y="270" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="56" font-weight="800" fill="#FFFFFF">$48.6M</text>
+<rect x="310" y="236" width="118" height="30" rx="15" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+<text x="369" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#6EE7B7" text-anchor="middle">▲ +38.4% YoY</text>
+<line x1="74" y1="296" x2="686" y2="296" stroke="#334155" stroke-width="1"/>
+<text x="74" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#94A3B8">净金额留存 NDR</text>
+<text x="74" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">124%</text>
+<text x="162" y="343" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#38BDF8">+6pp</text>
+<text x="230" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#94A3B8">综合毛利率 GM</text>
+<text x="230" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">73.2%</text>
+<text x="318" y="343" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#38BDF8">+2.1pp</text>
+<text x="386" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#94A3B8">CAC 回收期</text>
+<text x="386" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">11.4 mo</text>
+<text x="474" y="343" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#38BDF8">-2.8 mo</text>
+<text x="542" y="320" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#94A3B8">Rule of 40</text>
+<text x="542" y="344" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">51.6</text>
+<text x="630" y="343" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#38BDF8">Top 10%</text>
+<rect x="728" y="128" width="324" height="238" rx="12" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="728" y="128" width="5" height="238" rx="2.5" fill="#2B5CE6"/>
+<text x="748" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">季度增量趋势（$M）</text>
+<text x="748" y="178" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280">连续 6 季度加速，AI 附加包贡献 41%</text>
+<line x1="750" y1="324" x2="1030" y2="324" stroke="#C4CBD7" stroke-width="1.2"/>
+<rect x="756" y="272" width="30" height="52" rx="4" fill="#CBD5E1"/>
+<text x="771" y="266" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#111827" text-anchor="middle">28</text>
+<text x="771" y="343" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280" text-anchor="middle">Q3'25</text>
+<rect x="801" y="260" width="30" height="64" rx="4" fill="#CBD5E1"/>
+<text x="816" y="254" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#111827" text-anchor="middle">32</text>
+<text x="816" y="343" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280" text-anchor="middle">Q4'25</text>
+<rect x="846" y="246" width="30" height="78" rx="4" fill="#CBD5E1"/>
+<text x="861" y="240" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#111827" text-anchor="middle">36</text>
+<text x="861" y="343" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280" text-anchor="middle">Q1'26</text>
+<rect x="891" y="232" width="30" height="92" rx="4" fill="#93C5FD"/>
+<text x="906" y="226" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#111827" text-anchor="middle">40</text>
+<text x="906" y="343" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280" text-anchor="middle">Q2'26</text>
+<rect x="936" y="216" width="30" height="108" rx="4" fill="#93C5FD"/>
+<text x="951" y="210" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#111827" text-anchor="middle">44</text>
+<text x="951" y="343" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280" text-anchor="middle">Q3'26</text>
+<rect x="981" y="198" width="30" height="126" rx="4" fill="#2B5CE6"/>
+<text x="996" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#111827" text-anchor="middle">49</text>
+<text x="996" y="343" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" fill="#6B7280" text-anchor="middle">Q4'26</text>
+<rect x="1068" y="128" width="324" height="238" rx="12" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="1068" y="128" width="5" height="238" rx="2.5" fill="#0F8A6C"/>
+<text x="1088" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">核心客群结构矩阵</text>
+<text x="1088" y="178" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280">按 ARR 占比与留存健康度分级</text>
+<rect x="1088" y="196" width="284" height="42" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.2"/>
+<circle cx="1106" cy="217" r="5" fill="#0F8A6C"/>
+<text x="1120" y="215" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Enterprise</text>
+<text x="1120" y="230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#0F8A6C">54% ARR · NDR 132%</text>
+<rect x="1088" y="248" width="284" height="42" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
+<circle cx="1106" cy="269" r="5" fill="#2B5CE6"/>
+<text x="1120" y="267" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Mid-Market</text>
+<text x="1120" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#2B5CE6">31% ARR · NDR 118%</text>
+<rect x="1088" y="300" width="284" height="42" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.2"/>
+<circle cx="1106" cy="321" r="5" fill="#B87314"/>
+<text x="1120" y="319" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">SMB Self-Serve</text>
+<text x="1120" y="334" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#B87314">15% ARR · NDR 96%</text>
+<rect x="48" y="382" width="437" height="238" rx="12" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="48" y="382" width="5" height="238" rx="2.5" fill="#2B5CE6"/>
+<text x="68" y="412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">下季度 3 项 P0 决策清单</text>
+<text x="68" y="432" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280">聚焦转化、毛利与续约护城河</text>
+<rect x="68" y="450" width="397" height="42" rx="8" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+<rect x="78" y="459" width="26" height="24" rx="6" fill="#0F8A6C"/>
+<text x="91" y="475" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">01</text>
+<text x="114" y="469" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">推出 AI Seat + Token 阶梯包</text>
+<text x="114" y="485" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">目标提升大客户 ARPU +22%</text>
+<rect x="68" y="502" width="397" height="42" rx="8" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+<rect x="78" y="511" width="26" height="24" rx="6" fill="#2B5CE6"/>
+<text x="91" y="527" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">02</text>
+<text x="114" y="521" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">推理路由切换小模型分流</text>
+<text x="114" y="537" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">将单位 Token 成本再降 34%</text>
+<rect x="68" y="554" width="397" height="42" rx="8" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+<rect x="78" y="563" width="26" height="24" rx="6" fill="#6D4DC4"/>
+<text x="91" y="579" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">03</text>
+<text x="114" y="573" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">上线高管 ROI 自动周报</text>
+<text x="114" y="589" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">Enterprise 首年续约率稳在 95%+</text>
+<rect x="501" y="382" width="438" height="238" rx="12" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="501" y="382" width="5" height="238" rx="2.5" fill="#6D4DC4"/>
+<text x="521" y="412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">商业模式跃迁对照（Before vs After）</text>
+<text x="521" y="432" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280">从纯席位售卖转向价值结果绑定</text>
+<rect x="521" y="450" width="180" height="148" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<text x="611" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#475569" text-anchor="middle">BEFORE · 纯席位</text>
+<text x="535" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">• 增长受客户人数封顶</text>
+<text x="535" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">• 重度 AI 调用亏损毛利</text>
+<text x="535" y="554" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">• 续约谈判聚焦单价折扣</text>
+<text x="535" y="580" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#475569">NDR 上限 ~108%</text>
+<line x1="705" y1="524" x2="729" y2="524" stroke="#2B5CE6" stroke-width="2.5"/>
+<polygon points="735,524 728,519.45 728,528.55" fill="#2B5CE6"/>
+<rect x="739" y="450" width="180" height="148" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.2"/>
+<text x="829" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C" text-anchor="middle">AFTER · 混合定价</text>
+<text x="753" y="502" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#111827">• 席位保底 + 用量扩张</text>
+<text x="753" y="528" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#111827">• 边际毛利自动受控保护</text>
+<text x="753" y="554" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#111827">• 续约聚焦业务结果增量</text>
+<text x="753" y="580" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">NDR 实测 124%</text>
+<rect x="955" y="382" width="437" height="238" rx="12" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.4"/>
+<rect x="955" y="382" width="6" height="238" rx="3" fill="#D9533F"/>
+<rect x="975" y="402" width="112" height="22" rx="11" fill="#D9533F"/>
+<text x="1031" y="417" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">WATCHOUT 警示</text>
+<text x="975" y="450" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">SMB 渠道流失率偏高（14.2%）</text>
+<text x="975" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">首月未完成首个自动化工作流的用户，90 天留存</text>
+<text x="975" y="492" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">仅 18%，显著拖累整体回收期与销售效率。</text>
+<rect x="975" y="512" width="397" height="82" rx="8" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1"/>
+<text x="989" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#D9533F">纠偏动作（Owner: Growth VP · Deadline: Q1 W4）</text>
+<text x="989" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">1. 上线 3 分钟模板一键启动引导流</text>
+<text x="989" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">2. 对 T+7 未激活租户自动触发专家诊断回访</text>
+<rect x="48" y="636" width="1344" height="222" rx="12" fill="#FFFFFF" stroke="#C4CBD7" stroke-width="1.3"/>
+<rect x="48" y="636" width="5" height="222" rx="2.5" fill="#0F172A"/>
+<text x="68" y="668" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">战略健康度四维雷达速评（Executive Scorecard）</text>
+<text x="1370" y="668" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="end">Bento 范式：1 屏看完「结果 → 原因 → 动作 → 风险」</text>
+<rect x="68" y="688" width="308" height="148" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+<text x="86" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827">增长动能</text>
+<text x="358" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="800" fill="#0F8A6C" text-anchor="end">92 / 100</text>
+<rect x="86" y="734" width="272" height="14" rx="7" fill="#DFE3EA"/>
+<rect x="86" y="734" width="250" height="14" rx="7" fill="#0F8A6C"/>
+<text x="86" y="772" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">AI 附加包渗透率达 44%，管道覆盖 3.8×</text>
+<text x="86" y="798" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280">状态：领先</text>
+<rect x="86" y="812" width="72" height="5" rx="2.5" fill="#0F8A6C"/>
+<rect x="396" y="688" width="308" height="148" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+<text x="414" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827">单位经济</text>
+<text x="686" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="800" fill="#2B5CE6" text-anchor="end">84 / 100</text>
+<rect x="414" y="734" width="272" height="14" rx="7" fill="#DFE3EA"/>
+<rect x="414" y="734" width="228" height="14" rx="7" fill="#2B5CE6"/>
+<text x="414" y="772" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">推理成本优化带来毛利弹性空间</text>
+<text x="414" y="798" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280">状态：稳健</text>
+<rect x="414" y="812" width="72" height="5" rx="2.5" fill="#2B5CE6"/>
+<rect x="724" y="688" width="308" height="148" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+<text x="742" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827">产品激活</text>
+<text x="1014" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="800" fill="#D9533F" text-anchor="end">68 / 100</text>
+<rect x="742" y="734" width="272" height="14" rx="7" fill="#DFE3EA"/>
+<rect x="742" y="734" width="184" height="14" rx="7" fill="#D9533F"/>
+<text x="742" y="772" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">SMB 首周 Aha 转化率仍是短板</text>
+<text x="742" y="798" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280">状态：需干预</text>
+<rect x="742" y="812" width="72" height="5" rx="2.5" fill="#D9533F"/>
+<rect x="1052" y="688" width="308" height="148" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
+<text x="1070" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827">组织杠杆</text>
+<text x="1342" y="716" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="800" fill="#6D4DC4" text-anchor="end">88 / 100</text>
+<rect x="1070" y="734" width="272" height="14" rx="7" fill="#DFE3EA"/>
+<rect x="1070" y="734" width="239" height="14" rx="7" fill="#6D4DC4"/>
+<text x="1070" y="772" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#4B5563">人均 ARR 升至 $340K（+21% YoY）</text>
+<text x="1070" y="798" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#6B7280">状态：领先</text>
+<rect x="1070" y="812" width="72" height="5" rx="2.5" fill="#6D4DC4"/>
+</svg>

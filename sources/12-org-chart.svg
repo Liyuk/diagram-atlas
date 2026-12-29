@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 600">
+  <rect x="0" y="0" width="1320" height="600" fill="#FAFAF9"/>
+
+  <text x="44" y="46" font-size="22" font-weight="700" fill="#111827">技术组织架构图（Org Chart · 实线汇报 × 虚线虚拟委员会）</text>
+  <text x="44" y="72" font-size="13" fill="#4B5563">采用简洁 T 型正交树线（无多余大箭头），顶部色条区分业务域与平台底座</text>
+
+  <!-- Root -->
+  <rect x="504" y="106" width="312" height="68" rx="10" fill="#0F172A"/>
+  <text x="660" y="136" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">大前端技术负责人（EM / VP）</text>
+  <text x="660" y="158" text-anchor="middle" font-size="12" fill="#CBD5E1">技术战略 · 组织梯队 · 跨端治理</text>
+
+  <!-- Clean T-junction orthogonal lines (no bulky arrowheads) -->
+  <line x1="660" y1="174" x2="660" y2="212" stroke="#94A3B8" stroke-width="1.8"/>
+  <line x1="176" y1="212" x2="1144" y2="212" stroke="#94A3B8" stroke-width="1.8"/>
+  <line x1="176" y1="212" x2="176" y2="246" stroke="#94A3B8" stroke-width="1.8"/>
+  <line x1="498" y1="212" x2="498" y2="246" stroke="#94A3B8" stroke-width="1.8"/>
+  <line x1="822" y1="212" x2="822" y2="246" stroke="#94A3B8" stroke-width="1.8"/>
+  <line x1="1144" y1="212" x2="1144" y2="246" stroke="#94A3B8" stroke-width="1.8"/>
+
+  <!-- Team 1 -->
+  <rect x="44" y="246" width="264" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <rect x="44" y="246" width="264" height="6" rx="3" fill="#2B5CE6"/>
+  <text x="176" y="280" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">内容与 POI 团队</text>
+  <text x="176" y="302" text-anchor="middle" font-size="12" fill="#4B5563">C端种草 · 评价 · 榜单</text>
+  <line x1="176" y1="318" x2="176" y2="342" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="64" y="342" width="224" height="44" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="176" y="369" text-anchor="middle" font-size="13" fill="#111827">POI 详情与 Nearby</text>
+  <line x1="176" y1="386" x2="176" y2="400" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="64" y="400" width="224" height="44" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="176" y="427" text-anchor="middle" font-size="13" fill="#111827">评价促评与 AI 总结</text>
+
+  <!-- Team 2 -->
+  <rect x="366" y="246" width="264" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <rect x="366" y="246" width="264" height="6" rx="3" fill="#0F8A6C"/>
+  <text x="498" y="280" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">交易与营销团队</text>
+  <text x="498" y="302" text-anchor="middle" font-size="12" fill="#4B5563">导购 · 交易 · 大促</text>
+  <line x1="498" y1="318" x2="498" y2="342" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="386" y="342" width="224" height="44" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="498" y="369" text-anchor="middle" font-size="13" fill="#111827">货架 / 异形卡 / 锚点</text>
+  <line x1="498" y1="386" x2="498" y2="400" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="386" y="400" width="224" height="44" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="498" y="427" text-anchor="middle" font-size="13" fill="#111827">营销活动与正逆向交易</text>
+
+  <!-- Team 3 -->
+  <rect x="690" y="246" width="264" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <rect x="690" y="246" width="264" height="6" rx="3" fill="#B87314"/>
+  <text x="822" y="280" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">商家与联盟平台团队</text>
+  <text x="822" y="302" text-anchor="middle" font-size="12" fill="#4B5563">B端 · SaaS · 达人</text>
+  <line x1="822" y1="318" x2="822" y2="342" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="710" y="342" width="224" height="44" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="822" y="369" text-anchor="middle" font-size="13" fill="#111827">多国商家与运营工作台</text>
+  <line x1="822" y1="386" x2="822" y2="400" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="710" y="400" width="224" height="44" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="822" y="427" text-anchor="middle" font-size="13" fill="#111827">联盟任务 / 分佣 / 直播</text>
+
+  <!-- Team 4 -->
+  <rect x="1012" y="246" width="264" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+  <rect x="1012" y="246" width="264" height="6" rx="3" fill="#6D4DC4"/>
+  <text x="1144" y="280" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">基建、性能与 AI 团队</text>
+  <text x="1144" y="302" text-anchor="middle" font-size="12" fill="#4B5563">跨端 · 稳定性 · 效能</text>
+  <line x1="1144" y1="318" x2="1144" y2="342" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="1032" y="342" width="224" height="44" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="1144" y="369" text-anchor="middle" font-size="13" fill="#111827">HybridContainer / NativeUI SSR / 监控</text>
+  <line x1="1144" y1="386" x2="1144" y2="400" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="1032" y="400" width="224" height="44" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
+  <text x="1144" y="427" text-anchor="middle" font-size="13" fill="#111827">AI DevKit / D2C / AI 工程</text>
+
+  <!-- Virtual Horizontal Guild -->
+  <rect x="44" y="486" width="1232" height="72" rx="10" fill="#F4F5F7" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="660" y="516" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">横向虚拟委员会（Virtual Guilds）</text>
+  <text x="660" y="540" text-anchor="middle" font-size="12.5" fill="#4B5563">架构评审委员会   ·   稳定性与大促保障小组   ·   AI 工程布道组   ·   招聘与晋升校准委员会</text>
+</svg>

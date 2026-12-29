@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1480" height="756" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="44" y1="92" x2="1476" y2="92" stroke="#1E293B" stroke-width="1.4"/>
+<rect x="44" y="38" width="96" height="24" rx="3" fill="#EFF6FF" stroke="#0072B2" stroke-width="1"/>
+<text x="92" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0072B2" text-anchor="middle">Figure 5</text>
+<text x="154" y="55" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="18.5" font-weight="700" fill="#0F172A">Dataset Curation, Deduplication &amp;amp; Quality Filtering Funnel</text>
+<text x="44" y="80" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.8" fill="#64748B">Exact token counts retained at each stage from raw web crawl to verified evaluation benchmark</text>
+<rect x="1276" y="38" width="200" height="24" rx="3" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1376" y="54" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle">ACADEMIC · MID · #213</text>
+<rect x="170.0" y="148" width="1180" height="68" rx="6" fill="#64748B" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="760" y="178" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1. Raw Crawl  ·  42.0B tokens (100%)</text>
+<text x="760" y="200" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.5" fill="#F8FAFC" text-anchor="middle">initial corpus</text>
+<line x1="760" y1="216" x2="760" y2="249" stroke="#1E293B" stroke-width="1.8"/><polygon points="760,254 756.4,248 763.6,248" fill="#1E293B"/>
+<rect x="270.0" y="254" width="980" height="68" rx="6" fill="#56B4E9" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="760" y="284" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2. Language &amp;amp; PII Scrub  ·  28.4B tokens (67.6%)</text>
+<text x="760" y="306" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.5" fill="#F8FAFC" text-anchor="middle">removed 42.0B tokens → 28.4B tokens</text>
+<line x1="760" y1="322" x2="760" y2="355" stroke="#1E293B" stroke-width="1.8"/><polygon points="760,360 756.4,354 763.6,354" fill="#1E293B"/>
+<rect x="365.0" y="360" width="790" height="68" rx="6" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="760" y="390" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3. MinHash LSH Dedup  ·  14.2B tokens (33.8%)</text>
+<text x="760" y="412" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.5" fill="#F8FAFC" text-anchor="middle">removed 28.4B tokens → 14.2B tokens</text>
+<line x1="760" y1="428" x2="760" y2="461" stroke="#1E293B" stroke-width="1.8"/><polygon points="760,466 756.4,460 763.6,460" fill="#1E293B"/>
+<rect x="455.0" y="466" width="610" height="68" rx="6" fill="#E69F00" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="760" y="496" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4. Quality Classifier  ·  6.8B tokens (16.2%)</text>
+<text x="760" y="518" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.5" fill="#F8FAFC" text-anchor="middle">removed 14.2B tokens → 6.8B tokens</text>
+<line x1="760" y1="534" x2="760" y2="567" stroke="#1E293B" stroke-width="1.8"/><polygon points="760,572 756.4,566 763.6,566" fill="#1E293B"/>
+<rect x="545.0" y="572" width="430" height="68" rx="6" fill="#009E73" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="760" y="602" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">5. Human / Rule Verify  ·  2.1B tokens (5.0%)</text>
+<text x="760" y="624" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.5" fill="#F8FAFC" text-anchor="middle">removed 6.8B tokens → 2.1B tokens</text>
+<rect x="1116" y="458" width="356" height="176" rx="5" fill="#FFF7ED" stroke="#D55E00" stroke-width="1.4"/>
+<text x="1138" y="490" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#D55E00">Decontamination Gate</text>
+<text x="1138" y="526" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" fill="#334155">• 13-gram overlap vs. test sets</text>
+<text x="1138" y="554" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" fill="#334155">• Exact URL &amp;amp; SHA-256 hash block</text>
+<text x="1138" y="582" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.2" fill="#334155">• Residual leakage &amp;lt; 0.02%</text>
+<line x1="975" y1="546" x2="1111" y2="546" stroke="#D55E00" stroke-width="1.6" stroke-dasharray="5,3"/><polygon points="1116,546 1110,542.4 1110,549.6" fill="#D55E00"/>
+<line x1="44" y1="734" x2="1476" y2="734" stroke="#CBD5E1" stroke-width="1"/>
+<text x="44" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" fill="#334155">Figure 5. Five-stage data curation pipeline yielding 2.1B high-signal tokens (5.0% retention) with audited test-set decontamination.</text>
+</svg>

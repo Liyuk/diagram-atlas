@@ -1,0 +1,1640 @@
+[
+  {
+    "id": 1,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_001>",
+    "source": "sources/01-strategic-house.svg",
+    "title": "战略屋（Strategic House）"
+  },
+  {
+    "id": 2,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_002>",
+    "source": "sources/02-panorama-enhanced.svg",
+    "title": "演进全景图（Design System 增强脱敏版）"
+  },
+  {
+    "id": 3,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_003>",
+    "source": "sources/03-swimlane-flowchart.svg",
+    "title": "跨职能泳道流程图"
+  },
+  {
+    "id": 4,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_004>",
+    "source": "sources/04-er-data-model.svg",
+    "title": "ER 实体关系数据模型"
+  },
+  {
+    "id": 5,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_005>",
+    "source": "sources/05-mapping-matrix.svg",
+    "title": "问题 → 方案映射矩阵"
+  },
+  {
+    "id": 6,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_006>",
+    "source": "sources/06-diagnostic-funnel.svg",
+    "title": "诊断型转化漏斗（现状 / 目标 / 动作）"
+  },
+  {
+    "id": 7,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_007>",
+    "source": "sources/07-growth-flywheel.svg",
+    "title": "增长飞轮（五环正反馈）"
+  },
+  {
+    "id": 8,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_008>",
+    "source": "sources/08-fishbone.svg",
+    "title": "鱼骨根因分析图（Fishbone）"
+  },
+  {
+    "id": 9,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_009>",
+    "source": "sources/09-pyramid.svg",
+    "title": "金字塔能力分层图（Pyramid）"
+  },
+  {
+    "id": 10,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_010>",
+    "source": "sources/10-dataviz-dashboard.svg",
+    "title": "单轴小多图指标仪表盘"
+  },
+  {
+    "id": 11,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_011>",
+    "source": "sources/11-sankey.svg",
+    "title": "桑基流量分配图（Sankey）"
+  },
+  {
+    "id": 12,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_012>",
+    "source": "sources/12-org-chart.svg",
+    "title": "组织与领域架构树（Org Chart）"
+  },
+  {
+    "id": 13,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_013>",
+    "source": "sources/13-treemap.svg",
+    "title": "资源占比矩形树图（Treemap）"
+  },
+  {
+    "id": 14,
+    "format": "mermaid",
+    "token": "<FEISHU_BOARD_TOKEN_014>",
+    "source": "sources/14-mmd-sequence.mmd",
+    "title": "Mermaid · Sequence 时序图"
+  },
+  {
+    "id": 15,
+    "format": "mermaid",
+    "token": "<FEISHU_BOARD_TOKEN_015>",
+    "source": "sources/15-mmd-flowchart.mmd",
+    "title": "Mermaid · Flowchart 流程图"
+  },
+  {
+    "id": 16,
+    "format": "mermaid",
+    "token": "<FEISHU_BOARD_TOKEN_016>",
+    "source": "sources/16-mmd-mindmap.mmd",
+    "title": "Mermaid · Mindmap 思维导图"
+  },
+  {
+    "id": 17,
+    "format": "mermaid",
+    "token": "<FEISHU_BOARD_TOKEN_017>",
+    "source": "sources/17-mmd-gantt.mmd",
+    "title": "Mermaid · Gantt 甘特图"
+  },
+  {
+    "id": 18,
+    "format": "mermaid",
+    "token": "<FEISHU_BOARD_TOKEN_018>",
+    "source": "sources/18-mmd-class.mmd",
+    "title": "Mermaid · Class 类图"
+  },
+  {
+    "id": 19,
+    "format": "mermaid",
+    "token": "<FEISHU_BOARD_TOKEN_019>",
+    "source": "sources/19-mmd-state.mmd",
+    "title": "Mermaid · State 状态图"
+  },
+  {
+    "id": 20,
+    "format": "mermaid",
+    "token": "<FEISHU_BOARD_TOKEN_020>",
+    "source": "sources/20-mmd-er.mmd",
+    "title": "Mermaid · ER 实体关系图"
+  },
+  {
+    "id": 21,
+    "format": "mermaid",
+    "token": "<FEISHU_BOARD_TOKEN_021>",
+    "source": "sources/21-mmd-pie.mmd",
+    "title": "Mermaid · Pie 饼图"
+  },
+  {
+    "id": 22,
+    "format": "plantuml",
+    "token": "<FEISHU_BOARD_TOKEN_022>",
+    "source": "sources/22-plantuml-component.puml",
+    "title": "PlantUML · Component 组件图"
+  },
+  {
+    "id": 23,
+    "format": "plantuml",
+    "token": "<FEISHU_BOARD_TOKEN_023>",
+    "source": "sources/23-plantuml-state.puml",
+    "title": "PlantUML · State 状态机图"
+  },
+  {
+    "id": 24,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_024>",
+    "source": "sources/24-editorial-flow.svg",
+    "title": "Editorial · Flow"
+  },
+  {
+    "id": 25,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_025>",
+    "source": "sources/25-editorial-graph.svg",
+    "title": "Editorial · Graph"
+  },
+  {
+    "id": 26,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_026>",
+    "source": "sources/26-editorial-sequence.svg",
+    "title": "Editorial · Sequence"
+  },
+  {
+    "id": 27,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_027>",
+    "source": "sources/27-editorial-cycle.svg",
+    "title": "Editorial · Cycle"
+  },
+  {
+    "id": 28,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_028>",
+    "source": "sources/28-editorial-layers.svg",
+    "title": "Editorial · Layers"
+  },
+  {
+    "id": 29,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_029>",
+    "source": "sources/29-editorial-compare.svg",
+    "title": "Editorial · Compare"
+  },
+  {
+    "id": 30,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_030>",
+    "source": "sources/30-editorial-bars.svg",
+    "title": "Editorial · Bars"
+  },
+  {
+    "id": 31,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_031>",
+    "source": "sources/31-editorial-timeline.svg",
+    "title": "Editorial · Timeline"
+  },
+  {
+    "id": 32,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_032>",
+    "source": "sources/32-editorial-matrix.svg",
+    "title": "Editorial · Matrix"
+  },
+  {
+    "id": 33,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_033>",
+    "source": "sources/33-editorial-table.svg",
+    "title": "Editorial · Table"
+  },
+  {
+    "id": 34,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_034>",
+    "source": "sources/34-editorial-line.svg",
+    "title": "Editorial · Line"
+  },
+  {
+    "id": 35,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_035>",
+    "source": "sources/35-editorial-roofline.svg",
+    "title": "Editorial · Roofline"
+  },
+  {
+    "id": 36,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_036>",
+    "source": "sources/36-editorial-milestones.svg",
+    "title": "Editorial · Milestones"
+  },
+  {
+    "id": 37,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_037>",
+    "source": "sources/37-editorial-tree.svg",
+    "title": "Editorial · Tree"
+  },
+  {
+    "id": 38,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_038>",
+    "source": "sources/38-editorial-stack.svg",
+    "title": "Editorial · Stack"
+  },
+  {
+    "id": 39,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_039>",
+    "source": "sources/39-sketch-evolution_chain.svg",
+    "title": "Sketch · Evolution Chain 演进链"
+  },
+  {
+    "id": 40,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_040>",
+    "source": "sources/40-sketch-spacetime.svg",
+    "title": "Sketch · Spacetime 时空图"
+  },
+  {
+    "id": 41,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_041>",
+    "source": "sources/41-sketch-log_tape.svg",
+    "title": "Sketch · Log Tape 日志纸带"
+  },
+  {
+    "id": 42,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_042>",
+    "source": "sources/42-sketch-quorum_ring.svg",
+    "title": "Sketch · Quorum Ring 环形拓扑"
+  },
+  {
+    "id": 43,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_043>",
+    "source": "sources/43-sketch-matrix_diff.svg",
+    "title": "Sketch · Matrix Diff 对照矩阵"
+  },
+  {
+    "id": 44,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_044>",
+    "source": "sources/44-sketch-decision_tree.svg",
+    "title": "Sketch · Decision Tree 决策树"
+  },
+  {
+    "id": 45,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_045>",
+    "source": "sources/45-sketch-state_machine.svg",
+    "title": "Sketch · State Machine 状态机"
+  },
+  {
+    "id": 46,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_046>",
+    "source": "sources/46-comm-c4-model.svg",
+    "title": "C4 Model 容器级架构图"
+  },
+  {
+    "id": 47,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_047>",
+    "source": "sources/47-comm-ddd-context-map.svg",
+    "title": "DDD 限界上下文映射图"
+  },
+  {
+    "id": 48,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_048>",
+    "source": "sources/48-comm-hexagonal.svg",
+    "title": "六边形架构（Ports & Adapters）"
+  },
+  {
+    "id": 49,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_049>",
+    "source": "sources/49-comm-cqrs-outbox.svg",
+    "title": "CQRS + Transactional Outbox"
+  },
+  {
+    "id": 50,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_050>",
+    "source": "sources/50-comm-multi-region.svg",
+    "title": "多区域多活与合规隔离架构"
+  },
+  {
+    "id": 51,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_051>",
+    "source": "sources/51-comm-agentic-llm.svg",
+    "title": "Agentic LLM 运行时架构"
+  },
+  {
+    "id": 52,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_052>",
+    "source": "sources/52-comm-medallion-lakehouse.svg",
+    "title": "Medallion 湖仓分层架构"
+  },
+  {
+    "id": 53,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_053>",
+    "source": "sources/53-comm-service-blueprint.svg",
+    "title": "服务蓝图（Service Blueprint）"
+  },
+  {
+    "id": 54,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_054>",
+    "source": "sources/54-comm-wardley-map.svg",
+    "title": "Wardley Map 价值链演进图"
+  },
+  {
+    "id": 55,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_055>",
+    "source": "sources/55-comm-zero-trust-stride.svg",
+    "title": "Zero-Trust 与 STRIDE 威胁建模"
+  },
+  {
+    "id": 56,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_056>",
+    "source": "sources/56-app-eraser-cloud-k8s-mesh.svg",
+    "title": "Eraser.io · Cloud / K8s Service Mesh"
+  },
+  {
+    "id": 57,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_057>",
+    "source": "sources/57-app-bytebytego-ratelimit-cache.svg",
+    "title": "ByteByteGo · 分布式限流与多级缓存"
+  },
+  {
+    "id": 58,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_058>",
+    "source": "sources/58-app-event-storming-wall.svg",
+    "title": "Event Storming · 领域事件风暴墙"
+  },
+  {
+    "id": 59,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_059>",
+    "source": "sources/59-app-whimsical-userflow-wireframe.svg",
+    "title": "Whimsical · 用户流与低保真线框"
+  },
+  {
+    "id": 60,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_060>",
+    "source": "sources/60-app-figjam-retro-affinity.svg",
+    "title": "FigJam · 产品复盘与亲和聚类"
+  },
+  {
+    "id": 61,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_061>",
+    "source": "sources/61-app-archimate-3layer.svg",
+    "title": "ArchiMate · 三层企业架构追溯"
+  },
+  {
+    "id": 62,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_062>",
+    "source": "sources/62-app-d2-relational-event-schema.svg",
+    "title": "D2 · 关系型与事件 Schema"
+  },
+  {
+    "id": 63,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_063>",
+    "source": "sources/63-app-darkmode-high-contrast-arch.svg",
+    "title": "Dark-Mode · 暗色高对比实时风控架构"
+  },
+  {
+    "id": 64,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_064>",
+    "source": "sources/64-biz-bmc-canvas.svg",
+    "title": "九宫格商业模式画布（BMC）"
+  },
+  {
+    "id": 65,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_065>",
+    "source": "sources/65-biz-autonomy-loop.svg",
+    "title": "Agent 自治与校验闭环"
+  },
+  {
+    "id": 66,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_066>",
+    "source": "sources/66-ai-native-engineering-system.svg",
+    "title": "AI-Native 工程体系全景海报（已脱敏）"
+  },
+  {
+    "id": 67,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_067>",
+    "source": "sources/67-biz-unit-economics-cashflow.svg",
+    "title": "单位经济瀑布图与负营运资本闭环"
+  },
+  {
+    "id": 68,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_068>",
+    "source": "sources/68-biz-commercial-closed-loop.svg",
+    "title": "商业闭环：获客-转化-履约-复购-变现"
+  },
+  {
+    "id": 69,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_069>",
+    "source": "sources/69-biz-product-north-star-tree.svg",
+    "title": "产品闭环与北极星指标拆解树"
+  },
+  {
+    "id": 70,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_070>",
+    "source": "sources/70-biz-ops-aarrr-matrix.svg",
+    "title": "运营视角：AARRR × 人货场矩阵"
+  },
+  {
+    "id": 71,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_071>",
+    "source": "sources/71-biz-market-tam-gtm.svg",
+    "title": "市场视角：TAM/SAM/SOM 与 GTM 漏斗"
+  },
+  {
+    "id": 72,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_072>",
+    "source": "sources/72-llm-training-pipeline.svg",
+    "title": "大模型端到端训练全景（MoE / SFT / RLHF / GRPO）"
+  },
+  {
+    "id": 73,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_073>",
+    "source": "sources/73-llm-inference-serving.svg",
+    "title": "大模型高性能推理（PD 分离 / PagedAttention / 投机解码）"
+  },
+  {
+    "id": 74,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_074>",
+    "source": "sources/74-llm-eval-guardrails.svg",
+    "title": "企业级 Agent / RAG 评测与安全护栏控制面"
+  },
+  {
+    "id": 75,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_075>",
+    "source": "sources/75-ref-layered-knowledge-map.svg",
+    "title": "分层知识目录图（Layered Catalog）"
+  },
+  {
+    "id": 76,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_076>",
+    "source": "sources/76-ref-portfolio-coverage-matrix.svg",
+    "title": "组合覆盖率与成熟度矩阵"
+  },
+  {
+    "id": 77,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_077>",
+    "source": "sources/77-ref-staircase-metro-roadmap.svg",
+    "title": "阶梯路线图 + 多轨地铁线"
+  },
+  {
+    "id": 78,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_078>",
+    "source": "sources/78-ref-4stage-exit-columns.svg",
+    "title": "四阶段能力柱与退出能力卡"
+  },
+  {
+    "id": 79,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_079>",
+    "source": "sources/79-ref-process-boundary-arch.svg",
+    "title": "三进程边界隔离架构"
+  },
+  {
+    "id": 80,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_080>",
+    "source": "sources/80-ref-roofline-callout-chart.svg",
+    "title": "对数 Roofline 图 + 解读卡"
+  },
+  {
+    "id": 81,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_081>",
+    "source": "sources/81-ref-radix-lifecycle-2x2.svg",
+    "title": "2×2 Radix 前缀缓存生命周期"
+  },
+  {
+    "id": 82,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_082>",
+    "source": "sources/82-ref-butterfly-timeline-compare.svg",
+    "title": "双向蝴蝶对比图 + 执行时序泳道"
+  },
+  {
+    "id": 83,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_083>",
+    "source": "sources/83-epv-observability-blindspot-flow.svg",
+    "title": "系统流转链路与可观测盲区图（提纯）"
+  },
+  {
+    "id": 84,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_084>",
+    "source": "sources/84-epv-quarterly-calibration-matrix.svg",
+    "title": "年度路线图与季度校准节点（提纯）"
+  },
+  {
+    "id": 85,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_085>",
+    "source": "sources/85-past-tristate-dense-panorama.svg",
+    "title": "高密度三态框线演进全景图（实线/虚线/点线）"
+  },
+  {
+    "id": 86,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_086>",
+    "source": "sources/86-past-diagram-grammar-spec.svg",
+    "title": "架构图图元语法与 6 色语义规范图"
+  },
+  {
+    "id": 87,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_087>",
+    "source": "sources/87-past-6color-frontend-arch.svg",
+    "title": "6 色模块语义 · 多端前端分层架构图"
+  },
+  {
+    "id": 88,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_088>",
+    "source": "sources/88-past-metric-value-chain.svg",
+    "title": "业务指标诊断与价值传导链图"
+  },
+  {
+    "id": 89,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_089>",
+    "source": "sources/89-past-ai-3tier-metrics-arch.svg",
+    "title": "AI 研发提效三层递进架构（战略/实践/度量）"
+  },
+  {
+    "id": 90,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_090>",
+    "source": "sources/90-past-review-blueprint-plan.svg",
+    "title": "复盘 → 业务蓝图 → 年度规划三段式蓝图"
+  },
+  {
+    "id": 91,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_091>",
+    "source": "sources/91-past-before-after-arch-upgrade.svg",
+    "title": "Before / After 混合架构演进对照图"
+  },
+  {
+    "id": 92,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_092>",
+    "source": "sources/92-ref-situational-leadership-xy.svg",
+    "title": "情境领导模型二维曲线坐标图（S1–S4 × D1–D4）"
+  },
+  {
+    "id": 93,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_093>",
+    "source": "sources/93-ref-shapeup-breadboarding.svg",
+    "title": "Basecamp Shape Up · 面包板图（Breadboarding）"
+  },
+  {
+    "id": 94,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_094>",
+    "source": "sources/94-ref-uber-doma-microservices.svg",
+    "title": "Uber DOMA · 领域分层微服务架构"
+  },
+  {
+    "id": 95,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_095>",
+    "source": "sources/95-ref-reforge-growth-loops.svg",
+    "title": "Reforge · 复利增长闭环 vs 线性漏斗对照"
+  },
+  {
+    "id": 96,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_096>",
+    "source": "sources/96-ref-market-landscape-map.svg",
+    "title": "行业生态全景图谱（Market Landscape）"
+  },
+  {
+    "id": 97,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_097>",
+    "source": "sources/97-ref-lean-canvas-pmf.svg",
+    "title": "Lean Canvas 精益画布（高亮 4 项 vs BMC 替换）"
+  },
+  {
+    "id": 98,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_098>",
+    "source": "sources/98-book-systems-stock-flow-cld.svg",
+    "title": "《系统之美》存量-流量与因果回路图（R/B Loops）"
+  },
+  {
+    "id": 99,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_099>",
+    "source": "sources/99-book-team-topologies.svg",
+    "title": "《团队拓扑》4 团队形态 × 3 交互模式"
+  },
+  {
+    "id": 100,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_100>",
+    "source": "sources/100-book-opportunity-solution-tree.svg",
+    "title": "《持续探索》机会解决方案树（OST）"
+  },
+  {
+    "id": 101,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_101>",
+    "source": "sources/101-book-user-story-mapping.svg",
+    "title": "《用户故事地图》二维骨干 × MVP 切片"
+  },
+  {
+    "id": 102,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_102>",
+    "source": "sources/102-book-porter-five-forces-value-chain.svg",
+    "title": "《竞争战略》波特五力 + 价值链双联图"
+  },
+  {
+    "id": 103,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_103>",
+    "source": "sources/103-book-kano-model-xy.svg",
+    "title": "《魅力质量理论》Kano 需求二维曲线坐标图"
+  },
+  {
+    "id": 104,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_104>",
+    "source": "sources/104-book-blue-ocean-strategy-canvas.svg",
+    "title": "《蓝海战略》战略布局图 + ERRC 四步动作"
+  },
+  {
+    "id": 105,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_105>",
+    "source": "sources/105-book-crossing-the-chasm.svg",
+    "title": "《跨越鸿沟》技术采用生命周期 + 保龄球道"
+  },
+  {
+    "id": 106,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_106>",
+    "source": "sources/106-book-bcg-ansoff-dual-matrix.svg",
+    "title": "咨询双联：BCG 波士顿矩阵 × Ansoff 增长矩阵"
+  },
+  {
+    "id": 107,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_107>",
+    "source": "sources/107-book-hooked-fogg-model.svg",
+    "title": "行为设计双联：《上瘾》Hook × Fogg B=MAP"
+  },
+  {
+    "id": 108,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_108>",
+    "source": "sources/108-book-double-diamond.svg",
+    "title": "双钻模型（问题空间 → 方案空间）"
+  },
+  {
+    "id": 109,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_109>",
+    "source": "sources/109-book-disruptive-innovation.svg",
+    "title": "《创新者的窘境》颠覆性创新轨道图"
+  },
+  {
+    "id": 110,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_110>",
+    "source": "sources/110-book-cynefin-framework.svg",
+    "title": "Cynefin 复杂性决策五域框架"
+  },
+  {
+    "id": 111,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_111>",
+    "source": "sources/111-book-pyramid-scqa-mece.svg",
+    "title": "《金字塔原理》SCQA 叙事 × MECE 议题树"
+  },
+  {
+    "id": 112,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_112>",
+    "source": "sources/112-book-twoway-door-raci.svg",
+    "title": "决策与治理双联：单/双向门 × RACI 热力表"
+  },
+  {
+    "id": 113,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_113>",
+    "source": "sources/113-book-vsm-dora-metrics.svg",
+    "title": "《凤凰项目/加速》价值流图 VSM × DORA 指标"
+  },
+  {
+    "id": 114,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_114>",
+    "source": "sources/114-book-sre-error-budget.svg",
+    "title": "《Google SRE》错误预算消耗 × Burn Rate 告警"
+  },
+  {
+    "id": 115,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_115>",
+    "source": "sources/115-book-ddia-cap-pacelc.svg",
+    "title": "《DDIA》CAP 三角形 × PACELC × 一致性光谱"
+  },
+  {
+    "id": 116,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_116>",
+    "source": "sources/116-mkt-marimekko-share.svg",
+    "title": "McKinsey Marimekko · 不等宽市场份额全景图"
+  },
+  {
+    "id": 117,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_117>",
+    "source": "sources/117-mkt-gartner-mq-hype.svg",
+    "title": "Gartner 魔力象限 × 技术成熟度曲线双联图"
+  },
+  {
+    "id": 118,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_118>",
+    "source": "sources/118-mkt-cohort-payback.svg",
+    "title": "Sequoia/a16z · Cohort 留存热力表 × LTV/CAC 回收曲线"
+  },
+  {
+    "id": 119,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_119>",
+    "source": "sources/119-mkt-arr-bridge-waterfall.svg",
+    "title": "董事会 ARR 增长归因桥接瀑布图（NDR 118%）"
+  },
+  {
+    "id": 120,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_120>",
+    "source": "sources/120-mkt-price-value-bubble.svg",
+    "title": "价格-价值竞争定位气泡图（Fair-Value Line）"
+  },
+  {
+    "id": 121,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_121>",
+    "source": "sources/121-prd-feature-adoption-audit.svg",
+    "title": "产品功能渗透率 × 使用频次四象限诊断图"
+  },
+  {
+    "id": 122,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_122>",
+    "source": "sources/122-prd-emotional-journey-map.svg",
+    "title": "端到端用户旅程图（含情绪波动曲线）"
+  },
+  {
+    "id": 123,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_123>",
+    "source": "sources/123-prd-competitive-scorecard.svg",
+    "title": "多维竞品深度拆解记分卡（Competitive Teardown）"
+  },
+  {
+    "id": 124,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_124>",
+    "source": "sources/124-prd-segmentation-persona.svg",
+    "title": "市场细分 × 核心人群画像 × 渗透率矩阵"
+  },
+  {
+    "id": 125,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_125>",
+    "source": "sources/125-mkt-value-pool-shift.svg",
+    "title": "产业链价值池迁移图（2023 → 2027E Profit Pool Shift）"
+  },
+  {
+    "id": 126,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_126>",
+    "source": "sources/126-book-lean-startup-bml.svg",
+    "title": "《精益创业》Build-Measure-Learn × Pivot/Persevere"
+  },
+  {
+    "id": 127,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_127>",
+    "source": "sources/127-book-positioning-ladder.svg",
+    "title": "《定位》心智阶梯 × 认知感知定位图"
+  },
+  {
+    "id": 128,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_128>",
+    "source": "sources/128-book-ev-decision-second-order.svg",
+    "title": "《思考，快与慢/原则》概率期望决策树 × 二阶效应"
+  },
+  {
+    "id": 129,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_129>",
+    "source": "sources/129-book-good-strategy-kernel.svg",
+    "title": "《好战略，坏战略》核心三要素 × 4 大症状拦截"
+  },
+  {
+    "id": 130,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_130>",
+    "source": "sources/130-book-okr-alignment-tree.svg",
+    "title": "《OKR 工作法》纵向对齐 × 横向依赖与 CFR 闭环"
+  },
+  {
+    "id": 131,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_131>",
+    "source": "sources/131-book-ia-progressive-disclosure.svg",
+    "title": "《信息架构/设计心理学》IA 树 × 渐进式披露漏斗"
+  },
+  {
+    "id": 132,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_132>",
+    "source": "sources/132-suite-systems-12-leverage-points.svg",
+    "title": "《系统之美》12 大杠杆点金字塔（Structure）"
+  },
+  {
+    "id": 133,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_133>",
+    "source": "sources/133-suite-systems-delay-oscillation.svg",
+    "title": "《系统之美》延迟效应与系统振荡波形图（Flow）"
+  },
+  {
+    "id": 134,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_134>",
+    "source": "sources/134-suite-systems-archetypes-matrix.svg",
+    "title": "《系统之美》6 大系统基模诊断矩阵（Compare）"
+  },
+  {
+    "id": 135,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_135>",
+    "source": "sources/135-suite-ddia-lsm-vs-btree.svg",
+    "title": "《DDIA》存储引擎内核：LSM-Tree vs B-Tree（Structure）"
+  },
+  {
+    "id": 136,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_136>",
+    "source": "sources/136-suite-ddia-failover-fencing.svg",
+    "title": "《DDIA》主从故障切换与 Fencing Token 时序（Flow）"
+  },
+  {
+    "id": 137,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_137>",
+    "source": "sources/137-suite-ddia-event-replay-loop.svg",
+    "title": "《DDIA》事件流重放与物化视图闭环（Loop）"
+  },
+  {
+    "id": 138,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_138>",
+    "source": "sources/138-suite-tt-cognitive-load-evolution.svg",
+    "title": "《团队拓扑》认知负荷与逆康威定律演化（Flow）"
+  },
+  {
+    "id": 139,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_139>",
+    "source": "sources/139-suite-tt-platform-feedback-loop.svg",
+    "title": "《团队拓扑》平台团队内部产品化反馈闭环（Loop）"
+  },
+  {
+    "id": 140,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_140>",
+    "source": "sources/140-suite-tt-interaction-triggers.svg",
+    "title": "《团队拓扑》3 种交互模式切换触发矩阵（Compare）"
+  },
+  {
+    "id": 141,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_141>",
+    "source": "sources/141-suite-bo-buyer-utility-map.svg",
+    "title": "《蓝海战略》买方效用矩阵 6×6（Structure）"
+  },
+  {
+    "id": 142,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_142>",
+    "source": "sources/142-suite-bo-three-tiers-noncustomers.svg",
+    "title": "《蓝海战略》非客户三层同心圆拓展路径（Flow）"
+  },
+  {
+    "id": 143,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_143>",
+    "source": "sources/143-suite-bo-value-innovation-loop.svg",
+    "title": "《蓝海战略》价值创新双轮正循环（Loop）"
+  },
+  {
+    "id": 144,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_144>",
+    "source": "sources/144-suite-sre-golden-signals-sli-slo.svg",
+    "title": "《Google SRE》黄金四信号 × SLI/SLO/SLA（Structure）"
+  },
+  {
+    "id": 145,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_145>",
+    "source": "sources/145-suite-sre-ics-incident-flow.svg",
+    "title": "《Google SRE》事故响应 ICS 分级指挥流（Flow）"
+  },
+  {
+    "id": 146,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_146>",
+    "source": "sources/146-suite-sre-blameless-postmortem-loop.svg",
+    "title": "《Google SRE》无指责复盘改进行动闭环（Loop）"
+  },
+  {
+    "id": 147,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_147>",
+    "source": "sources/147-suite-cd-weekly-discovery-cadence.svg",
+    "title": "《持续探索》每周持续发现节奏条（Flow）"
+  },
+  {
+    "id": 148,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_148>",
+    "source": "sources/148-suite-cd-dual-track-agile-loop.svg",
+    "title": "《持续探索》持续发现 × 持续交付双轨闭环（Loop）"
+  },
+  {
+    "id": 149,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_149>",
+    "source": "sources/149-suite-cd-experiment-matrix.svg",
+    "title": "《持续探索》假设验证实验方法矩阵（Compare）"
+  },
+  {
+    "id": 150,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_150>",
+    "source": "sources/150-perf-flame-graph.svg",
+    "title": "Brendan Gregg 火焰图（CPU / 延迟瓶颈定位）"
+  },
+  {
+    "id": 151,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_151>",
+    "source": "sources/151-perf-heatmap-node-topology.svg",
+    "title": "热力节点拓扑图（服务调用爆炸半径与健康度色阶）"
+  },
+  {
+    "id": 152,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_152>",
+    "source": "sources/152-topo-upstream-downstream-lineage.svg",
+    "title": "上下游依赖与血缘拓扑图（Upstream / Downstream Lineage）"
+  },
+  {
+    "id": 153,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_153>",
+    "source": "sources/153-suite-mmm-surgical-team.svg",
+    "title": "《人月神话》外科手术团队（Structure）"
+  },
+  {
+    "id": 154,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_154>",
+    "source": "sources/154-suite-mmm-scheduling-curves.svg",
+    "title": "《人月神话》黄金排期占比与四条人月曲线（Flow）"
+  },
+  {
+    "id": 155,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_155>",
+    "source": "sources/155-suite-mmm-brooks-law-loop.svg",
+    "title": "《人月神话》Brooks 定律正反馈环与 n(n-1)/2 沟通复杂度（Loop）"
+  },
+  {
+    "id": 156,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_156>",
+    "source": "sources/156-suite-mmm-no-silver-bullet.svg",
+    "title": "《人月神话》没有银弹：本质复杂度 vs 偶发复杂度（Compare）"
+  },
+  {
+    "id": 157,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_157>",
+    "source": "sources/157-nano-mmo-game-engine-arch.svg",
+    "title": "MMO 实时游戏引擎与分布式服务端架构（Nano 复刻）"
+  },
+  {
+    "id": 158,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_158>",
+    "source": "sources/158-nano-compiler-jit-arch.svg",
+    "title": "现代优化编译器与分层 JIT 运行时架构（Nano 复刻）"
+  },
+  {
+    "id": 159,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_159>",
+    "source": "sources/159-nano-distributed-db-kernel.svg",
+    "title": "全球多地域分布式数据库内核架构（Nano 复刻）"
+  },
+  {
+    "id": 160,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_160>",
+    "source": "sources/160-nano-browser-v8-internals.svg",
+    "title": "现代多进程浏览器与 V8 JS 引擎内核（Nano 复刻）"
+  },
+  {
+    "id": 161,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_161>",
+    "source": "sources/161-infographic-geospatial-cluster-map.svg",
+    "title": "AI 与机器人创新集群地理落点与高校辐射图（信息图范式）"
+  },
+  {
+    "id": 162,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_162>",
+    "source": "sources/162-mega-atlas-500-nodes.svg",
+    "title": "企业数字化全景 504 节点密度压测图（6 层 × 24 域）"
+  },
+  {
+    "id": 163,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_163>",
+    "source": "sources/163-tool-excalidraw-sketch-arch.svg",
+    "title": "Excalidraw 手绘风技术图 + AI 流式 JSON 画图管线（社区工具补齐）"
+  },
+  {
+    "id": 164,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_164>",
+    "source": "sources/164-tool-drawio-cloud-vpc-arch.svg",
+    "title": "Draw.io / diagrams.net 经典云原生多可用区 VPC 架构（社区工具补齐）"
+  },
+  {
+    "id": 165,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_165>",
+    "source": "sources/165-sre-otel-trace-waterfall.svg",
+    "title": "OpenTelemetry 分布式链路追踪 Span 瀑布图与关键路径拆解"
+  },
+  {
+    "id": 166,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_166>",
+    "source": "sources/166-sec-iam-oauth-oidc-rebac.svg",
+    "title": "现代身份认证与多租户权限体系（OAuth 2.1 / OIDC × RBAC/ABAC/ReBAC）"
+  },
+  {
+    "id": 167,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_167>",
+    "source": "sources/167-devops-gitops-progressive-delivery.svg",
+    "title": "CI/CD 渐进式发布与自动回滚流水线（GitOps / Canary / Feature Flag）"
+  },
+  {
+    "id": 168,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_168>",
+    "source": "sources/168-ai-multi-agent-context-mcp.svg",
+    "title": "多智能体编排拓扑 × 上下文/记忆工程 × MCP 工具总线"
+  },
+  {
+    "id": 169,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_169>",
+    "source": "sources/169-ai-gpu-cluster-4d-parallelism.svg",
+    "title": "AI 算力集群互联与 4D 并行拓扑（NVLink/InfiniBand × TP/PP/DP/EP）"
+  },
+  {
+    "id": 170,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_170>",
+    "source": "sources/170-data-ab-experimentation-platform.svg",
+    "title": "分层正交 A/B 实验平台与因果决策架构（Orthogonal Layer × SRM × CUPED）"
+  },
+  {
+    "id": 171,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_171>",
+    "source": "sources/171-mlops-feature-store-drift-loop.svg",
+    "title": "特征平台（Online/Offline 一致性）× 模型漂移与自动重训闭环"
+  },
+  {
+    "id": 172,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_172>",
+    "source": "sources/172-fe-rendering-spectrum-local-sync.svg",
+    "title": "现代全栈渲染光谱与端-边-云同步架构（CSR/SSR/ISR/RSC × Local-First）"
+  },
+  {
+    "id": 173,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_173>",
+    "source": "sources/173-prd-pricing-packaging-bowtie.svg",
+    "title": "SaaS / AI 混合定价包装架构 × 收入领结模型（Seat+Token × Bowtie）"
+  },
+  {
+    "id": 174,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_174>",
+    "source": "sources/174-fin-pnl-sankey-margin-bridge.svg",
+    "title": "高管损益表（P&L）桑基流与毛利敏感度拆解（Rule of 40）"
+  },
+  {
+    "id": 175,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_175>",
+    "source": "sources/175-strat-three-horizons-portfolio.svg",
+    "title": "麦肯锡三地平线（H1 / H2 / H3 × 70-20-10）资本与研发组合分配图"
+  },
+  {
+    "id": 176,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_176>",
+    "source": "sources/176-gov-cpm-critical-path-risk-matrix.svg",
+    "title": "重大项目关键路径网络（CPM/PERT）× 5×5 高管风险热力阵"
+  },
+  {
+    "id": 177,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_177>",
+    "source": "sources/177-nano-bento-executive-cheat-sheet.svg",
+    "title": "Bento Grid 高管一页速查看板（Executive Bento Cheat Sheet）"
+  },
+  {
+    "id": 178,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_178>",
+    "source": "sources/178-nano-isometric-exploded-teardown.svg",
+    "title": "等距 3D 爆炸系统解剖图（Isometric Exploded-View System Teardown）"
+  },
+  {
+    "id": 179,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_179>",
+    "source": "sources/179-nano-periodic-table-taxonomy.svg",
+    "title": "元素周期表式能力分类图谱（Periodic Table Knowledge Matrix）"
+  },
+  {
+    "id": 180,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_180>",
+    "source": "sources/180-nano-iceberg-hidden-depth.svg",
+    "title": "冰山模型：显性症状 vs 隐性根因分层剖析图（Iceberg Surface-vs-Depth Atlas）"
+  },
+  {
+    "id": 181,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_181>",
+    "source": "sources/181-nano-economist-editorial-poster.svg",
+    "title": "Economist / FT 社论级数据海报（Editorial Data Journalism Poster）"
+  },
+  {
+    "id": 182,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_182>",
+    "source": "sources/182-nano-sketchnote-storyboard-explainer.svg",
+    "title": "六格漫画分镜 / 视觉笔记叙事板（Sketchnote Comic Storyboard Explainer）"
+  },
+  {
+    "id": 183,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_183>",
+    "source": "sources/183-biz-cap-table-dilution-waterfall.svg",
+    "title": "股权架构与 Cap Table 融资稀释瀑布图（Founder / ESOP / Seed → B）"
+  },
+  {
+    "id": 184,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_184>",
+    "source": "sources/184-biz-runway-burn-multiple-dashboard.svg",
+    "title": "融资路线图 × 现金流跑道与 Burn Multiple 仪表盘"
+  },
+  {
+    "id": 185,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_185>",
+    "source": "sources/185-biz-global-compliance-governance.svg",
+    "title": "跨境出海合规与企业治理架构图（主体隔离 × 数据驻留 × 董事会）"
+  },
+  {
+    "id": 186,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_186>",
+    "source": "sources/186-sales-b2b-meddpicc-power-map.svg",
+    "title": "B2B 大客户采购决策链与权力地图（MEDDPICC 标杆大单作战）"
+  },
+  {
+    "id": 187,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_187>",
+    "source": "sources/187-sales-pipeline-cs-health-loop.svg",
+    "title": "企业级销售管道漏斗 × 营收预测与客户健康度闭环"
+  },
+  {
+    "id": 188,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_188>",
+    "source": "sources/188-ops-supply-chain-fulfillment-net.svg",
+    "title": "端到端供应链与多仓履约协同网络（安全库存 × 断链备援）"
+  },
+  {
+    "id": 189,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_189>",
+    "source": "sources/189-hr-9box-talent-review-matrix.svg",
+    "title": "人才盘点九宫格（9-Box 绩效 × 潜力）与差异化保留策略"
+  },
+  {
+    "id": 190,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_190>",
+    "source": "sources/190-hr-career-ladder-ic-m-matrix.svg",
+    "title": "技术/产品职级胜任力阶梯与晋升答辩证据矩阵（IC vs M）"
+  },
+  {
+    "id": 191,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_191>",
+    "source": "sources/191-mgmt-exec-alignment-canvas.svg",
+    "title": "高管向上管理与跨部门对齐作战板（1 页汇报模板）"
+  },
+  {
+    "id": 192,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_192>",
+    "source": "sources/192-lens-pace-layering-shear.svg",
+    "title": "Pace Layering 变化速率分层图与剪切撕裂线（Shear Lines）"
+  },
+  {
+    "id": 193,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_193>",
+    "source": "sources/193-lens-core-invariant-sheddable.svg",
+    "title": "20% 核心不变式 × 80% 可剥离外围保命图"
+  },
+  {
+    "id": 194,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_194>",
+    "source": "sources/194-lens-conway-org-code-mismatch.svg",
+    "title": "康威定律逆向映射：组织边界 × 系统耦合错配矩阵"
+  },
+  {
+    "id": 195,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_195>",
+    "source": "sources/195-lens-strangler-fig-18m-migration.svg",
+    "title": "绞杀者模式（Strangler Fig）18 个月新旧双轨切流迁移桥"
+  },
+  {
+    "id": 196,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_196>",
+    "source": "sources/196-lens-redteam-attack-tree.svg",
+    "title": "红队攻击树（Attack Tree · AND/OR 门控与最短打穿路径）"
+  },
+  {
+    "id": 197,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_197>",
+    "source": "sources/197-lens-four-flow-misalignment.svg",
+    "title": "四流错位诊断图（信息流 × 资金流 × 货物流 × 审批流）"
+  },
+  {
+    "id": 198,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_198>",
+    "source": "sources/198-lens-four-timescale-zoom.svg",
+    "title": "四时间尺度同题视图（10ms / 1 天 / 1 季 / 3 年）"
+  },
+  {
+    "id": 199,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_199>",
+    "source": "sources/199-lens-five-role-fear-value-matrix.svg",
+    "title": "五角色立场 × 最大恐惧 × 核心诉求对照矩阵"
+  },
+  {
+    "id": 200,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_200>",
+    "source": "sources/200-lens-four-power-misalignment.svg",
+    "title": "组织四权错位图（背 KPI / 出钱 / 干活 / 否决权）"
+  },
+  {
+    "id": 201,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_201>",
+    "source": "sources/201-lens-incentive-misalignment-triangle.svg",
+    "title": "激励错配与道德风险三角图（成本 / 收益 / 事故分离）"
+  },
+  {
+    "id": 202,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_202>",
+    "source": "sources/202-lens-game-theory-payoff-counter.svg",
+    "title": "竞争博弈支付矩阵 × 二阶反制树（Nash 均衡推演）"
+  },
+  {
+    "id": 203,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_203>",
+    "source": "sources/203-lens-focus-vs-explicit-nongoals.svg",
+    "title": "战略取舍与“明确不做”清单图（Focus vs Non-Goals）"
+  },
+  {
+    "id": 204,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_204>",
+    "source": "sources/204-lens-goal-guardrail-killswitch.svg",
+    "title": "目标-护栏-止损熔断决策树（Kill-Switch Tree）"
+  },
+  {
+    "id": 205,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_205>",
+    "source": "sources/205-lens-premortem-failure-tree.svg",
+    "title": "Pre-Mortem 事前验尸法：假设 1 年后惨败倒推 5 大死因"
+  },
+  {
+    "id": 206,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_206>",
+    "source": "sources/206-paper-method-overview.svg",
+    "title": "论文高频 · Method Overview 方法总览图（张量维度 × 残差 × Loss）"
+  },
+  {
+    "id": 207,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_207>",
+    "source": "sources/207-paper-pareto-frontier.svg",
+    "title": "论文高频 · Pareto 前沿权衡图（Accuracy vs FLOPs）"
+  },
+  {
+    "id": 208,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_208>",
+    "source": "sources/208-paper-scaling-law-ablation.svg",
+    "title": "论文高频 · Scaling Law 对数曲线 + 消融实验双联图"
+  },
+  {
+    "id": 209,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_209>",
+    "source": "sources/209-paper-latency-breakdown.svg",
+    "title": "论文高频 · 系统延迟拆解堆叠柱图（Latency Breakdown）"
+  },
+  {
+    "id": 210,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_210>",
+    "source": "sources/210-paper-related-work-matrix.svg",
+    "title": "论文高频 · Related Work 特性对比矩阵（✓/△/✗）"
+  },
+  {
+    "id": 211,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_211>",
+    "source": "sources/211-paper-algorithm-dataflow.svg",
+    "title": "论文高频 · 算法伪代码 × 张量数据流双联图"
+  },
+  {
+    "id": 212,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_212>",
+    "source": "sources/212-paper-teaser-paradigm.svg",
+    "title": "论文中频 · Fig.1 Teaser 新旧范式对比图"
+  },
+  {
+    "id": 213,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_213>",
+    "source": "sources/213-paper-data-curation-funnel.svg",
+    "title": "论文中频 · 数据集清洗与去污染漏斗图"
+  },
+  {
+    "id": 214,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_214>",
+    "source": "sources/214-paper-error-taxonomy-tree.svg",
+    "title": "论文中频 · 错误归因分类树与分布剖析"
+  },
+  {
+    "id": 215,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_215>",
+    "source": "sources/215-paper-experimental-testbed.svg",
+    "title": "论文中频 · 系统实验 Testbed 物理拓扑图"
+  },
+  {
+    "id": 216,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_216>",
+    "source": "sources/216-paper-hyperparam-heatmap.svg",
+    "title": "论文中频 · 超参数敏感度热力阵"
+  },
+  {
+    "id": 217,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_217>",
+    "source": "sources/217-paper-theorem-dependency-dag.svg",
+    "title": "论文中频 · 定理与引理证明依赖 DAG"
+  },
+  {
+    "id": 218,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_218>",
+    "source": "sources/218-paper-radar-benchmark.svg",
+    "title": "论文全科 · 多维能力雷达图（7 Benchmarks 对比）"
+  },
+  {
+    "id": 219,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_219>",
+    "source": "sources/219-paper-embedding-manifold.svg",
+    "title": "论文全科 · Embedding 表征空间与边界对照图（UMAP）"
+  },
+  {
+    "id": 220,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_220>",
+    "source": "sources/220-paper-attention-attribution.svg",
+    "title": "论文全科 · Attention / Token 归因对齐热力图"
+  },
+  {
+    "id": 221,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_221>",
+    "source": "sources/221-paper-rlhf-curriculum-stages.svg",
+    "title": "论文全科 · 多阶段训练 / RLHF / GRPO 参数冻结路线图"
+  },
+  {
+    "id": 222,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_222>",
+    "source": "sources/222-paper-tail-latency-cdf.svg",
+    "title": "论文全科 · 系统尾延迟 CDF 曲线（P50 / P95 / P99）"
+  },
+  {
+    "id": 223,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_223>",
+    "source": "sources/223-paper-hardware-systolic-hbm.svg",
+    "title": "论文全科 · 芯片微架构与片上存储层次（Systolic × HBM）"
+  },
+  {
+    "id": 224,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_224>",
+    "source": "sources/224-paper-robotics-ppc-loop.svg",
+    "title": "论文全科 · 机器人感知-规划-控制闭环 × 坐标系链路"
+  },
+  {
+    "id": 225,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_225>",
+    "source": "sources/225-paper-survey-taxonomy-tree.svg",
+    "title": "论文全科 · Survey 综述领域分类学树（带引用键 [n]）"
+  },
+  {
+    "id": 226,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_226>",
+    "source": "sources/226-paper-evolution-timeline.svg",
+    "title": "论文全科 · 技术范式演进分支时间轴（2017→2026）"
+  },
+  {
+    "id": 227,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_227>",
+    "source": "sources/227-paper-prisma-review-flow.svg",
+    "title": "论文全科 · PRISMA 2020 系统综述筛选流程图"
+  },
+  {
+    "id": 228,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_228>",
+    "source": "sources/228-paper-forest-plot-meta.svg",
+    "title": "论文全科 · 临床/因果森林图（Forest Plot · 95% CI）"
+  },
+  {
+    "id": 229,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_229>",
+    "source": "sources/229-paper-causal-inference-dag.svg",
+    "title": "论文全科 · 因果推断 DAG（Confounder / Collider / do(X)）"
+  },
+  {
+    "id": 230,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_230>",
+    "source": "sources/230-lab-anthropic-agent-patterns.svg",
+    "title": "Anthropic 暖沙风 · 五大 Agent 编排模式（Prompt Chaining → Evaluator）"
+  },
+  {
+    "id": 231,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_231>",
+    "source": "sources/231-lab-apple-bento-architecture.svg",
+    "title": "Apple Bento 范式 · 端云协同 AI 架构（12 列严苛网格）"
+  },
+  {
+    "id": 232,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_232>",
+    "source": "sources/232-lab-deepmind-world-model.svg",
+    "title": "Google DeepMind 范式 · 多模态世界模型与环境闭环"
+  },
+  {
+    "id": 233,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_233>",
+    "source": "sources/233-lab-openai-reasoning-pipeline.svg",
+    "title": "OpenAI 极简高对比范式 · Test-Time Compute 与 RL 推理环"
+  },
+  {
+    "id": 234,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_234>",
+    "source": "sources/234-lab-meta-pytorch-stack.svg",
+    "title": "Meta / PyTorch 工程范式 · 分布式训练软硬件边界栈"
+  }
+]

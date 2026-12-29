@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
+<rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
+<rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
+<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《Google SRE》无指责复盘改进行动闭环（Loop · 组织进化）</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Blameless Postmortem · 假设每个工程师都基于当时信息做了善意决策，只修复“让错误容易发生的系统”</text>
+<rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">一书四图 · SRE 4/4</text>
+<rect x="52" y="190" width="296" height="248" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="1.8"/>
+<text x="200.0" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#475569" text-anchor="middle">1. 事实时间线</text>
+<text x="200.0" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">精确到分钟还原触发/发现/止血</text>
+<text x="200.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">不掺杂主观推测与指责</text>
+<line x1="352" y1="314" x2="375" y2="314" stroke="#0B1554" stroke-width="2.2"/><polygon points="381,314 374,309.45 374,318.55" fill="#0B1554"/>
+<rect x="385" y="190" width="296" height="248" rx="12" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.8"/>
+<text x="533.0" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#2B5CE6" text-anchor="middle">2. 5 Whys 根因</text>
+<text x="533.0" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">连追五层直达系统/流程缺陷</text>
+<text x="533.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">而非停留在“某人手抖删错”</text>
+<line x1="685" y1="314" x2="708" y2="314" stroke="#0B1554" stroke-width="2.2"/><polygon points="714,314 707,309.45 707,318.55" fill="#0B1554"/>
+<rect x="718" y="190" width="296" height="248" rx="12" fill="#FEF7EB" stroke="#B87314" stroke-width="1.8"/>
+<text x="866.0" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#B87314" text-anchor="middle">3. 行动项分级</text>
+<text x="866.0" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">P0 防呆自动化（CI/熔断/校验）</text>
+<text x="866.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">挂 Owner 与明确 DDL</text>
+<line x1="1018" y1="314" x2="1041" y2="314" stroke="#0B1554" stroke-width="2.2"/><polygon points="1047,314 1040,309.45 1040,318.55" fill="#0B1554"/>
+<rect x="1051" y="190" width="296" height="248" rx="12" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.8"/>
+<text x="1199.0" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#0F8A6C" text-anchor="middle">4. 验证与共享</text>
+<text x="1199.0" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">混沌演练验证不再复发</text>
+<text x="1199.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">全组织公开库沉淀案例</text>
+<polyline points="1200,438 1200,520 200,520 200,438" fill="none" stroke="#0F8A6C" stroke-width="2.4" stroke-dasharray="7,4"/>
+<line x1="200" y1="452" x2="200" y2="444" stroke="#0F8A6C" stroke-width="2.4"/><polygon points="200,438 195.45,445 204.55,445" fill="#0F8A6C"/>
+<rect x="520" y="502" width="360" height="34" rx="17" fill="#0F8A6C"/>
+<text x="700" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">↺ 每次故障都转化为更强的系统免疫力</text>
+<rect x="52" y="576" width="632" height="106" rx="10" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.4"/>
+<text x="80" y="610" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">✗ 有害问责式结论（禁止）</text>
+<text x="80" y="644" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">“因值班同学不够仔细执行了错误命令，罚款并提醒下次小心。”</text>
+<rect x="716" y="576" width="632" height="106" rx="10" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
+<text x="744" y="610" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C">✓ 无指责系统结论（倡导）</text>
+<text x="744" y="644" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">“CLI 缺乏生产环境二次确认护栏，已新增 Dry-Run 与权限隔离。”</text>
+<rect x="52" y="706" width="1296" height="58" rx="10" fill="#F4F5F7"/>
+<text x="700" y="741" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#4B5563" text-anchor="middle">《Google SRE》四图完结：#144 黄金信号+SLI/SLO/SLA（骨架） → #145 ICS 指挥流（流） → #146 无指责复盘（闭环） → #114 错误预算（权衡）</text>
+</svg>

@@ -11,19 +11,19 @@
 
   <!-- Swimlanes: clean neutral cards with 6px left accent bars -->
   <rect x="40" y="92" width="1240" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.4"/>
-  <rect x="40" y="92" width="6" height="126" rx="3" fill="#2B5CE6"/>
+  <rect x="40" y="92" width="3" height="126" rx="1.5" fill="#2B5CE6"/>
   <text x="112" y="160" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">B2C Users</text>
 
   <rect x="40" y="232" width="1240" height="140" rx="8" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
-  <rect x="40" y="232" width="6" height="140" rx="3" fill="#0F8A6C"/>
+  <rect x="40" y="232" width="3" height="140" rx="1.5" fill="#0F8A6C"/>
   <text x="112" y="307" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Transaction Gateway</text>
 
   <rect x="40" y="386" width="1240" height="150" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.4"/>
-  <rect x="40" y="386" width="6" height="150" rx="3" fill="#B87314"/>
+  <rect x="40" y="386" width="3" height="150" rx="1.5" fill="#B87314"/>
   <text x="112" y="466" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Orders / Payments</text>
 
   <rect x="40" y="550" width="1240" height="136" rx="8" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
-  <rect x="40" y="550" width="6" height="136" rx="3" fill="#6D4DC4"/>
+  <rect x="40" y="550" width="3" height="136" rx="1.5" fill="#6D4DC4"/>
   <text x="112" y="623" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Fulfillment / Risk</text>
 
   <line x1="176" y1="92" x2="176" y2="686" stroke="#DFE3EA" stroke-width="1.2"/>

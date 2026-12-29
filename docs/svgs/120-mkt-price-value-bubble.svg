@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
 <rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
-<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Price-Value Positioning Bubble Chart (Fair-Value Line)</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">X = Annual TCO · Y = Capability Score · Bubble = Annual Revenue</text>
-<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Market Report Flagship · 5/10</text>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="108" x2="1384" y2="108" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="72" width="1368" height="36" fill="#FFFFFF"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Price-Value Positioning Bubble Chart (Fair-Value Line)</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">X = Annual TCO · Y = Capability Score · Bubble = Annual Revenue</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Market Report Flagship · 5/10</text>
 <polygon points="112,148 972,148 112,668" fill="#ECF7F4"/>
 <polygon points="972,148 972,668 112,668" fill="#FDF2F0"/>
 <rect x="112" y="148" width="860" height="520" fill="none" stroke="#C4CBD7" stroke-width="1.5"/>
@@ -30,19 +31,19 @@
 <text x="46" y="408.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle" transform="rotate(-90 46 408.0)">Capability &amp; Customer Value (Low → High)</text>
 <text x="542.0" y="694" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Annual TCO (Low → High)</text>
 <rect x="1004" y="160" width="344" height="148" rx="12" fill="#FAFAF9" stroke="#B8C8FA" stroke-width="1.5"/>
-<rect x="1004" y="160" width="5" height="148" rx="2.5" fill="#2B5CE6"/>
+<rect x="1004" y="160" width="3" height="148" rx="1.5" fill="#2B5CE6"/>
 <text x="1026" y="196" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6">Positioning: Value Attack</text>
 <text x="1026" y="228" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Well Above Fair Value Line; Legacy</text>
 <text x="1026" y="252" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563"> 45% TCO delivers 90%</text>
 <text x="1026" y="276" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563"> Core Enterprise Capabilities + Native AI.</text>
 <rect x="1004" y="328" width="344" height="148" rx="12" fill="#FAFAF9" stroke="#F2B6AD" stroke-width="1.5"/>
-<rect x="1004" y="328" width="5" height="148" rx="2.5" fill="#D9533F"/>
+<rect x="1004" y="328" width="3" height="148" rx="1.5" fill="#D9533F"/>
 <text x="1026" y="364" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">Target to Harvest: Incumbent B</text>
 <text x="1026" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Incumbent B in Bottom-Right Risk Zone (High Price, Slow</text>
 <text x="1026" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">slow iteration), our highest swap win rate (</text>
 <text x="1026" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">38%) target.</text>
 <rect x="1004" y="496" width="344" height="148" rx="12" fill="#FAFAF9" stroke="#9AD6C5" stroke-width="1.5"/>
-<rect x="1004" y="496" width="5" height="148" rx="2.5" fill="#0F8A6C"/>
+<rect x="1004" y="496" width="3" height="148" rx="1.5" fill="#0F8A6C"/>
 <text x="1026" y="532" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C">Defend Low-Cost Tool C</text>
 <text x="1026" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Avoid pure price wars via compliance &amp; A</text>
 <text x="1026" y="588" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Open PI &amp; Workflow Lock-in Widens Gap</text>

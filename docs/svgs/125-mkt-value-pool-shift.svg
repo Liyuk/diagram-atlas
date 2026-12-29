@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
 <rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
-<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Value Chain Profit Pool Shift (2023 → 2027E)</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">McKinsey Classic · Ribbon Flow of Profit Pools Shifting from Generic SW/HW to Vertical AI &amp; Data</text>
-<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Market Report Flagship · 10/10</text>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="108" x2="1384" y2="108" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="72" width="1368" height="36" fill="#FFFFFF"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Value Chain Profit Pool Shift (2023 → 2027E)</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">McKinsey Classic · Ribbon Flow of Profit Pools Shifting from Generic SW/HW to Vertical AI &amp; Data</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Market Report Flagship · 10/10</text>
 <text x="325.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">2023 Profit Pool ($180B)</text>
 <text x="845.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">2027E Profit Pool ($420B)</text>
 <path d="M 430 186 C 585.0 186, 585.0 186, 740 186 L 740 345.12 C 585.0 345.12, 585.0 232.8, 430 232.8 Z" fill="#CBD7FD"/>
@@ -38,17 +39,17 @@
 <text x="845.0" y="607.52" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">22%</text>
 <text x="966" y="607.52" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#D9533F">-10pp</text>
 <rect x="1032" y="186" width="316" height="140" rx="12" fill="#FAFAF9" stroke="#B8C8FA" stroke-width="1.5"/>
-<rect x="1032" y="186" width="5" height="140" rx="2.5" fill="#2B5CE6"/>
+<rect x="1032" y="186" width="3" height="140" rx="1.5" fill="#2B5CE6"/>
 <text x="1052" y="222" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">Top Winner: Vertical AI +24pp</text>
 <text x="1052" y="254" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Profit shifts from 'feature UI' to '</text>
 <text x="1052" y="278" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Direct Business Outcome" Autonomous Agent.</text>
 <rect x="1032" y="346" width="316" height="140" rx="12" fill="#FAFAF9" stroke="#9AD6C5" stroke-width="1.5"/>
-<rect x="1032" y="346" width="5" height="140" rx="2.5" fill="#0F8A6C"/>
+<rect x="1032" y="346" width="3" height="140" rx="1.5" fill="#0F8A6C"/>
 <text x="1052" y="382" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C">Solid Moat: Data Layer +6pp</text>
 <text x="1052" y="414" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Private Industry KB, Context Graph &amp; Eval</text>
 <text x="1052" y="438" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">eval flywheel becomes hardest asset to replace.</text>
 <rect x="1032" y="506" width="316" height="140" rx="12" fill="#FAFAF9" stroke="#F2B6AD" stroke-width="1.5"/>
-<rect x="1032" y="506" width="5" height="140" rx="2.5" fill="#D9533F"/>
+<rect x="1032" y="506" width="3" height="140" rx="1.5" fill="#D9533F"/>
 <text x="1052" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">Under Pressure: Horizontal SaaS -20pp</text>
 <text x="1052" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Per-Seat Pricing Hit by AI</text>
 <text x="1052" y="598" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">impact; must pivot to outcome/usage pricing.</text>

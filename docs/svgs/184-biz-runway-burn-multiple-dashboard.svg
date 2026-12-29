@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
 <rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
-<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Fundraising Roadmap × Runway &amp; Burn Multiple</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Financial Runway: 18–24m Safe Cash · Milestone Valuation · 4 Capital Tiers</text>
-<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">FOUNDER · #184</text>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="106" x2="1504" y2="106" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="70" width="1488" height="36" fill="#FFFFFF"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Fundraising Roadmap × Runway &amp; Burn Multiple</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">Financial Runway: 18–24m Safe Cash · Milestone Valuation · 4 Capital Tiers</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">FOUNDER · #184</text>
 <rect x="48" y="132" width="1424" height="330" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
 <text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. Cash &amp; Financing Runway Timeline ($M)</text>
 <line x1="110" y1="404" x2="1400" y2="404" stroke="#4B5563" stroke-width="1.6"/>
@@ -28,39 +29,39 @@
 <text x="1222" y="202" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Cash Flow Positive</text>
 <text x="48" y="496" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. Burn Multiple Benchmarks (= Net Burn ÷ Net New ARR)</text>
 <rect x="48" y="514" width="326" height="136" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="48" y="514" width="5" height="136" rx="2.5" fill="#0F8A6C"/>
+<rect x="48" y="514" width="3" height="136" rx="1.5" fill="#0F8A6C"/>
 <text x="62" y="538" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">&lt; 1.0× · Amazing</text>
 <text x="62" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Elite Capital Efficiency · Investor Magnet</text>
 <text x="62" y="577" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">e.g. PLG flywheel, strong WOM</text>
 <rect x="414" y="514" width="326" height="136" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="414" y="514" width="5" height="136" rx="2.5" fill="#2B5CE6"/>
+<rect x="414" y="514" width="3" height="136" rx="1.5" fill="#2B5CE6"/>
 <text x="428" y="538" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1.0–1.5× · Great</text>
 <text x="428" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Healthy Expansion · Sustainable</text>
 <text x="428" y="577" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">e.g. GTM model proven</text>
 <rect x="780" y="514" width="326" height="136" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="780" y="514" width="5" height="136" rx="2.5" fill="#B87314"/>
+<rect x="780" y="514" width="3" height="136" rx="1.5" fill="#B87314"/>
 <text x="794" y="538" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1.5–2.0× · Good</text>
 <text x="794" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">OK in Early Heavy R&amp;D</text>
 <text x="794" y="577" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Watch Sales Productivity</text>
 <rect x="1146" y="514" width="326" height="136" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
-<rect x="1146" y="514" width="5" height="136" rx="2.5" fill="#D9533F"/>
+<rect x="1146" y="514" width="3" height="136" rx="1.5" fill="#D9533F"/>
 <text x="1160" y="538" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">&gt; 2.0× · Suspect</text>
 <text x="1160" y="558" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Cash Burn for Low ROI · Cut Now</text>
 <text x="1160" y="577" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Freeze Non-Core HC &amp; Spend</text>
 <rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="48" y="690" width="4" height="74" rx="2" fill="#B87314"/>
+<rect x="48" y="690" width="3" height="74" rx="1.5" fill="#B87314"/>
 <text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Safe Runway Financing Line</text>
 <text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Raise at 12mo Runway</text>
 <rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="409" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<rect x="409" y="690" width="3" height="74" rx="1.5" fill="#2B5CE6"/>
 <text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Target Cash Runway</text>
 <text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">18–24 Mos</text>
 <rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="770" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<rect x="770" y="690" width="3" height="74" rx="1.5" fill="#0F8A6C"/>
 <text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Current Burn Multiple</text>
 <text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">1.3× (Great)</text>
 <rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="1132" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<rect x="1132" y="690" width="3" height="74" rx="1.5" fill="#D9533F"/>
 <text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Core Discipline</text>
 <text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Cash &gt; Valuation</text>
 </svg>

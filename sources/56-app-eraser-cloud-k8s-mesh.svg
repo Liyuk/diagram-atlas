@@ -151,27 +151,27 @@
 <rect x="52" y="614" width="158" height="22" rx="11.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
 <text x="131.0" y="628.2" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="9.5" font-weight="700" fill="#475569">OBSERVABILITY PIPELINE</text>
 <rect x="60" y="656" width="208" height="82" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="60" y="656" width="5" height="82" rx="2" fill="#334155" stroke="none"/>
+<rect x="60" y="656" width="3" height="82" rx="1.5" fill="#334155" stroke="none"/>
 <text x="76" y="684.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">OTel Collector</text>
 <text x="76" y="704.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">DaemonSet + Gateway</text>
 <text x="76" y="719.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Tail-based sampling 10%</text>
 <rect x="332" y="656" width="198" height="82" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="332" y="656" width="5" height="82" rx="2" fill="#B87314" stroke="none"/>
+<rect x="332" y="656" width="3" height="82" rx="1.5" fill="#B87314" stroke="none"/>
 <text x="348" y="684.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Prometheus</text>
 <text x="348" y="704.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Red/Gold metrics</text>
 <text x="348" y="719.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">SLI burn-rate rules</text>
 <rect x="586" y="656" width="198" height="82" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="586" y="656" width="5" height="82" rx="2" fill="#2B5CE6" stroke="none"/>
+<rect x="586" y="656" width="3" height="82" rx="1.5" fill="#2B5CE6" stroke="none"/>
 <text x="602" y="684.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Tempo (Traces)</text>
 <text x="602" y="704.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Distributed spans</text>
 <text x="602" y="719.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Cross-mesh waterfall</text>
 <rect x="840" y="656" width="198" height="82" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="840" y="656" width="5" height="82" rx="2" fill="#0F8A6C" stroke="none"/>
+<rect x="840" y="656" width="3" height="82" rx="1.5" fill="#0F8A6C" stroke="none"/>
 <text x="856" y="684.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Loki (Logs)</text>
 <text x="856" y="704.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Structured JSON logs</text>
 <text x="856" y="719.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">TraceID correlation</text>
 <rect x="1106" y="656" width="234" height="82" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="1106" y="656" width="5" height="82" rx="2" fill="#0F172A" stroke="none"/>
+<rect x="1106" y="656" width="3" height="82" rx="1.5" fill="#0F172A" stroke="none"/>
 <text x="1122" y="684.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Grafana Unified UI</text>
 <text x="1122" y="704.9" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">Golden signals · P99 SLA</text>
 <text x="1122" y="719.1" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10.5" fill="#4B5563">PagerDuty alert routing</text>

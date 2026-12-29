@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
 <rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
-<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Competitive Strategy: Porter's 5 Forces + Value Chain</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Michael Porter Strategy · Left: Industry profit pool; Right: Cost &amp; moat</text>
-<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Book Distillation · 5/6</text>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="108" x2="1384" y2="108" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="72" width="1368" height="36" fill="#FFFFFF"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Competitive Strategy: Porter's 5 Forces + Value Chain</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">Michael Porter Strategy · Left: Industry profit pool; Right: Cost &amp; moat</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Book Distillation · 5/6</text>
 <rect x="52" y="132" width="626" height="584" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
 <text x="365" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. Porter's Five Forces</text>
 <rect x="258.0" y="199.0" width="214" height="102" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1.6"/>
@@ -39,16 +40,16 @@
 <rect x="704" y="132" width="644" height="584" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
 <text x="1026" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. Value Chain (Support + Primary → Margin)</text>
 <rect x="734" y="210" width="500" height="46" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
-<rect x="734" y="210" width="5" height="46" rx="2.5" fill="#475569"/>
+<rect x="734" y="210" width="3" height="46" rx="1.5" fill="#475569"/>
 <text x="756" y="238" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Corp Infra (Strategy / Legal / Finance / Gov)</text>
 <rect x="734" y="268" width="500" height="46" rx="7" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.4"/>
-<rect x="734" y="268" width="5" height="46" rx="2.5" fill="#6D4DC4"/>
+<rect x="734" y="268" width="3" height="46" rx="1.5" fill="#6D4DC4"/>
 <text x="756" y="296" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">HR (Key Hiring / Incentives / Org)</text>
 <rect x="734" y="326" width="500" height="46" rx="7" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
-<rect x="734" y="326" width="5" height="46" rx="2.5" fill="#2B5CE6"/>
+<rect x="734" y="326" width="3" height="46" rx="1.5" fill="#2B5CE6"/>
 <text x="756" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">R&amp;D Investment (Core Algo / Platform / IP Moat)</text>
 <rect x="734" y="384" width="500" height="46" rx="7" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.4"/>
-<rect x="734" y="384" width="5" height="46" rx="2.5" fill="#B87314"/>
+<rect x="734" y="384" width="3" height="46" rx="1.5" fill="#B87314"/>
 <text x="756" y="412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Procurement &amp; Ecosystem (GPU Pricing / Multi-Model Routing / Supply Chain)</text>
 <rect x="734" y="464" width="92" height="186" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.6"/>
 <text x="780.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#0F8A6C" text-anchor="middle">Inbound Logistics</text>

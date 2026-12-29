@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
 <rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
-<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Uber DOMA · Domain-Oriented Microservices Architecture</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Converge Microservices into 5 One-Way Layers + Gateway + Extensions</text>
-<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Bay Area Large-Scale Microservices</text>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="108" x2="1384" y2="108" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="72" width="1368" height="36" fill="#FFFFFF"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Uber DOMA · Domain-Oriented Microservices Architecture</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">Converge Microservices into 5 One-Way Layers + Gateway + Extensions</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Bay Area Large-Scale Microservices</text>
 <rect x="52" y="134" width="218" height="84" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
-<rect x="52" y="134" width="6" height="84" rx="3" fill="#475569"/>
+<rect x="52" y="134" width="3" height="84" rx="1.5" fill="#475569"/>
 <text x="72" y="170.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#475569">L5 · Edge Layer</text>
 <text x="72" y="191.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Edge Access Layer</text>
 <rect x="286" y="134" width="1062" height="84" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
@@ -25,7 +26,7 @@
 <line x1="817" y1="218" x2="817" y2="233" stroke="#6B7280" stroke-width="1.5"/><polygon points="817,238 813.1,232 820.9,232" fill="#6B7280"/>
 <line x1="1170" y1="218" x2="1170" y2="233" stroke="#6B7280" stroke-width="1.5"/><polygon points="1170,238 1166.1,232 1173.9,232" fill="#6B7280"/>
 <rect x="52" y="238" width="218" height="100" rx="10" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.5"/>
-<rect x="52" y="238" width="6" height="100" rx="3" fill="#2B5CE6"/>
+<rect x="52" y="238" width="3" height="100" rx="1.5" fill="#2B5CE6"/>
 <text x="72" y="282.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">L4 · Presentation Layer</text>
 <text x="72" y="303.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Edge Aggregation Layer</text>
 <rect x="286" y="238" width="1062" height="100" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
@@ -42,7 +43,7 @@
 <line x1="817" y1="338" x2="817" y2="353" stroke="#6B7280" stroke-width="1.5"/><polygon points="817,358 813.1,352 820.9,352" fill="#6B7280"/>
 <line x1="1170" y1="338" x2="1170" y2="353" stroke="#6B7280" stroke-width="1.5"/><polygon points="1170,358 1166.1,352 1173.9,352" fill="#6B7280"/>
 <rect x="52" y="358" width="218" height="118" rx="10" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.5"/>
-<rect x="52" y="358" width="6" height="118" rx="3" fill="#6D4DC4"/>
+<rect x="52" y="358" width="3" height="118" rx="1.5" fill="#6D4DC4"/>
 <text x="72" y="411.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#6D4DC4">L3 · Product Domains</text>
 <text x="72" y="432.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Product Orchestration</text>
 <rect x="286" y="358" width="1062" height="118" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
@@ -74,7 +75,7 @@
 <line x1="817" y1="476" x2="817" y2="491" stroke="#6B7280" stroke-width="1.5"/><polygon points="817,496 813.1,490 820.9,490" fill="#6B7280"/>
 <line x1="1170" y1="476" x2="1170" y2="491" stroke="#6B7280" stroke-width="1.5"/><polygon points="1170,496 1166.1,490 1173.9,490" fill="#6B7280"/>
 <rect x="52" y="496" width="218" height="130" rx="10" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.5"/>
-<rect x="52" y="496" width="6" height="130" rx="3" fill="#0F8A6C"/>
+<rect x="52" y="496" width="3" height="130" rx="1.5" fill="#0F8A6C"/>
 <text x="72" y="555.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C">L2 · Business Core Domains</text>
 <text x="72" y="576.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Core Business Domains</text>
 <rect x="286" y="496" width="1062" height="130" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
@@ -106,7 +107,7 @@
 <line x1="817" y1="626" x2="817" y2="641" stroke="#6B7280" stroke-width="1.5"/><polygon points="817,646 813.1,640 820.9,640" fill="#6B7280"/>
 <line x1="1170" y1="626" x2="1170" y2="641" stroke="#6B7280" stroke-width="1.5"/><polygon points="1170,646 1166.1,640 1173.9,640" fill="#6B7280"/>
 <rect x="52" y="646" width="218" height="94" rx="10" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.5"/>
-<rect x="52" y="646" width="6" height="94" rx="3" fill="#B87314"/>
+<rect x="52" y="646" width="3" height="94" rx="1.5" fill="#B87314"/>
 <text x="72" y="687.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#B87314">L1 · Infrastructure Layer</text>
 <text x="72" y="708.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Infrastructure Layer</text>
 <rect x="286" y="646" width="1062" height="94" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>

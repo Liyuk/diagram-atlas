@@ -59,3 +59,31 @@ LAB_TOKENS = {
     "openai":    {"bg": "#FFFFFF", "card": "#F9FAFB", "border": "#E5E7EB", "ink": "#111827", "muted": "#6B7280", "accent": "#10A37F", "tint": "#E7F6F2"},
     "meta":      {"bg": "#F6F8FC", "card": "#FFFFFF", "border": "#CBD5E1", "ink": "#0F172A", "muted": "#475569", "blue": "#0866FF", "orange": "#EE4C2C", "tint": "#EBF2FF"},
 }
+
+# Distilled Sketch Craft Tokens (safe pure-vector mode for Feishu/Lark + optional local fills)
+SKETCH_TOKENS = {
+    "paper": "#FCFBF7",
+    "paper_border": "#DFD8C8",
+    "offset_shadow": "#E4DEC9",
+    "highlighter": "#FFE66D",
+    "ink": "#2B2D42",
+    "muted": "#5C6378",
+    "feishu_safe": ["warm_paper_rect", "offset_shadow_rect", "highlighter_swipe_rect", "double_offset_outline"],
+    "local_enhanced": ["dotgrid_pattern", "hachure_diagonal_fill", "wobble_filter"],
+}
+
+# Distilled Editorial Craft Tokens (Economist / FT inspired, 100% Feishu/Lark safe)
+EDITORIAL_TOKENS = {
+    "canvas": "#FFFFFF",
+    "paper": "#FBF7EE",
+    "top_rule": "#DC2626",       # 8px top editorial bar
+    "top_rule_height": 8,
+    "badge_bg": "#DC2626",       # solid category badge (e.g. DATA BRIEFING)
+    "badge_ink": "#FFFFFF",
+    "headline_rule": "#0F172A",  # 2px ink rule under headline/subtitle
+    "headline_rule_width": 2,
+    "gridline": "#DFE3EA",       # horizontal hairlines only, no vertical box borders
+    "ink": "#0F172A",
+    "muted": "#4B5563",
+    "radius": 0,
+}

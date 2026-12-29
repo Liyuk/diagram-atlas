@@ -18,7 +18,7 @@
 <text x="1196.0" y="154" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Q4 · Later Lock-In</text>
 <text x="1196.0" y="175" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#E0E7FF" text-anchor="middle">Lock Gates · Next-Year Input</text>
 <rect x="56" y="204" width="200" height="78" rx="10" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
-<rect x="56" y="204" width="5" height="78" rx="2.5" fill="#2B5CE6"/>
+<rect x="56" y="204" width="3" height="78" rx="1.5" fill="#2B5CE6"/>
 <text x="158.0" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6" text-anchor="middle">Commerce H5</text>
 <text x="158.0" y="259" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">UX / Monitoring / QA</text>
 <rect x="272" y="204" width="252" height="78" rx="10" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
@@ -34,7 +34,7 @@
 <text x="1196.0" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Stable Target ≤3s / ≤5s</text>
 <text x="1196.0" y="259" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">Zero-P0 Annual Retro</text>
 <rect x="56" y="294" width="200" height="78" rx="10" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
-<rect x="56" y="294" width="5" height="78" rx="2.5" fill="#0F8A6C"/>
+<rect x="56" y="294" width="3" height="78" rx="1.5" fill="#0F8A6C"/>
 <text x="158.0" y="327" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C" text-anchor="middle">Site Self-Serve Dashboard</text>
 <text x="158.0" y="349" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">M1 → M2 → M3</text>
 <rect x="272" y="294" width="252" height="78" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
@@ -50,7 +50,7 @@
 <text x="1196.0" y="327" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Scaled Ops Inspection</text>
 <text x="1196.0" y="349" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">Member Promo Synergy Eval</text>
 <rect x="56" y="384" width="200" height="78" rx="10" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.4"/>
-<rect x="56" y="384" width="5" height="78" rx="2.5" fill="#B87314"/>
+<rect x="56" y="384" width="3" height="78" rx="1.5" fill="#B87314"/>
 <text x="158.0" y="417" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#B87314" text-anchor="middle">Private Channel</text>
 <text x="158.0" y="439" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Probing &amp; Hot Reload</text>
 <rect x="272" y="384" width="252" height="78" rx="10" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.2"/>
@@ -66,7 +66,7 @@
 <text x="1196.0" y="417" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Regular Chaos Drills</text>
 <text x="1196.0" y="439" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">Recovery Time ≤ 60min</text>
 <rect x="56" y="474" width="200" height="78" rx="10" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.4"/>
-<rect x="56" y="474" width="5" height="78" rx="2.5" fill="#6D4DC4"/>
+<rect x="56" y="474" width="3" height="78" rx="1.5" fill="#6D4DC4"/>
 <text x="158.0" y="507" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#6D4DC4" text-anchor="middle">Organic Growth</text>
 <text x="158.0" y="529" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Website / SEO Pilot</text>
 <rect x="272" y="474" width="252" height="78" rx="10" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
@@ -82,7 +82,7 @@
 <text x="1196.0" y="507" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Build Low-CAC Acquisition Templates</text>
 <text x="1196.0" y="529" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">Watch Split Signals</text>
 <rect x="56" y="564" width="200" height="78" rx="10" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
-<rect x="56" y="564" width="5" height="78" rx="2.5" fill="#0F8A6C"/>
+<rect x="56" y="564" width="3" height="78" rx="1.5" fill="#0F8A6C"/>
 <text x="158.0" y="597" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C" text-anchor="middle">Full-Stack Synergy</text>
 <text x="158.0" y="619" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">BFF / Automation / AI</text>
 <rect x="272" y="564" width="252" height="78" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>

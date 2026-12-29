@@ -144,18 +144,18 @@ def main():
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="description" content="DiagramAtlas: 146 curated S+A pure SVG diagrams, 24 Okabe-Ito academic paper figures, 5 Big-Tech lab visual paradigms, 10 live Design Systems, and a Zero-MCP Agent Skill."/>
+<meta name="description" content="DiagramAtlas: 146 curated S+A pure SVG diagrams, 24 Okabe-Ito academic paper figures, 5 Big-Tech lab visual paradigms, 6 live Design Systems, and a Zero-MCP Agent Skill."/>
 <meta property="og:type" content="website"/>
 <meta property="og:title" content="DiagramAtlas — 146 Pure SVG Diagrams & Zero-MCP Agent Skill"/>
-<meta property="og:description" content="Curated architecture, strategy, and Okabe-Ito academic paper SVG skeletons with 10 live Design Systems, 2x PNG export, and shareable links."/>
+<meta property="og:description" content="Curated architecture, strategy, and Okabe-Ito academic paper SVG skeletons with 6 live Design Systems, 2x PNG export, and shareable links."/>
 <link rel="canonical" href="https://liyuk.github.io/diagram-atlas/"/>
 <meta property="og:url" content="https://liyuk.github.io/diagram-atlas/"/>
 <meta property="og:image" content="https://liyuk.github.io/diagram-atlas/assets/hero-wallpaper.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="DiagramAtlas — 146 Pure SVG Diagrams & Zero-MCP Agent Skill"/>
-<meta name="twitter:description" content="Evergreen SVG decision diagrams, 10 live Design Systems, and 24 academic paper figures."/>
+<meta name="twitter:description" content="Evergreen SVG decision diagrams, 6 live Design Systems, and 24 academic paper figures."/>
 <meta name="twitter:image" content="https://liyuk.github.io/diagram-atlas/assets/hero-wallpaper.jpg"/>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"SoftwareApplication","name":"DiagramAtlas","applicationCategory":"DeveloperApplication","operatingSystem":"Any","url":"https://liyuk.github.io/diagram-atlas/","codeRepository":"https://github.com/liyuk/diagram-atlas","license":"https://opensource.org/licenses/MIT","description":"146 curated S+A pure SVG diagrams, 24 Okabe-Ito academic paper figures, 5 Big-Tech lab visual paradigms, 10 live Design Systems, and a Zero-MCP Agent Skill."}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"SoftwareApplication","name":"DiagramAtlas","applicationCategory":"DeveloperApplication","operatingSystem":"Any","url":"https://liyuk.github.io/diagram-atlas/","codeRepository":"https://github.com/liyuk/diagram-atlas","license":"https://opensource.org/licenses/MIT","description":"146 curated S+A pure SVG diagrams, 24 Okabe-Ito academic paper figures, 5 Big-Tech lab visual paradigms, 6 live Design Systems, and a Zero-MCP Agent Skill."}}</script>
 <link rel="icon" type="image/svg+xml" href="assets/logo-atlas.svg"/>
 <title>DiagramAtlas · 146 S+A Pure SVG Diagrams &amp; Zero-MCP Agent Skill</title>
 <style>
@@ -784,7 +784,7 @@ def main():
         <input class="glass-input" id="exp-q" type="search" data-i18n-ph="exp_ph" placeholder="搜索标题 / 编号 / 标签..." oninput="debouncedExplorer()"/>
         <select class="glass-sel" id="exp-dom" onchange="renderExplorer()"><option value="ALL" data-i18n="flt_dom">全部 Domain (5)</option><option>Strategy &amp; Finance</option><option>Product, Market &amp; Sales</option><option>Software &amp; Cloud Arch</option><option>AI, LLM &amp; Data</option><option>Org, Mgmt &amp; Career</option></select>
         <select class="glass-sel" id="exp-str" onchange="renderExplorer()"><option value="ALL" data-i18n="flt_str">全部 Structure (4)</option><option>hierarchy-topology</option><option>flow-sequence</option><option>loop-feedback</option><option>matrix-compare</option></select>
-        <select class="glass-sel" id="exp-sty" onchange="renderExplorer()"><option value="ALL" data-i18n="flt_sty">全部 Style (7)</option><option value="ds-executive">ds-executive (99)</option><option value="academic-paper">academic-paper (25)</option><option value="tool-native">tool-native · Mermaid / PlantUML (8)</option><option value="sketch-handdrawn">sketch-handdrawn · Sketch (5)</option><option value="editorial-journal">editorial-journal · Editorial (4)</option><option value="isometric-metaphor">isometric-metaphor (4)</option><option value="dark-cockpit">dark-cockpit (1)</option></select>
+        <select class="glass-sel" id="exp-sty" onchange="renderExplorer()"><option value="ALL" data-i18n="flt_sty">全部 Style (7)</option><option value="ds-executive">ds-executive (99)</option><option value="academic-paper">academic-paper (25)</option><option value="tool-native">tool-native · Engineering Tools (Eraser / D2 / Draw.io) (8)</option><option value="sketch-handdrawn">sketch-handdrawn · Sketch (5)</option><option value="editorial-journal">editorial-journal · Editorial (4)</option><option value="isometric-metaphor">isometric-metaphor (4)</option><option value="dark-cockpit">dark-cockpit (1)</option></select>
         <select class="glass-sel" id="exp-tier" onchange="renderExplorer()"><option value="ALL" data-i18n="flt_tier">全部 Tier</option><option value="S">S-Tier (99)</option><option value="A">A-Tier (47)</option></select>
       </div>
       <p style="font-size:13px;color:var(--muted);margin:0 0 16px"><span data-i18n="exp_cnt_pre">当前展示</span> <b id="exp-cnt">146</b> / <span data-i18n="exp_cnt_post">146 张纯 SVG 图谱</span></p>
@@ -1013,16 +1013,12 @@ let curModalId = 1;
 let curSource = '';
 let curTheme = 'default';
 const DS_THEMES = [
-  {{k:'default',   zh:'默认 · 商务蓝',    en:'Default (Slate)'}},
-  {{k:'anthropic', zh:'Anthropic 暖沙',  en:'Anthropic Sand'}},
-  {{k:'apple',     zh:'Apple Bento',     en:'Apple Bento'}},
-  {{k:'openai',    zh:'OpenAI 青绿',     en:'OpenAI Teal'}},
-  {{k:'deepmind',  zh:'DeepMind',        en:'DeepMind'}},
-  {{k:'meta',      zh:'Meta/PyTorch',    en:'Meta/PyTorch'}},
+  {{k:'default',   zh:'默认 · 商务蓝',         en:'Default (Slate)'}},
+  {{k:'anthropic', zh:'Anthropic 暖沙',       en:'Anthropic Sand'}},
+  {{k:'apple',     zh:'Apple Bento',          en:'Apple Bento'}},
   {{k:'academic',  zh:'Academic (Okabe-Ito)', en:'Academic (Okabe-Ito)'}},
-  {{k:'sketch',    zh:'Sketch 手绘',     en:'Sketch'}},
-  {{k:'editorial', zh:'Editorial 社论',  en:'Editorial'}},
-  {{k:'mermaid',   zh:'Mermaid 工程',    en:'Mermaid'}},
+  {{k:'editorial', zh:'Editorial 社论',       en:'Editorial'}},
+  {{k:'sketch',    zh:'Sketch 手绘',          en:'Sketch'}},
 ];
 let modalList = ITEMS.map(x => x.id);
 
@@ -1668,31 +1664,10 @@ const THEME_PALETTES = {{
     amber:'#B25000', amberTint:'#FFF3E6', purple:'#5E5CE6', purpleTint:'#EFEFFD',
     font:"-apple-system,'SF Pro Display','PingFang SC','Helvetica Neue',sans-serif", uniformRadius:14, strokeWidth:'1px',
   }},
-  openai: {{
-    card:'#FFFFFF', canvas:'#FAFAFA', surface:'#F3F4F6', border:'#D1D5DB', muted:'#6B7280', ink2:'#1F2937', ink:'#111827',
-    blue:'#10A37F', blueTint:'#E7F6F2', green:'#0E8A6B', greenTint:'#E7F6F2', red:'#374151', redTint:'#F3F4F6',
-    amber:'#4B5563', amberTint:'#F9FAFB', purple:'#10A37F', purpleTint:'#E7F6F2',
-  }},
-  deepmind: {{
-    card:'#FFFFFF', canvas:'#F8FAFF', surface:'#EEF4FF', border:'#BFDBFE', muted:'#475569', ink2:'#1E3A8A', ink:'#0B1940',
-    blue:'#1A73E8', blueTint:'#EFF6FF', green:'#0D9488', greenTint:'#ECFDF5', red:'#7B61FF', redTint:'#F3F0FF',
-    amber:'#1D4ED8', amberTint:'#EFF6FF', purple:'#7B61FF', purpleTint:'#F3F0FF',
-  }},
-  meta: {{
-    card:'#FFFFFF', canvas:'#F6F8FC', surface:'#ECF1F8', border:'#CBD5E1', muted:'#475569', ink2:'#1E3A5F', ink:'#0A1628',
-    blue:'#0866FF', blueTint:'#EBF2FF', green:'#0F766E', greenTint:'#F0FDFA', red:'#EE4C2C', redTint:'#FFF1EE',
-    amber:'#EE4C2C', amberTint:'#FFF1EE', purple:'#0866FF', purpleTint:'#EBF2FF',
-  }},
   academic: {{
     card:'#FFFFFF', canvas:'#FFFFFF', surface:'#F8FAFC', border:'#CBD5E1', muted:'#64748B', ink2:'#334155', ink:'#1E293B',
     blue:'#0072B2', blueTint:'#EFF6FF', green:'#009E73', greenTint:'#ECFDF5', red:'#D55E00', redTint:'#FFF7ED',
     amber:'#E69F00', amberTint:'#FEFCE8', purple:'#CC79A7', purpleTint:'#FDF2F8',
-  }},
-  sketch: {{
-    card:'#FFFDF8', canvas:'#FFFDF4', surface:'#FBF6E8', border:'#475569', muted:'#64748B', ink2:'#334155', ink:'#1F2937',
-    blue:'#2563EB', blueTint:'#DBEAFE', green:'#059669', greenTint:'#D1FAE5', red:'#DC2626', redTint:'#FEE2E2',
-    amber:'#D97706', amberTint:'#FEF3C7', purple:'#7C3AED', purpleTint:'#EDE9FE',
-    font:"'Chalkboard SE','Comic Neue','Marker Felt','PingFang SC',cursive,sans-serif", sketchStroke:true, sketchWobble:true,
   }},
   editorial: {{
     card:'#FDFBF5', canvas:'#FBF7EE', surface:'#F3EDE0', border:'#C7BFA9', muted:'#57534E', ink2:'#292524', ink:'#111827',
@@ -1700,11 +1675,11 @@ const THEME_PALETTES = {{
     amber:'#854D0E', amberTint:'#F8F2E4', purple:'#57534E', purpleTint:'#F2EFEA',
     font:"Georgia,'Songti SC','Noto Serif SC','Times New Roman',serif", sharpCorners:true, hairline:true,
   }},
-  mermaid: {{
-    card:'#FFFFFF', canvas:'#FFFFFF', surface:'#F8FAFC', border:'#CBD5E1', muted:'#334155', ink2:'#1E293B', ink:'#0F172A',
-    blue:'#9370DB', blueTint:'#ECECFF', green:'#2E7D32', greenTint:'#E8F5E9', red:'#C62828', redTint:'#FFEBEE',
-    amber:'#E65100', amberTint:'#FFF3E0', purple:'#7B1FA2', purpleTint:'#F3E5F5',
-    font:"'Trebuchet MS',Verdana,Arial,'PingFang SC',sans-serif", uniformRadius:5, strokeWidth:'1.3px',
+  sketch: {{
+    card:'#FFFDF8', canvas:'#FFFDF4', surface:'#FBF6E8', border:'#475569', muted:'#64748B', ink2:'#334155', ink:'#1F2937',
+    blue:'#2563EB', blueTint:'#DBEAFE', green:'#059669', greenTint:'#D1FAE5', red:'#DC2626', redTint:'#FEE2E2',
+    amber:'#D97706', amberTint:'#FEF3C7', purple:'#7C3AED', purpleTint:'#EDE9FE',
+    font:"'Chalkboard SE','Comic Neue','Marker Felt','PingFang SC',cursive,sans-serif", sketchStroke:true, sketchWobble:true,
   }},
 }};
 let curBlobUrl = null;
@@ -1827,17 +1802,9 @@ async function downloadCurrentSvg() {{
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }}
 
-function isMermaidSupported(x) {{
-  if (!x) return true;
-  if (x.style === 'isometric-metaphor' || x.style === 'academic-paper' || x.style === 'editorial-journal') return false;
-  if (/map|geospatial|flame|heatmap|sankey|marimekko|radar|bubble|waterfall|iceberg|periodic|bento|storyboard|funnel|matrix|quadrant|9box|panorama|roofline|cohort/i.test(x.source || '')) return false;
-  return true;
-}}
-
 function isThemeSupported(x, themeKey) {{
   if (!x) return true;
   if (x.style === 'dark-cockpit' && themeKey !== 'default') return false;
-  if (themeKey === 'mermaid' && !isMermaidSupported(x)) return false;
   return true;
 }}
 
@@ -1847,10 +1814,7 @@ function renderDsPicker() {{
     const dis = !isThemeSupported(cur, t.k);
     const lbl = curLang === 'zh' ? t.zh : t.en;
     if (dis) {{
-      const isDark = cur && cur.style === 'dark-cockpit' && t.k !== 'default';
-      const tip = isDark
-        ? (curLang === 'zh' ? '深色座舱图仅支持默认暗色主题' : 'Dark cockpit diagram keeps its native dark theme')
-        : (curLang === 'zh' ? '当前图型不适合 Mermaid 风格，已自动回退到默认风格' : 'Not suitable for Mermaid — falls back to Default');
+      const tip = curLang === 'zh' ? '深色座舱图仅支持默认暗色主题' : 'Dark cockpit diagram keeps its native dark theme';
       return `<button class="chip" disabled title="${{tip}}" style="padding:5px 10px;font-size:11px;opacity:0.42;cursor:not-allowed">${{lbl}}</button>`;
     }}
     return `<button class="chip ${{t.k===curTheme?'active':''}}" style="padding:5px 10px;font-size:11px" onclick="curTheme='${{t.k}}';renderDsPicker();applyLiveSvgTheme();updateAgentPrompt()">${{lbl}}</button>`;

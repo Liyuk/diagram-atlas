@@ -5,18 +5,19 @@
   <rect x="0" y="0" width="1800" height="1040" fill="#FAFAF9"/>
 
   <!-- Executive Header Banner (Deep Slate) -->
-  <rect x="30" y="24" width="1740" height="104" rx="12" fill="#0F172A"/>
-  <text x="64" y="66" font-size="26" font-weight="700" fill="#FFFFFF">Global Smart EV &amp; Mobility OS Cloud</text>
-  <text x="64" y="98" font-size="14" fill="#CBD5E1">Mute Background Noise; Highlight 3 P0 Battles for 10s Exec Clarity</text>
+  <rect x="30" y="24" width="1740" height="104" rx="12" fill="#FFFFFF"/>
+<line x1="30" y1="128" x2="1770" y2="128" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="64" y="66" font-size="26" font-weight="700" fill="#0F172A">Global Smart EV &amp; Mobility OS Cloud</text>
+  <text x="64" y="98" font-size="14" fill="#64748B">Mute Background Noise; Highlight 3 P0 Battles for 10s Exec Clarity</text>
 
   <!-- Ratio Bar -->
-  <text x="1150" y="54" font-size="13" font-weight="700" fill="#E2E8F0">Capability Maturity Mix (% of Modules)</text>
+  <text x="1150" y="54" font-size="13" font-weight="700" fill="#64748B">Capability Maturity Mix (% of Modules)</text>
   <rect x="1150" y="66" width="234" height="22" rx="4" fill="#475569"/>
-  <text x="1267" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">2025 Actual ~39%</text>
+  <text x="1267" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">2025 Actual ~39%</text>
   <rect x="1388" y="66" width="246" height="22" rx="4" fill="#2B5CE6"/>
-  <text x="1511" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">2026 Plan ~41%</text>
+  <text x="1511" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">2026 Plan ~41%</text>
   <rect x="1638" y="66" width="104" height="22" rx="4" fill="#B87314"/>
-  <text x="1690" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">2027 ~20%</text>
+  <text x="1690" y="81" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">2027 ~20%</text>
 
   <!-- Left Value-Flow Rail -->
   <rect x="30" y="148" width="96" height="794" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.4"/>
@@ -29,7 +30,7 @@
 
   <!-- Layer 1 -->
   <rect x="148" y="148" width="1400" height="82" rx="10" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
-  <rect x="148" y="148" width="6" height="82" rx="3" fill="#0F8A6C"/>
+  <rect x="148" y="148" width="3" height="82" rx="1.5" fill="#0F8A6C"/>
   <text x="172" y="169" font-size="12" font-weight="700" fill="#4B5563">1. Users &amp; Ecosystem Layer</text>
   <rect x="170" y="178" width="420" height="40" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
   <text x="380" y="203" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">B2C Drivers: Personal / Family / Subscribers</text>
@@ -40,7 +41,7 @@
 
   <!-- Layer 2 -->
   <rect x="148" y="250" width="1400" height="128" rx="10" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
-  <rect x="148" y="250" width="6" height="128" rx="3" fill="#2B5CE6"/>
+  <rect x="148" y="250" width="3" height="128" rx="1.5" fill="#2B5CE6"/>
   <text x="172" y="271" font-size="12" font-weight="700" fill="#4B5563">2. Mobility &amp; Autonomous Driving</text>
   <rect x="170" y="280" width="180" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
   <text x="260" y="308" text-anchor="middle" font-size="14" font-weight="700" fill="#111827">Smart Cockpit</text>
@@ -73,7 +74,7 @@
 
   <!-- Layer 3 -->
   <rect x="148" y="398" width="1400" height="104" rx="10" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
-  <rect x="148" y="398" width="6" height="104" rx="3" fill="#B87314"/>
+  <rect x="148" y="398" width="3" height="104" rx="1.5" fill="#B87314"/>
   <text x="172" y="419" font-size="12" font-weight="700" fill="#4B5563">3. UX &amp; Security Metrics</text>
   <rect x="170" y="428" width="210" height="60" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
   <text x="275" y="452" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">AD Performance</text>
@@ -97,7 +98,7 @@
 
   <!-- Layer 4 -->
   <rect x="148" y="522" width="980" height="122" rx="10" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
-  <rect x="148" y="522" width="6" height="122" rx="3" fill="#475569"/>
+  <rect x="148" y="522" width="3" height="122" rx="1.5" fill="#475569"/>
   <text x="172" y="543" font-size="12" font-weight="700" fill="#4B5563">4. Autonomous &amp; Connected Platform</text>
   <rect x="170" y="554" width="178" height="74" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="259" y="584" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Shadow-Mode Capture</text><text x="259" y="608" text-anchor="middle" font-size="11.5" fill="#4B5563">Trigger · Mask · Return</text>
   <rect x="362" y="554" width="178" height="74" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="451" y="584" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">World Model Sim</text><text x="451" y="608" text-anchor="middle" font-size="11.5" fill="#4B5563">SIL · HIL · Regression Suite</text>
@@ -115,7 +116,7 @@
 
   <!-- Layer 5 -->
   <rect x="148" y="666" width="1400" height="138" rx="10" fill="#F6F7F9" stroke="#DFE3EA" stroke-width="1.4"/>
-  <rect x="148" y="666" width="6" height="138" rx="3" fill="#0F172A"/>
+  <rect x="148" y="666" width="3" height="138" rx="1.5" fill="#0F172A"/>
   <text x="172" y="687" font-size="12" font-weight="700" fill="#4B5563">5. Vehicle &amp; Cloud Tech Layer</text>
   <rect x="170" y="698" width="212" height="88" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="276" y="728" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Vehicle OS Kernel</text><text x="276" y="752" text-anchor="middle" font-size="11.5" fill="#4B5563">QNX · RTOS · Linux</text><text x="276" y="770" text-anchor="middle" font-size="11.5" fill="#6B7280">Hypervisor Isolation</text>
   <rect x="396" y="698" width="212" height="88" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/><text x="502" y="728" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">In-Vehicle Comm Bus</text><text x="502" y="752" text-anchor="middle" font-size="11.5" fill="#4B5563">Ethernet · CAN-FD</text><text x="502" y="770" text-anchor="middle" font-size="11.5" fill="#6B7280">TSN Time-Sensitive Network</text>
@@ -126,7 +127,7 @@
 
   <!-- Layer 6 -->
   <rect x="148" y="824" width="1400" height="118" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
-  <rect x="148" y="824" width="6" height="118" rx="3" fill="#64748B"/>
+  <rect x="148" y="824" width="3" height="118" rx="1.5" fill="#64748B"/>
   <text x="172" y="845" font-size="12" font-weight="700" fill="#4B5563">6. Auto Cloud &amp; Compute Infra</text>
   <rect x="170" y="854" width="328" height="70" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/><text x="334" y="882" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Telematics Access</text><text x="334" y="906" text-anchor="middle" font-size="11" fill="#4B5563">MQTT · QUIC · 10M+ Conc · Global Edge</text>
   <rect x="514" y="854" width="276" height="70" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/><text x="652" y="882" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Time-Series &amp; Point-Cloud Lake</text><text x="652" y="906" text-anchor="middle" font-size="10.5" fill="#4B5563">ClickHouse · Iceberg · PB Object Store</text>

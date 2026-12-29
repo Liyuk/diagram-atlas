@@ -1,42 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 920" width="1600" height="920">
 <rect x="0" y="0" width="1600" height="920" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1568" height="888" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="16" y="16" width="1568" height="90" rx="14" fill="#0F172A"/>
-<rect x="16" y="70" width="1568" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">Global Multi-Region Distributed Database Kernel Architecture</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Distributed SQL · Hybrid Time &amp; 2PC · Multi-Raft Consensus · LSM-Tree Storage · Geo-Replication</text>
-<rect x="1344" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1448" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">NANO REPRO · #159</text>
+<rect x="16" y="16" width="1568" height="90" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="106" x2="1584" y2="106" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="70" width="1568" height="36" fill="#FFFFFF"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="25" font-weight="700" fill="#0F172A">Global Multi-Region Distributed Database Kernel Architecture</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">Distributed SQL · Hybrid Time &amp; 2PC · Multi-Raft Consensus · LSM-Tree Storage · Geo-Replication</text>
+<rect x="1344" y="42" width="208" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1448" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">NANO REPRO · #159</text>
 <rect x="44" y="132" width="1140" height="140" rx="12" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.3"/>
-<rect x="44" y="132" width="6" height="140" rx="3" fill="#0D9488"/>
+<rect x="44" y="132" width="3" height="140" rx="1.5" fill="#0D9488"/>
 <text x="66" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">1. SQL &amp; QUERY ENGINE LAYER</text>
 <rect x="66" y="174" width="171" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="66" y="174" width="5" height="80" rx="2.5" fill="#0D9488"/>
+<rect x="66" y="174" width="3" height="80" rx="1.5" fill="#0D9488"/>
 <text x="80" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Client Wire Protocol</text>
 <text x="80" y="217" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">PG / MySQL v8</text>
 <line x1="238" y1="214" x2="246" y2="214" stroke="#475569" stroke-width="1.4"/><polygon points="250,214 245,210.75 245,217.25" fill="#475569"/>
 <rect x="251" y="174" width="171" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="251" y="174" width="5" height="80" rx="2.5" fill="#0D9488"/>
+<rect x="251" y="174" width="3" height="80" rx="1.5" fill="#0D9488"/>
 <text x="265" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Parser &amp; Binder</text>
 <text x="265" y="217" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">AST &amp; Catalog Lookup</text>
 <line x1="423" y1="214" x2="431" y2="214" stroke="#475569" stroke-width="1.4"/><polygon points="435,214 430,210.75 430,217.25" fill="#475569"/>
 <rect x="436" y="174" width="171" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="436" y="174" width="5" height="80" rx="2.5" fill="#0D9488"/>
+<rect x="436" y="174" width="3" height="80" rx="1.5" fill="#0D9488"/>
 <text x="450" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Cost-Based Optimizer</text>
 <text x="450" y="217" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Stats &amp; Plan Search</text>
 <line x1="608" y1="214" x2="616" y2="214" stroke="#475569" stroke-width="1.4"/><polygon points="620,214 615,210.75 615,217.25" fill="#475569"/>
 <rect x="621" y="174" width="171" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="621" y="174" width="5" height="80" rx="2.5" fill="#0D9488"/>
+<rect x="621" y="174" width="3" height="80" rx="1.5" fill="#0D9488"/>
 <text x="635" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Vectorized Executor</text>
 <text x="635" y="217" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Batch / SIMD Eval</text>
 <line x1="793" y1="214" x2="801" y2="214" stroke="#475569" stroke-width="1.4"/><polygon points="805,214 800,210.75 800,217.25" fill="#475569"/>
 <rect x="806" y="174" width="171" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="806" y="174" width="5" height="80" rx="2.5" fill="#0D9488"/>
+<rect x="806" y="174" width="3" height="80" rx="1.5" fill="#0D9488"/>
 <text x="820" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Distributed Shuffle</text>
 <text x="820" y="217" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Hash Join / Agg</text>
 <line x1="978" y1="214" x2="986" y2="214" stroke="#475569" stroke-width="1.4"/><polygon points="990,214 985,210.75 985,217.25" fill="#475569"/>
 <rect x="991" y="174" width="171" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="991" y="174" width="5" height="80" rx="2.5" fill="#0D9488"/>
+<rect x="991" y="174" width="3" height="80" rx="1.5" fill="#0D9488"/>
 <text x="1005" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Txn Coordinator</text>
 <text x="1005" y="217" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Plan Dispatch</text>
 <line x1="200" y1="272" x2="200" y2="291.5" stroke="#0D9488" stroke-width="1.5"/><polygon points="200,296 196.425,290.5 203.575,290.5" fill="#0D9488"/>
@@ -44,30 +45,30 @@
 <line x1="800" y1="272" x2="800" y2="291.5" stroke="#0D9488" stroke-width="1.5"/><polygon points="800,296 796.425,290.5 803.575,290.5" fill="#0D9488"/>
 <line x1="1040" y1="272" x2="1040" y2="291.5" stroke="#0D9488" stroke-width="1.5"/><polygon points="1040,296 1036.425,290.5 1043.575,290.5" fill="#0D9488"/>
 <rect x="44" y="296" width="1140" height="140" rx="12" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.3"/>
-<rect x="44" y="296" width="6" height="140" rx="3" fill="#2563EB"/>
+<rect x="44" y="296" width="3" height="140" rx="1.5" fill="#2563EB"/>
 <text x="66" y="322" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">2. DISTRIBUTED TRANSACTION &amp; TIME LAYER</text>
 <rect x="66" y="338" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="66" y="338" width="5" height="80" rx="2.5" fill="#2563EB"/>
+<rect x="66" y="338" width="3" height="80" rx="1.5" fill="#2563EB"/>
 <text x="80" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">MVCC Isolation</text>
 <text x="80" y="381" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Snapshot / Serializable</text>
 <line x1="275" y1="378" x2="283" y2="378" stroke="#475569" stroke-width="1.4"/><polygon points="287,378 282,374.75 282,381.25" fill="#475569"/>
 <rect x="288" y="338" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="288" y="338" width="5" height="80" rx="2.5" fill="#2563EB"/>
+<rect x="288" y="338" width="3" height="80" rx="1.5" fill="#2563EB"/>
 <text x="302" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">HLC &amp; TrueTime</text>
 <text x="302" y="381" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Uncertainty Window</text>
 <line x1="497" y1="378" x2="505" y2="378" stroke="#475569" stroke-width="1.4"/><polygon points="509,378 504,374.75 504,381.25" fill="#475569"/>
 <rect x="510" y="338" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="510" y="338" width="5" height="80" rx="2.5" fill="#2563EB"/>
+<rect x="510" y="338" width="3" height="80" rx="1.5" fill="#2563EB"/>
 <text x="524" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Parallel Commits</text>
 <text x="524" y="381" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">2PC Protocol</text>
 <line x1="719" y1="378" x2="727" y2="378" stroke="#475569" stroke-width="1.4"/><polygon points="731,378 726,374.75 726,381.25" fill="#475569"/>
 <rect x="732" y="338" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="732" y="338" width="5" height="80" rx="2.5" fill="#D97706"/>
+<rect x="732" y="338" width="3" height="80" rx="1.5" fill="#D97706"/>
 <text x="746" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Write Intents</text>
 <text x="746" y="381" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Lock Table Records</text>
 <line x1="941" y1="378" x2="949" y2="378" stroke="#475569" stroke-width="1.4"/><polygon points="953,378 948,374.75 948,381.25" fill="#475569"/>
 <rect x="954" y="338" width="208" height="80" rx="8" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.3"/>
-<rect x="954" y="338" width="5" height="80" rx="2.5" fill="#E11D48"/>
+<rect x="954" y="338" width="3" height="80" rx="1.5" fill="#E11D48"/>
 <text x="968" y="362" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Deadlock Detection</text>
 <text x="968" y="381" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Conflict Retry Loop</text>
 <line x1="200" y1="436" x2="200" y2="455.5" stroke="#2563EB" stroke-width="1.5"/><polygon points="200,460 196.425,454.5 203.575,454.5" fill="#2563EB"/>
@@ -75,30 +76,30 @@
 <line x1="800" y1="436" x2="800" y2="455.5" stroke="#2563EB" stroke-width="1.5"/><polygon points="800,460 796.425,454.5 803.575,454.5" fill="#2563EB"/>
 <line x1="1040" y1="436" x2="1040" y2="455.5" stroke="#2563EB" stroke-width="1.5"/><polygon points="1040,460 1036.425,454.5 1043.575,454.5" fill="#2563EB"/>
 <rect x="44" y="460" width="1140" height="140" rx="12" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.3"/>
-<rect x="44" y="460" width="6" height="140" rx="3" fill="#4F46E5"/>
+<rect x="44" y="460" width="3" height="140" rx="1.5" fill="#4F46E5"/>
 <text x="66" y="486" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">3. CONSENSUS &amp; SHARDING LAYER (MULTI-RAFT)</text>
 <rect x="66" y="502" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="66" y="502" width="5" height="80" rx="2.5" fill="#4F46E5"/>
+<rect x="66" y="502" width="3" height="80" rx="1.5" fill="#4F46E5"/>
 <text x="80" y="526" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Range Router</text>
 <text x="80" y="545" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Placement Driver</text>
 <line x1="275" y1="542" x2="283" y2="542" stroke="#475569" stroke-width="1.4"/><polygon points="287,542 282,538.75 282,545.25" fill="#475569"/>
 <rect x="288" y="502" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="288" y="502" width="5" height="80" rx="2.5" fill="#4F46E5"/>
+<rect x="288" y="502" width="3" height="80" rx="1.5" fill="#4F46E5"/>
 <text x="302" y="526" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Multi-Raft Groups</text>
 <text x="302" y="545" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Leader/Follower/Learner</text>
 <line x1="497" y1="542" x2="505" y2="542" stroke="#475569" stroke-width="1.4"/><polygon points="509,542 504,538.75 504,545.25" fill="#475569"/>
 <rect x="510" y="502" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="510" y="502" width="5" height="80" rx="2.5" fill="#4F46E5"/>
+<rect x="510" y="502" width="3" height="80" rx="1.5" fill="#4F46E5"/>
 <text x="524" y="526" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Leader Lease Reads</text>
 <text x="524" y="545" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Quorum Check</text>
 <line x1="719" y1="542" x2="727" y2="542" stroke="#475569" stroke-width="1.4"/><polygon points="731,542 726,538.75 726,545.25" fill="#475569"/>
 <rect x="732" y="502" width="208" height="80" rx="8" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.3"/>
-<rect x="732" y="502" width="5" height="80" rx="2.5" fill="#E11D48"/>
+<rect x="732" y="502" width="3" height="80" rx="1.5" fill="#E11D48"/>
 <text x="746" y="526" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Fencing Tokens</text>
 <text x="746" y="545" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Split-Brain Guard</text>
 <line x1="941" y1="542" x2="949" y2="542" stroke="#475569" stroke-width="1.4"/><polygon points="953,542 948,538.75 948,545.25" fill="#475569"/>
 <rect x="954" y="502" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="954" y="502" width="5" height="80" rx="2.5" fill="#4F46E5"/>
+<rect x="954" y="502" width="3" height="80" rx="1.5" fill="#4F46E5"/>
 <text x="968" y="526" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Dynamic Split/Merge</text>
 <text x="968" y="545" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Auto Rebalancing</text>
 <line x1="200" y1="600" x2="200" y2="619.5" stroke="#4F46E5" stroke-width="1.5"/><polygon points="200,624 196.425,618.5 203.575,618.5" fill="#4F46E5"/>
@@ -106,34 +107,34 @@
 <line x1="800" y1="600" x2="800" y2="619.5" stroke="#4F46E5" stroke-width="1.5"/><polygon points="800,624 796.425,618.5 803.575,618.5" fill="#4F46E5"/>
 <line x1="1040" y1="600" x2="1040" y2="619.5" stroke="#4F46E5" stroke-width="1.5"/><polygon points="1040,624 1036.425,618.5 1043.575,618.5" fill="#4F46E5"/>
 <rect x="44" y="624" width="1140" height="140" rx="12" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.3"/>
-<rect x="44" y="624" width="6" height="140" rx="3" fill="#0F172A"/>
+<rect x="44" y="624" width="3" height="140" rx="1.5" fill="#0F172A"/>
 <text x="66" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">4. STORAGE ENGINE (LSM-TREE)</text>
 <rect x="66" y="666" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="66" y="666" width="5" height="80" rx="2.5" fill="#0F172A"/>
+<rect x="66" y="666" width="3" height="80" rx="1.5" fill="#0F172A"/>
 <text x="80" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Write-Ahead Log</text>
 <text x="80" y="709" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">WAL &amp; Group Commit</text>
 <line x1="275" y1="706" x2="283" y2="706" stroke="#475569" stroke-width="1.4"/><polygon points="287,706 282,702.75 282,709.25" fill="#475569"/>
 <rect x="288" y="666" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="288" y="666" width="5" height="80" rx="2.5" fill="#0F172A"/>
+<rect x="288" y="666" width="3" height="80" rx="1.5" fill="#0F172A"/>
 <text x="302" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">MemTable Layers</text>
 <text x="302" y="709" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Active + Immutable</text>
 <line x1="497" y1="706" x2="505" y2="706" stroke="#475569" stroke-width="1.4"/><polygon points="509,706 504,702.75 504,709.25" fill="#475569"/>
 <rect x="510" y="666" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="510" y="666" width="5" height="80" rx="2.5" fill="#0F172A"/>
+<rect x="510" y="666" width="3" height="80" rx="1.5" fill="#0F172A"/>
 <text x="524" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">SSTable Levels</text>
 <text x="524" y="709" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">L0-&gt;Ln + Bloom Filter</text>
 <line x1="719" y1="706" x2="727" y2="706" stroke="#475569" stroke-width="1.4"/><polygon points="731,706 726,702.75 726,709.25" fill="#475569"/>
 <rect x="732" y="666" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="732" y="666" width="5" height="80" rx="2.5" fill="#D97706"/>
+<rect x="732" y="666" width="3" height="80" rx="1.5" fill="#D97706"/>
 <text x="746" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Compaction Engine</text>
 <text x="746" y="709" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Background Rate Limit</text>
 <line x1="941" y1="706" x2="949" y2="706" stroke="#475569" stroke-width="1.4"/><polygon points="953,706 948,702.75 948,709.25" fill="#475569"/>
 <rect x="954" y="666" width="208" height="80" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="954" y="666" width="5" height="80" rx="2.5" fill="#0F172A"/>
+<rect x="954" y="666" width="3" height="80" rx="1.5" fill="#0F172A"/>
 <text x="968" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Block Cache</text>
 <text x="968" y="709" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Direct I/O &amp; Prefetch</text>
 <rect x="1216" y="132" width="340" height="632" rx="12" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.3"/>
-<rect x="1216" y="132" width="6" height="632" rx="3" fill="#0D9488"/>
+<rect x="1216" y="132" width="3" height="632" rx="1.5" fill="#0D9488"/>
 <text x="1238" y="162" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F172A">5. Geo-Replication &amp; DR</text>
 <rect x="1236" y="184" width="300" height="240" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
 <text x="1386" y="208" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#475569" text-anchor="middle">Multi-Region Topology</text>
@@ -150,12 +151,12 @@
 <rect x="1342" y="352" width="88" height="40" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5"/>
 <text x="1386" y="377" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="middle">AP-South</text>
 <rect x="1236" y="450" width="300" height="82" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="1236" y="450" width="5" height="82" rx="2.5" fill="#0D9488"/>
+<rect x="1236" y="450" width="3" height="82" rx="1.5" fill="#0D9488"/>
 <text x="1250" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Cross-Region CDC Stream</text>
 <text x="1250" y="493" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">Changefeed to Kafka / Iceberg</text>
 <text x="1250" y="510" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">Zero-impact async tailing</text>
 <rect x="1236" y="554" width="300" height="82" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>
-<rect x="1236" y="554" width="5" height="82" rx="2.5" fill="#4F46E5"/>
+<rect x="1236" y="554" width="3" height="82" rx="1.5" fill="#4F46E5"/>
 <text x="1250" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Point-in-Time Recovery</text>
 <text x="1250" y="597" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#475569">PITR &amp; Incremental Snapshots</text>
 <text x="1250" y="614" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#64748B">S3 / GCS immutable backup</text>
@@ -166,19 +167,19 @@
 <line x1="1184" y1="530" x2="1211.5" y2="530" stroke="#0D9488" stroke-width="1.8"/><polygon points="1216,530 1210.5,526.425 1210.5,533.575" fill="#0D9488"/>
 <line x1="1184" y1="694" x2="1211.5" y2="694" stroke="#0D9488" stroke-width="1.8"/><polygon points="1216,694 1210.5,690.425 1210.5,697.575" fill="#0D9488"/>
 <rect x="44" y="792" width="360" height="86" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="44" y="792" width="5" height="86" rx="2.5" fill="#0D9488"/>
+<rect x="44" y="792" width="3" height="86" rx="1.5" fill="#0D9488"/>
 <text x="60" y="818" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">Local Read P99</text>
 <text x="60" y="848" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">&lt; 4ms</text>
 <rect x="428" y="792" width="360" height="86" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="428" y="792" width="5" height="86" rx="2.5" fill="#2563EB"/>
+<rect x="428" y="792" width="3" height="86" rx="1.5" fill="#2563EB"/>
 <text x="444" y="818" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">Cross-Region Write P99</text>
 <text x="444" y="848" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">&lt; 65ms</text>
 <rect x="812" y="792" width="360" height="86" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="812" y="792" width="5" height="86" rx="2.5" fill="#4F46E5"/>
+<rect x="812" y="792" width="3" height="86" rx="1.5" fill="#4F46E5"/>
 <text x="828" y="818" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">Consistency Level</text>
 <text x="828" y="848" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">External / Serializable</text>
 <rect x="1196" y="792" width="360" height="86" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-<rect x="1196" y="792" width="5" height="86" rx="2.5" fill="#0F172A"/>
+<rect x="1196" y="792" width="3" height="86" rx="1.5" fill="#0F172A"/>
 <text x="1212" y="818" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">Availability SLA</text>
 <text x="1212" y="848" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">99.999%</text>
 </svg>

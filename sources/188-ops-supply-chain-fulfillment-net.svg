@@ -1,72 +1,73 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
 <rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
-<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">E2E Supply Chain &amp; Multi-WH Network (Safety Stock × Failover)</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">E-Commerce Fulfillment: Supplier → OEM → Linehaul → Regional DC → Last-Mile &amp; Returns</text>
-<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">OPS FLOW · #188</text>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="106" x2="1504" y2="106" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="70" width="1488" height="36" fill="#FFFFFF"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">E2E Supply Chain &amp; Multi-WH Network (Safety Stock × Failover)</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">E-Commerce Fulfillment: Supplier → OEM → Linehaul → Regional DC → Last-Mile &amp; Returns</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">OPS FLOW · #188</text>
 <rect x="48" y="174" width="260" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="48" y="174" width="5" height="126" rx="2.5" fill="#475569"/>
+<rect x="48" y="174" width="3" height="126" rx="1.5" fill="#475569"/>
 <text x="62" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1. Multi-Source Suppliers</text>
 <text x="62" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Dual-Source A/B Key Parts</text>
 <text x="62" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">14d Lead Time · 2 Backups</text>
 <line x1="308" y1="237" x2="331" y2="237" stroke="#475569" stroke-width="2.0"/><polygon points="336,237 330,233.1 330,240.9" fill="#475569"/>
 <rect x="336" y="174" width="260" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="336" y="174" width="5" height="126" rx="2.5" fill="#2B5CE6"/>
+<rect x="336" y="174" width="3" height="126" rx="1.5" fill="#2B5CE6"/>
 <text x="350" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">2. Manufacturing &amp; QA</text>
 <text x="350" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">OEM / ODM Scheduling</text>
 <text x="350" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Yield ≥ 99.2%</text>
 <line x1="596" y1="237" x2="619" y2="237" stroke="#2B5CE6" stroke-width="2.0"/><polygon points="624,237 618,233.1 618,240.9" fill="#2B5CE6"/>
 <rect x="624" y="174" width="260" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="624" y="174" width="5" height="126" rx="2.5" fill="#B87314"/>
+<rect x="624" y="174" width="3" height="126" rx="1.5" fill="#B87314"/>
 <text x="638" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">3. Linehaul &amp; Customs</text>
 <text x="638" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Sea / Air Dual Channel</text>
 <text x="638" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Auto Customs/Compliance Check</text>
 <line x1="884" y1="237" x2="907" y2="237" stroke="#B87314" stroke-width="2.0"/><polygon points="912,237 906,233.1 906,240.9" fill="#B87314"/>
 <rect x="912" y="174" width="260" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="912" y="174" width="5" height="126" rx="2.5" fill="#0F8A6C"/>
+<rect x="912" y="174" width="3" height="126" rx="1.5" fill="#0F8A6C"/>
 <text x="926" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">4. Regional Warehouse (RDC)</text>
 <text x="926" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">East CN / South CN / NA Warehouses</text>
 <text x="926" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">21-Day Safety Stock Level</text>
 <line x1="1172" y1="237" x2="1195" y2="237" stroke="#0F8A6C" stroke-width="2.0"/><polygon points="1200,237 1194,233.1 1194,240.9" fill="#0F8A6C"/>
 <rect x="1200" y="174" width="260" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="1200" y="174" width="5" height="126" rx="2.5" fill="#6D4DC4"/>
+<rect x="1200" y="174" width="3" height="126" rx="1.5" fill="#6D4DC4"/>
 <text x="1214" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">5. Last-Mile Delivery</text>
 <text x="1214" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Next-Day / Instant Delivery</text>
 <text x="1214" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">On-Time Delivery ≥ 98.5%</text>
 <rect x="48" y="346" width="1424" height="156" rx="12" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.5" stroke-dasharray="7,4"/>
 <text x="72" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">Failover &amp; Redundancy Resilience Plan</text>
 <rect x="72" y="400" width="420" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="72" y="400" width="5" height="82" rx="2.5" fill="#D9533F"/>
+<rect x="72" y="400" width="3" height="82" rx="1.5" fill="#D9533F"/>
 <text x="86" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Scenario 1 · Single-Plant Shutdown</text>
 <text x="86" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Failover Line 2 (30% Reserve)</text>
 <rect x="544" y="400" width="420" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="544" y="400" width="5" height="82" rx="2.5" fill="#B87314"/>
+<rect x="544" y="400" width="3" height="82" rx="1.5" fill="#B87314"/>
 <text x="558" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Scenario 2 · Port Congestion / Ocean Delay</text>
 <text x="558" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Auto-Air-Freight High-Margin SKUs</text>
 <rect x="1016" y="400" width="428" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="1016" y="400" width="5" height="82" rx="2.5" fill="#0F8A6C"/>
+<rect x="1016" y="400" width="3" height="82" rx="1.5" fill="#0F8A6C"/>
 <text x="1030" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Scenario 3 · Regional Surge Oversell</text>
 <text x="1030" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Cross-Warehouse Transfer + Dynamic Cap</text>
 <rect x="48" y="534" width="1424" height="122" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
 <text x="72" y="568" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Reverse Logistics (Returns &amp; Refurb)</text>
 <text x="72" y="612" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Return → Reverse Pickup → QC Grade (A Restock / B Refurb / C Scrap) → Supplier Root Cause</text>
 <rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="48" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<rect x="48" y="690" width="3" height="74" rx="1.5" fill="#0F8A6C"/>
 <text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Days Inventory Outstanding (DIO)</text>
 <text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">28 Days (Bench 42d)</text>
 <rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="409" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<rect x="409" y="690" width="3" height="74" rx="1.5" fill="#D9533F"/>
 <text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Stockout Rate</text>
 <text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">&lt; 1.5%</text>
 <rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="770" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<rect x="770" y="690" width="3" height="74" rx="1.5" fill="#2B5CE6"/>
 <text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">On-Time Delivery (OTD)</text>
 <text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">98.5%</text>
 <rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="1132" y="690" width="4" height="74" rx="2" fill="#B87314"/>
+<rect x="1132" y="690" width="3" height="74" rx="1.5" fill="#B87314"/>
 <text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Fulfillment Cost / Order</text>
 <text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Cost -14% YoY</text>
 </svg>

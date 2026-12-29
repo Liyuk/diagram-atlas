@@ -5,7 +5,7 @@
 <h1 align="center">DiagramAtlas</h1>
 
 <p align="center">
-  <strong>146 個の S+A 純 SVG 図譜 · 24 枚の Okabe-Ito 論文図 · 5 大手ラボ様式 · 10 種の Design System · Zero-MCP Agent Skill</strong>
+  <strong>146 個の S+A 純 SVG 図譜 · 24 枚の Okabe-Ito 論文図 · 5 大手ラボ様式 · 6 種の Design System · Zero-MCP Agent Skill</strong>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"/>
   <img src="https://img.shields.io/badge/SVGs-146%20S%2BA%20(234%20Archive)-10B981.svg" alt="146 S+A Pure SVGs"/>
   <img src="https://img.shields.io/badge/Academic-24%20Okabe--Ito%20Figs-0072B2.svg" alt="24 Academic Figures"/>
-  <img src="https://img.shields.io/badge/Design%20Systems-10%20Live%20Themes-6366F1.svg" alt="10 Design Systems"/>
+  <img src="https://img.shields.io/badge/Design%20Systems-6%20Live%20Themes-6366F1.svg" alt="6 Design Systems"/>
   <img src="https://img.shields.io/badge/Agent-Zero--MCP%20Skill-F59E0B.svg" alt="Zero-MCP Skill"/>
   <a href="https://liyuk.github.io/diagram-atlas/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2563EB.svg" alt="Live Demo"/></a>
 </p>

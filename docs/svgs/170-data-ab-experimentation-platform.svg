@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
 <rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
-<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Orthogonal A/B Platform &amp; Causal Arch (SRM × CUPED)</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Hash-Layered Orthogonal Traffic (Mutual vs Orthogonal) → Metrics → SRM Guard → CUPED → Launch</text>
-<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">DATA-MLOPS · #170</text>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="106" x2="1504" y2="106" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="70" width="1488" height="36" fill="#FFFFFF"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Orthogonal A/B Platform &amp; Causal Arch (SRM × CUPED)</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">Hash-Layered Orthogonal Traffic (Mutual vs Orthogonal) → Metrics → SRM Guard → CUPED → Launch</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">DATA-MLOPS · #170</text>
 <rect x="48" y="132" width="540" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
 <text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. Traffic Layers &amp; Orthogonal Hashing</text>
 <text x="72" y="206" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#4B5563">Layer 1 · UI Layer (hash_seed_1)</text>
@@ -38,43 +39,43 @@
 <rect x="628" y="132" width="844" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
 <text x="652" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. Stat Testing &amp; Causal Decision Pipeline</text>
 <rect x="652" y="190" width="796" height="68" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="652" y="190" width="5" height="68" rx="2.5" fill="#2B5CE6"/>
+<rect x="652" y="190" width="3" height="68" rx="1.5" fill="#2B5CE6"/>
 <text x="666" y="214" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1. Impression Logs &amp; Attribution</text>
 <text x="666" y="233" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">User-Level Split Unit · Bot Deduplication</text>
 <line x1="1050" y1="258" x2="1050" y2="277.5" stroke="#2B5CE6" stroke-width="1.8"/><polygon points="1050,282 1046.425,276.5 1053.575,276.5" fill="#2B5CE6"/>
 <rect x="652" y="282" width="796" height="68" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
-<rect x="652" y="282" width="5" height="68" rx="2.5" fill="#D9533F"/>
+<rect x="652" y="282" width="3" height="68" rx="1.5" fill="#D9533F"/>
 <text x="666" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">2. SRM Sample Ratio Check</text>
 <text x="666" y="325" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">χ² p &lt; 0.001: Invalidate &amp; block metrics</text>
 <line x1="1050" y1="350" x2="1050" y2="369.5" stroke="#D9533F" stroke-width="1.8"/><polygon points="1050,374 1046.425,368.5 1053.575,368.5" fill="#D9533F"/>
 <rect x="652" y="374" width="796" height="68" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="652" y="374" width="5" height="68" rx="2.5" fill="#0F8A6C"/>
+<rect x="652" y="374" width="3" height="68" rx="1.5" fill="#0F8A6C"/>
 <text x="666" y="398" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">3. CUPED Variance Reduction</text>
 <text x="666" y="417" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">14-Day Pre-Exp Covariate Denoising (+30–50% Sensitivity)</text>
 <line x1="1050" y1="442" x2="1050" y2="461.5" stroke="#0F8A6C" stroke-width="1.8"/><polygon points="1050,466 1046.425,460.5 1053.575,460.5" fill="#0F8A6C"/>
 <rect x="652" y="466" width="796" height="68" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="652" y="466" width="5" height="68" rx="2.5" fill="#B87314"/>
+<rect x="652" y="466" width="3" height="68" rx="1.5" fill="#B87314"/>
 <text x="666" y="490" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">4. OEC &amp; Guardrail Matrix</text>
 <text x="666" y="509" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">Primary metric +sig (α=0.05) &amp; guardrails hold</text>
 <line x1="1050" y1="534" x2="1050" y2="553.5" stroke="#B87314" stroke-width="1.8"/><polygon points="1050,558 1046.425,552.5 1053.575,552.5" fill="#B87314"/>
 <rect x="652" y="558" width="796" height="68" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="652" y="558" width="5" height="68" rx="2.5" fill="#6D4DC4"/>
+<rect x="652" y="558" width="3" height="68" rx="1.5" fill="#6D4DC4"/>
 <text x="666" y="582" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">5. Ship / Iterate / Rollback</text>
 <text x="666" y="601" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">14d novelty check &amp; long-term holdout pre-GA</text>
 <rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="48" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<rect x="48" y="690" width="3" height="74" rx="1.5" fill="#D9533F"/>
 <text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">SRM False-Positive Gate</text>
 <text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Block at p &lt; 0.001</text>
 <rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="409" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<rect x="409" y="690" width="3" height="74" rx="1.5" fill="#0F8A6C"/>
 <text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">CUPED Variance Reduction</text>
 <text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Save 35% Sample Size</text>
 <rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="770" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<rect x="770" y="690" width="3" height="74" rx="1.5" fill="#2B5CE6"/>
 <text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Experiment Concurrency</text>
 <text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">200+ Parallel/mo</text>
 <rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="1132" y="690" width="4" height="74" rx="2" fill="#475569"/>
+<rect x="1132" y="690" width="3" height="74" rx="1.5" fill="#475569"/>
 <text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Long-Term Holdout Share</text>
 <text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">1%–5% Baseline</text>
 </svg>

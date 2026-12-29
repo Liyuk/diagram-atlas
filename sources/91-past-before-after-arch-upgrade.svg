@@ -33,21 +33,21 @@
 <text x="671.0" y="156" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">3 Key Leap Actions</text>
 <line x1="486" y1="249.0" x2="518" y2="249.0" stroke="#2B5CE6" stroke-width="2"/><polygon points="524,249.0 517,244.45 517,253.55" fill="#2B5CE6"/>
 <rect x="526" y="192" width="290" height="114" rx="10" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.6"/>
-<rect x="526" y="192" width="5" height="114" rx="2.5" fill="#2B5CE6"/>
+<rect x="526" y="192" width="3" height="114" rx="1.5" fill="#2B5CE6"/>
 <text x="673.0" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">Leap 1 · Re-slice Boundaries</text>
 <text x="673.0" y="254" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#111827" text-anchor="middle">Native Shell, Nav &amp; Scroll</text>
 <text x="673.0" y="278" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Engine as Micro-Card Slots</text>
 <line x1="818" y1="249.0" x2="850" y2="249.0" stroke="#2B5CE6" stroke-width="2"/><polygon points="856,249.0 849,244.45 849,253.55" fill="#2B5CE6"/>
 <line x1="486" y1="395.0" x2="518" y2="395.0" stroke="#B87314" stroke-width="2"/><polygon points="524,395.0 517,390.45 517,399.55" fill="#B87314"/>
 <rect x="526" y="338" width="290" height="114" rx="10" fill="#FEF7EB" stroke="#B87314" stroke-width="1.6"/>
-<rect x="526" y="338" width="5" height="114" rx="2.5" fill="#B87314"/>
+<rect x="526" y="338" width="3" height="114" rx="1.5" fill="#B87314"/>
 <text x="673.0" y="370" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#B87314" text-anchor="middle">Leap 2 · Edge Stream Prefetch</text>
 <text x="673.0" y="400" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#111827" text-anchor="middle">Edge BFF Unpack + Chunked Stream</text>
 <text x="673.0" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Bundle Prewarm + Parallel Fetch</text>
 <line x1="818" y1="395.0" x2="850" y2="395.0" stroke="#B87314" stroke-width="2"/><polygon points="856,395.0 849,390.45 849,399.55" fill="#B87314"/>
 <line x1="486" y1="541.0" x2="518" y2="541.0" stroke="#0F8A6C" stroke-width="2"/><polygon points="524,541.0 517,536.45 517,545.55" fill="#0F8A6C"/>
 <rect x="526" y="484" width="290" height="114" rx="10" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.6"/>
-<rect x="526" y="484" width="5" height="114" rx="2.5" fill="#0F8A6C"/>
+<rect x="526" y="484" width="3" height="114" rx="1.5" fill="#0F8A6C"/>
 <text x="673.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">Leap 3 · Contracts &amp; Breakers</text>
 <text x="673.0" y="546" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#111827" text-anchor="middle">Versioned Schema Decouples Both Sides</text>
 <text x="673.0" y="570" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Cross-Container Tracking + Card Fallback</text>

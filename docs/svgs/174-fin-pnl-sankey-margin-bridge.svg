@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
 <rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
-<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Exec P&amp;L Sankey &amp; Margin Sensitivity (Rule of 40)</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">P&amp;L Flow: Revenue → COGS/Gross Profit → R&amp;D/S&amp;M/G&amp;A → Op Profit &amp; FCF</text>
-<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">STRATEGY FIN · #174</text>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="106" x2="1504" y2="106" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="70" width="1488" height="36" fill="#FFFFFF"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Exec P&amp;L Sankey &amp; Margin Sensitivity (Rule of 40)</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">P&amp;L Flow: Revenue → COGS/Gross Profit → R&amp;D/S&amp;M/G&amp;A → Op Profit &amp; FCF</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">STRATEGY FIN · #174</text>
 <rect x="48" y="132" width="1020" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
 <text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. Annual P&amp;L Flow ($100M ARR Example)</text>
 <rect x="90" y="210" width="54" height="390" rx="6" fill="#2B5CE6"/>
@@ -38,17 +39,17 @@
 <rect x="1096" y="132" width="376" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
 <text x="1120" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. AI Gross Margin &amp; Rule of 40</text>
 <rect x="1120" y="190" width="328" height="108" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
-<rect x="1120" y="190" width="5" height="108" rx="2.5" fill="#D9533F"/>
+<rect x="1120" y="190" width="3" height="108" rx="1.5" fill="#D9533F"/>
 <text x="1134" y="214" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">COGS Breakdown ($28M)</text>
 <text x="1134" y="233" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">LLM Tokens / GPU Compute: $16M</text>
 <text x="1134" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Cloud / Support / Payment Rails: $12M</text>
 <rect x="1120" y="318" width="328" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="1120" y="318" width="5" height="108" rx="2.5" fill="#0F8A6C"/>
+<rect x="1120" y="318" width="3" height="108" rx="1.5" fill="#0F8A6C"/>
 <text x="1134" y="342" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Margin Lever (+6 pct)</text>
 <text x="1134" y="361" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">1. Model Routing: Save 35% Tokens</text>
 <text x="1134" y="378" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">2. Prompt Cache Hit &gt; 60%</text>
 <rect x="1120" y="446" width="328" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="1120" y="446" width="5" height="108" rx="2.5" fill="#2B5CE6"/>
+<rect x="1120" y="446" width="3" height="108" rx="1.5" fill="#2B5CE6"/>
 <text x="1134" y="470" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Rule of 40 Card</text>
 <text x="1134" y="489" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">YoY Growth (28%) + FCF Margin (18%)</text>
 <text x="1134" y="506" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">= 46 (Healthy ≥ 40)</text>
@@ -56,19 +57,19 @@
 <text x="1284" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#93C5FD" text-anchor="middle">Rule of 40 = 46</text>
 <text x="1284" y="630" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">High Growth w/ Positive Cash Flow</text>
 <rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="48" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
+<rect x="48" y="690" width="3" height="74" rx="1.5" fill="#2B5CE6"/>
 <text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Total Revenue (ARR)</text>
 <text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">$100M (+28%)</text>
 <rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="409" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<rect x="409" y="690" width="3" height="74" rx="1.5" fill="#0F8A6C"/>
 <text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Gross Margin</text>
 <text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">72% (80% Pre-AI)</text>
 <rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="770" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<rect x="770" y="690" width="3" height="74" rx="1.5" fill="#D9533F"/>
 <text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">AI Compute % of Rev</text>
 <text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">16% (Optimize)</text>
 <rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="1132" y="690" width="4" height="74" rx="2" fill="#6D4DC4"/>
+<rect x="1132" y="690" width="3" height="74" rx="1.5" fill="#6D4DC4"/>
 <text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Operating Margin</text>
 <text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">18% (FCF Positive)</text>
 </svg>

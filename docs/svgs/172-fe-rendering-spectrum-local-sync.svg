@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 860" width="1520" height="860">
 <rect x="0" y="0" width="1520" height="860" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1488" height="828" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
-<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Full-Stack Rendering &amp; Edge-Cloud Sync (CSR/SSR/ISR/RSC × Local-First)</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Top: 5 Rendering Modes (TTFB/INP/SEO) · Bottom: Edge BFF &amp; Offline Sync</text>
-<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">FRONTEND ARCH · #172</text>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="106" x2="1504" y2="106" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="70" width="1488" height="36" fill="#FFFFFF"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Full-Stack Rendering &amp; Edge-Cloud Sync (CSR/SSR/ISR/RSC × Local-First)</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">Top: 5 Rendering Modes (TTFB/INP/SEO) · Bottom: Edge BFF &amp; Offline Sync</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">FRONTEND ARCH · #172</text>
 <rect x="48" y="132" width="1424" height="320" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
 <text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. Rendering Spectrum (Client CSR → Server Streaming)</text>
 <rect x="72" y="188" width="252" height="236" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
@@ -51,25 +52,25 @@
 <rect x="48" y="480" width="1424" height="336" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
 <text x="72" y="512" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. Client-Edge-Cloud: Local-First × CRDT × Edge BFF</text>
 <rect x="72" y="540" width="316" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="72" y="540" width="5" height="126" rx="2.5" fill="#0F8A6C"/>
+<rect x="72" y="540" width="3" height="126" rx="1.5" fill="#0F8A6C"/>
 <text x="86" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1. Client Local Store</text>
 <text x="86" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">IndexedDB / SQLite WASM</text>
 <text x="86" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">0ms Optimistic UI</text>
 <line x1="388" y1="603" x2="411" y2="603" stroke="#0F8A6C" stroke-width="2.0"/><polygon points="416,603 410,599.1 410,606.9" fill="#0F8A6C"/>
 <rect x="416" y="540" width="316" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="416" y="540" width="5" height="126" rx="2.5" fill="#2B5CE6"/>
+<rect x="416" y="540" width="3" height="126" rx="1.5" fill="#2B5CE6"/>
 <text x="430" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">2. Sync Engine (Delta)</text>
 <text x="430" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">CRDT / OT Op Log</text>
 <text x="430" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Offline Cache · Exp Backoff Retry</text>
 <line x1="732" y1="603" x2="755" y2="603" stroke="#2B5CE6" stroke-width="2.0"/><polygon points="760,603 754,599.1 754,606.9" fill="#2B5CE6"/>
 <rect x="760" y="540" width="316" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="760" y="540" width="5" height="126" rx="2.5" fill="#B87314"/>
+<rect x="760" y="540" width="3" height="126" rx="1.5" fill="#B87314"/>
 <text x="774" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">3. Edge BFF Gateway</text>
 <text x="774" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">Edge CDN Worker Aggregation</text>
 <text x="774" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Streaming SSE / Auth Pruning</text>
 <line x1="1076" y1="603" x2="1099" y2="603" stroke="#B87314" stroke-width="2.0"/><polygon points="1104,603 1098,599.1 1098,606.9" fill="#B87314"/>
 <rect x="1104" y="540" width="316" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<rect x="1104" y="540" width="5" height="126" rx="2.5" fill="#6D4DC4"/>
+<rect x="1104" y="540" width="3" height="126" rx="1.5" fill="#6D4DC4"/>
 <text x="1118" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">4. Cloud Source of Truth</text>
 <text x="1118" y="583" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">Postgres / Replicache</text>
 <text x="1118" y="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Multi-Client Consistent Broadcast</text>

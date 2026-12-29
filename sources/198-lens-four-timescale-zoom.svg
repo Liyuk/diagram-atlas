@@ -1,27 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
 <rect x="0" y="0" width="1520" height="796" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
-<rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">4-Timescale Unified View (10ms / 1d / 1Q / 3yr)</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">4 Time Scales: Leads, Bottlenecks &amp; Metrics — Aligning Eng &amp; Execs</text>
-<rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">PERSPECTIVE · #198</text>
+<rect x="16" y="16" width="1488" height="90" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="106" x2="1504" y2="106" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="70" width="1488" height="36" fill="#FFFFFF"/>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">4-Timescale Unified View (10ms / 1d / 1Q / 3yr)</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">4 Time Scales: Leads, Bottlenecks &amp; Metrics — Aligning Eng &amp; Execs</text>
+<rect x="1264" y="42" width="208" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">PERSPECTIVE · #198</text>
 <rect x="48" y="138" width="338" height="528" rx="12" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.8"/>
 <rect x="48" y="138" width="338" height="54" rx="12" fill="#2B5CE6"/>
 <rect x="48" y="176" width="338" height="16" fill="#2B5CE6"/>
 <text x="217" y="172" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">10ms · Millisecond</text>
 <rect x="68" y="224" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="68" y="224" width="5" height="78" rx="2.5" fill="#2B5CE6"/>
+<rect x="68" y="224" width="3" height="78" rx="1.5" fill="#2B5CE6"/>
 <text x="84" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Focus: CPU / Locks / Packets</text>
 <rect x="68" y="326" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="68" y="326" width="5" height="78" rx="2.5" fill="#2B5CE6"/>
+<rect x="68" y="326" width="3" height="78" rx="1.5" fill="#2B5CE6"/>
 <text x="84" y="370" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Bottleneck: Tail Latency / GC Pause</text>
 <rect x="68" y="428" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="68" y="428" width="5" height="78" rx="2.5" fill="#2B5CE6"/>
+<rect x="68" y="428" width="3" height="78" rx="1.5" fill="#2B5CE6"/>
 <text x="84" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Metrics: P99 / RT / QPS</text>
 <rect x="68" y="530" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="68" y="530" width="5" height="78" rx="2.5" fill="#2B5CE6"/>
+<rect x="68" y="530" width="3" height="78" rx="1.5" fill="#2B5CE6"/>
 <text x="84" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Tools: Flame Graph / Trace</text>
 <line x1="386" y1="165" x2="405" y2="165" stroke="#2B5CE6" stroke-width="2.0"/><polygon points="410,165 404,161.1 404,168.9" fill="#2B5CE6"/>
 <rect x="410" y="138" width="338" height="528" rx="12" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.8"/>
@@ -29,16 +30,16 @@
 <rect x="410" y="176" width="338" height="16" fill="#0F8A6C"/>
 <text x="579" y="172" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1 Day · Daily</text>
 <rect x="430" y="224" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="430" y="224" width="5" height="78" rx="2.5" fill="#0F8A6C"/>
+<rect x="430" y="224" width="3" height="78" rx="1.5" fill="#0F8A6C"/>
 <text x="446" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Focus: Tasks / Ledgers / On-Call</text>
 <rect x="430" y="326" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="430" y="326" width="5" height="78" rx="2.5" fill="#0F8A6C"/>
+<rect x="430" y="326" width="3" height="78" rx="1.5" fill="#0F8A6C"/>
 <text x="446" y="370" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Bottleneck: Bad Deploys / Alert Storm</text>
 <rect x="430" y="428" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="430" y="428" width="5" height="78" rx="2.5" fill="#0F8A6C"/>
+<rect x="430" y="428" width="3" height="78" rx="1.5" fill="#0F8A6C"/>
 <text x="446" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Metrics: Uptime / Error Rate</text>
 <rect x="430" y="530" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="430" y="530" width="5" height="78" rx="2.5" fill="#0F8A6C"/>
+<rect x="430" y="530" width="3" height="78" rx="1.5" fill="#0F8A6C"/>
 <text x="446" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Tools: Runbook / Postmortem</text>
 <line x1="748" y1="165" x2="767" y2="165" stroke="#0F8A6C" stroke-width="2.0"/><polygon points="772,165 766,161.1 766,168.9" fill="#0F8A6C"/>
 <rect x="772" y="138" width="338" height="528" rx="12" fill="#FFFFFF" stroke="#B87314" stroke-width="1.8"/>
@@ -46,16 +47,16 @@
 <rect x="772" y="176" width="338" height="16" fill="#B87314"/>
 <text x="941" y="172" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1 Qtr · Quarterly</text>
 <rect x="792" y="224" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="792" y="224" width="5" height="78" rx="2.5" fill="#B87314"/>
+<rect x="792" y="224" width="3" height="78" rx="1.5" fill="#B87314"/>
 <text x="808" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Focus: Projects / Headcount / OKR</text>
 <rect x="792" y="326" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="792" y="326" width="5" height="78" rx="2.5" fill="#B87314"/>
+<rect x="792" y="326" width="3" height="78" rx="1.5" fill="#B87314"/>
 <text x="808" y="370" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Bottleneck: Cross-Team Deps / Scope Creep</text>
 <rect x="792" y="428" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="792" y="428" width="5" height="78" rx="2.5" fill="#B87314"/>
+<rect x="792" y="428" width="3" height="78" rx="1.5" fill="#B87314"/>
 <text x="808" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Metrics: Lead Time / Retention</text>
 <rect x="792" y="530" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="792" y="530" width="5" height="78" rx="2.5" fill="#B87314"/>
+<rect x="792" y="530" width="3" height="78" rx="1.5" fill="#B87314"/>
 <text x="808" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Tools: Roadmap / Calibration</text>
 <line x1="1110" y1="165" x2="1129" y2="165" stroke="#B87314" stroke-width="2.0"/><polygon points="1134,165 1128,161.1 1128,168.9" fill="#B87314"/>
 <rect x="1134" y="138" width="338" height="528" rx="12" fill="#FFFFFF" stroke="#6D4DC4" stroke-width="1.8"/>
@@ -63,23 +64,23 @@
 <rect x="1134" y="176" width="338" height="16" fill="#6D4DC4"/>
 <text x="1303" y="172" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3 Yrs · Strategic</text>
 <rect x="1154" y="224" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="1154" y="224" width="5" height="78" rx="2.5" fill="#6D4DC4"/>
+<rect x="1154" y="224" width="3" height="78" rx="1.5" fill="#6D4DC4"/>
 <text x="1170" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Focus: Moat / Cost Structure</text>
 <rect x="1154" y="326" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="1154" y="326" width="5" height="78" rx="2.5" fill="#6D4DC4"/>
+<rect x="1154" y="326" width="3" height="78" rx="1.5" fill="#6D4DC4"/>
 <text x="1170" y="370" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Bottleneck: Tech Debt / Paradigm Shift</text>
 <rect x="1154" y="428" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="1154" y="428" width="5" height="78" rx="2.5" fill="#6D4DC4"/>
+<rect x="1154" y="428" width="3" height="78" rx="1.5" fill="#6D4DC4"/>
 <text x="1170" y="472" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Metrics: Gross Margin / Share</text>
 <rect x="1154" y="530" width="298" height="78" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="1154" y="530" width="5" height="78" rx="2.5" fill="#6D4DC4"/>
+<rect x="1154" y="530" width="3" height="78" rx="1.5" fill="#6D4DC4"/>
 <text x="1170" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Tools: 3 Horizons / Evolution Map</text>
 <rect x="48" y="690" width="700" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="48" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
+<rect x="48" y="690" width="3" height="74" rx="1.5" fill="#D9533F"/>
 <text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Miscommunication Root Cause</text>
 <text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Devs talk 10ms locks; CEO asks 3-yr moat</text>
 <rect x="772" y="690" width="700" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
-<rect x="772" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
+<rect x="772" y="690" width="3" height="74" rx="1.5" fill="#0F8A6C"/>
 <text x="786" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Breakthrough Move</text>
 <text x="786" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Lock Target Timescale Before Aligning</text>
 </svg>

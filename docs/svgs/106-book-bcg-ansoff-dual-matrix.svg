@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
 <rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
-<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Consulting Dual Matrix: BCG × Ansoff Growth</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Left: Portfolio Cash Balance (Invest/Harvest) · Right: Growth Path Risk</text>
-<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Classic Books · 3/12</text>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="108" x2="1384" y2="108" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="72" width="1368" height="36" fill="#FFFFFF"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Consulting Dual Matrix: BCG × Ansoff Growth</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">Left: Portfolio Cash Balance (Invest/Harvest) · Right: Growth Path Risk</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Classic Books · 3/12</text>
 <rect x="52" y="134" width="626" height="632" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
 <text x="365" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. BCG Growth-Share Matrix</text>
 <rect x="118" y="206" width="251.0" height="228.0" rx="10" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.5"/>

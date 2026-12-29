@@ -3,7 +3,7 @@ name: diagram-atlas
 description: Agent-First, zero-MCP Design System diagramming & Feishu native-editable whiteboard studio built on 146 S+A pure SVG templates (S-Tier 99 core skeletons including 24 cross-disciplinary academic paper figures + 5 Big-Tech lab paradigms + A-Tier 47 high-frequency variants), 5 Domain x 4 Structure x 7 Style taxonomy, 100% Feishu whiteboard compatibility rules, and a runnable 3-stage Live Sync pipeline (once/watch/schedule -> IR + sanitize -> Feishu/multi-sink). Use when creating, upgrading, auditing, or automating architecture, strategy, market, product, LLM, academic paper, or management diagrams.
 ---
 
-# DiagramAtlas · Zero-MCP Agent Skill（146 S+A 纯 SVG · 10 套 Design System · Live Sync）
+# DiagramAtlas · Zero-MCP Agent Skill（146 S+A 纯 SVG · 6 套正交 Design System · Live Sync）
 
 本 Skill **不依赖任何 MCP Server**，任何能读写文件并执行 Python / Shell 的 Agent 直接读本文件 + `catalog.json` + `sources/*.svg` 即可开箱工作。
 
@@ -110,15 +110,21 @@ python3 "$ATLAS/pipeline/run_pipeline.py" \
   --input docs/arch.md --mode once --sink cmd --sink-cmd "cat {ir}"
 ```
 
-## 六、五大厂视觉配方速查表 & 两阶段省 Token 闭环
+## 六、五大厂视觉配方 & Sketch / Editorial 灵魂技法速查表
 
 | 实验室 / 品牌 | 参考编号 | 核心视觉配方（可直接复用 `design_tokens.py` 的 `LAB_TOKENS`） |
 | :--- | :---: | :--- |
 | **Anthropic** | `#230` | 暖沙白底 `#FAF7F2` + 陶土橙 `#C96442` + 极简圆角块，与真实代码控制流 1:1 映射 |
-| **Apple Bento** | `#231` | 浅灰底 `#F5F5F7` + 12 列严苛网格 + 硬件级 20px 圆角，黑白高对比模块分块 |
+| **Apple Bento** | `#231` | 浅灰底 `#F5F5F7` + 12 列严苛网格 + 硬件级 14–20px 圆角，黑白高对比模块分块 |
 | **Google DeepMind** | `#232` | 按认知功能域分色族（Encoder 蓝 / Dynamics 紫 / Environment 青绿）+ 闭环反馈 |
 | **OpenAI Research** | `#233` | 92% 黑白灰 + 8% 单一青绿 `#10A37F` 强调色，目光 0.5 秒锁定核心推理闭环 |
 | **Meta / PyTorch** | `#234` | 高密度分层栈，蓝（编排/并行）与橙（编译/内核）明确划出 **SW/HW 边界线** |
+
+**Sketch & Editorial 灵魂技法**（`SKETCH_TOKENS` / `EDITORIAL_TOKENS`）：
+- **Sketch 手绘（`#040/#042/#045/#163/#182`）**：暖纸底 `#FCFBF7` + 右下偏移暖灰阴影 `#E4DEC9` + 标题底部 `#FFE66D` 荧光笔色带 + 双笔微偏移描边（推飞书/Lark 白板时用纯 `<rect>`/`<path>`，禁 `<pattern>`/`<clipPath>`/`opacity`；本地/博客导出可按需加点阵与斜线排线）。
+- **Editorial 社论（`#161/#177/#181/#230`）**：顶部 `8px` 报刊红条 `#DC2626` + 红底白字栏目徽章（如 `DATA BRIEFING`）+ 结论型大标题下方 `2px` 粗墨黑分隔线 `#0F172A` + `rx=0` 直角 + 零外框纯水平细网格线。
+
+**核心交付卖点**：所有默认导出 SVG 均通过硬门禁（零禁用标签与 `opacity`、`<polygon>` 箭头），可**无痛导入飞书/Lark 文档原生白板及其他画板 MCP** 继续协作编辑。
 
 **两阶段省 Token 绘图 + 自动自纠错闭环**（吸收开源 `SKILL.md` 最佳实践）：
 1. **先草图对齐结构**：复杂需求先用 10–20 行 `DiagramIR` 或精简伪 Mermaid 对齐模块与连线（比散文省 3–6× Token）；

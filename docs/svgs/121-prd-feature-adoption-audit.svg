@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
 <rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
-<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Feature Adoption × Frequency Audit Matrix</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Intercom / Amplitude Feature Audit · Invest, adopt, or sunset debt</text>
-<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Exec Product Review · 6/10</text>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="108" x2="1384" y2="108" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="72" width="1368" height="36" fill="#FFFFFF"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Feature Adoption × Frequency Audit Matrix</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">Intercom / Amplitude Feature Audit · Invest, adopt, or sunset debt</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Exec Product Review · 6/10</text>
 <rect x="112" y="148" width="430.0" height="250.0" fill="#EEF2FF"/>
 <rect x="542.0" y="148" width="430.0" height="250.0" fill="#ECF7F4"/>
 <rect x="112" y="398.0" width="430.0" height="250.0" fill="#FDF2F0"/>
@@ -45,17 +46,17 @@
 <text x="46" y="398.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle" transform="rotate(-90 46 398.0)">Usage Frequency / User (Low → High)</text>
 <text x="542.0" y="674" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">Active User Penetration (Low → High)</text>
 <rect x="1004" y="160" width="344" height="142" rx="12" fill="#FAFAF9" stroke="#9AD6C5" stroke-width="1.5"/>
-<rect x="1004" y="160" width="5" height="142" rx="2.5" fill="#0F8A6C"/>
+<rect x="1004" y="160" width="3" height="142" rx="1.5" fill="#0F8A6C"/>
 <text x="1026" y="196" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C">Core Stars (50% Budget)</text>
 <text x="1026" y="228" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">AI Summary rising fast top-right;</text>
 <text x="1026" y="254" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Qtr Focus: Speed &amp; Citation Accuracy</text>
 <rect x="1004" y="324" width="344" height="142" rx="12" fill="#FAFAF9" stroke="#B8C8FA" stroke-width="1.5"/>
-<rect x="1004" y="324" width="5" height="142" rx="2.5" fill="#2B5CE6"/>
+<rect x="1004" y="324" width="3" height="142" rx="1.5" fill="#2B5CE6"/>
 <text x="1026" y="360" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6">High Freq Niche (25% Guided)</text>
 <text x="1026" y="392" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">SQL &amp; Webhook Top Retention</text>
 <text x="1026" y="418" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">High; templatize to lower friction &amp; expand reach.</text>
 <rect x="1004" y="488" width="344" height="142" rx="12" fill="#FAFAF9" stroke="#F2B6AD" stroke-width="1.5"/>
-<rect x="1004" y="488" width="5" height="142" rx="2.5" fill="#D9533F"/>
+<rect x="1004" y="488" width="3" height="142" rx="1.5" fill="#D9533F"/>
 <text x="1026" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">Zombie Features (Sunset)</text>
 <text x="1026" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">RSS Feed, Legacy Gantt &lt; 4</text>
 <text x="1026" y="582" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">% &amp; costly; Q2 graceful sunset.</text>

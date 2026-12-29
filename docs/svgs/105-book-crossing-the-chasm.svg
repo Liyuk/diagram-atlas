@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
 <rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
-<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Crossing the Chasm: Tech Adoption Bell Curve</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Geoffrey Moore GTM · Cross chasm to mainstream via single bowling-alley beachhead</text>
-<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Classic Books · 2/12</text>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="108" x2="1384" y2="108" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="72" width="1368" height="36" fill="#FFFFFF"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Crossing the Chasm: Tech Adoption Bell Curve</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">Geoffrey Moore GTM · Cross chasm to mainstream via single bowling-alley beachhead</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Classic Books · 2/12</text>
 <line x1="72" y1="532" x2="1328" y2="532" stroke="#111827" stroke-width="2"/>
 <path d="M 88 532 C 150 528, 210 494, 248 438 L 248 532 Z" fill="#F3F0FC" stroke="#6D4DC4" stroke-width="1.6"/>
 <path d="M 248 438 C 310 350, 375 258, 436 214 L 436 532 L 248 532 Z" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.6"/>
@@ -32,25 +33,25 @@
 <rect x="52" y="576" width="1296" height="184" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
 <text x="78" y="610" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#111827">Bowling Alley: Win Beachhead #1 with full force, then expand via WOM</text>
 <rect x="78" y="632" width="294" height="106" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.5"/>
-<rect x="78" y="632" width="5" height="106" rx="2.5" fill="#D9533F"/>
+<rect x="78" y="632" width="3" height="106" rx="1.5" fill="#D9533F"/>
 <text x="96" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#D9533F">Bottle 1 · Beachhead</text>
 <text x="96" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Pick Acute Pain, Clear Budget &amp;</text>
 <text x="96" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Verticals with Reference Cases</text>
 <line x1="374" y1="685" x2="387" y2="685" stroke="#6B7280" stroke-width="1.6"/><polygon points="392,685 386,681.1 386,688.9" fill="#6B7280"/>
 <rect x="394" y="632" width="294" height="106" rx="10" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.5"/>
-<rect x="394" y="632" width="5" height="106" rx="2.5" fill="#2B5CE6"/>
+<rect x="394" y="632" width="3" height="106" rx="1.5" fill="#2B5CE6"/>
 <text x="412" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#2B5CE6">Bottle 2 · Adjacent Domains</text>
 <text x="412" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Reuse Bottle-1 Core Product &amp;</text>
 <text x="412" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Integrated; Zero Cold-Start Cost</text>
 <line x1="690" y1="685" x2="703" y2="685" stroke="#6B7280" stroke-width="1.6"/><polygon points="708,685 702,681.1 702,688.9" fill="#6B7280"/>
 <rect x="710" y="632" width="294" height="106" rx="10" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.5"/>
-<rect x="710" y="632" width="5" height="106" rx="2.5" fill="#0F8A6C"/>
+<rect x="710" y="632" width="3" height="106" rx="1.5" fill="#0F8A6C"/>
 <text x="728" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#0F8A6C">Bottle 3 · Ecosystem Synergy</text>
 <text x="728" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Via Channel Partners &amp; Word-of-Mouth</text>
 <text x="728" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Trigger Pragmatist Herd Buying</text>
 <line x1="1006" y1="685" x2="1019" y2="685" stroke="#6B7280" stroke-width="1.6"/><polygon points="1024,685 1018,681.1 1018,688.9" fill="#6B7280"/>
 <rect x="1026" y="632" width="294" height="106" rx="10" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.5"/>
-<rect x="1026" y="632" width="5" height="106" rx="2.5" fill="#B87314"/>
+<rect x="1026" y="632" width="3" height="106" rx="1.5" fill="#B87314"/>
 <text x="1044" y="662" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#B87314">Tornado · Mainstream Surge</text>
 <text x="1044" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">After Becoming Category Standard</text>
 <text x="1044" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Capture 34% Early Majority Fast</text>

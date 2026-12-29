@@ -178,22 +178,22 @@
 <line x1="1284" y1="400" x2="1160" y2="444" stroke="#D9533F" stroke-width="1.4" marker-end="url(#arr-coral)"/>
 <line x1="1202" y1="494" x2="1218" y2="494" stroke="#0F8A6C" stroke-width="1.4" marker-end="url(#arr-teal)"/>
 <rect x="36" y="580" width="1328" height="72" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="56" y="598" width="4" height="36" rx="2" fill="#D9533F" stroke="none"/>
+<rect x="56" y="598" width="3" height="36" rx="1.5" fill="#D9533F" stroke="none"/>
 <text x="70" y="612.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#111827">Domain Events</text>
 <text x="70" y="629.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#6B7280">8 past-tense facts</text>
-<rect x="274" y="598" width="4" height="36" rx="2" fill="#2B5CE6" stroke="none"/>
+<rect x="274" y="598" width="3" height="36" rx="1.5" fill="#2B5CE6" stroke="none"/>
 <text x="288" y="612.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#111827">Commands</text>
 <text x="288" y="629.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#6B7280">4 triggers (3 user / 1 sys)</text>
-<rect x="492" y="598" width="4" height="36" rx="2" fill="#B87314" stroke="none"/>
+<rect x="492" y="598" width="3" height="36" rx="1.5" fill="#B87314" stroke="none"/>
 <text x="506" y="612.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#111827">Aggregates</text>
 <text x="506" y="629.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#6B7280">3 consistency boundaries</text>
-<rect x="710" y="598" width="4" height="36" rx="2" fill="#6D4DC4" stroke="none"/>
+<rect x="710" y="598" width="3" height="36" rx="1.5" fill="#6D4DC4" stroke="none"/>
 <text x="724" y="612.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#111827">Policies</text>
 <text x="724" y="629.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#6B7280">2 reactive automations</text>
-<rect x="928" y="598" width="4" height="36" rx="2" fill="#0F8A6C" stroke="none"/>
+<rect x="928" y="598" width="3" height="36" rx="1.5" fill="#0F8A6C" stroke="none"/>
 <text x="942" y="612.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#111827">Read Models</text>
 <text x="942" y="629.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#6B7280">2 decision views</text>
-<rect x="1146" y="598" width="4" height="36" rx="2" fill="#DC2626" stroke="none"/>
+<rect x="1146" y="598" width="3" height="36" rx="1.5" fill="#DC2626" stroke="none"/>
 <text x="1160" y="612.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="700" fill="#111827">Open Hotspots</text>
 <text x="1160" y="629.0" text-anchor="start" font-family="Inter, -apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, sans-serif" font-size="10" fill="#6B7280">1 blocking Q (3DS retry)</text>
 <rect x="36" y="686" width="1328" height="74" rx="8" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.2"/>

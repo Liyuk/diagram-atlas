@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" width="1400" height="820">
 <rect x="0" y="0" width="1400" height="820" rx="16" fill="#FAFAF9"/>
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
-<rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Thinking Fast &amp; Slow / Principles: EV Decision Tree × 2nd-Order</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Left: Expected Value (EV = Σ P×V) · Right: 2nd/3rd-Order Feedback Loops</text>
-<rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Book Model Ext · 3/6</text>
+<rect x="16" y="16" width="1368" height="92" rx="14" fill="#FFFFFF"/>
+<line x1="16" y1="108" x2="1384" y2="108" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="72" width="1368" height="36" fill="#FFFFFF"/>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#0F172A">Thinking Fast &amp; Slow / Principles: EV Decision Tree × 2nd-Order</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#64748B">Left: Expected Value (EV = Σ P×V) · Right: 2nd/3rd-Order Feedback Loops</text>
+<rect x="1148" y="44" width="200" height="34" rx="17" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Book Model Ext · 3/6</text>
 <rect x="52" y="136" width="668" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
 <text x="386" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. Expected Value Decision Tree (EV = Σ P × Payoff)</text>
 <rect x="82" y="394" width="104" height="58" rx="8" fill="#0B1554"/>
@@ -50,7 +51,7 @@
 <rect x="748" y="136" width="600" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
 <text x="1048" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. Second-Order Effects ("And Then What?")</text>
 <rect x="782" y="216" width="532" height="122" rx="12" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
-<rect x="782" y="216" width="6" height="122" rx="3" fill="#2B5CE6"/>
+<rect x="782" y="216" width="3" height="122" rx="1.5" fill="#2B5CE6"/>
 <text x="806" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">1st-Order · Immediate Intuition (&lt; 1 wk)</text>
 <text x="806" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">Unconditional Coupons → +40% Monthly Orders</text>
 <text x="806" y="312" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">Blind Spot: Gut calls stop at this layer</text>
@@ -58,7 +59,7 @@
 <rect x="1064" y="346" width="76" height="22" rx="11" fill="#F4F5F7"/>
 <text x="1102" y="361" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#6B7280" text-anchor="middle">Then what?</text>
 <rect x="782" y="378" width="532" height="122" rx="12" fill="#FFFFFF" stroke="#B87314" stroke-width="1.6"/>
-<rect x="782" y="378" width="6" height="122" rx="3" fill="#B87314"/>
+<rect x="782" y="378" width="3" height="122" rx="1.5" fill="#B87314"/>
 <text x="806" y="412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#B87314">2nd-Order Backlash · Dynamics (1–3 mo)</text>
 <text x="806" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">Deal Hunters + Price Cuts → Repeat Rate -18%</text>
 <text x="806" y="474" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">Blind Spot: Ignores stakeholder rule arbitrage</text>
@@ -66,7 +67,7 @@
 <rect x="1064" y="508" width="76" height="22" rx="11" fill="#F4F5F7"/>
 <text x="1102" y="523" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#6B7280" text-anchor="middle">Then what?</text>
 <rect x="782" y="540" width="532" height="122" rx="12" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.6"/>
-<rect x="782" y="540" width="6" height="122" rx="3" fill="#D9533F"/>
+<rect x="782" y="540" width="3" height="122" rx="1.5" fill="#D9533F"/>
 <text x="806" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">3rd-Order · Long-Term Equilibrium (6–12 mo)</text>
 <text x="806" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827">Loyal Users Feel Overcharged → Brand Hurt, Drop Post-Promo</text>
 <text x="806" y="636" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">Blind Spot: Short-term KPIs erode moat</text>

@@ -5,7 +5,7 @@
 <h1 align="center">DiagramAtlas</h1>
 
 <p align="center">
-  <strong>146 curated S+A pure SVG diagrams, 24 Okabe-Ito academic paper figures, 5 Big-Tech visual paradigms, 10 live Design Systems, and a Zero-MCP Agent Skill.</strong>
+  <strong>146 curated S+A pure SVG diagrams, 24 Okabe-Ito academic paper figures, 5 Big-Tech visual paradigms, 6 live Design Systems, and a Zero-MCP Agent Skill.</strong>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"/>
   <img src="https://img.shields.io/badge/SVGs-146%20S%2BA%20(234%20Archive)-10B981.svg" alt="146 S+A Pure SVGs"/>
   <img src="https://img.shields.io/badge/Academic-24%20Okabe--Ito%20Figs-0072B2.svg" alt="24 Academic Figures"/>
-  <img src="https://img.shields.io/badge/Design%20Systems-10%20Live%20Themes-6366F1.svg" alt="10 Design Systems"/>
+  <img src="https://img.shields.io/badge/Design%20Systems-6%20Live%20Themes-6366F1.svg" alt="6 Design Systems"/>
   <img src="https://img.shields.io/badge/Agent-Zero--MCP%20Skill-F59E0B.svg" alt="Zero-MCP Skill"/>
   <a href="https://liyuk.github.io/diagram-atlas/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2563EB.svg" alt="Live Demo"/></a>
 </p>
@@ -38,7 +38,7 @@
 ## Why DiagramAtlas?
 
 - **Zero-MCP Agent Skill (`SKILL.md`)** — No daemon server, no ports, no OAuth. Drop the skill into Claude Code, Cursor, Codex, or Antigravity and let your agent read `SKILL.md` + 146 SVG skeletons directly.
-- **10 Live Design Systems** — Re-theme all 146 diagrams in the browser (including **Apple Bento** `rx=14`, **Anthropic Sand**, **OpenAI Teal**, **Sketch**, **Editorial**, and **Mermaid**), with **Clean SVG**, **2x PNG**, and **shareable permalink** export.
+- **6 Orthogonal Live Design Systems** — Re-theme diagrams in the browser across **Default (Slate)**, **Anthropic Sand**, **Apple Bento** (`rx=14`), **Academic (Okabe-Ito)**, **Editorial** (`rx=0` serif), and **Sketch** (hand-drawn wobble), with **Clean SVG**, **2x PNG**, and **shareable permalink** export.
 - **3-Axis Orthogonal Taxonomy** — `5 Domain × 4 Structure × 7 Style` covering executive strategy, cloud/SRE architecture, AI/LLM stacks, org/management, and **24 cross-disciplinary Okabe-Ito paper figures** (`#206–#229`).
 - **5 Big-Tech Lab Visual Paradigms** — Reference-grade layouts & tokens inspired by **Anthropic** (`#230`), **Apple Bento** (`#231`), **Google DeepMind** (`#232`), **OpenAI Research** (`#233`), and **Meta / PyTorch** (`#234`).
 - **Evergreen Live Sync Pipeline** — Zero-dependency Python stdlib CLI (`pipeline/run_pipeline.py`) with PII/secret redaction, SHA-256 `source_hash` idempotent skipping, and automated QA gating (`scripts/svg_qa_check.py`).
@@ -62,7 +62,7 @@
 
 DiagramAtlas is designed to plug cleanly into the way you already work—including **Feishu Whiteboard**, where exported SVGs become natively editable:
 
-1. **Web Studio → Feishu Whiteboard / Figma / Overleaf (No CLI needed):** Open [liyuk.github.io/diagram-atlas](https://liyuk.github.io/diagram-atlas/), pick a skeleton, switch between the 10 Design Systems, download the clean **SVG**, and **drag it straight onto a Feishu Whiteboard** (or into Figma / Overleaf). Because forbidden tags and `opacity` are hard-gated out, nodes, boxes, and text remain natively editable. Use **`Copy PNG`** for quick pasting into Slides or chat.
+1. **Web Studio → Feishu Whiteboard / Figma / Overleaf (No CLI needed):** Open [liyuk.github.io/diagram-atlas](https://liyuk.github.io/diagram-atlas/), pick a skeleton, switch between the 6 orthogonal Design Systems, download the clean **SVG**, and **drag it straight onto a Feishu Whiteboard** (or into Figma / Overleaf). Because forbidden tags and `opacity` are hard-gated out, nodes, boxes, and text remain natively editable. Use **`Copy PNG`** for quick pasting into Slides or chat.
 2. **Coding Agent Skill (`/diagram-atlas`):** Install once with the command below and turn PRDs, codebases, or paper drafts into editable SVGs from any repository.
 3. **Evergreen Live Sync:** Run `pipeline/run_pipeline.py` locally with `--mode watch`, schedule it via `cron` / GitHub Actions, or push in place to Feishu Whiteboard via `lark-cli`.
 

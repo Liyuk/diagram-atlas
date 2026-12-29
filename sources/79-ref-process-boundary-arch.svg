@@ -9,11 +9,11 @@
 </defs>
 <rect x="0" y="0" width="1400" height="780" fill="#FFFFFF"/>
 <rect x="16" y="16" width="1368" height="748" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
-<text x="48" y="60" font-size="22" font-weight="700" fill="#111827">三进程推理服务边界架构（Process-Boundary Serving Architecture）</text>
-<text x="48" y="86" font-size="13" fill="#6B7280">严格隔离 HTTP/分词、调度执行与反分词进程；预留 ≥72px 独立 IPC 通道杜绝标签与边界重叠</text>
+<text x="48" y="60" font-size="22" font-weight="700" fill="#111827">3-Process Serving Boundary Architecture</text>
+<text x="48" y="86" font-size="13" fill="#6B7280">Isolate HTTP/Tokenize, Engine &amp; Detokenize; ≥72px IPC lane</text>
 <line x1="48" y1="100" x2="1352" y2="100" stroke="#E5E7EB" stroke-width="1.2"/>
 <line x1="48" y1="726" x2="1352" y2="726" stroke="#E5E7EB" stroke-width="1"/>
-<text x="48" y="748" font-size="11" fill="#6B7280">风格提炼：参考多进程推理架构图样式，修复跨进程 IPC 标签重叠问题（已脱敏）</text>
+<text x="48" y="748" font-size="11" fill="#6B7280">Style Ref: Multi-Process Inference Arch; Fixed IPC Label Overlap (Sanitized)</text>
 <rect x="48" y="210" width="128" height="240" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
 <text x="112" y="248.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Client</text>
 <text x="112" y="274.0" text-anchor="middle" font-size="11" fill="#6B7280">App / SDK</text>
@@ -27,39 +27,39 @@
 <text x="270" y="208.0" text-anchor="start" font-size="15" font-weight="700" fill="#111827">HTTP &amp; Tokenizer</text>
 <rect x="272" y="232" width="246" height="72" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
 <text x="395" y="260.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">API Gateway / FastAPI</text>
-<text x="395" y="282.0" text-anchor="middle" font-size="10.8" fill="#4B5563">校验配额 · 鉴权 · 参数规范</text>
+<text x="395" y="282.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Check Quota · Auth · Schema</text>
 <rect x="272" y="320" width="246" height="72" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
 <text x="395" y="348.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Tokenizer Manager</text>
-<text x="395" y="370.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Prompt → Token IDs 编码</text>
+<text x="395" y="370.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Prompt → Token IDs</text>
 <rect x="272" y="408" width="246" height="72" rx="9" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.2"/>
 <text x="395" y="436.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Stream State Manager</text>
-<text x="395" y="458.0" text-anchor="middle" font-size="10.8" fill="#4B5563">维护并发请求 ID 与背压</text>
+<text x="395" y="458.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Track Request IDs &amp; Backpressure</text>
 <rect x="624" y="140" width="362" height="380" rx="14" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.8"/>
 <rect x="644" y="158" width="140" height="24" rx="12.0" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.1"/>
 <text x="714.0" y="173.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803D">Process 2 · GPU</text>
 <text x="644" y="208.0" text-anchor="start" font-size="15" font-weight="700" fill="#111827">Scheduler &amp; Execution Engine</text>
 <rect x="646" y="232" width="318" height="72" rx="9" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.2"/>
 <text x="805" y="260.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Batch Scheduler &amp; RadixCache</text>
-<text x="805" y="282.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Continuous Batching · 前缀树匹配</text>
+<text x="805" y="282.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Continuous Batching · Prefix Tree Match</text>
 <rect x="646" y="320" width="318" height="72" rx="9" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.2"/>
 <text x="805" y="348.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Model Runner (TP Workers)</text>
 <text x="805" y="370.0" text-anchor="middle" font-size="10.8" fill="#4B5563">PagedAttention · CUDA Graphs</text>
 <rect x="646" y="408" width="318" height="72" rx="9" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.2"/>
 <text x="805" y="436.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Sampler &amp; Logit Processor</text>
-<text x="805" y="458.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Temperature / Top-P / FSM 约束</text>
+<text x="805" y="458.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Temperature / Top-P / FSM Constraints</text>
 <rect x="1070" y="140" width="282" height="380" rx="14" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.8"/>
 <rect x="1090" y="158" width="120" height="24" rx="12.0" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.1"/>
 <text x="1150.0" y="173.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6D28D9">Process 3 · CPU</text>
 <text x="1090" y="208.0" text-anchor="start" font-size="15" font-weight="700" fill="#111827">Detokenizer Manager</text>
 <rect x="1092" y="232" width="238" height="72" rx="9" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.2"/>
 <text x="1211" y="260.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Incremental Decoder</text>
-<text x="1211" y="282.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Token ID → UTF-8 增量解码</text>
+<text x="1211" y="282.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Token ID → Incremental UTF-8</text>
 <rect x="1092" y="320" width="238" height="72" rx="9" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.2"/>
 <text x="1211" y="348.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Stop Sequence Filter</text>
-<text x="1211" y="370.0" text-anchor="middle" font-size="10.8" fill="#4B5563">截断 EOS 与自定义停止词</text>
+<text x="1211" y="370.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Truncate EOS &amp; Custom Stop Words</text>
 <rect x="1092" y="408" width="238" height="72" rx="9" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.2"/>
 <text x="1211" y="436.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Stream Chunk Packer</text>
-<text x="1211" y="458.0" text-anchor="middle" font-size="10.8" fill="#4B5563">打包 JSON 增量回传网关</text>
+<text x="1211" y="458.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Batch JSON Delta to Gateway</text>
 <line x1="176" y1="324" x2="246" y2="324" stroke="#2563EB" stroke-width="2.0" marker-end="url(#arr-blue)"/>
 <rect x="180" y="294" width="62" height="22" rx="11.0" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.1"/>
 <text x="211.0" y="308.8" text-anchor="middle" font-size="10" font-weight="700" fill="#1D4ED8">JSON</text>
@@ -71,18 +71,18 @@
 <text x="1028.0" y="308.8" text-anchor="middle" font-size="10" font-weight="700" fill="#6D28D9">ZMQ Out</text>
 <polyline points="1211,520 1211,568 395,568 395,524" fill="none" stroke="#EA580C" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#arr-amber)"/>
 <rect x="690" y="554" width="226" height="28" rx="14.0" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.1"/>
-<text x="803.0" y="571.8" text-anchor="middle" font-size="10.6" font-weight="700" fill="#C2410C">ZMQ Stream Return（增量文本回传）</text>
+<text x="803.0" y="571.8" text-anchor="middle" font-size="10.6" font-weight="700" fill="#C2410C">ZMQ Stream Return (Incremental Text)</text>
 <polyline points="310,520 310,568 112,568 112,454" fill="none" stroke="#16A34A" stroke-width="2.0" stroke-linejoin="round" marker-end="url(#arr-green)"/>
 <rect x="144" y="554" width="128" height="28" rx="14.0" fill="#FFFFFF" stroke="#86EFAC" stroke-width="1.1"/>
 <text x="208.0" y="571.8" text-anchor="middle" font-size="10.4" font-weight="700" fill="#15803D">SSE Chunk Push</text>
 <rect x="48" y="616" width="1304" height="82" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
-<text x="74" y="646.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#111827">Out-of-Process 外部支撑层（不阻塞主推理进程）</text>
+<text x="74" y="646.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#111827">Out-of-Process Support (Non-Blocking)</text>
 <rect x="74" y="658" width="296" height="28" rx="14.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
-<text x="222.0" y="675.8" text-anchor="middle" font-size="11" fill="#4B5563">Prometheus / Metrics 采集</text>
+<text x="222.0" y="675.8" text-anchor="middle" font-size="11" fill="#4B5563">Prometheus Metrics Scrape</text>
 <rect x="388" y="658" width="296" height="28" rx="14.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
-<text x="536.0" y="675.8" text-anchor="middle" font-size="11" fill="#4B5563">分布式 Tracing（OTel）</text>
+<text x="536.0" y="675.8" text-anchor="middle" font-size="11" fill="#4B5563">Distributed Tracing (OTel)</text>
 <rect x="702" y="658" width="296" height="28" rx="14.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
-<text x="850.0" y="675.8" text-anchor="middle" font-size="11" fill="#4B5563">对象存储权重拉取</text>
+<text x="850.0" y="675.8" text-anchor="middle" font-size="11" fill="#4B5563">Object-Store Weight Pull</text>
 <rect x="1016" y="658" width="296" height="28" rx="14.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
-<text x="1164.0" y="675.8" text-anchor="middle" font-size="11" fill="#4B5563">健康检查与看门狗</text>
+<text x="1164.0" y="675.8" text-anchor="middle" font-size="11" fill="#4B5563">Health Check &amp; Watchdog</text>
 </svg>

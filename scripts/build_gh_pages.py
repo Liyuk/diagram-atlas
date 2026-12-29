@@ -211,6 +211,9 @@ def main():
   }}
   * {{ box-sizing: border-box; }}
   html {{ scroll-behavior: smooth; }}
+  html.home-snap {{ scroll-snap-type: y mandatory; }}
+  html.home-snap .band {{ scroll-snap-align: start; scroll-snap-stop: always; }}
+  @media (max-width: 960px) {{ html.home-snap {{ scroll-snap-type: y proximity; }} }}
   body {{
     margin: 0; color: var(--ink); background: var(--bg); min-height: 100vh;
     font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "SF Pro Display", "Helvetica Neue", sans-serif;
@@ -1889,6 +1892,7 @@ function handleRoute() {{
 }}
 
 function showPage(name) {{
+  document.documentElement.classList.toggle('home-snap', name === 'home');
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + name));
   document.querySelectorAll('.nav-link').forEach(a => a.classList.toggle('active', a.id === 'nav-' + (name === 'detail' ? 'studio' : name)));
 }}

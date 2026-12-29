@@ -3,77 +3,77 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《金字塔原理》SCQA 叙事钩子 × MECE 议题树</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Barbara Minto 麦肯锡汇报经典 · 顶部开场引发共鸣，主体结论先行 + 横向 MECE 分论点 + 纵向数据证据支撑</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Pyramid Principle: SCQA Hook × MECE Issue Tree</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Minto Pyramid: SCQA Hook · Answer First · MECE Pillars · Data Proof</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍全集 · 8/12</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Classic Books · 8/12</text>
 <rect x="52" y="136" width="309" height="80" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1.5"/>
-<text x="68" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#475569">S · 背景 Situation</text>
-<text x="68" y="193" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">营收稳定增长，但新客获客成本攀升</text>
+<text x="68" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#475569">S · Situation</text>
+<text x="68" y="193" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Steady Revenue, Rising New CAC</text>
 <line x1="363" y1="176" x2="374" y2="176" stroke="#6B7280" stroke-width="1.6"/><polygon points="379,176 373,172.1 373,179.9" fill="#6B7280"/>
 <rect x="381" y="136" width="309" height="80" rx="10" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.5"/>
-<text x="397" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#D9533F">C · 冲突 Complication</text>
-<text x="397" y="193" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Q3 买量 ROI 跌破 1.0，首屏跳出率达 42%</text>
+<text x="397" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#D9533F">C · Complication</text>
+<text x="397" y="193" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Q3 Paid ROI &lt; 1.0, Bounce Rate 42%</text>
 <line x1="692" y1="176" x2="703" y2="176" stroke="#6B7280" stroke-width="1.6"/><polygon points="708,176 702,172.1 702,179.9" fill="#6B7280"/>
 <rect x="710" y="136" width="309" height="80" rx="10" fill="#FEF7EB" stroke="#B87314" stroke-width="1.5"/>
-<text x="726" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#B87314">Q · 疑问 Question</text>
-<text x="726" y="193" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">不追加预算前提下如何稳住明年增长？</text>
+<text x="726" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#B87314">Q · Question</text>
+<text x="726" y="193" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Hold next-year growth with zero extra budget?</text>
 <line x1="1021" y1="176" x2="1032" y2="176" stroke="#6B7280" stroke-width="1.6"/><polygon points="1037,176 1031,172.1 1031,179.9" fill="#6B7280"/>
 <rect x="1039" y="136" width="309" height="80" rx="10" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.5"/>
-<text x="1055" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#2B5CE6">A · 答案 Answer</text>
-<text x="1055" y="193" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">结论先行：聚焦留存闭环与首屏提速</text>
+<text x="1055" y="166" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#2B5CE6">A · Answer</text>
+<text x="1055" y="193" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Takeaway: Focus Retention Loop &amp; FCP Speed</text>
 <rect x="404" y="256" width="592" height="74" rx="12" fill="#0B1554"/>
-<text x="700" y="286" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">CORE CONCLUSION（中心论点 · 结论先行）</text>
-<text x="700" y="314" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">通过「首屏提速 + 复购闭环 + 减负提效」实现零新增预算 +22% GMV</text>
+<text x="700" y="286" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">CORE CONCLUSION (Answer First)</text>
+<text x="700" y="314" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">+22% GMV w/ Zero Added Budget via Faster FMP + Repeat Loop + Ops Efficiency</text>
 <polyline points="700,330 700,362 256,362 256,390" fill="none" stroke="#C4CBD7" stroke-width="1.8"/>
 <rect x="72" y="390" width="368" height="82" rx="10" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.8"/>
-<text x="256" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C" text-anchor="middle">分论点 1：提升进店转化</text>
-<text x="256" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">把流失在等待中的流量救回来</text>
+<text x="256" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C" text-anchor="middle">Pillar 1: Lift Storefront CVR</text>
+<text x="256" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Recover Traffic Lost in Wait</text>
 <polyline points="700,330 700,362 700,362 700,390" fill="none" stroke="#C4CBD7" stroke-width="1.8"/>
 <rect x="516" y="390" width="368" height="82" rx="10" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.8"/>
-<text x="700" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6" text-anchor="middle">分论点 2：激活存量复购</text>
-<text x="700" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">把一次性流量转为复利资产</text>
+<text x="700" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6" text-anchor="middle">Pillar 2: Drive Repeat Purchase</text>
+<text x="700" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Turn One-Off Traffic into Compounding Assets</text>
 <polyline points="700,330 700,362 1144,362 1144,390" fill="none" stroke="#C4CBD7" stroke-width="1.8"/>
 <rect x="960" y="390" width="368" height="82" rx="10" fill="#FEF7EB" stroke="#B87314" stroke-width="1.8"/>
-<text x="1144" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#B87314" text-anchor="middle">分论点 3：释放研发产能</text>
-<text x="1144" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">砍掉低 ROI 需求聚焦主航道</text>
+<text x="1144" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#B87314" text-anchor="middle">Pillar 3: Unlock R&amp;D Velocity</text>
+<text x="1144" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Cut Low-ROI Work, Focus Core</text>
 <polyline points="256,472 256,508 156,508 156,538" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
 <rect x="66" y="538" width="180" height="114" rx="9" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
 <rect x="66" y="538" width="180" height="4" rx="2" fill="#0F8A6C"/>
-<text x="156" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">证据 1A</text>
-<text x="156" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">首页 RT 1.4s→0.8s</text>
-<text x="156" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">A/B 预测转化 +6.2%</text>
+<text x="156" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">Evidence 1A</text>
+<text x="156" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">Home RT 1.4s→0.8s</text>
+<text x="156" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">A/B Pred. Conv +6.2%</text>
 <polyline points="256,472 256,508 356,508 356,538" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
 <rect x="266" y="538" width="180" height="114" rx="9" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
 <rect x="266" y="538" width="180" height="4" rx="2" fill="#0F8A6C"/>
-<text x="356" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">证据 1B</text>
-<text x="356" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">监控召回 ≥80%</text>
-<text x="356" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">减少静默损单 -35%</text>
+<text x="356" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">Evidence 1B</text>
+<text x="356" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">Monitor Recall ≥80%</text>
+<text x="356" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">Silent Order Loss -35%</text>
 <polyline points="700,472 700,508 600,508 600,538" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
 <rect x="510" y="538" width="180" height="114" rx="9" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.4"/>
 <rect x="510" y="538" width="180" height="4" rx="2" fill="#2B5CE6"/>
-<text x="600" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">证据 2A</text>
-<text x="600" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">会员周期券阶梯</text>
-<text x="600" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">M3 复购 32%→41%</text>
+<text x="600" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">Evidence 2A</text>
+<text x="600" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">Tiered Member Coupons</text>
+<text x="600" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">M3 Repeat Purchase 32%→41%</text>
 <polyline points="700,472 700,508 800,508 800,538" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
 <rect x="710" y="538" width="180" height="114" rx="9" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.4"/>
 <rect x="710" y="538" width="180" height="4" rx="2" fill="#2B5CE6"/>
-<text x="800" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">证据 2B</text>
-<text x="800" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">SEO 内容自然流</text>
-<text x="800" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">零 CAC 占比 55%</text>
+<text x="800" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">Evidence 2B</text>
+<text x="800" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">SEO Organic Content</text>
+<text x="800" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">55% Zero-CAC Share</text>
 <polyline points="1144,472 1144,508 1044,508 1044,538" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
 <rect x="954" y="538" width="180" height="114" rx="9" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.4"/>
 <rect x="954" y="538" width="180" height="4" rx="2" fill="#B87314"/>
-<text x="1044" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#B87314" text-anchor="middle">证据 3A</text>
-<text x="1044" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">营销活动免发版</text>
-<text x="1044" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">上线周期 5d→2h</text>
+<text x="1044" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#B87314" text-anchor="middle">Evidence 3A</text>
+<text x="1044" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">Release-Free Campaigns</text>
+<text x="1044" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">Ship Cycle 5d→2h</text>
 <polyline points="1144,472 1144,508 1244,508 1244,538" fill="none" stroke="#C4CBD7" stroke-width="1.4"/>
 <rect x="1154" y="538" width="180" height="114" rx="9" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.4"/>
 <rect x="1154" y="538" width="180" height="4" rx="2" fill="#B87314"/>
-<text x="1244" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#B87314" text-anchor="middle">证据 3B</text>
-<text x="1244" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">AI 辅助 CR / 测试</text>
-<text x="1244" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">人力吞吐提升 +30%</text>
+<text x="1244" y="566" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#B87314" text-anchor="middle">Evidence 3B</text>
+<text x="1244" y="594" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">AI-Assisted CR / QA</text>
+<text x="1244" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">Team Throughput +30%</text>
 <rect x="52" y="704" width="1296" height="62" rx="10" fill="#F4F5F7"/>
-<text x="700" y="730" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">金字塔三原则：① 以上统下（下层支撑上层） · ② 归类分组（每层 ≤ 4 组） · ③ 横向 MECE（不重不漏）</text>
-<text x="700" y="751" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">适用场景：战略汇报、季度规划、晋升述职与重大技术方案评审（Design Doc / RFC）。</text>
+<text x="700" y="730" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Pyramid Rules: ① Top-Down Support · ② Group ≤ 4 per Layer · ③ Horizontal MECE</text>
+<text x="700" y="751" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">Use Cases: Strategy Reviews, Q-Planning, Promo Docs &amp; Design Doc / RFCs.</text>
 </svg>

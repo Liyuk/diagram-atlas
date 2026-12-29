@@ -3,10 +3,10 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">McKinsey Marimekko · 不等宽市场份额全景图（全球 $48.0B）</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">柱宽 = 区域市场规模占比 · 柱高 = 品牌内部份额 · 一张图同时回答“市场在哪、谁是龙头、增长空间有多大”</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">McKinsey Marimekko · Variable-Width Market Share ($48.0B Global)</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Width = Region Market Share · Height = Brand Share · Answers Where Market Is, Who Leads &amp; Headroom</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">市场报告招牌图 · 1/10</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Market Report Flagship · 1/10</text>
 <line x1="86" y1="646.0" x2="952" y2="646.0" stroke="#DFE3EA" stroke-width="1" stroke-dasharray="4,4"/>
 <text x="78" y="650.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="end">0%</text>
 <line x1="86" y1="529.0" x2="952" y2="529.0" stroke="#DFE3EA" stroke-width="1" stroke-dasharray="4,4"/>
@@ -17,7 +17,7 @@
 <text x="78" y="299.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="end">75%</text>
 <line x1="86" y1="178.0" x2="952" y2="178.0" stroke="#DFE3EA" stroke-width="1" stroke-dasharray="4,4"/>
 <text x="78" y="182.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="end">100%</text>
-<text x="268.82" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">北美 North America</text>
+<text x="268.82" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">North America</text>
 <text x="268.82" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">$20.2B · 42%</text>
 <rect x="92" y="178" width="353.64" height="177.84" rx="3" fill="#0B1554" stroke="#FFFFFF" stroke-width="2"/>
 <text x="268.82" y="270.92" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">38%</text>
@@ -27,7 +27,7 @@
 <text x="268.82" y="518.96" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">20%</text>
 <rect x="92" y="561.76" width="353.64" height="84.24" rx="3" fill="#F4F5F7" stroke="#FFFFFF" stroke-width="2"/>
 <text x="268.82" y="607.88" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#4B5563" text-anchor="middle">18%</text>
-<text x="561.1" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">欧洲 Europe</text>
+<text x="561.1" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">Europe</text>
 <text x="561.1" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">$12.5B · 26%</text>
 <rect x="451.64" y="178" width="218.92000000000002" height="149.76" rx="3" fill="#0B1554" stroke="#FFFFFF" stroke-width="2"/>
 <text x="561.1" y="256.88" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">32%</text>
@@ -37,7 +37,7 @@
 <text x="561.1" y="481.52" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">28%</text>
 <rect x="451.64" y="543.04" width="218.92000000000002" height="102.96" rx="3" fill="#F4F5F7" stroke="#FFFFFF" stroke-width="2"/>
 <text x="561.1" y="598.52" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#4B5563" text-anchor="middle">22%</text>
-<text x="769.18" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">亚太 APAC</text>
+<text x="769.18" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">APAC</text>
 <text x="769.18" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">$10.5B · 22%</text>
 <rect x="676.56" y="178" width="185.24" height="102.96" rx="3" fill="#0B1554" stroke="#FFFFFF" stroke-width="2"/>
 <text x="769.18" y="233.48" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">22%</text>
@@ -47,7 +47,7 @@
 <text x="769.18" y="467.48" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">18%</text>
 <rect x="676.56" y="505.6" width="185.24" height="140.4" rx="3" fill="#F4F5F7" stroke="#FFFFFF" stroke-width="2"/>
 <text x="769.18" y="579.8000000000001" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#4B5563" text-anchor="middle">30%</text>
-<text x="909.9" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">拉美 LATAM</text>
+<text x="909.9" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">LATAM</text>
 <text x="909.9" y="170" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">$4.8B · 10%</text>
 <rect x="867.8" y="178" width="84.2" height="74.88" rx="3" fill="#0B1554" stroke="#FFFFFF" stroke-width="2"/>
 <text x="909.9" y="219.44" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">16%</text>
@@ -58,30 +58,30 @@
 <rect x="867.8" y="421.35999999999996" width="84.2" height="224.64" rx="3" fill="#F4F5F7" stroke="#FFFFFF" stroke-width="2"/>
 <text x="909.9" y="537.68" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#4B5563" text-anchor="middle">48%</text>
 <rect x="92" y="676" width="18" height="18" rx="4" fill="#0B1554" stroke="#C4CBD7" stroke-width="1"/>
-<text x="118" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">龙头 A</text>
+<text x="118" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">Leader A</text>
 <rect x="306" y="676" width="18" height="18" rx="4" fill="#2B5CE6" stroke="#C4CBD7" stroke-width="1"/>
-<text x="332" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">本品（挑战者）</text>
+<text x="332" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">Ours (Challenger)</text>
 <rect x="520" y="676" width="18" height="18" rx="4" fill="#0F8A6C" stroke="#C4CBD7" stroke-width="1"/>
-<text x="546" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">竞品 B</text>
+<text x="546" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">Competitor B</text>
 <rect x="734" y="676" width="18" height="18" rx="4" fill="#F4F5F7" stroke="#C4CBD7" stroke-width="1"/>
-<text x="760" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">长尾分散玩家</text>
+<text x="760" y="690" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">Fragmented Long-Tail Players</text>
 <rect x="986" y="152" width="362" height="548" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
-<text x="1010" y="188" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">核心市场洞察与打法</text>
+<text x="1010" y="188" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">Core Market Insights &amp; Playbook</text>
 <rect x="1006" y="216" width="322" height="122" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="1006" y="216" width="5" height="122" rx="2.5" fill="#0B1554"/>
-<text x="1026" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0B1554">CR3 集中度：69%</text>
-<text x="1026" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">北美 / 欧洲高度集中，龙头 A 稳</text>
-<text x="1026" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">居第一；必须靠差异化场景而非低价切入。</text>
+<text x="1026" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0B1554">CR3 Concentration: 69%</text>
+<text x="1026" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">NA / EU Concentrated, Leader A Holds</text>
+<text x="1026" y="306" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" fill="#4B5563">#1 Share; Compete via Differentiated Use Cases, Not Price</text>
 <rect x="1006" y="356" width="322" height="122" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="1006" y="356" width="5" height="122" rx="2.5" fill="{'fg': '#2B5CE6', 'bg': '#EEF2FF', 'border': '#B8C8FA', 'ribbon': '#CBD7FD'}"/>
-<text x="1026" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="{'fg': '#2B5CE6', 'bg': '#EEF2FF', 'border': '#B8C8FA', 'ribbon': '#CBD7FD'}">本品主战场：亚太 30%</text>
-<text x="1026" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">在增速最快的 APAC 已超越龙头 </text>
-<text x="1026" y="446" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">A，成为区域 No.1，需加速筑高渠道壁垒。</text>
+<text x="1026" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="{'fg': '#2B5CE6', 'bg': '#EEF2FF', 'border': '#B8C8FA', 'ribbon': '#CBD7FD'}">Core Battlefield: APAC 30%</text>
+<text x="1026" y="422" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Leading Fastest-Growing APAC Market </text>
+<text x="1026" y="446" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">A, now Regional #1; build channel moats.</text>
 <rect x="1006" y="496" width="322" height="122" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="1006" y="496" width="5" height="122" rx="2.5" fill="{'fg': '#0F8A6C', 'bg': '#ECF7F4', 'border': '#9AD6C5', 'ribbon': '#BEE5DA'}"/>
-<text x="1026" y="530" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="{'fg': '#0F8A6C', 'bg': '#ECF7F4', 'border': '#9AD6C5', 'ribbon': '#BEE5DA'}">蓝海机会：拉美长尾 48%</text>
-<text x="1026" y="562" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">无绝对霸主、碎片化严重，适合通过标准</text>
-<text x="1026" y="586" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563"> SaaS + 本地伙伴快速收割。</text>
+<text x="1026" y="530" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="{'fg': '#0F8A6C', 'bg': '#ECF7F4', 'border': '#9AD6C5', 'ribbon': '#BEE5DA'}">Blue Ocean: LATAM Long-Tail 48%</text>
+<text x="1026" y="562" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Fragmented, no dominant leader; fit for standard</text>
+<text x="1026" y="586" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563"> Rapid capture via SaaS + local partners.</text>
 <rect x="52" y="726" width="1296" height="44" rx="10" fill="#F4F5F7"/>
-<text x="700" y="753" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">结论：未来 12 个月资源权重建议 — 亚太守擂 (40%) · 北美攻坚 (35%) · 拉美生态扩张 (15%) · 欧洲维持 (10%)。</text>
+<text x="700" y="753" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">12-Mo Allocation: APAC Defend (40%) · NA Push (35%) · LATAM Expand (15%) · EU Hold (10%)</text>
 </svg>

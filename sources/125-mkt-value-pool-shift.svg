@@ -3,55 +3,55 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">产业链价值池迁移图（Profit Pool Shift · 2023 → 2027E）</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">麦肯锡战略经典 · 用平滑比例彩带追踪行业利润池从“通用软件与硬件”向“垂直 AI 应用与数据”大迁移</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Value Chain Profit Pool Shift (2023 → 2027E)</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">McKinsey Classic · Ribbon Flow of Profit Pools Shifting from Generic SW/HW to Vertical AI &amp; Data</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">市场报告招牌图 · 10/10</text>
-<text x="325.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">2023 利润池（$180B）</text>
-<text x="845.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">2027E 利润池（$420B）</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Market Report Flagship · 10/10</text>
+<text x="325.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">2023 Profit Pool ($180B)</text>
+<text x="845.0" y="158" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">2027E Profit Pool ($420B)</text>
 <path d="M 430 186 C 585.0 186, 585.0 186, 740 186 L 740 345.12 C 585.0 345.12, 585.0 232.8, 430 232.8 Z" fill="#CBD7FD"/>
 <rect x="220" y="186" width="210" height="46.800000000000004" rx="4" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
-<text x="202" y="213.4" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="end">垂直 AI 应用 &amp; Agent</text>
+<text x="202" y="213.4" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="end">Vertical AI Apps &amp; Agents</text>
 <text x="325.0" y="214.4" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">10%</text>
 <rect x="740" y="186" width="210" height="159.12" rx="4" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
 <text x="845.0" y="270.56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">34%</text>
 <text x="966" y="270.56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C">+24pp</text>
 <path d="M 430 232.8 C 585.0 232.8, 585.0 345.12, 740 345.12 L 740 457.44 C 585.0 457.44, 585.0 317.04, 430 317.04 Z" fill="#BEE5DA"/>
 <rect x="220" y="232.8" width="210" height="84.24" rx="4" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="2"/>
-<text x="202" y="278.92" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="end">数据 / 语义与评测层</text>
+<text x="202" y="278.92" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="end">Data / Semantic &amp; Eval Layer</text>
 <text x="325.0" y="279.92" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">18%</text>
 <rect x="740" y="345.12" width="210" height="112.32" rx="4" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="2"/>
 <text x="845.0" y="406.28" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">24%</text>
 <text x="966" y="406.28" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C">+6pp</text>
 <path d="M 430 317.04 C 585.0 317.04, 585.0 457.44, 740 457.44 L 740 551.04 C 585.0 551.04, 585.0 504.24, 430 504.24 Z" fill="#F4DFBA"/>
 <rect x="220" y="317.04" width="210" height="187.20000000000002" rx="4" fill="#B87314" stroke="#FFFFFF" stroke-width="2"/>
-<text x="202" y="414.64000000000004" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="end">通用 SaaS 与中间件</text>
+<text x="202" y="414.64000000000004" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="end">Horizontal SaaS &amp; Middleware</text>
 <text x="325.0" y="415.64000000000004" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">40%</text>
 <rect x="740" y="457.44" width="210" height="93.60000000000001" rx="4" fill="#B87314" stroke="#FFFFFF" stroke-width="2"/>
 <text x="845.0" y="509.24" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">20%</text>
 <text x="966" y="509.24" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#D9533F">-20pp</text>
 <path d="M 430 504.24 C 585.0 504.24, 585.0 551.04, 740 551.04 L 740 654.0 C 585.0 654.0, 585.0 654.0, 430 654.0 Z" fill="#DCE3EC"/>
 <rect x="220" y="504.24" width="210" height="149.76" rx="4" fill="#475569" stroke="#FFFFFF" stroke-width="2"/>
-<text x="202" y="583.12" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="end">基础算力与云硬件</text>
+<text x="202" y="583.12" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="end">Base Compute &amp; Cloud Hardware</text>
 <text x="325.0" y="584.12" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">32%</text>
 <rect x="740" y="551.04" width="210" height="102.96" rx="4" fill="#475569" stroke="#FFFFFF" stroke-width="2"/>
 <text x="845.0" y="607.52" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">22%</text>
 <text x="966" y="607.52" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#D9533F">-10pp</text>
 <rect x="1032" y="186" width="316" height="140" rx="12" fill="#FAFAF9" stroke="#B8C8FA" stroke-width="1.5"/>
 <rect x="1032" y="186" width="5" height="140" rx="2.5" fill="#2B5CE6"/>
-<text x="1052" y="222" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">最大赢家：垂直 AI +24pp</text>
-<text x="1052" y="254" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">利润正从卖“功能按钮”转向卖“</text>
-<text x="1052" y="278" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">直接业务结果”的自治 Agent。</text>
+<text x="1052" y="222" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">Top Winner: Vertical AI +24pp</text>
+<text x="1052" y="254" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Profit shifts from 'feature UI' to '</text>
+<text x="1052" y="278" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Direct Business Outcome" Autonomous Agent.</text>
 <rect x="1032" y="346" width="316" height="140" rx="12" fill="#FAFAF9" stroke="#9AD6C5" stroke-width="1.5"/>
 <rect x="1032" y="346" width="5" height="140" rx="2.5" fill="#0F8A6C"/>
-<text x="1052" y="382" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C">稳健护城河：数据层 +6pp</text>
-<text x="1052" y="414" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">行业私有知识库、上下文图谱与评</text>
-<text x="1052" y="438" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">测飞轮成为最难替代的资产。</text>
+<text x="1052" y="382" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C">Solid Moat: Data Layer +6pp</text>
+<text x="1052" y="414" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Private Industry KB, Context Graph &amp; Eval</text>
+<text x="1052" y="438" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">eval flywheel becomes hardest asset to replace.</text>
 <rect x="1032" y="506" width="316" height="140" rx="12" fill="#FAFAF9" stroke="#F2B6AD" stroke-width="1.5"/>
 <rect x="1032" y="506" width="5" height="140" rx="2.5" fill="#D9533F"/>
-<text x="1052" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">承压区：通用 SaaS -20pp</text>
-<text x="1052" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">按人头收费模式受 AI 提效冲</text>
-<text x="1052" y="598" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">击，必须尽快切向按结果/用量定价。</text>
+<text x="1052" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">Under Pressure: Horizontal SaaS -20pp</text>
+<text x="1052" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Per-Seat Pricing Hit by AI</text>
+<text x="1052" y="598" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">impact; must pivot to outcome/usage pricing.</text>
 <rect x="52" y="716" width="1296" height="48" rx="10" fill="#0B1554"/>
-<text x="700" y="745" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC" text-anchor="middle">战略卡位：顺着利润池迁移方向，把研发投入从“传统 CRUD 页面堆砌”坚定转向「垂直 Agent + 私有数据闭环 + 按结果计费」。</text>
+<text x="700" y="745" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC" text-anchor="middle">Strategic Bet: Shift R&amp;D from CRUD bloat to Vertical Agents + Private Data Loops + Outcome Pricing.</text>
 </svg>

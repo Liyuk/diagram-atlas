@@ -3,14 +3,14 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Sequoia / a16z · Cohort 留存热力表 × LTV/CAC 回收期曲线</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">VC 与董事会最硬核的增长健康度证据：验证“产品留得住”且“每一块钱获客多久回本”</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Sequoia / a16z · Cohort Retention Heatmap × LTV/CAC Payback</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Core VC/Board proof: retention holds and CAC payback speed</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">市场报告招牌图 · 3/10</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Market Report Flagship · 3/10</text>
 <rect x="52" y="136" width="676" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
-<text x="390" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. 队列留存率热力矩阵（NDR 净金额留存 %）</text>
+<text x="390" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. Cohort NDR Retention Matrix (%)</text>
 <rect x="80" y="206" width="82" height="38" rx="6" fill="#0B1554"/>
-<text x="121.0" y="230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">队列</text>
+<text x="121.0" y="230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Queue</text>
 <rect x="168" y="206" width="70" height="38" rx="6" fill="#0B1554"/>
 <text x="203.0" y="230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M0</text>
 <rect x="242" y="206" width="70" height="38" rx="6" fill="#0B1554"/>
@@ -122,14 +122,14 @@
 <rect x="612" y="592" width="70" height="62" rx="6" fill="#F1F5F9"/>
 <text x="647.0" y="628" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#94A3B8" text-anchor="middle">—</text>
 <rect x="80" y="656" width="620" height="38" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1"/>
-<text x="390" y="680" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#0F8A6C" text-anchor="middle">微笑曲线信号：Q1 队列在 M4(70%) 触底后回升至 M6(73%)，老客增购覆盖流失。</text>
+<text x="390" y="680" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#0F8A6C" text-anchor="middle">Smile Curve: Q1 cohort troughs at M4 (70%), rebounds to M6 (73%); expansion offsets churn.</text>
 <rect x="752" y="136" width="596" height="580" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
-<text x="1050" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. 累计毛利回收 vs CAC 基准（月）</text>
+<text x="1050" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. Cumulative GM Payback vs CAC (Mos)</text>
 <rect x="810" y="214" width="496" height="404" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
 <line x1="810" y1="618" x2="810" y2="212" stroke="#111827" stroke-width="2"/><polygon points="810,206 805.45,213 814.55,213" fill="#111827"/>
 <line x1="810" y1="618" x2="1308" y2="618" stroke="#111827" stroke-width="2"/><polygon points="1314,618 1307,613.45 1307,622.55" fill="#111827"/>
 <line x1="810" y1="476.6" x2="1306" y2="476.6" stroke="#D9533F" stroke-width="2" stroke-dasharray="6,4"/>
-<text x="1298" y="468.6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#D9533F" text-anchor="end">1.0× CAC 回本线</text>
+<text x="1298" y="468.6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#D9533F" text-anchor="end">1.0× CAC Payback</text>
 <polyline points="810.0,618.0 950.0,504.9 1020.0,476.6 1190.0,311.0 1294.0,238.2" fill="none" stroke="#2B5CE6" stroke-width="3.2"/>
 <circle cx="1020" cy="476.6" r="6" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2"/>
 <text x="826" y="270.56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6">Enterprise (Payback 7.5m · LTV:CAC 4.8×)</text>
@@ -139,9 +139,9 @@
 <polyline points="810.0,618.0 920.0,529.1 1090.0,476.6 1220.0,440.2 1294.0,407.9" fill="none" stroke="#B87314" stroke-width="3.2"/>
 <circle cx="1090" cy="476.6" r="6" fill="#B87314" stroke="#FFFFFF" stroke-width="2"/>
 <text x="826" y="432.16" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#B87314">SMB (Payback 10.5m · LTV:CAC 2.4×)</text>
-<text x="1058.0" y="644" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">客户生命周期（0 → 18 个月）</text>
+<text x="1058.0" y="644" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280" text-anchor="middle">Customer Lifecycle (0 → 18 mo)</text>
 <rect x="780" y="656" width="540" height="38" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1"/>
-<text x="1050" y="680" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#2B5CE6" text-anchor="middle">SaaS 黄金基准：Payback ≤ 12 个月 · LTV:CAC ≥ 3.0×（当前加权 4.1×）</text>
+<text x="1050" y="680" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#2B5CE6" text-anchor="middle">SaaS Gold Benchmark: Payback ≤ 12 mo · LTV:CAC ≥ 3.0× (Current 4.1×)</text>
 <rect x="52" y="736" width="1296" height="40" rx="8" fill="#F4F5F7"/>
-<text x="700" y="761" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">资金分配建议：优先加码 Enterprise / Mid-Market 销售（回收快且 NDR 高）；SMB 改走 PLG 自助漏斗压降 CAC。</text>
+<text x="700" y="761" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Budget Tip: Prioritize Enterprise/Mid-Market sales (fast payback, high NDR); shift SMB to PLG funnel to cut CAC.</text>
 </svg>

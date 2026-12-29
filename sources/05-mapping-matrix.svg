@@ -1,120 +1,120 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 720">
   <rect x="0" y="0" width="1320" height="720" fill="#FFFFFF" rx="14"/>
 
-  <text x="36" y="42" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="22" font-weight="700" fill="#1F2329">映射关系图：问题 (Top 3) → 底层根因 → 方案动作 → 验收指标</text>
-  <text x="36" y="66" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#4E5969">彩色实线 = 核心主映射链路   |   灰虚线 = 协同辅助链路   |   每一项动作均可反向追溯到问题与验收口径</text>
+  <text x="36" y="42" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="22" font-weight="700" fill="#1F2329">Mapping: Top 3 Issues → Root Causes → Actions → Acceptance Metrics</text>
+  <text x="36" y="66" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#4E5969">Solid = Core Mapping | Dashed = Support Link | Full Action Traceability</text>
 
   <!-- Column headers -->
   <rect x="36" y="92" width="268" height="36" rx="8" fill="#DC2626"/>
-  <text x="170" y="116" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">1. 核心痛点（Top 3）</text>
+  <text x="170" y="116" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">1. Top 3 Pain Points</text>
 
   <rect x="364" y="92" width="268" height="36" rx="8" fill="#D97706"/>
-  <text x="498" y="116" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">2. 底层根因</text>
+  <text x="498" y="116" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">2. Root Cause</text>
 
   <rect x="692" y="92" width="268" height="36" rx="8" fill="#2563EB"/>
-  <text x="826" y="116" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3. 技术 / 产品方案</text>
+  <text x="826" y="116" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3. Tech / Product Plan</text>
 
   <rect x="1020" y="92" width="264" height="36" rx="8" fill="#16A34A"/>
-  <text x="1152" y="116" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">4. 验收指标与口径</text>
+  <text x="1152" y="116" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">4. Acceptance Criteria</text>
 
   <!-- Row 1: P1 -> R1 -> S1 -> M1 -->
   <rect x="36" y="162" width="268" height="128" rx="10" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.8"/>
   <rect x="52" y="176" width="44" height="22" rx="4" fill="#DC2626"/>
   <text x="74" y="192" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">P1</text>
-  <text x="108" y="192" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">目录点击流失高</text>
-  <text x="52" y="226" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">站点 CTR 提升，但目录</text>
-  <text x="52" y="248" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">到商详跳转率连续下滑</text>
-  <text x="52" y="272" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">影响：整体 CVR -0.8pp</text>
+  <text x="108" y="192" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">High Catalog Click Drop-Off</text>
+  <text x="52" y="226" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Site CTR up, but catalog</text>
+  <text x="52" y="248" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">PDP CTR Declining</text>
+  <text x="52" y="272" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Impact: Overall CVR -0.8pp</text>
 
   <rect x="364" y="162" width="268" height="128" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.8"/>
   <rect x="380" y="176" width="44" height="22" rx="4" fill="#D97706"/>
   <text x="402" y="192" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">R1</text>
-  <text x="436" y="192" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">首屏慢 + 卖点分散</text>
-  <text x="380" y="226" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">价格与券后利益未前置，</text>
-  <text x="380" y="248" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">跨端容器二次请求耗时高</text>
-  <text x="380" y="272" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">证据：P90 首屏 1.8s</text>
+  <text x="436" y="192" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">Slow FMP + Scattered Pitch</text>
+  <text x="380" y="226" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Net price &amp; promo hidden upfront,</text>
+  <text x="380" y="248" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">High 2nd-Hop Latency in Containers</text>
+  <text x="380" y="272" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Evidence: P90 FMP 1.8s</text>
 
   <rect x="692" y="162" width="268" height="128" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.8"/>
   <rect x="708" y="176" width="44" height="22" rx="4" fill="#2563EB"/>
   <text x="730" y="192" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">S1</text>
-  <text x="764" y="192" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">直出预渲染 + 卡改版</text>
-  <text x="708" y="226" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">BFF 聚合实付价快照，</text>
-  <text x="708" y="248" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">容器预加载 + 卖点前置</text>
-  <text x="708" y="272" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">范围：C 端核心目录</text>
+  <text x="764" y="192" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">Direct Pre-Render + Card Revamp</text>
+  <text x="708" y="226" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">BFF aggregates final price snapshot,</text>
+  <text x="708" y="248" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Container Preload + Early Highlights</text>
+  <text x="708" y="272" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Scope: C2C Core Catalog</text>
 
   <rect x="1020" y="162" width="264" height="128" rx="10" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.8"/>
   <rect x="1036" y="176" width="44" height="22" rx="4" fill="#16A34A"/>
   <text x="1058" y="192" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">M1</text>
-  <text x="1092" y="192" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">首屏率与目录 CTR</text>
-  <text x="1036" y="226" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• 目录首屏率 ≥ 90%</text>
-  <text x="1036" y="248" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• 目录→商详 CTR +15%</text>
-  <text x="1036" y="272" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">口径：同实验组 7日去重</text>
+  <text x="1092" y="192" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">FMP Rate &amp; Catalog CTR</text>
+  <text x="1036" y="226" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• Listing Above-Fold ≥ 90%</text>
+  <text x="1036" y="248" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• Listing → Detail CTR +15%</text>
+  <text x="1036" y="272" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Def: 7d Cohort Dedup</text>
 
   <!-- Row 2: P2 -> R2 -> S2 -> M2 -->
   <rect x="36" y="330" width="268" height="128" rx="10" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.8"/>
   <rect x="52" y="344" width="44" height="22" rx="4" fill="#DC2626"/>
   <text x="74" y="360" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">P2</text>
-  <text x="108" y="360" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">多国活动交付周期长</text>
-  <text x="52" y="394" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">峰值与差异化营销活动</text>
-  <text x="52" y="416" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">高度依赖研发排期发版</text>
-  <text x="52" y="440" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">现状：平均 10 人日/场</text>
+  <text x="108" y="360" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">Slow Multi-Country Campaign Delivery</text>
+  <text x="52" y="394" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Peak &amp; Targeted Campaigns</text>
+  <text x="52" y="416" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Heavily Tied to R&amp;D Releases</text>
+  <text x="52" y="440" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Current: Avg 10 Person-Days / Event</text>
 
   <rect x="364" y="330" width="268" height="128" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.8"/>
   <rect x="380" y="344" width="44" height="22" rx="4" fill="#D97706"/>
   <text x="402" y="360" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">R2</text>
-  <text x="436" y="360" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">逻辑与展示强耦合</text>
-  <text x="380" y="394" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">各国页面硬编码，缺少</text>
-  <text x="380" y="416" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">统一的策略与模块配置</text>
-  <text x="380" y="440" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">证据：复用率 &lt; 30%</text>
+  <text x="436" y="360" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">Tight Logic-UI Coupling</text>
+  <text x="380" y="394" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Hardcoded country pages, lacking</text>
+  <text x="380" y="416" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Unified Policy &amp; Module Config</text>
+  <text x="380" y="440" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Evidence: Reuse Rate &lt; 30%</text>
 
   <rect x="692" y="330" width="268" height="128" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.8"/>
   <rect x="708" y="344" width="44" height="22" rx="4" fill="#2563EB"/>
   <text x="730" y="360" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">S2</text>
-  <text x="764" y="360" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">配置化工作台 + AI</text>
-  <text x="708" y="394" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">沉淀 Schema 组件资产，</text>
-  <text x="708" y="416" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">接入 AI 辅助搭建校验</text>
-  <text x="708" y="440" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">范围：B 端运营平台</text>
+  <text x="764" y="360" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">Configurable Workbench + AI</text>
+  <text x="708" y="394" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Build Reusable Schema Assets,</text>
+  <text x="708" y="416" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Add AI Setup &amp; Validation</text>
+  <text x="708" y="440" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Scope: B2B Ops Platform</text>
 
   <rect x="1020" y="330" width="264" height="128" rx="10" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.8"/>
   <rect x="1036" y="344" width="44" height="22" rx="4" fill="#16A34A"/>
   <text x="1058" y="360" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">M2</text>
-  <text x="1092" y="360" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">交付耗时与复用率</text>
-  <text x="1036" y="394" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• 活动搭建 ≤ 2 人日</text>
-  <text x="1036" y="416" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• 跨国模块复用率 ≥ 70%</text>
-  <text x="1036" y="440" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">口径：月度上线工单统计</text>
+  <text x="1092" y="360" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">Delivery Time &amp; Reuse Rate</text>
+  <text x="1036" y="394" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• Campaign setup ≤ 2 person-days</text>
+  <text x="1036" y="416" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• Cross-region reuse ≥ 70%</text>
+  <text x="1036" y="440" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Def: Monthly Deploy Tickets</text>
 
   <!-- Row 3: P3 -> R3 -> S3 -> M3 -->
   <rect x="36" y="498" width="268" height="128" rx="10" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.8"/>
   <rect x="52" y="512" width="44" height="22" rx="4" fill="#DC2626"/>
   <text x="74" y="528" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">P3</text>
-  <text x="108" y="528" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">资损与对账排查慢</text>
-  <text x="52" y="562" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">开环/闭环多模式并存，</text>
-  <text x="52" y="584" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">埋点与资金口径易打架</text>
-  <text x="52" y="608" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">现状：MTTR &gt; 45 min</text>
+  <text x="108" y="528" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">Slow Loss &amp; Recon Triage</text>
+  <text x="52" y="562" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Open &amp; Closed-Loop Coexist,</text>
+  <text x="52" y="584" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Tracking vs Ledger Mismatch Risk</text>
+  <text x="52" y="608" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Current: MTTR &gt; 45 min</text>
 
   <rect x="364" y="498" width="268" height="128" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.8"/>
   <rect x="380" y="512" width="44" height="22" rx="4" fill="#D97706"/>
   <text x="402" y="528" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">R3</text>
-  <text x="436" y="528" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">缺少端到端契约</text>
-  <text x="380" y="562" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">关键事件无唯一 trace_id，</text>
-  <text x="380" y="584" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">变更缺乏灰度熔断门禁</text>
-  <text x="380" y="608" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">证据：3 次跨端口径冲突</text>
+  <text x="436" y="528" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">Missing E2E Contract</text>
+  <text x="380" y="562" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Key events lack unique trace_id,</text>
+  <text x="380" y="584" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">No Canary Circuit Breaker</text>
+  <text x="380" y="608" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Evidence: 3 Cross-Client Metric Conflicts</text>
 
   <rect x="692" y="498" width="268" height="128" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.8"/>
   <rect x="708" y="512" width="44" height="22" rx="4" fill="#2563EB"/>
   <text x="730" y="528" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">S3</text>
-  <text x="764" y="528" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">统一口径 + 质量门禁</text>
-  <text x="708" y="562" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">强契约埋点监控 + 自动</text>
-  <text x="708" y="584" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">对账告警与分钟级回滚</text>
-  <text x="708" y="608" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">范围：全交易链路</text>
+  <text x="764" y="528" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">Unified Metrics + Quality Gate</text>
+  <text x="708" y="562" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Strict Tracking Monitor + Auto</text>
+  <text x="708" y="584" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">Recon Alerts &amp; Minute Rollback</text>
+  <text x="708" y="608" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Scope: Full Trade Flow</text>
 
   <rect x="1020" y="498" width="264" height="128" rx="10" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.8"/>
   <rect x="1036" y="512" width="44" height="22" rx="4" fill="#16A34A"/>
   <text x="1058" y="528" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">M3</text>
-  <text x="1092" y="528" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">MTTR 与召回率</text>
-  <text x="1036" y="562" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• 线上 MTTR ≤ 15 min</text>
-  <text x="1036" y="584" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• 监控召回率 ≥ 95%</text>
-  <text x="1036" y="608" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">口径：季度事故复盘台账</text>
+  <text x="1092" y="528" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#1F2329">MTTR &amp; Recall Rate</text>
+  <text x="1036" y="562" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• Online MTTR ≤ 15 min</text>
+  <text x="1036" y="584" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="12" fill="#4E5969">• Alert Recall ≥ 95%</text>
+  <text x="1036" y="608" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="11.5" fill="#4E5969">Def: Quarterly Incident Ledger</text>
 
   <!-- Primary horizontal mapping arrows -->
   <line x1="304" y1="226" x2="364" y2="226" stroke="#DC2626" stroke-width="2.4"/>
@@ -144,5 +144,5 @@
 
   <!-- Bottom note -->
   <rect x="36" y="652" width="1248" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
-  <text x="660" y="679" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#4E5969">评审原则：没有映射回 Top 3 痛点的方案不进入主干排期；没有明确口径与基线的指标不写成承诺收益。</text>
+  <text x="660" y="679" text-anchor="middle" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="13" fill="#4E5969">Review Rule: No roadmap slot unless mapped to Top 3 pain points; no committed gains without clear metric &amp; baseline.</text>
 </svg>

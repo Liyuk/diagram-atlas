@@ -3,70 +3,70 @@
 <rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
 <rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">端到端供应链与多仓履约协同网络（安全库存 × 断链备援）</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">开公司 · 实体/电商履约：原料供应商 → 工厂代工 → 干线头程 → 区域中心仓 → 末端配送与逆向退货</text>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">E2E Supply Chain &amp; Multi-WH Network (Safety Stock × Failover)</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">E-Commerce Fulfillment: Supplier → OEM → Linehaul → Regional DC → Last-Mile &amp; Returns</text>
 <rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
 <text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">OPS FLOW · #188</text>
 <rect x="48" y="174" width="260" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="48" y="174" width="5" height="126" rx="2.5" fill="#475569"/>
-<text x="62" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1. 多源供应商</text>
-<text x="62" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">核心料件 A/B 双供</text>
-<text x="62" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">交期 14 天 · 备选商 2 家</text>
+<text x="62" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">1. Multi-Source Suppliers</text>
+<text x="62" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Dual-Source A/B Key Parts</text>
+<text x="62" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">14d Lead Time · 2 Backups</text>
 <line x1="308" y1="237" x2="331" y2="237" stroke="#475569" stroke-width="2.0"/><polygon points="336,237 330,233.1 330,240.9" fill="#475569"/>
 <rect x="336" y="174" width="260" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="336" y="174" width="5" height="126" rx="2.5" fill="#2B5CE6"/>
-<text x="350" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">2. 制造与质检</text>
-<text x="350" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">OEM / ODM 排产</text>
-<text x="350" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">良品率 ≥ 99.2%</text>
+<text x="350" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">2. Manufacturing &amp; QA</text>
+<text x="350" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">OEM / ODM Scheduling</text>
+<text x="350" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Yield ≥ 99.2%</text>
 <line x1="596" y1="237" x2="619" y2="237" stroke="#2B5CE6" stroke-width="2.0"/><polygon points="624,237 618,233.1 618,240.9" fill="#2B5CE6"/>
 <rect x="624" y="174" width="260" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="624" y="174" width="5" height="126" rx="2.5" fill="#B87314"/>
-<text x="638" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">3. 干线与清关</text>
-<text x="638" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">海运/空运双通道</text>
-<text x="638" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">关税/合规单据自动核</text>
+<text x="638" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">3. Linehaul &amp; Customs</text>
+<text x="638" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Sea / Air Dual Channel</text>
+<text x="638" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Auto Customs/Compliance Check</text>
 <line x1="884" y1="237" x2="907" y2="237" stroke="#B87314" stroke-width="2.0"/><polygon points="912,237 906,233.1 906,240.9" fill="#B87314"/>
 <rect x="912" y="174" width="260" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="912" y="174" width="5" height="126" rx="2.5" fill="#0F8A6C"/>
-<text x="926" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">4. 区域仓网 (RDC)</text>
-<text x="926" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">华东 / 华南 / 北美仓</text>
-<text x="926" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">安全库存 21 天水位</text>
+<text x="926" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">4. Regional Warehouse (RDC)</text>
+<text x="926" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">East CN / South CN / NA Warehouses</text>
+<text x="926" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">21-Day Safety Stock Level</text>
 <line x1="1172" y1="237" x2="1195" y2="237" stroke="#0F8A6C" stroke-width="2.0"/><polygon points="1200,237 1194,233.1 1194,240.9" fill="#0F8A6C"/>
 <rect x="1200" y="174" width="260" height="126" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="1200" y="174" width="5" height="126" rx="2.5" fill="#6D4DC4"/>
-<text x="1214" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">5. 末端履约配送</text>
-<text x="1214" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">次日达 / 即时配</text>
-<text x="1214" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">签收准时率 ≥ 98.5%</text>
+<text x="1214" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">5. Last-Mile Delivery</text>
+<text x="1214" y="218" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Next-Day / Instant Delivery</text>
+<text x="1214" y="237" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">On-Time Delivery ≥ 98.5%</text>
 <rect x="48" y="346" width="1424" height="156" rx="12" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.5" stroke-dasharray="7,4"/>
-<text x="72" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">断链应急与冗余备援路径（Resilience Plan）</text>
+<text x="72" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#D9533F">Failover &amp; Redundancy Resilience Plan</text>
 <rect x="72" y="400" width="420" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="72" y="400" width="5" height="82" rx="2.5" fill="#D9533F"/>
-<text x="86" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">场景 1 · 单一工厂停产/封控</text>
-<text x="86" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">切换 2 号备选产线（30% 预留产能）</text>
+<text x="86" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Scenario 1 · Single-Plant Shutdown</text>
+<text x="86" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Failover Line 2 (30% Reserve)</text>
 <rect x="544" y="400" width="420" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="544" y="400" width="5" height="82" rx="2.5" fill="#B87314"/>
-<text x="558" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">场景 2 · 港口拥堵 / 海运延误</text>
-<text x="558" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">高毛利 SKU 自动切空运补仓保不断货</text>
+<text x="558" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Scenario 2 · Port Congestion / Ocean Delay</text>
+<text x="558" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Auto-Air-Freight High-Margin SKUs</text>
 <rect x="1016" y="400" width="428" height="82" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="1016" y="400" width="5" height="82" rx="2.5" fill="#0F8A6C"/>
-<text x="1030" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">场景 3 · 区域爆单超卖</text>
-<text x="1030" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">跨仓调拨 + 动态限购熔断保护体验</text>
+<text x="1030" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Scenario 3 · Regional Surge Oversell</text>
+<text x="1030" y="444" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Cross-Warehouse Transfer + Dynamic Cap</text>
 <rect x="48" y="534" width="1424" height="122" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
-<text x="72" y="568" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">逆向供应链（Reverse Logistics · 退换货与翻新回收）</text>
-<text x="72" y="612" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">用户退货 → 逆向揽收 → 质检分级（A 级回上架 / B 级官翻折价 / C 级报废回收）→ 缺陷根因回传供应商质量台账</text>
+<text x="72" y="568" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Reverse Logistics (Returns &amp; Refurb)</text>
+<text x="72" y="612" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Return → Reverse Pickup → QC Grade (A Restock / B Refurb / C Scrap) → Supplier Root Cause</text>
 <rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="48" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
-<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">库存周转天数 (DIO)</text>
-<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">28 天 (行业基准 42 天)</text>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Days Inventory Outstanding (DIO)</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">28 Days (Bench 42d)</text>
 <rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="409" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
-<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">缺货率 (Stockout)</text>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Stockout Rate</text>
 <text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">&lt; 1.5%</text>
 <rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="770" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
-<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">准时交付率 (OTD)</text>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">On-Time Delivery (OTD)</text>
 <text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">98.5%</text>
 <rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="1132" y="690" width="4" height="74" rx="2" fill="#B87314"/>
-<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">单均履约成本</text>
-<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">降本 -14% YoY</text>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Fulfillment Cost / Order</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Cost -14% YoY</text>
 </svg>

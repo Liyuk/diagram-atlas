@@ -3,114 +3,114 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">行业生态全景图谱（Market Landscape · AI &amp; Data Stack）</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">FirstMark MAD 风格四层产业地图 · 按“底层算力 → 数据存储 → 大模型基建 → 垂直应用”MECE 归类</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Market Landscape · AI &amp; Data Stack</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">FirstMark MAD 4-Layer Map · Compute → Data → LLM Infra → Vertical Apps (MECE)</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">市场全景图谱模板</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Market Landscape Template</text>
 <rect x="52" y="130" width="184" height="140" rx="10" fill="#6D4DC4"/>
 <text x="144" y="194.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">L4</text>
-<text x="144" y="216.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#F8FAFC" text-anchor="middle">垂直 Agent 与企业应用</text>
+<text x="144" y="216.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#F8FAFC" text-anchor="middle">Vertical Agents &amp; Enterprise Apps</text>
 <rect x="252" y="130" width="1096" height="140" rx="10" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.3"/>
 <rect x="266.0" y="142" width="256.5" height="116" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
-<text x="278.0" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6D4DC4">编码与研发 Agent</text>
+<text x="278.0" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6D4DC4">Coding &amp; R&amp;D Agent</text>
 <rect x="278.0" y="176" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="334.125" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">AI IDE</text>
 <rect x="398.25" y="176" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="454.375" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">PR 自动审查</text>
+<text x="454.375" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">PR Auto-Review</text>
 <rect x="278.0" y="208" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="334.125" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">测试生成</text>
+<text x="334.125" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Test Generation</text>
 <rect x="398.25" y="208" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="454.375" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">SRE Copilot</text>
 <rect x="536.5" y="142" width="256.5" height="116" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
-<text x="548.5" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6D4DC4">办公与知识协作</text>
+<text x="548.5" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6D4DC4">Workspace &amp; Knowledge Collab</text>
 <rect x="548.5" y="176" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="604.625" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">企业搜索 RAG</text>
+<text x="604.625" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Enterprise Search RAG</text>
 <rect x="668.75" y="176" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="724.875" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">文档 Copilot</text>
+<text x="724.875" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Doc Copilot</text>
 <rect x="548.5" y="208" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="604.625" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">会议纪要</text>
+<text x="604.625" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Meeting Notes</text>
 <rect x="668.75" y="208" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="724.875" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">法务合规</text>
+<text x="724.875" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Legal &amp; Compliance</text>
 <rect x="807.0" y="142" width="256.5" height="116" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
-<text x="819.0" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6D4DC4">业务增长与分析</text>
+<text x="819.0" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6D4DC4">Growth &amp; Analytics</text>
 <rect x="819.0" y="176" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="875.125" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">BI 对话分析</text>
+<text x="875.125" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Conversational BI</text>
 <rect x="939.25" y="176" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="995.375" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">客服 Agent</text>
+<text x="995.375" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Support Agent</text>
 <rect x="819.0" y="208" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="875.125" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">CRM 自动化</text>
+<text x="875.125" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">CRM Automation</text>
 <rect x="939.25" y="208" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="995.375" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">营销创意</text>
+<text x="995.375" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Marketing Creative</text>
 <rect x="1077.5" y="142" width="256.5" height="116" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
-<text x="1089.5" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6D4DC4">行业垂直应用</text>
+<text x="1089.5" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6D4DC4">Vertical Industry Apps</text>
 <rect x="1089.5" y="176" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1145.625" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">医疗影像</text>
+<text x="1145.625" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Medical Imaging</text>
 <rect x="1209.75" y="176" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1265.875" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">金融投研</text>
+<text x="1265.875" y="192" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Financial Research</text>
 <rect x="1089.5" y="208" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1145.625" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">跨境客服</text>
+<text x="1145.625" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Cross-Border Support</text>
 <rect x="1209.75" y="208" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1265.875" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">供应链预测</text>
+<text x="1265.875" y="224" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Supply Chain Forecast</text>
 <rect x="52" y="292" width="184" height="144" rx="10" fill="#2B5CE6"/>
 <text x="144" y="358.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">L3</text>
-<text x="144" y="380.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#F8FAFC" text-anchor="middle">大模型、评测与 LLMOps</text>
+<text x="144" y="380.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#F8FAFC" text-anchor="middle">LLMs, Evals &amp; LLMOps</text>
 <rect x="252" y="292" width="1096" height="144" rx="10" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.3"/>
 <rect x="266.0" y="304" width="256.5" height="120" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
-<text x="278.0" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6">基础与多模态模型</text>
+<text x="278.0" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6">Foundation &amp; Multimodal Models</text>
 <rect x="278.0" y="338" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="334.125" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">闭源旗舰 API</text>
+<text x="334.125" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Closed Frontier APIs</text>
 <rect x="398.25" y="338" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="454.375" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">开源 MoE 模型</text>
+<text x="454.375" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Open-Source MoE Models</text>
 <rect x="278.0" y="370" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="334.125" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">语音/TTS</text>
+<text x="334.125" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Voice/TTS</text>
 <rect x="398.25" y="370" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="454.375" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">视觉/视频模型</text>
+<text x="454.375" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Vision / Video Models</text>
 <rect x="536.5" y="304" width="256.5" height="120" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
-<text x="548.5" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6">Agent 编排框架</text>
+<text x="548.5" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6">Agent Orchestration</text>
 <rect x="548.5" y="338" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="604.625" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Workflow DAG</text>
 <rect x="668.75" y="338" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="724.875" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Tool Calling</text>
 <rect x="548.5" y="370" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="604.625" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">MCP 协议</text>
+<text x="604.625" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">MCP Protocol</text>
 <rect x="668.75" y="370" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="724.875" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Memory 层</text>
+<text x="724.875" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Memory Layer</text>
 <rect x="807.0" y="304" width="256.5" height="120" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
-<text x="819.0" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6">推理加速引擎</text>
+<text x="819.0" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6">Inference Accelerator</text>
 <rect x="819.0" y="338" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="875.125" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">PD 分离</text>
+<text x="875.125" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">PD Disaggregation</text>
 <rect x="939.25" y="338" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="995.375" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">PagedAttention</text>
 <rect x="819.0" y="370" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="875.125" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">量化/投机解码</text>
+<text x="875.125" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Quantization / Speculative Decode</text>
 <rect x="939.25" y="370" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="995.375" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Serverless 推理</text>
+<text x="995.375" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Serverless Inference</text>
 <rect x="1077.5" y="304" width="256.5" height="120" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
-<text x="1089.5" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6">评测与安全护栏</text>
+<text x="1089.5" y="326" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6">Eval &amp; Guardrails</text>
 <rect x="1089.5" y="338" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="1145.625" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">LLM-as-Judge</text>
 <rect x="1209.75" y="338" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1265.875" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">红队攻防</text>
+<text x="1265.875" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Red-Team Exercise</text>
 <rect x="1089.5" y="370" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1145.625" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">DLP / PII 脱敏</text>
+<text x="1145.625" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">DLP / PII Masking</text>
 <rect x="1209.75" y="370" width="112.25" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1265.875" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Trace 观测</text>
+<text x="1265.875" y="386" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Trace Observability</text>
 <rect x="52" y="458" width="184" height="134" rx="10" fill="#0F8A6C"/>
 <text x="144" y="519.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">L2</text>
-<text x="144" y="541.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#F8FAFC" text-anchor="middle">数据存储、流计算与湖仓</text>
+<text x="144" y="541.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#F8FAFC" text-anchor="middle">Storage, Streaming &amp; Lakehouse</text>
 <rect x="252" y="458" width="1096" height="134" rx="10" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.3"/>
 <rect x="266.0" y="470" width="346.6666666666667" height="110" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
-<text x="278.0" y="492" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C">分析型湖仓</text>
+<text x="278.0" y="492" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C">Analytical Lakehouse</text>
 <rect x="278.0" y="504" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="356.6666666666667" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Iceberg / Delta</text>
 <rect x="443.33333333333337" y="504" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="522.0" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Lakehouse</text>
 <rect x="278.0" y="536" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="356.6666666666667" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">OLAP 引擎</text>
+<text x="356.6666666666667" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">OLAP Engine</text>
 <rect x="443.33333333333337" y="536" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="522.0" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">语义指标层</text>
+<text x="522.0" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Semantic Metric Layer</text>
 <rect x="626.6666666666667" y="470" width="346.6666666666667" height="110" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
-<text x="638.6666666666667" y="492" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C">向量与混合检索</text>
+<text x="638.6666666666667" y="492" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C">Vector &amp; Hybrid Search</text>
 <rect x="638.6666666666667" y="504" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="717.3333333333334" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Vector DB</text>
 <rect x="804.0000000000001" y="504" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
@@ -120,49 +120,49 @@
 <rect x="804.0000000000001" y="536" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="882.6666666666667" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Reranker</text>
 <rect x="987.3333333333334" y="470" width="346.6666666666667" height="110" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
-<text x="999.3333333333334" y="492" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C">实时流与 ETL</text>
+<text x="999.3333333333334" y="492" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#0F8A6C">Real-Time Streaming &amp; ETL</text>
 <rect x="999.3333333333334" y="504" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1078.0" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">CDC 连接器</text>
+<text x="1078.0" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">CDC Connector</text>
 <rect x="1164.6666666666667" y="504" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1243.3333333333335" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Flink 流处理</text>
+<text x="1243.3333333333335" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Flink Stream Processing</text>
 <rect x="999.3333333333334" y="536" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1078.0" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">dbt 建模</text>
+<text x="1078.0" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">dbt Modeling</text>
 <rect x="1164.6666666666667" y="536" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1243.3333333333335" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">数据血缘</text>
+<text x="1243.3333333333335" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Data Lineage</text>
 <rect x="52" y="614" width="184" height="128" rx="10" fill="#B87314"/>
 <text x="144" y="672.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">L1</text>
-<text x="144" y="694.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#F8FAFC" text-anchor="middle">算力、网络与云底座</text>
+<text x="144" y="694.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#F8FAFC" text-anchor="middle">Compute, Network &amp; Cloud Base</text>
 <rect x="252" y="614" width="1096" height="128" rx="10" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.3"/>
 <rect x="266.0" y="626" width="346.6666666666667" height="104" rx="8" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.2"/>
-<text x="278.0" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#B87314">AI 算力集群</text>
+<text x="278.0" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#B87314">AI Compute Cluster</text>
 <rect x="278.0" y="660" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="356.6666666666667" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">GPU Cloud</text>
 <rect x="443.33333333333337" y="660" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="522.0" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">InfiniBand</text>
 <rect x="278.0" y="692" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="356.6666666666667" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">RDMA 网络</text>
+<text x="356.6666666666667" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">RDMA Network</text>
 <rect x="443.33333333333337" y="692" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="522.0" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">异构 NPU</text>
+<text x="522.0" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Heterogeneous NPU</text>
 <rect x="626.6666666666667" y="626" width="346.6666666666667" height="104" rx="8" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.2"/>
-<text x="638.6666666666667" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#B87314">容器与调度</text>
+<text x="638.6666666666667" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#B87314">Containers &amp; Scheduling</text>
 <rect x="638.6666666666667" y="660" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <text x="717.3333333333334" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Kubernetes</text>
 <rect x="804.0000000000001" y="660" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="882.6666666666667" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Ray 分布式</text>
+<text x="882.6666666666667" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Ray Distributed</text>
 <rect x="638.6666666666667" y="692" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="717.3333333333334" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">GPU 虚拟化</text>
+<text x="717.3333333333334" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">GPU Virtualization</text>
 <rect x="804.0000000000001" y="692" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="882.6666666666667" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">弹性扩缩容</text>
+<text x="882.6666666666667" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Elastic Auto-Scaling</text>
 <rect x="987.3333333333334" y="626" width="346.6666666666667" height="104" rx="8" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.2"/>
-<text x="999.3333333333334" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#B87314">安全与成本治理</text>
+<text x="999.3333333333334" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#B87314">Security &amp; Cost Governance</text>
 <rect x="999.3333333333334" y="660" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1078.0" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">FinOps 账单</text>
+<text x="1078.0" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">FinOps Billing</text>
 <rect x="1164.6666666666667" y="660" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1243.3333333333335" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">多租户隔离</text>
+<text x="1243.3333333333335" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Multi-Tenant Isolation</text>
 <rect x="999.3333333333334" y="692" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1078.0" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">KMS 密钥</text>
+<text x="1078.0" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">KMS Key</text>
 <rect x="1164.6666666666667" y="692" width="157.33333333333334" height="24" rx="5" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
-<text x="1243.3333333333335" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">合规审计</text>
+<text x="1243.3333333333335" y="708" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#111827" text-anchor="middle">Compliance Audit</text>
 <rect x="52" y="758" width="1296" height="34" rx="8" fill="#F4F5F7"/>
-<text x="700" y="780" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">使用方式：汇报时用此图快速回答“我们在产业哪一层、上下游是谁、哪里是空白切入点与并购/自研边界”。</text>
+<text x="700" y="780" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">Usage: Answer our stack layer, up/downstream, white space &amp; build-vs-buy.</text>
 </svg>

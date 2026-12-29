@@ -9,97 +9,97 @@
 </defs>
 <rect x="0" y="0" width="1400" height="800" fill="#FAFAF9"/>
 <rect x="0" y="0" width="1400" height="6" fill="#0F172A"/>
-<text x="40" y="46" font-size="22" font-weight="700" fill="#111827">市场视角：TAM/SAM/SOM 空间、竞争定位与 GTM 漏斗</text>
-<text x="40" y="72" font-size="13" fill="#4B5563">三维战略视图：锁定可触达市场规模、差异化竞争象限与高效率商业化推进路径</text>
+<text x="40" y="46" font-size="22" font-weight="700" fill="#111827">Market View: TAM/SAM/SOM, Positioning &amp; GTM Funnel</text>
+<text x="40" y="72" font-size="13" fill="#4B5563">3D Strategy: Lock SAM, winning quadrant &amp; efficient GTM</text>
 <line x1="40" y1="86" x2="1360" y2="86" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="40" y="108" width="420" height="656" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="40" y="108" width="420" height="4" rx="2" fill="#2B5CE6"/>
-<text x="58" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">1. 市场规模测算（TAM / SAM / SOM）</text>
+<text x="58" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">1. Market Sizing (TAM / SAM / SOM)</text>
 <circle cx="250" cy="376" r="178" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.8"/>
 <text x="250" y="232.0" text-anchor="middle" font-size="16" font-weight="700" fill="#111827">TAM: $42B</text>
-<text x="250" y="254.0" text-anchor="middle" font-size="11" fill="#4B5563">全球 SMB 数字化运营与本地商务软件</text>
+<text x="250" y="254.0" text-anchor="middle" font-size="11" fill="#4B5563">Global SMB Ops &amp; Local Commerce</text>
 <circle cx="250" cy="422" r="130" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.8"/>
 <text x="250" y="326.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0F8A6C">SAM: $8.6B</text>
-<text x="250" y="348.0" text-anchor="middle" font-size="10.8" fill="#4B5563">北美 / 东南亚 / 欧洲多门店连锁</text>
+<text x="250" y="348.0" text-anchor="middle" font-size="10.8" fill="#4B5563">NA / SEA / EU Multi-Store Chains</text>
 <circle cx="250" cy="470" r="78" fill="#2B5CE6" stroke="#0B1554" stroke-width="2.0"/>
 <text x="250" y="458.0" text-anchor="middle" font-size="14" font-weight="700" fill="#DBEAFE">SOM</text>
 <text x="250" y="482.0" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">$420M</text>
-<text x="250" y="504.0" text-anchor="middle" font-size="10.5" fill="#EEF2FF">5% SAM · 3年目标</text>
+<text x="250" y="504.0" text-anchor="middle" font-size="10.5" fill="#EEF2FF">5% SAM · 3-Yr Goal</text>
 <rect x="64" y="590" width="372" height="150" rx="8" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="84" y="616.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">测算口径与关键假设</text>
-<text x="84" y="644.0" text-anchor="start" font-size="11" fill="#4B5563">• 目标客群：120 万家活跃中大型本地连锁门店</text>
-<text x="84" y="668.0" text-anchor="start" font-size="11" fill="#4B5563">• 单店年均软件+交易变现 ARPU：$3,500 / yr</text>
-<text x="84" y="692.0" text-anchor="start" font-size="11" fill="#4B5563">• 3 年渗透率目标：5% SAM（约 12 万门店）</text>
-<text x="84" y="716.0" text-anchor="start" font-size="11" fill="#4B5563">• 核心增量：从工具订阅向交易佣金与 AI 代理延伸</text>
+<text x="84" y="616.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">Metrics &amp; Key Assumptions</text>
+<text x="84" y="644.0" text-anchor="start" font-size="11" fill="#4B5563">• ICP: 1.2M active mid/large local chains</text>
+<text x="84" y="668.0" text-anchor="start" font-size="11" fill="#4B5563">• Avg Store ARPU (SW+Txn): $3,500 / yr</text>
+<text x="84" y="692.0" text-anchor="start" font-size="11" fill="#4B5563">• 3-Yr Target: 5% SAM (~120K stores)</text>
+<text x="84" y="716.0" text-anchor="start" font-size="11" fill="#4B5563">• Upside: SaaS → Txn take-rate &amp; AI Agents</text>
 <rect x="484" y="108" width="452" height="656" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="484" y="108" width="452" height="4" rx="2" fill="#0F8A6C"/>
-<text x="502" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">2. 竞争定位象限（2×2 Positioning）</text>
+<text x="502" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">2. 2×2 Competitive Positioning</text>
 <rect x="528" y="174" width="182.0" height="182.0" rx="0" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
 <rect x="710.0" y="174" width="182.0" height="182.0" rx="0" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.2"/>
 <rect x="528" y="356.0" width="182.0" height="182.0" rx="0" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
 <rect x="710.0" y="356.0" width="182.0" height="182.0" rx="0" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1"/>
 <line x1="528" y1="356.0" x2="892" y2="356.0" stroke="#4B5563" stroke-width="1.8"/>
 <line x1="710.0" y1="174" x2="710.0" y2="538" stroke="#4B5563" stroke-width="1.8"/>
-<text x="710.0" y="160.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Unified Platform（一体化闭环）</text>
-<text x="710.0" y="560.0" text-anchor="middle" font-size="11.2" fill="#4B5563">Point Tool（单点工具）</text>
-<text x="528" y="582.0" text-anchor="start" font-size="10.6" fill="#4B5563">← Self-Serve Agility（自助敏捷）</text>
-<text x="892" y="582.0" text-anchor="end" font-size="10.6" fill="#4B5563">Enterprise Governance（企业治理）→</text>
+<text x="710.0" y="160.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Unified Platform (Closed Loop)</text>
+<text x="710.0" y="560.0" text-anchor="middle" font-size="11.2" fill="#4B5563">Point Tool</text>
+<text x="528" y="582.0" text-anchor="start" font-size="10.6" fill="#4B5563">← Self-Serve Agility</text>
+<text x="892" y="582.0" text-anchor="end" font-size="10.6" fill="#4B5563">Enterprise Governance →</text>
 <circle cx="828" cy="258" r="14" fill="#F1F5F9" stroke="#475569" stroke-width="1.8"/>
 <text x="828" y="281.6" text-anchor="middle" font-size="10.2" fill="#4B5563">Legacy ERP Suites</text>
-<text x="828" y="294.4" text-anchor="middle" font-size="10.2" fill="#4B5563">（重型·部署慢）</text>
+<text x="828" y="294.4" text-anchor="middle" font-size="10.2" fill="#4B5563">(Heavy · Slow Deploy)</text>
 <circle cx="610" cy="438" r="12" fill="#FEF7EB" stroke="#B87314" stroke-width="1.8"/>
 <text x="610" y="461.6" text-anchor="middle" font-size="10.2" fill="#4B5563">Point SaaS Tools</text>
-<text x="610" y="474.4" text-anchor="middle" font-size="10.2" fill="#4B5563">（割裂·数据孤岛）</text>
+<text x="610" y="474.4" text-anchor="middle" font-size="10.2" fill="#4B5563">(Siloed · Data Islands)</text>
 <circle cx="706" cy="480" r="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
 <text x="706" y="506.0" text-anchor="middle" font-size="10.2" fill="#6B7280">Manual / Spreadsheets</text>
 <circle cx="764" cy="242" r="18" fill="#2B5CE6" stroke="#0B1554" stroke-width="2.2"/>
 <text x="764" y="246.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">WE</text>
 <rect x="660" y="188" width="178" height="30" rx="6" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.3"/>
 <text x="749" y="207.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2B5CE6">Fast Deploy + Unified Loop</text>
-<text x="510" y="616.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">三大核心差异化壁垒</text>
+<text x="510" y="616.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">3 Core Differentiation Moats</text>
 <rect x="508" y="630" width="404" height="34" rx="6" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
 <text x="522" y="651.0" text-anchor="start" font-size="11.2" font-weight="700" fill="#2B5CE6">5× Faster Onboarding</text>
-<text x="692" y="651.0" text-anchor="start" font-size="10.6" fill="#4B5563">开箱即用模板，首日跑通核心业务流</text>
+<text x="692" y="651.0" text-anchor="start" font-size="10.6" fill="#4B5563">Turnkey Templates · Day-1 Core Flow</text>
 <rect x="508" y="672" width="404" height="34" rx="6" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.1"/>
 <text x="522" y="693.0" text-anchor="start" font-size="11.2" font-weight="700" fill="#0F8A6C">Built-in AI Copilot</text>
-<text x="692" y="693.0" text-anchor="start" font-size="10.6" fill="#4B5563">内置智能诊断、自动化定价与内容生成</text>
+<text x="692" y="693.0" text-anchor="start" font-size="10.6" fill="#4B5563">Built-in Diagnostics, Auto-Pricing &amp; GenAI</text>
 <rect x="508" y="714" width="404" height="34" rx="6" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.1"/>
 <text x="522" y="735.0" text-anchor="start" font-size="11.2" font-weight="700" fill="#B87314">Transparent Usage Pricing</text>
-<text x="692" y="735.0" text-anchor="start" font-size="10.6" fill="#4B5563">无隐藏实施费，按实际交易与价值分层</text>
+<text x="692" y="735.0" text-anchor="start" font-size="10.6" fill="#4B5563">Zero Hidden Fees; Usage &amp; Value Tiers</text>
 <rect x="960" y="108" width="400" height="656" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="960" y="108" width="400" height="4" rx="2" fill="#B87314"/>
-<text x="978" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">3. GTM 商业化路径与漏斗</text>
-<text x="984" y="166.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">三层 GTM 推进引擎</text>
+<text x="978" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">3. GTM Path &amp; Funnel</text>
+<text x="984" y="166.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">3-Tier GTM Engine</text>
 <rect x="984" y="182" width="352" height="56" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.3"/>
 <rect x="984" y="182" width="6" height="56" rx="3" fill="#0F8A6C"/>
 <text x="1004" y="206.0" text-anchor="start" font-size="12.8" font-weight="700" fill="#111827">PLG Self-Serve</text>
-<text x="1004" y="226.0" text-anchor="start" font-size="11" fill="#4B5563">ACV &lt; $5K · 自助试用转化</text>
+<text x="1004" y="226.0" text-anchor="start" font-size="11" fill="#4B5563">ACV &lt; $5K · Self-Serve Trial</text>
 <rect x="984" y="250" width="352" height="56" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.3"/>
 <rect x="984" y="250" width="6" height="56" rx="3" fill="#2B5CE6"/>
 <text x="1004" y="274.0" text-anchor="start" font-size="12.8" font-weight="700" fill="#111827">Mid-Market Inside Sales</text>
-<text x="1004" y="294.0" text-anchor="start" font-size="11" fill="#4B5563">ACV $15K–$50K · 远程电销</text>
+<text x="1004" y="294.0" text-anchor="start" font-size="11" fill="#4B5563">ACV $15K–$50K · Inside Sales</text>
 <rect x="984" y="318" width="352" height="56" rx="8" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.3"/>
 <rect x="984" y="318" width="6" height="56" rx="3" fill="#6D4DC4"/>
 <text x="1004" y="342.0" text-anchor="start" font-size="12.8" font-weight="700" fill="#111827">Enterprise Strategic</text>
-<text x="1004" y="362.0" text-anchor="start" font-size="11" fill="#4B5563">ACV &gt; $100K · 大客户直签</text>
-<text x="984" y="412.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">季度销售漏斗转化基准（GTM Funnel）</text>
+<text x="1004" y="362.0" text-anchor="start" font-size="11" fill="#4B5563">ACV &gt; $100K · Enterprise Direct</text>
+<text x="984" y="412.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#111827">Quarterly GTM Sales Funnel Benchmark</text>
 <rect x="984.0" y="434" width="352" height="46" rx="7" fill="#F1F5F9" stroke="#C4CBD7" stroke-width="1.2"/>
-<text x="1160" y="454.0" text-anchor="middle" font-size="11.4" font-weight="700" fill="#111827">MQL 市场线索</text>
+<text x="1160" y="454.0" text-anchor="middle" font-size="11.4" font-weight="700" fill="#111827">MQL Leads</text>
 <text x="1160" y="472.0" text-anchor="middle" font-size="11" fill="#111827">12,000 / qtr</text>
 <line x1="1160" y1="481" x2="1160" y2="495" stroke="#6B7280" stroke-width="1.4" marker-end="url(#arr-slate)"/>
 <rect x="1012.0" y="496" width="296" height="46" rx="7" fill="#EEF2FF" stroke="#EEF2FF" stroke-width="1.2"/>
-<text x="1160" y="516.0" text-anchor="middle" font-size="11.4" font-weight="700" fill="#2B5CE6">SQL 销售确认</text>
+<text x="1160" y="516.0" text-anchor="middle" font-size="11.4" font-weight="700" fill="#2B5CE6">SQL Qualified</text>
 <text x="1160" y="534.0" text-anchor="middle" font-size="11" fill="#2B5CE6">2,400 (20%)</text>
 <line x1="1160" y1="543" x2="1160" y2="557" stroke="#6B7280" stroke-width="1.4" marker-end="url(#arr-slate)"/>
 <rect x="1040.0" y="558" width="240" height="46" rx="7" fill="#F3F0FC" stroke="#F3F0FC" stroke-width="1.2"/>
-<text x="1160" y="578.0" text-anchor="middle" font-size="11.4" font-weight="700" fill="#6D4DC4">Pilot / POC 验证</text>
+<text x="1160" y="578.0" text-anchor="middle" font-size="11.4" font-weight="700" fill="#6D4DC4">Pilot / POC Validation</text>
 <text x="1160" y="596.0" text-anchor="middle" font-size="11" fill="#6D4DC4">720 (30%)</text>
 <line x1="1160" y1="605" x2="1160" y2="619" stroke="#6B7280" stroke-width="1.4" marker-end="url(#arr-slate)"/>
 <rect x="1066.0" y="620" width="188" height="46" rx="7" fill="#0F8A6C" stroke="#0F8A6C" stroke-width="1.2"/>
-<text x="1160" y="640.0" text-anchor="middle" font-size="11.4" font-weight="700" fill="#FFFFFF">Closed-Won 成交</text>
+<text x="1160" y="640.0" text-anchor="middle" font-size="11.4" font-weight="700" fill="#FFFFFF">Closed-Won</text>
 <text x="1160" y="658.0" text-anchor="middle" font-size="11" fill="#FFFFFF">230 (32%)</text>
 <line x1="1160" y1="667" x2="1160" y2="681" stroke="#6B7280" stroke-width="1.4" marker-end="url(#arr-slate)"/>
 <rect x="1048.0" y="682" width="224" height="46" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.2"/>
 <text x="1160" y="702.0" text-anchor="middle" font-size="11.4" font-weight="700" fill="#FFFFFF">Expansion · NRR</text>
-<text x="1160" y="720.0" text-anchor="middle" font-size="11" fill="#FFFFFF">118% 净留存</text>
+<text x="1160" y="720.0" text-anchor="middle" font-size="11" fill="#FFFFFF">118% NRR</text>
 </svg>

@@ -6,8 +6,8 @@
   </defs>
   <rect x="0" y="0" width="1320" height="680" fill="#FAFAF9"/>
 
-  <text x="44" y="46" font-size="22" font-weight="700" fill="#111827">鱼骨根因分析图：货架 → 商详 CTR 下跌 6 维排查</text>
-  <text x="44" y="72" font-size="13" fill="#4B5563">先枚举可证伪的候选原因，再逐项拿埋点与 A/B 实验数据验证（主骨零穿框）</text>
+  <text x="44" y="46" font-size="22" font-weight="700" fill="#111827">Fishbone RCA: Shelf → PDP CTR Drop (6 Factors)</text>
+  <text x="44" y="72" font-size="13" fill="#4B5563">List falsifiable hypotheses first, validate via telemetry &amp; A/B tests</text>
 
   <!-- Central horizontal spine -->
   <line x1="60" y1="354" x2="1032" y2="354" stroke="#0F172A" stroke-width="3.5" marker-end="url(#headArrow)"/>
@@ -15,76 +15,76 @@
   <!-- Fish head -->
   <rect x="1044" y="294" width="236" height="120" rx="12" fill="#FFFFFF" stroke="#D9533F" stroke-width="2.6"/>
   <rect x="1044" y="294" width="8" height="120" rx="4" fill="#D9533F"/>
-  <text x="1166" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">核心问题</text>
-  <text x="1166" y="364" text-anchor="middle" font-size="14" font-weight="700" fill="#D9533F">货架 → 商详 CTR</text>
-  <text x="1166" y="388" text-anchor="middle" font-size="12.5" fill="#4B5563">周环比下降 -12%</text>
+  <text x="1166" y="336" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Core Problem</text>
+  <text x="1166" y="364" text-anchor="middle" font-size="14" font-weight="700" fill="#D9533F">Shelf → PDP CTR</text>
+  <text x="1166" y="388" text-anchor="middle" font-size="12.5" fill="#4B5563">WoW Drop -12%</text>
 
   <!-- Top rib 1: x_top=260, y=144 -> x_sp=356, y=354 -->
   <line x1="260" y1="146" x2="356" y2="354" stroke="#2B5CE6" stroke-width="2.4"/>
   <rect x="148" y="106" width="184" height="38" rx="8" fill="#2B5CE6"/>
-  <text x="240" y="130" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">1. 流量结构变化</text>
+  <text x="240" y="130" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">1. Traffic Mix Shift</text>
   <!-- Sub-causes sit cleanly to the LEFT of the rib, horizontal stems touch rib -->
   <rect x="64" y="182" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.4"/>
-  <text x="160" y="206" text-anchor="middle" font-size="12" fill="#111827">新客 / 低意向占比上升</text>
+  <text x="160" y="206" text-anchor="middle" font-size="12" fill="#111827">More New / Low-Intent Users</text>
   <line x1="256" y1="201" x2="285" y2="201" stroke="#2B5CE6" stroke-width="1.6"/>
   <rect x="92" y="246" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.4"/>
-  <text x="188" y="270" text-anchor="middle" font-size="12" fill="#111827">多国家流量切分漂移</text>
+  <text x="188" y="270" text-anchor="middle" font-size="12" fill="#111827">Multi-Country Traffic Split Drift</text>
   <line x1="284" y1="265" x2="315" y2="265" stroke="#2B5CE6" stroke-width="1.6"/>
 
   <!-- Top rib 2: x_top=580 -> x_sp=676 -->
   <line x1="580" y1="146" x2="676" y2="354" stroke="#0F8A6C" stroke-width="2.4"/>
   <rect x="468" y="106" width="184" height="38" rx="8" fill="#0F8A6C"/>
-  <text x="560" y="130" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">2. 性能与交互体验</text>
+  <text x="560" y="130" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">2. Performance &amp; UX</text>
   <rect x="384" y="182" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
-  <text x="480" y="206" text-anchor="middle" font-size="12" fill="#111827">商详 P90 打开超时</text>
+  <text x="480" y="206" text-anchor="middle" font-size="12" fill="#111827">PDP P90 Load Timeout</text>
   <line x1="576" y1="201" x2="605" y2="201" stroke="#0F8A6C" stroke-width="1.6"/>
   <rect x="412" y="246" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
-  <text x="508" y="270" text-anchor="middle" font-size="12" fill="#111827">券后价未前置展示</text>
+  <text x="508" y="270" text-anchor="middle" font-size="12" fill="#111827">Net Price Hidden</text>
   <line x1="604" y1="265" x2="635" y2="265" stroke="#0F8A6C" stroke-width="1.6"/>
 
   <!-- Top rib 3: x_top=890 -> x_sp=986 -->
   <line x1="890" y1="146" x2="986" y2="354" stroke="#6D4DC4" stroke-width="2.4"/>
   <rect x="778" y="106" width="184" height="38" rx="8" fill="#6D4DC4"/>
-  <text x="870" y="130" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">3. 埋点与统计口径</text>
+  <text x="870" y="130" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">3. Telemetry &amp; Definitions</text>
   <rect x="694" y="182" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.4"/>
-  <text x="790" y="206" text-anchor="middle" font-size="12" fill="#111827">SDK 升级漏报点击事件</text>
+  <text x="790" y="206" text-anchor="middle" font-size="12" fill="#111827">SDK Upgrade Dropped Clicks</text>
   <line x1="886" y1="201" x2="915" y2="201" stroke="#6D4DC4" stroke-width="1.6"/>
   <rect x="722" y="246" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.4"/>
-  <text x="818" y="270" text-anchor="middle" font-size="12" fill="#111827">去重窗口 / 分母变更</text>
+  <text x="818" y="270" text-anchor="middle" font-size="12" fill="#111827">Dedup Window / Denom Shift</text>
   <line x1="914" y1="265" x2="945" y2="265" stroke="#6D4DC4" stroke-width="1.6"/>
 
   <!-- Bottom rib 4: x_bot=260, y=566 -> x_sp=356, y=354 -->
   <line x1="260" y1="566" x2="356" y2="354" stroke="#B87314" stroke-width="2.4"/>
   <rect x="148" y="566" width="184" height="38" rx="8" fill="#B87314"/>
-  <text x="240" y="590" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">4. 供给与价格力</text>
+  <text x="240" y="590" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">4. Supply &amp; Price Power</text>
   <rect x="92" y="424" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.4"/>
-  <text x="188" y="448" text-anchor="middle" font-size="12" fill="#111827">高单价缺库存置灰</text>
+  <text x="188" y="448" text-anchor="middle" font-size="12" fill="#111827">Dim Out-of-Stock High-Ticket</text>
   <line x1="284" y1="443" x2="315" y2="443" stroke="#B87314" stroke-width="1.6"/>
   <rect x="64" y="488" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.4"/>
-  <text x="160" y="512" text-anchor="middle" font-size="12" fill="#111827">补贴退坡券面吸引力弱</text>
+  <text x="160" y="512" text-anchor="middle" font-size="12" fill="#111827">Weak Coupon Appeal Post-Subsidy</text>
   <line x1="256" y1="507" x2="285" y2="507" stroke="#B87314" stroke-width="1.6"/>
 
   <!-- Bottom rib 5: x_bot=580 -> x_sp=676 -->
   <line x1="580" y1="566" x2="676" y2="354" stroke="#D9533F" stroke-width="2.4"/>
   <rect x="468" y="566" width="184" height="38" rx="8" fill="#D9533F"/>
-  <text x="560" y="590" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">5. 系统与跨端故障</text>
+  <text x="560" y="590" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">5. System &amp; Cross-End Errors</text>
   <rect x="412" y="424" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.4"/>
-  <text x="508" y="448" text-anchor="middle" font-size="12" fill="#111827">低端机白屏率抬升</text>
+  <text x="508" y="448" text-anchor="middle" font-size="12" fill="#111827">Low-End Blank Screen Up</text>
   <line x1="604" y1="443" x2="635" y2="443" stroke="#D9533F" stroke-width="1.6"/>
   <rect x="384" y="488" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.4"/>
-  <text x="480" y="512" text-anchor="middle" font-size="12" fill="#111827">桥接路由兼容报错</text>
+  <text x="480" y="512" text-anchor="middle" font-size="12" fill="#111827">Bridge Route Compat Error</text>
   <line x1="576" y1="507" x2="605" y2="507" stroke="#D9533F" stroke-width="1.6"/>
 
   <!-- Bottom rib 6: x_bot=890 -> x_sp=986 -->
   <line x1="890" y1="566" x2="986" y2="354" stroke="#475569" stroke-width="2.4"/>
   <rect x="778" y="566" width="184" height="38" rx="8" fill="#475569"/>
-  <text x="870" y="590" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">6. 风控与策略误杀</text>
+  <text x="870" y="590" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">6. Risk False Positives</text>
   <rect x="722" y="424" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
-  <text x="818" y="448" text-anchor="middle" font-size="12" fill="#111827">防刷策略误拦正常单</text>
+  <text x="818" y="448" text-anchor="middle" font-size="12" fill="#111827">Anti-Fraud False Positives</text>
   <line x1="914" y1="443" x2="945" y2="443" stroke="#475569" stroke-width="1.6"/>
   <rect x="694" y="488" width="192" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
-  <text x="790" y="512" text-anchor="middle" font-size="12" fill="#111827">开环三方跳转校验失败</text>
+  <text x="790" y="512" text-anchor="middle" font-size="12" fill="#111827">Open-Loop 3P Redirect Check Failed</text>
   <line x1="886" y1="507" x2="915" y2="507" stroke="#475569" stroke-width="1.6"/>
 
-  <text x="44" y="646" font-size="11.5" fill="#6B7280">原则：排查顺序先排口径变化（#3），再看系统故障（#5），最后验证流量与价格假设。</text>
+  <text x="44" y="646" font-size="11.5" fill="#6B7280">Rule: Rule out metric shifts (#3), then system faults (#5), then traffic/price.</text>
 </svg>

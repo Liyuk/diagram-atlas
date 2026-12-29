@@ -4,7 +4,7 @@
 <rect x="16" y="16" width="1568" height="90" rx="14" fill="#0F172A"/>
 <rect x="16" y="70" width="1568" height="36" fill="#0F172A"/>
 <text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">AI &amp; Robotics Innovation Hub — Geospatial Cluster &amp; Radiation Map</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">通用科技集群地理落点与高校 20km 辐射圈 · 径向引线标注 · 分类图例 · 底部核心 KPI 卡片（参考信息图范式）</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Tech Cluster Map &amp; 20km Campus Radius · Radial Callouts · Legend · KPI Cards</text>
 <rect x="1344" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
 <text x="1448" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">INFOGRAPHIC · #161</text>
 <rect x="44" y="130" width="1170" height="668" rx="14" fill="#EEF2F6" stroke="#CBD5E1" stroke-width="1.3"/>
@@ -23,37 +23,37 @@
 <rect x="64" y="172" width="244" height="36" rx="18" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.4"/>
 <circle cx="82" cy="190" r="12" fill="#E11D48"/>
 <text x="82" y="194" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">H1</text>
-<text x="100" y="194" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Humanoid Lab A · 人形</text>
+<text x="100" y="194" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Humanoid Lab A</text>
 <line x1="480" y1="270" x2="308" y2="252" stroke="#94A3B8" stroke-width="1.2"/>
 <circle cx="480" cy="270" r="7" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
 <rect x="64" y="234" width="244" height="36" rx="18" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.4"/>
 <circle cx="82" cy="252" r="12" fill="#2563EB"/>
 <text x="82" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">F1</text>
-<text x="100" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Foundation AI · 具身大模型</text>
+<text x="100" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Foundation AI · Embodied LLM</text>
 <line x1="520" y1="340" x2="308" y2="314" stroke="#94A3B8" stroke-width="1.2"/>
 <circle cx="520" cy="340" r="7" fill="#0D9488" stroke="#FFFFFF" stroke-width="2"/>
 <rect x="64" y="296" width="244" height="36" rx="18" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
 <circle cx="82" cy="314" r="12" fill="#0D9488"/>
 <text x="82" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">L1</text>
-<text x="100" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Logistics Bot · 仓储</text>
+<text x="100" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Logistics Bot · Warehouse</text>
 <line x1="500" y1="410" x2="308" y2="376" stroke="#94A3B8" stroke-width="1.2"/>
 <circle cx="500" cy="410" r="7" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
 <rect x="64" y="358" width="244" height="36" rx="18" fill="#FFFFFF" stroke="#D97706" stroke-width="1.4"/>
 <circle cx="82" cy="376" r="12" fill="#D97706"/>
 <text x="82" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">S1</text>
-<text x="100" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Home Service · 家用</text>
+<text x="100" y="380" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Home Service</text>
 <line x1="485" y1="480" x2="308" y2="438" stroke="#94A3B8" stroke-width="1.2"/>
 <circle cx="485" cy="480" r="7" fill="#7C3AED" stroke="#FFFFFF" stroke-width="2"/>
 <rect x="64" y="420" width="244" height="36" rx="18" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.4"/>
 <circle cx="82" cy="438" r="12" fill="#7C3AED"/>
 <text x="82" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">C1</text>
-<text x="100" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Sensor &amp; LiDAR · 传感</text>
+<text x="100" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Sensor &amp; LiDAR</text>
 <line x1="520" y1="560" x2="308" y2="500" stroke="#94A3B8" stroke-width="1.2"/>
 <circle cx="520" cy="560" r="7" fill="#059669" stroke="#FFFFFF" stroke-width="2"/>
 <rect x="64" y="482" width="244" height="36" rx="18" fill="#FFFFFF" stroke="#059669" stroke-width="1.4"/>
 <circle cx="82" cy="500" r="12" fill="#059669"/>
 <text x="82" y="504" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">D1</text>
-<text x="100" y="504" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Drone Delivery · 无人机</text>
+<text x="100" y="504" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Drone Delivery</text>
 <line x1="890" y1="290" x2="970" y2="220" stroke="#94A3B8" stroke-width="1.2"/>
 <circle cx="890" cy="290" r="7" fill="#4F46E5" stroke="#FFFFFF" stroke-width="2"/>
 <rect x="970" y="202" width="218" height="36" rx="18" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/>
@@ -91,7 +91,7 @@
 <text x="988" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">C2</text>
 <text x="1006" y="574" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#0F172A">Edge AI Silicon</text>
 <rect x="64" y="576" width="290" height="200" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
-<text x="82" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">高密度核心区放大（6 家代表节点）</text>
+<text x="82" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Dense Core Zoom (6 Key Nodes)</text>
 <circle cx="90" cy="626" r="8" fill="#059669"/>
 <text x="90" y="630" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
 <text x="108" y="630" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#475569">Autonomous Fleet</text>
@@ -111,50 +111,50 @@
 <text x="90" y="750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
 <text x="108" y="750" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#475569">Force-Ctrl Arm</text>
 <rect x="1238" y="130" width="318" height="320" rx="12" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.3"/>
-<text x="1260" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F172A">集群分类统计（示例数据）</text>
+<text x="1260" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Cluster Breakdown (Sample Data)</text>
 <circle cx="1268" cy="194" r="6" fill="#E11D48"/>
-<text x="1284" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">人形机器人 (Humanoid)</text>
+<text x="1284" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">Humanoid Robots</text>
 <text x="1530" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="end">6</text>
 <circle cx="1268" cy="227" r="6" fill="#D97706"/>
-<text x="1284" y="231" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">服务 / 家用 / 配送</text>
+<text x="1284" y="231" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">Service / Home / Delivery</text>
 <text x="1530" y="231" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="end">10</text>
 <circle cx="1268" cy="260" r="6" fill="#0D9488"/>
-<text x="1284" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">工业 / 物流 / 农业</text>
+<text x="1284" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">Industry / Logistics / Agri</text>
 <text x="1530" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="end">16</text>
 <circle cx="1268" cy="293" r="6" fill="#059669"/>
-<text x="1284" y="297" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">无人机 / 自动驾驶</text>
+<text x="1284" y="297" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">Drones / Autonomous Driving</text>
 <text x="1530" y="297" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="end">12</text>
 <circle cx="1268" cy="326" r="6" fill="#2563EB"/>
-<text x="1284" y="330" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">具身大模型与软件</text>
+<text x="1284" y="330" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">Embodied AI &amp; Software</text>
 <text x="1530" y="330" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="end">13</text>
 <circle cx="1268" cy="359" r="6" fill="#7C3AED"/>
-<text x="1284" y="363" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">传感器 / 芯片 / 部件</text>
+<text x="1284" y="363" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">Sensors / Chips / Parts</text>
 <text x="1530" y="363" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="end">7</text>
 <circle cx="1268" cy="392" r="6" fill="#0F172A"/>
-<text x="1284" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">平台型科技生态</text>
+<text x="1284" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#475569">Platform Tech Ecosystem</text>
 <text x="1530" y="396" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="end">3</text>
 <rect x="1238" y="472" width="318" height="326" rx="12" fill="#FAFAF9" stroke="#CBD5E1" stroke-width="1.3"/>
-<text x="1260" y="506" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">地图信息图设计公式</text>
-<text x="1260" y="544" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">1. 底图做极简抽象（水域 + 陆地 + 主干线）</text>
-<text x="1260" y="580" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">2. 2 个核心高校 / 枢纽 20km 辐射虚线圆</text>
-<text x="1260" y="616" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">3. 密集点位用径向引线引出到左右空白带</text>
-<text x="1260" y="652" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">4. 超密子区单独拉出编号放大框 (Inset)</text>
-<text x="1260" y="688" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">5. 右上角分类色点 + 精确计数形成对照</text>
-<text x="1260" y="724" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">6. 底部 4 张大数字 KPI 卡一秒给结论</text>
+<text x="1260" y="506" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Map Infographic Design Formula</text>
+<text x="1260" y="544" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">1. Minimalist Basemap (Water + Land + Arterials)</text>
+<text x="1260" y="580" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">2. 20km Dashed Rings Around 2 Hubs</text>
+<text x="1260" y="616" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">3. Route Dense Pins to Side Margins</text>
+<text x="1260" y="652" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">4. Numbered Inset for Dense Zones</text>
+<text x="1260" y="688" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">5. Top-Right Category Dots + Counts</text>
+<text x="1260" y="724" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#475569">6. Bottom 4 KPI Cards for Instant Readout</text>
 <rect x="44" y="824" width="360" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
 <rect x="44" y="824" width="5" height="96" rx="2.5" fill="#0F172A"/>
-<text x="60" y="850" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">集群上榜节点</text>
-<text x="60" y="880" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">67 家</text>
+<text x="60" y="850" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">Ranked Cluster Nodes</text>
+<text x="60" y="880" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">67 Firms</text>
 <rect x="428" y="824" width="360" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
 <rect x="428" y="824" width="5" height="96" rx="2.5" fill="#4F46E5"/>
-<text x="444" y="850" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">北区高校 20km</text>
-<text x="444" y="880" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">17 家</text>
+<text x="444" y="850" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">North Campus 20km</text>
+<text x="444" y="880" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">17 Firms</text>
 <rect x="812" y="824" width="360" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
 <rect x="812" y="824" width="5" height="96" rx="2.5" fill="#2563EB"/>
-<text x="828" y="850" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">南谷枢纽 20km</text>
-<text x="828" y="880" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">38 家</text>
+<text x="828" y="850" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">South Valley Hub 20km</text>
+<text x="828" y="880" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">38 Firms</text>
 <rect x="1196" y="824" width="360" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
 <rect x="1196" y="824" width="5" height="96" rx="2.5" fill="#E11D48"/>
-<text x="1212" y="850" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">人形本体赛道</text>
-<text x="1212" y="880" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">6 家</text>
+<text x="1212" y="850" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#64748B">Humanoid Body Track</text>
+<text x="1212" y="880" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#0F172A">6 Firms</text>
 </svg>

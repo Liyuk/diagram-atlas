@@ -9,42 +9,42 @@
 </defs>
 <rect x="0" y="0" width="1400" height="820" fill="#FAFAF9"/>
 <rect x="0" y="0" width="1400" height="6" fill="#0F172A"/>
-<text x="40" y="46" font-size="22" font-weight="700" fill="#111827">企业级大模型应用、评测与安全护栏平台架构</text>
-<text x="40" y="72" font-size="13" fill="#4B5563">Control-Plane + Runtime 双层治理：线上实时护栏代理与离线评测、红队对抗、灰度发布闭环</text>
+<text x="40" y="46" font-size="22" font-weight="700" fill="#111827">Enterprise LLM App, Eval &amp; Guardrail Arch</text>
+<text x="40" y="72" font-size="13" fill="#4B5563">Control-Plane + Runtime Governance: Live guardrail proxy + offline eval, red-team &amp; canary</text>
 <line x1="40" y1="86" x2="1360" y2="86" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="40" y="108" width="1320" height="240" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="40" y="108" width="1320" height="4" rx="2" fill="#D9533F"/>
-<text x="58" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Zone 1 · 线上实时护栏与执行热路径（Online Guardrails &amp; RAG/Agent Runtime）</text>
+<text x="58" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Zone 1 · Online Guardrails &amp; RAG/Agent Runtime</text>
 <rect x="946" y="122" width="392" height="26" rx="13.0" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.1"/>
-<text x="1142.0" y="139.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#6D4DC4">Prompt / Model / Chunking Registry（受控版本源）</text>
+<text x="1142.0" y="139.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#6D4DC4">Prompt / Model / Chunking Registry</text>
 <rect x="62" y="174" width="154" height="108" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
 <rect x="62" y="174" width="154" height="5" rx="2" fill="#475569"/>
 <text x="139.0" y="208.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">User Query</text>
-<text x="139.0" y="236.9" text-anchor="middle" font-size="10.8" fill="#4B5563">员工 / 客户提问</text>
-<text x="139.0" y="251.1" text-anchor="middle" font-size="10.8" fill="#4B5563">身份与权限上下文</text>
+<text x="139.0" y="236.9" text-anchor="middle" font-size="10.8" fill="#4B5563">Employee / Customer Query</text>
+<text x="139.0" y="251.1" text-anchor="middle" font-size="10.8" fill="#4B5563">Identity &amp; Auth Context</text>
 <rect x="254" y="166" width="250" height="124" rx="8" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.4"/>
 <rect x="254" y="166" width="250" height="5" rx="2" fill="#D9533F"/>
-<text x="379.0" y="194.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Input Guardrails（输入护栏）</text>
-<text x="379.0" y="229.7" text-anchor="middle" font-size="10.8" fill="#4B5563">• PII 敏感信息动态脱敏</text>
-<text x="379.0" y="244.0" text-anchor="middle" font-size="10.8" fill="#4B5563">• Prompt Injection 注入检测</text>
-<text x="379.0" y="258.3" text-anchor="middle" font-size="10.8" fill="#4B5563">• 主题白名单与意图路由</text>
+<text x="379.0" y="194.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Input Guardrails</text>
+<text x="379.0" y="229.7" text-anchor="middle" font-size="10.8" fill="#4B5563">• Dynamic PII Redaction</text>
+<text x="379.0" y="244.0" text-anchor="middle" font-size="10.8" fill="#4B5563">• Prompt Injection Detection</text>
+<text x="379.0" y="258.3" text-anchor="middle" font-size="10.8" fill="#4B5563">• Topic Allowlist &amp; Intent Route</text>
 <rect x="542" y="166" width="306" height="124" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
 <rect x="542" y="166" width="306" height="5" rx="2" fill="#2B5CE6"/>
 <text x="695.0" y="194.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Hybrid RAG + Agent Execution</text>
 <text x="695.0" y="229.7" text-anchor="middle" font-size="10.8" fill="#4B5563">• BM25 + Dense Vector + Reranker</text>
-<text x="695.0" y="244.0" text-anchor="middle" font-size="10.8" fill="#4B5563">• Tool ACL 沙箱隔离执行</text>
-<text x="695.0" y="258.3" text-anchor="middle" font-size="10.8" fill="#4B5563">• 引用来源自动锚定（Citation）</text>
+<text x="695.0" y="244.0" text-anchor="middle" font-size="10.8" fill="#4B5563">• Tool ACL Sandbox Execution</text>
+<text x="695.0" y="258.3" text-anchor="middle" font-size="10.8" fill="#4B5563">• Auto Citation Grounding</text>
 <rect x="886" y="166" width="268" height="124" rx="8" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.4"/>
 <rect x="886" y="166" width="268" height="5" rx="2" fill="#D9533F"/>
-<text x="1020.0" y="194.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Output Guardrails（输出护栏）</text>
-<text x="1020.0" y="229.7" text-anchor="middle" font-size="10.8" fill="#4B5563">• Groundedness 幻觉校验</text>
-<text x="1020.0" y="244.0" text-anchor="middle" font-size="10.8" fill="#4B5563">• DLP 密钥与机密泄露扫描</text>
-<text x="1020.0" y="258.3" text-anchor="middle" font-size="10.8" fill="#4B5563">• 毒性过滤 &amp; JSON Schema 校验</text>
+<text x="1020.0" y="194.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Output Guardrails</text>
+<text x="1020.0" y="229.7" text-anchor="middle" font-size="10.8" fill="#4B5563">• Groundedness Check</text>
+<text x="1020.0" y="244.0" text-anchor="middle" font-size="10.8" fill="#4B5563">• DLP Secret &amp; Leak Scan</text>
+<text x="1020.0" y="258.3" text-anchor="middle" font-size="10.8" fill="#4B5563">• Toxicity Filter &amp; JSON Schema</text>
 <rect x="1192" y="174" width="146" height="108" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
 <rect x="1192" y="174" width="146" height="5" rx="2" fill="#0F8A6C"/>
 <text x="1265.0" y="208.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Audited Reply</text>
-<text x="1265.0" y="236.9" text-anchor="middle" font-size="10.8" fill="#4B5563">带溯源引用响应</text>
-<text x="1265.0" y="251.1" text-anchor="middle" font-size="10.8" fill="#4B5563">全链路审计 ID</text>
+<text x="1265.0" y="236.9" text-anchor="middle" font-size="10.8" fill="#4B5563">Cited Grounded Response</text>
+<text x="1265.0" y="251.1" text-anchor="middle" font-size="10.8" fill="#4B5563">End-to-End Audit ID</text>
 <line x1="216" y1="228" x2="250" y2="228" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
 <line x1="504" y1="228" x2="538" y2="228" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
 <line x1="848" y1="228" x2="882" y2="228" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
@@ -52,62 +52,62 @@
 <line x1="379" y1="290" x2="379" y2="314" stroke="#D9533F" stroke-width="1.5" stroke-dasharray="3,3" marker-end="url(#arr-coral)"/>
 <line x1="1020" y1="290" x2="1020" y2="314" stroke="#D9533F" stroke-width="1.5" stroke-dasharray="3,3" marker-end="url(#arr-coral)"/>
 <rect x="534" y="308" width="330" height="26" rx="13.0" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.1"/>
-<text x="699.0" y="325.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#D9533F">风险拦截 → Block / Safe Fallback 安全兜底响应</text>
+<text x="699.0" y="325.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#D9533F">Risk Intercept → Block / Safe Fallback</text>
 <line x1="379" y1="321" x2="534" y2="321" stroke="#D9533F" stroke-width="1.2" stroke-dasharray="3,3"/>
 <line x1="1020" y1="321" x2="864" y2="321" stroke="#D9533F" stroke-width="1.2" stroke-dasharray="3,3"/>
 <rect x="40" y="370" width="1320" height="74" rx="9" fill="#0F172A" stroke="#0F172A" stroke-width="1"/>
-<text x="68" y="398.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#FFFFFF">Zone 2 · 统一可观测与反馈总线（Unified Telemetry &amp; Human Feedback）</text>
+<text x="68" y="398.0" text-anchor="start" font-size="12.2" font-weight="700" fill="#FFFFFF">Zone 2 · Unified Telemetry &amp; Human Feedback</text>
 <rect x="68" y="408" width="804" height="26" rx="5" fill="#1E293B" stroke="#334155" stroke-width="1"/>
 <text x="470" y="425.0" text-anchor="middle" font-size="10.8" fill="#CBD5E1">Trace Store：Prompts · Retrieval Chunks · Tool Calls · Latency · Token Cost · Guardrail Decisions</text>
 <rect x="892" y="408" width="444" height="26" rx="5" fill="#1E293B" stroke="#334155" stroke-width="1"/>
-<text x="1114" y="425.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#34D399">Thumbs Up/Down · 人工工单升级 · Bad Case 自动回流</text>
+<text x="1114" y="425.0" text-anchor="middle" font-size="10.8" font-weight="700" fill="#34D399">Thumbs Up/Down · Ticket Escalation · Auto Bad-Case Loop</text>
 <line x1="695" y1="348" x2="695" y2="368" stroke="#6B7280" stroke-width="1.6" marker-end="url(#arr-slate)"/>
 <line x1="186" y1="444" x2="186" y2="472" stroke="#0F8A6C" stroke-width="1.8" marker-end="url(#arr-teal)"/>
 <rect x="40" y="474" width="1320" height="310" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="40" y="474" width="1320" height="4" rx="2" fill="#0F8A6C"/>
-<text x="58" y="500.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Zone 3 · 离线评测、红队对抗与发布门禁（Offline Eval, Red-Teaming &amp; CI/CD Gate）</text>
+<text x="58" y="500.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Zone 3 · Offline Eval, Red-Teaming &amp; CI/CD Gate</text>
 <rect x="62" y="524" width="238" height="178" rx="9" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.5"/>
 <rect x="62" y="524" width="238" height="5" rx="2" fill="#2B5CE6"/>
 <text x="181.0" y="554.0" text-anchor="middle" font-size="13.2" font-weight="700" fill="#2B5CE6">1. Golden Dataset</text>
-<text x="181.0" y="576.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">黄金评测集构建</text>
-<text x="80" y="621.8" text-anchor="start" font-size="10.8" fill="#4B5563">• 线上 Bad Case 挖掘</text>
-<text x="80" y="638.0" text-anchor="start" font-size="10.8" fill="#4B5563">• 合成边界测试样本</text>
-<text x="80" y="654.2" text-anchor="start" font-size="10.8" fill="#4B5563">• 版本化快照管理</text>
+<text x="181.0" y="576.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Build Golden Eval Set</text>
+<text x="80" y="621.8" text-anchor="start" font-size="10.8" fill="#4B5563">• Online Bad-Case Mining</text>
+<text x="80" y="638.0" text-anchor="start" font-size="10.8" fill="#4B5563">• Synthetic Edge-Case Samples</text>
+<text x="80" y="654.2" text-anchor="start" font-size="10.8" fill="#4B5563">• Versioned Snapshot Mgmt</text>
 <line x1="303" y1="613.0" x2="319" y2="613.0" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
 <rect x="322" y="524" width="238" height="178" rx="9" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.5"/>
 <rect x="322" y="524" width="238" height="5" rx="2" fill="#0F8A6C"/>
 <text x="441.0" y="554.0" text-anchor="middle" font-size="13.2" font-weight="700" fill="#0F8A6C">2. RAG Triad</text>
-<text x="441.0" y="576.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">检索与生成三角指标</text>
+<text x="441.0" y="576.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">RAG Triad Metrics</text>
 <text x="340" y="621.8" text-anchor="start" font-size="10.8" fill="#4B5563">• Context Precision/Recall</text>
-<text x="340" y="638.0" text-anchor="start" font-size="10.8" fill="#4B5563">• Faithfulness 忠实度</text>
-<text x="340" y="654.2" text-anchor="start" font-size="10.8" fill="#4B5563">• Answer Relevance 相关性</text>
+<text x="340" y="638.0" text-anchor="start" font-size="10.8" fill="#4B5563">• Faithfulness</text>
+<text x="340" y="654.2" text-anchor="start" font-size="10.8" fill="#4B5563">• Answer Relevance</text>
 <line x1="563" y1="613.0" x2="579" y2="613.0" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
 <rect x="582" y="524" width="238" height="178" rx="9" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.5"/>
 <rect x="582" y="524" width="238" height="5" rx="2" fill="#6D4DC4"/>
 <text x="701.0" y="554.0" text-anchor="middle" font-size="13.2" font-weight="700" fill="#6D4DC4">3. LLM-as-Judge</text>
-<text x="701.0" y="576.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">自动裁判 + 确定性单测</text>
-<text x="600" y="621.8" text-anchor="start" font-size="10.8" fill="#4B5563">• 强模型裁判打分</text>
-<text x="600" y="638.0" text-anchor="start" font-size="10.8" fill="#4B5563">• 与人工专家校准 κ &gt; 0.82</text>
-<text x="600" y="654.2" text-anchor="start" font-size="10.8" fill="#4B5563">• 规则断言回归测试</text>
+<text x="701.0" y="576.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Auto Judge + Deterministic Tests</text>
+<text x="600" y="621.8" text-anchor="start" font-size="10.8" fill="#4B5563">• Strong-Model Judge Scoring</text>
+<text x="600" y="638.0" text-anchor="start" font-size="10.8" fill="#4B5563">• Human expert κ &gt; 0.82</text>
+<text x="600" y="654.2" text-anchor="start" font-size="10.8" fill="#4B5563">• Assertion Regression Suite</text>
 <line x1="823" y1="613.0" x2="839" y2="613.0" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
 <rect x="842" y="524" width="238" height="178" rx="9" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.5"/>
 <rect x="842" y="524" width="238" height="5" rx="2" fill="#D9533F"/>
 <text x="961.0" y="554.0" text-anchor="middle" font-size="13.2" font-weight="700" fill="#D9533F">4. Red-Teaming</text>
-<text x="961.0" y="576.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">自动化红队对抗</text>
-<text x="860" y="621.8" text-anchor="start" font-size="10.8" fill="#4B5563">• 越狱与角色扮演攻击</text>
-<text x="860" y="638.0" text-anchor="start" font-size="10.8" fill="#4B5563">• 间接 Prompt 注入</text>
-<text x="860" y="654.2" text-anchor="start" font-size="10.8" fill="#4B5563">• 工具越权滥用扫描</text>
+<text x="961.0" y="576.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">Automated Red Teaming</text>
+<text x="860" y="621.8" text-anchor="start" font-size="10.8" fill="#4B5563">• Jailbreak &amp; Roleplay Attacks</text>
+<text x="860" y="638.0" text-anchor="start" font-size="10.8" fill="#4B5563">• Indirect Prompt Injection</text>
+<text x="860" y="654.2" text-anchor="start" font-size="10.8" fill="#4B5563">• Tool Privilege Abuse Scan</text>
 <line x1="1083" y1="613.0" x2="1099" y2="613.0" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
 <rect x="1102" y="524" width="238" height="178" rx="9" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.5"/>
 <rect x="1102" y="524" width="238" height="5" rx="2" fill="#B87314"/>
 <text x="1221.0" y="554.0" text-anchor="middle" font-size="13.2" font-weight="700" fill="#B87314">5. Release Gate</text>
-<text x="1221.0" y="576.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">CI/CD 门禁与灰度发布</text>
-<text x="1120" y="621.8" text-anchor="start" font-size="10.8" fill="#4B5563">• 指标退化 &gt;2% 自动阻断</text>
-<text x="1120" y="638.0" text-anchor="start" font-size="10.8" fill="#4B5563">• Canary 5% → 100% 放量</text>
-<text x="1120" y="654.2" text-anchor="start" font-size="10.8" fill="#4B5563">• 一键回滚至稳定版本</text>
+<text x="1221.0" y="576.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#111827">CI/CD Gates &amp; Canary</text>
+<text x="1120" y="621.8" text-anchor="start" font-size="10.8" fill="#4B5563">• Auto-block on &gt;2% metric drop</text>
+<text x="1120" y="638.0" text-anchor="start" font-size="10.8" fill="#4B5563">• Canary 5% → 100% Rollout</text>
+<text x="1120" y="654.2" text-anchor="start" font-size="10.8" fill="#4B5563">• 1-Click Stable Rollback</text>
 <rect x="62" y="720" width="1010" height="44" rx="7" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="567" y="747.0" text-anchor="middle" font-size="11.2" fill="#4B5563">发布铁律：任何 Prompt、模型权重、切片策略或工具 Schema 变更，均须通过 Zone 3 门禁方可写入线上 Registry 并进入灰度放量。</text>
+<text x="567" y="747.0" text-anchor="middle" font-size="11.2" fill="#4B5563">Release Rule: Prompt, weight, chunking &amp; schema edits must pass Zone 3 before Registry &amp; canary.</text>
 <polyline points="1221,702 1221,742 1348,742 1348,135 1338,135" fill="none" stroke="#6D4DC4" stroke-width="2.0" stroke-linejoin="round" marker-end="url(#arr-plum)"/>
 <rect x="1090" y="728" width="224" height="28" rx="14.0" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.1"/>
-<text x="1202.0" y="746.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#6D4DC4">通过门禁 → 更新线上 Registry</text>
+<text x="1202.0" y="746.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#6D4DC4">Pass Gate → Update Prod Registry</text>
 </svg>

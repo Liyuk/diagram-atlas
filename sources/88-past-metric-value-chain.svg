@@ -3,79 +3,79 @@
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L9 4 L0 8 z"/></marker>
   </defs>
   <rect x="0" y="0" width="1320" height="680" fill="#FFFFFF"/>
-  <text x="40" y="44" font-size="22" font-weight="700" fill="#1F2329">业务指标诊断与价值传导链图（结构复刻 · 文本脱敏）</text>
-  <text x="40" y="70" font-size="13" fill="#4E5969">一级指标拆解 → 内容/交易价值传导链 → 口径切换与治理节点</text>
+  <text x="40" y="44" font-size="22" font-weight="700" fill="#1F2329">Metric Diagnostics &amp; Value Chain (Redacted)</text>
+  <text x="40" y="70" font-size="13" fill="#4E5969">L1 Metric Tree → Value Chain → Governance Nodes</text>
 
-  <!-- Top: 内容种草传导链 -->
+  <!-- Top: Content Discovery Chain -->
   <rect x="40" y="102" width="1240" height="146" rx="10" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.5"/>
   <rect x="56" y="91" width="210" height="22" rx="4" fill="#16A34A"/>
-  <text x="161" y="107" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">内容分发与触达价值传导链</text>
+  <text x="161" y="107" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Content Dist &amp; Reach Value Chain</text>
 
   <rect x="68" y="138" width="248" height="82" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.6"/>
-  <text x="192" y="170" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2329">触达行为（一级指标）</text>
-  <text x="192" y="196" text-anchor="middle" font-size="12" fill="#4E5969">Q1 重定义口径 · Q2 切换</text>
+  <text x="192" y="170" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2329">Reach Behavior (L1 Metric)</text>
+  <text x="192" y="196" text-anchor="middle" font-size="12" fill="#4E5969">Q1 Redefine · Q2 Cutover</text>
 
   <line x1="316" y1="179" x2="386" y2="179" stroke="#16A34A" stroke-width="2.4" marker-end="url(#arrow)"/>
 
   <rect x="394" y="138" width="276" height="82" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.6"/>
-  <text x="532" y="170" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2329">用户心智沉淀</text>
-  <text x="532" y="196" text-anchor="middle" font-size="12" fill="#4E5969">主动搜索 + 收藏复访</text>
+  <text x="532" y="170" text-anchor="middle" font-size="15" font-weight="700" fill="#1F2329">User Mindshare</text>
+  <text x="532" y="196" text-anchor="middle" font-size="12" fill="#4E5969">Active Search + Bookmark Return</text>
 
   <line x1="670" y1="179" x2="740" y2="179" stroke="#16A34A" stroke-width="2.4" marker-end="url(#arrow)"/>
 
   <rect x="748" y="138" width="220" height="82" rx="8" fill="#16A34A"/>
-  <text x="858" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">大盘价值 (LT)</text>
-  <text x="858" y="196" text-anchor="middle" font-size="12" fill="#FFFFFF">长期复购与留存</text>
+  <text x="858" y="172" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">Core Value (LT)</text>
+  <text x="858" y="196" text-anchor="middle" font-size="12" fill="#FFFFFF">Long-Term Repeat &amp; Retention</text>
 
   <rect x="996" y="128" width="260" height="102" rx="8" fill="#F0FDF4" stroke="#4ADE80" stroke-width="1.4" stroke-dasharray="5,3"/>
-  <text x="1126" y="156" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1F2329">供给核心洞察</text>
-  <text x="1126" y="180" text-anchor="middle" font-size="11.5" fill="#4E5969">高活客户职人 + PGC 贡献</text>
-  <text x="1126" y="200" text-anchor="middle" font-size="11.5" fill="#4E5969">1/2 供给 · 1/3 触达</text>
-  <text x="1126" y="218" text-anchor="middle" font-size="11" fill="#4E5969">机会：生态协同联动 / 激励低活</text>
+  <text x="1126" y="156" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1F2329">Supply Core Insights</text>
+  <text x="1126" y="180" text-anchor="middle" font-size="11.5" fill="#4E5969">Active Pros + PGC Output</text>
+  <text x="1126" y="200" text-anchor="middle" font-size="11.5" fill="#4E5969">1/2 Supply · 1/3 Reach</text>
+  <text x="1126" y="218" text-anchor="middle" font-size="11" fill="#4E5969">Opp: Eco Synergy / Reactivate Low-Active</text>
 
-  <!-- Middle: 交易诊断漏斗与异常高亮 -->
+  <!-- Middle: Transaction Funnel & Anomaly Highlight -->
   <rect x="40" y="276" width="1240" height="202" rx="10" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.5"/>
   <rect x="56" y="265" width="210" height="22" rx="4" fill="#D97706"/>
-  <text x="161" y="281" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">交易链路指标诊断（2025.6）</text>
+  <text x="161" y="281" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Trade Funnel Diagnostics (2025.6)</text>
 
   <rect x="68" y="316" width="220" height="82" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
-  <text x="178" y="348" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">站点 CTR</text>
-  <text x="178" y="374" text-anchor="middle" font-size="12.5" fill="#4E5969">大幅提升 ✅</text>
+  <text x="178" y="348" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">Site CTR</text>
+  <text x="178" y="374" text-anchor="middle" font-size="12.5" fill="#4E5969">Major Gain ✅</text>
 
   <line x1="288" y1="357" x2="348" y2="357" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
 
   <rect x="356" y="316" width="220" height="82" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
-  <text x="466" y="348" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">可控目录曝光</text>
-  <text x="466" y="374" text-anchor="middle" font-size="12.5" fill="#4E5969">小幅提升 ✅</text>
+  <text x="466" y="348" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">Curated Catalog Exposure</text>
+  <text x="466" y="374" text-anchor="middle" font-size="12.5" fill="#4E5969">Modest Gain ✅</text>
 
   <line x1="576" y1="357" x2="636" y2="357" stroke="#DC2626" stroke-width="2.4" marker-end="url(#arrow)"/>
 
   <rect x="644" y="316" width="260" height="82" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5"/>
-  <text x="774" y="348" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">目录点击（最大流失点）</text>
-  <text x="774" y="374" text-anchor="middle" font-size="12" fill="#4E5969">TTD &gt; ACC &gt; Dining 不同幅下滑 ⚠️</text>
+  <text x="774" y="348" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">Catalog Click (Top Drop-Off)</text>
+  <text x="774" y="374" text-anchor="middle" font-size="12" fill="#4E5969">TTD &gt; ACC &gt; Dining Uneven Drop ⚠️</text>
 
   <line x1="904" y1="357" x2="964" y2="357" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
 
   <rect x="972" y="316" width="284" height="82" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
-  <text x="1114" y="348" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">三方转化（开环）</text>
-  <text x="1114" y="374" text-anchor="middle" font-size="12.5" fill="#4E5969">均上升（导入用户更精准）✅</text>
+  <text x="1114" y="348" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">3P Conversion (Open)</text>
+  <text x="1114" y="374" text-anchor="middle" font-size="12.5" fill="#4E5969">All Up (Better Imported Intent) ✅</text>
 
   <rect x="68" y="416" width="1188" height="44" rx="6" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.2"/>
-  <text x="662" y="443" text-anchor="middle" font-size="13" fill="#1F2329">关键待排查问题：为何 ACC 与 TTD 同时出现目录点击下滑？（酒店 VV 完成率 55.55%，需在 H2 专项拆解）</text>
+  <text x="662" y="443" text-anchor="middle" font-size="13" fill="#1F2329">Open Issue: Why did ACC &amp; TTD catalog clicks drop? (Hotel VV 55.55%, H2 deep-dive)</text>
 
-  <!-- Bottom: 评价 / POI / 联盟 -->
+  <!-- Bottom: Reviews / POI / Affiliate -->
   <rect x="40" y="506" width="400" height="132" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
-  <text x="240" y="538" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">评价激励</text>
-  <text x="240" y="570" text-anchor="middle" font-size="12.5" fill="#4E5969">精神激励效果显著 · 物质激励 MVP 跑通</text>
-  <text x="240" y="598" text-anchor="middle" font-size="12" fill="#4E5969">H2 目标：从量变到质变</text>
+  <text x="240" y="538" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">Review Incentives</text>
+  <text x="240" y="570" text-anchor="middle" font-size="12.5" fill="#4E5969">Recognition Works · Cash Incentive MVP Live</text>
+  <text x="240" y="598" text-anchor="middle" font-size="12" fill="#4E5969">H2 Goal: Scale to Quality</text>
 
   <rect x="460" y="506" width="400" height="132" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
-  <text x="660" y="538" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">站点 渠道策略</text>
-  <text x="660" y="570" text-anchor="middle" font-size="12.5" fill="#4E5969">摸清主动 vs 被动渠道现状</text>
-  <text x="660" y="598" text-anchor="middle" font-size="12" fill="#4E5969">H2 重点发力主动渠道</text>
+  <text x="660" y="538" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">Site Channel Strategy</text>
+  <text x="660" y="570" text-anchor="middle" font-size="12.5" fill="#4E5969">Audit Active vs Passive Channels</text>
+  <text x="660" y="598" text-anchor="middle" font-size="12" fill="#4E5969">H2 Focus: Outbound Channels</text>
 
   <rect x="880" y="506" width="400" height="132" rx="10" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
-  <text x="1080" y="538" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">开发者生态（4.1–6.14）</text>
-  <text x="1080" y="570" text-anchor="middle" font-size="12.5" fill="#4E5969">稿件数量与转化指标超预期 ✅</text>
-  <text x="1080" y="598" text-anchor="middle" font-size="12" fill="#4E5969">稿均 VV 达成较差（需提质）⚠️</text>
+  <text x="1080" y="538" text-anchor="middle" font-size="14" font-weight="700" fill="#1F2329">Developer Ecosystem (4.1–6.14)</text>
+  <text x="1080" y="570" text-anchor="middle" font-size="12.5" fill="#4E5969">Output &amp; Conversion Beat Target ✅</text>
+  <text x="1080" y="598" text-anchor="middle" font-size="12" fill="#4E5969">Views/Post Weak (Raise Quality) ⚠️</text>
 </svg>

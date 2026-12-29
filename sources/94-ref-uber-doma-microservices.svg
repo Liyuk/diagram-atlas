@@ -3,48 +3,48 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Uber DOMA · 领域分层微服务架构（Domain-Oriented Microservices）</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">将数千微服务收敛为 5 层单向依赖 + 领域网关（Gateway）+ 扩展点（Extension），治理复杂度爆炸</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Uber DOMA · Domain-Oriented Microservices Architecture</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Converge Microservices into 5 One-Way Layers + Gateway + Extensions</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">湾区大规模微服务范式</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Bay Area Large-Scale Microservices</text>
 <rect x="52" y="134" width="218" height="84" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
 <rect x="52" y="134" width="6" height="84" rx="3" fill="#475569"/>
 <text x="72" y="170.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#475569">L5 · Edge Layer</text>
-<text x="72" y="191.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">边缘接入层</text>
+<text x="72" y="191.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Edge Access Layer</text>
 <rect x="286" y="134" width="1062" height="84" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="302.0" y="148" width="332.6666666666667" height="56" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
 <text x="468.33333333333337" y="174.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">API Gateway</text>
-<text x="468.33333333333337" y="194.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">TLS / WAF / 路由</text>
+<text x="468.33333333333337" y="194.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">TLS / WAF / Routing</text>
 <rect x="650.6666666666667" y="148" width="332.6666666666667" height="56" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
 <text x="817.0000000000001" y="174.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Rate Limiter</text>
-<text x="817.0000000000001" y="194.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">按租户与区域限流</text>
+<text x="817.0000000000001" y="194.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Rate-Limit by Tenant &amp; Region</text>
 <rect x="999.3333333333334" y="148" width="332.6666666666667" height="56" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
 <text x="1165.6666666666667" y="174.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Edge AuthN</text>
-<text x="1165.6666666666667" y="194.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">JWT / mTLS 终结</text>
+<text x="1165.6666666666667" y="194.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">JWT / mTLS Termination</text>
 <line x1="460" y1="218" x2="460" y2="233" stroke="#6B7280" stroke-width="1.5"/><polygon points="460,238 456.1,232 463.9,232" fill="#6B7280"/>
 <line x1="817" y1="218" x2="817" y2="233" stroke="#6B7280" stroke-width="1.5"/><polygon points="817,238 813.1,232 820.9,232" fill="#6B7280"/>
 <line x1="1170" y1="218" x2="1170" y2="233" stroke="#6B7280" stroke-width="1.5"/><polygon points="1170,238 1166.1,232 1173.9,232" fill="#6B7280"/>
 <rect x="52" y="238" width="218" height="100" rx="10" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.5"/>
 <rect x="52" y="238" width="6" height="100" rx="3" fill="#2B5CE6"/>
 <text x="72" y="282.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">L4 · Presentation Layer</text>
-<text x="72" y="303.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">端侧聚合层</text>
+<text x="72" y="303.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Edge Aggregation Layer</text>
 <rect x="286" y="238" width="1062" height="100" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="302.0" y="252" width="332.6666666666667" height="72" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.4"/>
 <text x="468.33333333333337" y="286.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Rider BFF</text>
-<text x="468.33333333333337" y="306.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">乘客端视图聚合</text>
+<text x="468.33333333333337" y="306.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Rider View Aggregation</text>
 <rect x="650.6666666666667" y="252" width="332.6666666666667" height="72" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.4"/>
 <text x="817.0000000000001" y="286.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Driver BFF</text>
-<text x="817.0000000000001" y="306.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">司机端状态聚合</text>
+<text x="817.0000000000001" y="306.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Driver State Aggregation</text>
 <rect x="999.3333333333334" y="252" width="332.6666666666667" height="72" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.4"/>
 <text x="1165.6666666666667" y="286.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Merchant Portal BFF</text>
-<text x="1165.6666666666667" y="306.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">商家后台聚合</text>
+<text x="1165.6666666666667" y="306.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Merchant Portal Aggregation</text>
 <line x1="460" y1="338" x2="460" y2="353" stroke="#6B7280" stroke-width="1.5"/><polygon points="460,358 456.1,352 463.9,352" fill="#6B7280"/>
 <line x1="817" y1="338" x2="817" y2="353" stroke="#6B7280" stroke-width="1.5"/><polygon points="817,358 813.1,352 820.9,352" fill="#6B7280"/>
 <line x1="1170" y1="338" x2="1170" y2="353" stroke="#6B7280" stroke-width="1.5"/><polygon points="1170,358 1166.1,352 1173.9,352" fill="#6B7280"/>
 <rect x="52" y="358" width="218" height="118" rx="10" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.5"/>
 <rect x="52" y="358" width="6" height="118" rx="3" fill="#6D4DC4"/>
 <text x="72" y="411.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#6D4DC4">L3 · Product Domains</text>
-<text x="72" y="432.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">产品编排域</text>
+<text x="72" y="432.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Product Orchestration</text>
 <rect x="286" y="358" width="1062" height="118" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="302.0" y="372" width="245.5" height="90" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.4"/>
 <rect x="302.0" y="372" width="245.5" height="20" rx="8" fill="#6D4DC4"/>
@@ -76,39 +76,39 @@
 <rect x="52" y="496" width="218" height="130" rx="10" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.5"/>
 <rect x="52" y="496" width="6" height="130" rx="3" fill="#0F8A6C"/>
 <text x="72" y="555.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C">L2 · Business Core Domains</text>
-<text x="72" y="576.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">核心业务域</text>
+<text x="72" y="576.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Core Business Domains</text>
 <rect x="286" y="496" width="1062" height="130" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="302.0" y="510" width="245.5" height="102" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
 <rect x="302.0" y="510" width="245.5" height="20" rx="8" fill="#0F8A6C"/>
 <rect x="302.0" y="520" width="245.5" height="10" fill="#0F8A6C"/>
 <text x="424.75" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DOMAIN GATEWAY</text>
 <text x="424.75" y="569.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Identity &amp; Trust</text>
-<text x="424.75" y="588.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">账号 / 实名 / 风控</text>
+<text x="424.75" y="588.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Account / KYC / Risk</text>
 <rect x="563.5" y="510" width="245.5" height="102" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
 <rect x="563.5" y="510" width="245.5" height="20" rx="8" fill="#0F8A6C"/>
 <rect x="563.5" y="520" width="245.5" height="10" fill="#0F8A6C"/>
 <text x="686.25" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DOMAIN GATEWAY</text>
 <text x="686.25" y="569.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Marketplace Pricing</text>
-<text x="686.25" y="588.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">供需定价 / 计费</text>
+<text x="686.25" y="588.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Dynamic Pricing / Billing</text>
 <rect x="825.0" y="510" width="245.5" height="102" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
 <rect x="825.0" y="510" width="245.5" height="20" rx="8" fill="#0F8A6C"/>
 <rect x="825.0" y="520" width="245.5" height="10" fill="#0F8A6C"/>
 <text x="947.75" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DOMAIN GATEWAY</text>
 <text x="947.75" y="569.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Payments &amp; Ledger</text>
-<text x="947.75" y="588.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">支付 / 清结算</text>
+<text x="947.75" y="588.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Payments / Clearing</text>
 <rect x="1086.5" y="510" width="245.5" height="102" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
 <rect x="1086.5" y="510" width="245.5" height="20" rx="8" fill="#0F8A6C"/>
 <rect x="1086.5" y="520" width="245.5" height="10" fill="#0F8A6C"/>
 <text x="1209.25" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">DOMAIN GATEWAY</text>
 <text x="1209.25" y="569.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Maps &amp; Routing</text>
-<text x="1209.25" y="588.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">地理围栏 / ETA</text>
+<text x="1209.25" y="588.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Geofencing / ETA</text>
 <line x1="460" y1="626" x2="460" y2="641" stroke="#6B7280" stroke-width="1.5"/><polygon points="460,646 456.1,640 463.9,640" fill="#6B7280"/>
 <line x1="817" y1="626" x2="817" y2="641" stroke="#6B7280" stroke-width="1.5"/><polygon points="817,646 813.1,640 820.9,640" fill="#6B7280"/>
 <line x1="1170" y1="626" x2="1170" y2="641" stroke="#6B7280" stroke-width="1.5"/><polygon points="1170,646 1166.1,640 1173.9,640" fill="#6B7280"/>
 <rect x="52" y="646" width="218" height="94" rx="10" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.5"/>
 <rect x="52" y="646" width="6" height="94" rx="3" fill="#B87314"/>
 <text x="72" y="687.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#B87314">L1 · Infrastructure Layer</text>
-<text x="72" y="708.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">基础设施层</text>
+<text x="72" y="708.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Infrastructure Layer</text>
 <rect x="286" y="646" width="1062" height="94" rx="10" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="302.0" y="660" width="332.6666666666667" height="66" rx="8" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.4"/>
 <text x="468.33333333333337" y="691.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Service Mesh &amp; RPC</text>
@@ -118,7 +118,7 @@
 <text x="817.0000000000001" y="711.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Docstore / Redis / Kafka</text>
 <rect x="999.3333333333334" y="660" width="332.6666666666667" height="66" rx="8" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.4"/>
 <text x="1165.6666666666667" y="691.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Observability &amp; CI/CD</text>
-<text x="1165.6666666666667" y="711.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">OTel / 金丝雀发布</text>
+<text x="1165.6666666666667" y="711.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">OTel / Canary Rollout</text>
 <rect x="52" y="758" width="1296" height="36" rx="8" fill="#0B1554"/>
-<text x="700" y="781" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC" text-anchor="middle">DOMA 铁律：依赖严格自上而下，禁止跨层反向调用；外部域只能通过 Domain Gateway 通信，定制逻辑一律挂载在 Extension 扩展点。</text>
+<text x="700" y="781" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#F8FAFC" text-anchor="middle">DOMA Rule: Strict top-down deps; no reverse calls; external domains via Gateway; logic on Extensions.</text>
 </svg>

@@ -3,8 +3,8 @@
 <rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
 <rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">OpenTelemetry 分布式链路追踪 Span 瀑布图与关键路径拆解</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">单请求毫秒时间轴 · 嵌套父子 Span · 并行扇出 / 锁等待 / 重试风暴 · 红色关键路径高亮</text>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">OpenTelemetry Span Waterfall &amp; Critical Path</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">ms Request Timeline · Nested Spans · Fan-out / Lock / Retry · Red Critical Path</text>
 <rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
 <text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">SRE FLOW · #165</text>
 <rect x="44" y="130" width="1432" height="536" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
@@ -68,18 +68,18 @@
 <text x="1354.48" y="607" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#0F8A6C" text-anchor="end">16ms</text>
 <rect x="44" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="44" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
-<text x="58" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Critical Path (关键路径)</text>
+<text x="58" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Critical Path</text>
 <text x="58" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">inv-svc Retry + Lock</text>
 <rect x="408" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="408" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
-<text x="422" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">并行扇出节省</text>
+<text x="422" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Parallel Fan-Out Savings</text>
 <text x="422" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">52ms (promo//catalog)</text>
 <rect x="772" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="772" y="690" width="4" height="74" rx="2" fill="#B87314"/>
-<text x="786" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">无谓重试浪费</text>
-<text x="786" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">120ms (25% 总延迟)</text>
+<text x="786" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Wasteful Blind Retries</text>
+<text x="786" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">120ms (25% Latency)</text>
 <rect x="1136" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="1136" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
-<text x="1150" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">P99 修复目标</text>
+<text x="1150" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">P99 Fix Target</text>
 <text x="1150" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">480ms -&gt; 195ms</text>
 </svg>

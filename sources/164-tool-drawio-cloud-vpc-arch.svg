@@ -3,8 +3,8 @@
 <rect x="16" y="16" width="1488" height="848" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
 <rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
 <rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">Draw.io / diagrams.net · 经典云原生多可用区 VPC 架构</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">嵌套容器范式：Region → VPC → AZ-a / AZ-b → Public / Private / Data Subnets → 托管网关与灾备</text>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">Draw.io · Cloud-Native Multi-AZ VPC Arch</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Nested Infra: Region → VPC → AZ-a / AZ-b → Public / Private / Data Subnets → Gateways &amp; DR</text>
 <rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
 <text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">COMMUNITY TOOL · #164</text>
 <rect x="44" y="134" width="240" height="74" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.3"/>

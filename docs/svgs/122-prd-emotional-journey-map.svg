@@ -3,26 +3,26 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">端到端用户旅程图（Emotional User Journey Map · 含情绪曲线）</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">将用户体验拆解为 6 个阶段：上方情绪曲线一眼定位“波谷崩溃点”，下方泳道精准对齐痛点与机会</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Emotional User Journey Map (E2E + Sentiment Curve)</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">6-Stage UX Journey: Emotion Curve Spots Pain Troughs; Lanes Align Fixes</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">产品高管汇报 · 7/10</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Exec Product Review · 7/10</text>
 <rect x="164.0" y="132" width="189.33333333333334" height="40" rx="8" fill="#0B1554"/>
-<text x="258.6666666666667" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1. 认知发现</text>
+<text x="258.6666666666667" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1. Awareness &amp; Discovery</text>
 <rect x="361.33333333333337" y="132" width="189.33333333333334" height="40" rx="8" fill="#0B1554"/>
-<text x="456.00000000000006" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2. 评估对比</text>
+<text x="456.00000000000006" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2. Evaluation &amp; Comparison</text>
 <rect x="558.6666666666667" y="132" width="189.33333333333334" height="40" rx="8" fill="#0B1554"/>
-<text x="653.3333333333334" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">3. 注册接入</text>
+<text x="653.3333333333334" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">3. Onboarding &amp; Signup</text>
 <rect x="756.0" y="132" width="189.33333333333334" height="40" rx="8" fill="#0B1554"/>
-<text x="850.6666666666666" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">4. 首次价值</text>
+<text x="850.6666666666666" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">4. First Value (Aha)</text>
 <rect x="953.3333333333334" y="132" width="189.33333333333334" height="40" rx="8" fill="#0B1554"/>
-<text x="1048.0" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">5. 团队协作</text>
+<text x="1048.0" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">5. Team Collaboration</text>
 <rect x="1150.6666666666667" y="132" width="189.33333333333334" height="40" rx="8" fill="#0B1554"/>
-<text x="1245.3333333333335" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">6. 续费增购</text>
+<text x="1245.3333333333335" y="157" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">6. Renewal &amp; Expansion</text>
 <rect x="52" y="186" width="100" height="168" rx="8" fill="#F4F5F7"/>
-<text x="102" y="220" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C" text-anchor="middle">开心 😊</text>
-<text x="102" y="274.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">情绪基线</text>
-<text x="102" y="334" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#D9533F" text-anchor="middle">沮丧 😣</text>
+<text x="102" y="220" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C" text-anchor="middle">Happy 😊</text>
+<text x="102" y="274.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Emotional Baseline</text>
+<text x="102" y="334" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#D9533F" text-anchor="middle">Frustrated 😣</text>
 <rect x="164" y="186" width="1184" height="168" rx="8" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1"/>
 <line x1="164" y1="270.0" x2="1348" y2="270.0" stroke="#C4CBD7" stroke-width="1" stroke-dasharray="5,4"/>
 <polyline points="258.7,249.8 456.0,270.0 653.3,313.7 850.7,209.5 1048.0,223.0 1245.3,239.8" fill="none" stroke="#2B5CE6" stroke-width="3.2"/>
@@ -30,66 +30,66 @@
 <circle cx="456.00000000000006" cy="270.0" r="8" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2.5"/>
 <circle cx="653.3333333333334" cy="313.68" r="8" fill="#D9533F" stroke="#FFFFFF" stroke-width="2.5"/>
 <rect x="605.3333333333334" y="327.68" width="96" height="22" rx="11" fill="#D9533F"/>
-<text x="653.3333333333334" y="342.68" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">最大流失谷底</text>
+<text x="653.3333333333334" y="342.68" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="7.7" font-weight="700" fill="#FFFFFF" text-anchor="middle">Steepest Churn Trough</text>
 <circle cx="850.6666666666666" cy="209.52" r="8" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="2.5"/>
 <circle cx="1048.0" cy="222.95999999999998" r="8" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="2.5"/>
 <circle cx="1245.3333333333335" cy="239.76" r="8" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="2.5"/>
 <rect x="52" y="374" width="100" height="80" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.3"/>
-<text x="102" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">用户行为</text>
+<text x="102" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">User Behavior</text>
 <rect x="164.0" y="374" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="258.6666666666667" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">看到博客评测</text>
+<text x="258.6666666666667" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Read Blog Review</text>
 <rect x="361.33333333333337" y="374" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="456.00000000000006" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">对比竞品定价</text>
+<text x="456.00000000000006" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Competitor Pricing Comparison</text>
 <rect x="558.6666666666667" y="374" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="653.3333333333334" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">配置 SSO/权限</text>
+<text x="653.3333333333334" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Configure SSO / RBAC</text>
 <rect x="756.0" y="374" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="850.6666666666666" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">跑通首个报表</text>
+<text x="850.6666666666666" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Ship First Report</text>
 <rect x="953.3333333333334" y="374" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="1048.0" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">拉同事进看板</text>
+<text x="1048.0" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Invite Teammates to Board</text>
 <rect x="1150.6666666666667" y="374" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="1245.3333333333335" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">提交年度采购</text>
+<text x="1245.3333333333335" y="419" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Submit Annual PO</text>
 <rect x="52" y="466" width="100" height="80" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.3"/>
-<text x="102" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">核心触点</text>
+<text x="102" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#475569" text-anchor="middle">Core Touchpoints</text>
 <rect x="164.0" y="466" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="258.6666666666667" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">SEO / 社媒</text>
+<text x="258.6666666666667" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">SEO / Social</text>
 <rect x="361.33333333333337" y="466" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="456.00000000000006" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">官网 / 定价页</text>
+<text x="456.00000000000006" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Website / Pricing Page</text>
 <rect x="558.6666666666667" y="466" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="653.3333333333334" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">向导 / 文档</text>
+<text x="653.3333333333334" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Wizard / Docs</text>
 <rect x="756.0" y="466" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="850.6666666666666" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">产品内模板</text>
+<text x="850.6666666666666" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">In-App Templates</text>
 <rect x="953.3333333333334" y="466" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="1048.0" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">IM / 分享链接</text>
+<text x="1048.0" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">IM / Share Link</text>
 <rect x="1150.6666666666667" y="466" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="1245.3333333333335" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">CSM / 合同流</text>
+<text x="1245.3333333333335" y="511" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">CSM / Contract Flow</text>
 <rect x="52" y="558" width="100" height="80" rx="8" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.3"/>
-<text x="102" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#D9533F" text-anchor="middle">关键痛点</text>
+<text x="102" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#D9533F" text-anchor="middle">Key Pain Points</text>
 <rect x="164.0" y="558" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.1"/>
-<text x="258.6666666666667" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">案例偏泛</text>
+<text x="258.6666666666667" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Cases Too Generic</text>
 <rect x="361.33333333333337" y="558" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.1"/>
-<text x="456.00000000000006" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">TCO 难估算</text>
+<text x="456.00000000000006" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Hard-to-Estimate TCO</text>
 <rect x="558.6666666666667" y="558" width="189.33333333333334" height="80" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.8"/>
-<text x="653.3333333333334" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D9533F" text-anchor="middle">★ 权限报错卡死</text>
+<text x="653.3333333333334" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D9533F" text-anchor="middle">★ Auth Error Freeze</text>
 <rect x="756.0" y="558" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.1"/>
 <text x="850.6666666666666" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">—</text>
 <rect x="953.3333333333334" y="558" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.1"/>
-<text x="1048.0" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">外部访客要注册</text>
+<text x="1048.0" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Guest Sign-Up Prompt</text>
 <rect x="1150.6666666666667" y="558" width="189.33333333333334" height="80" rx="8" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1.1"/>
-<text x="1245.3333333333335" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">安全问卷繁琐</text>
+<text x="1245.3333333333335" y="603" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="500" fill="#4B5563" text-anchor="middle">Heavy Security Questionnaires</text>
 <rect x="52" y="650" width="100" height="80" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.3"/>
-<text x="102" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#2B5CE6" text-anchor="middle">改进机会</text>
+<text x="102" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#2B5CE6" text-anchor="middle">Improvement Opp</text>
 <rect x="164.0" y="650" width="189.33333333333334" height="80" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
-<text x="258.6666666666667" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">场景化视频</text>
+<text x="258.6666666666667" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">Contextual Video</text>
 <rect x="361.33333333333337" y="650" width="189.33333333333334" height="80" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
-<text x="456.00000000000006" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">在线 ROI 计算器</text>
+<text x="456.00000000000006" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">Online ROI Calculator</text>
 <rect x="558.6666666666667" y="650" width="189.33333333333334" height="80" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
-<text x="653.3333333333334" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">AI 自动检测配置</text>
+<text x="653.3333333333334" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">AI Auto-Test Setup</text>
 <rect x="756.0" y="650" width="189.33333333333334" height="80" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
-<text x="850.6666666666666" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">强化庆祝反馈</text>
+<text x="850.6666666666666" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">Amplify Celebration Feedback</text>
 <rect x="953.3333333333334" y="650" width="189.33333333333334" height="80" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
-<text x="1048.0" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">免登只读分享</text>
+<text x="1048.0" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">No-Auth Read-Only Share</text>
 <rect x="1150.6666666666667" y="650" width="189.33333333333334" height="80" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.1"/>
-<text x="1245.3333333333335" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">预置 SOC2 包</text>
+<text x="1245.3333333333335" y="695" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">Prebuilt SOC2 Pack</text>
 <rect x="52" y="746" width="1296" height="36" rx="8" fill="#F4F5F7"/>
-<text x="700" y="769" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">行动聚焦：修复情绪谷底「阶段 3 · 权限配置报错」，预计将首次价值达成率（Aha Moment）从 38% 提升至 61%。</text>
+<text x="700" y="769" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Action: Fix Stage 3 Auth Error Valley → Lift Aha Moment 38% → 61%</text>
 </svg>

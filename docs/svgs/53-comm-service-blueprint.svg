@@ -1,69 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 620">
 <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 z" fill="#475569"/></marker></defs>
 <rect x="0" y="0" width="1320" height="620" fill="#FAFAF9"/>
-<text x="44" y="46" font-size="22" font-weight="700" fill="#111827">Service Blueprint 服务蓝图（端到端到店消费与核销）</text>
-<text x="44" y="72" font-size="13" fill="#4B5563">用“可见线”与“交互线”拆解用户感知、前台触点、后台流程与底层支撑系统</text>
+<text x="44" y="46" font-size="22" font-weight="700" fill="#111827">Service Blueprint (E2E In-Store Visit &amp; Redemption)</text>
+<text x="44" y="72" font-size="13" fill="#4B5563">Line of Visibility &amp; Interaction split UX, Frontstage, Backstage &amp; Support</text>
 <rect x="200" y="102" width="204" height="38" rx="6" fill="#0F172A" stroke="none" stroke-width="0"/>
-<text x="302" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">发现种草</text>
+<text x="302" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Discovery &amp; Seeding</text>
 <rect x="416" y="102" width="204" height="38" rx="6" fill="#0F172A" stroke="none" stroke-width="0"/>
-<text x="518" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">点击货架</text>
+<text x="518" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Tap Shelf</text>
 <rect x="632" y="102" width="204" height="38" rx="6" fill="#0F172A" stroke="none" stroke-width="0"/>
-<text x="734" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">下单支付</text>
+<text x="734" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Order &amp; Pay</text>
 <rect x="848" y="102" width="204" height="38" rx="6" fill="#0F172A" stroke="none" stroke-width="0"/>
-<text x="950" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">到店核销</text>
+<text x="950" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">In-Store Redemption</text>
 <rect x="1064" y="102" width="204" height="38" rx="6" fill="#0F172A" stroke="none" stroke-width="0"/>
-<text x="1166" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">评价复购</text>
+<text x="1166" y="126.0" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Review Repeat Buy</text>
 <rect x="44" y="158" width="144" height="92" rx="6" fill="#EEF2FF" stroke="#CBD5E1" stroke-width="1.2"/>
-<text x="116" y="206.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">用户行为</text>
+<text x="116" y="206.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">User Behavior</text>
 <rect x="200" y="158" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="302" y="206.0" text-anchor="middle" font-size="12.5" fill="#111827">刷到挂载视频</text>
+<text x="302" y="206.0" text-anchor="middle" font-size="12.5" fill="#111827">Watch Tagged Video</text>
 <rect x="416" y="158" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="518" y="206.0" text-anchor="middle" font-size="12.5" fill="#111827">浏览券后价</text>
+<text x="518" y="206.0" text-anchor="middle" font-size="12.5" fill="#111827">Browse Coupon Price</text>
 <rect x="632" y="158" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="734" y="206.0" text-anchor="middle" font-size="12.5" fill="#111827">选择套餐支付</text>
+<text x="734" y="206.0" text-anchor="middle" font-size="12.5" fill="#111827">Select Plan &amp; Pay</text>
 <rect x="848" y="158" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="950" y="206.0" text-anchor="middle" font-size="12.5" fill="#111827">出示核销二维码</text>
+<text x="950" y="206.0" text-anchor="middle" font-size="12.5" fill="#111827">Show Redeem QR Code</text>
 <rect x="1064" y="158" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="1166" y="206.0" text-anchor="middle" font-size="12.5" fill="#111827">撰写图文评价</text>
+<text x="1166" y="206.0" text-anchor="middle" font-size="12.5" fill="#111827">Write Photo Review</text>
 <rect x="44" y="266" width="144" height="92" rx="6" fill="#ECF7F4" stroke="#CBD5E1" stroke-width="1.2"/>
-<text x="116" y="306.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">前台触点</text>
-<text x="116" y="322.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">(可见)</text>
+<text x="116" y="306.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">Frontstage Touchpoints</text>
+<text x="116" y="322.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">(Visible)</text>
 <rect x="200" y="266" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="302" y="314.0" text-anchor="middle" font-size="12.5" fill="#111827">FYP 锚点/异形卡</text>
+<text x="302" y="314.0" text-anchor="middle" font-size="12.5" fill="#111827">FYP Anchor / Custom Card</text>
 <rect x="416" y="266" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="518" y="314.0" text-anchor="middle" font-size="12.5" fill="#111827">商详与卖点卡</text>
+<text x="518" y="314.0" text-anchor="middle" font-size="12.5" fill="#111827">PDP &amp; Selling-Point Card</text>
 <rect x="632" y="266" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="734" y="314.0" text-anchor="middle" font-size="12.5" fill="#111827">收银台与确认页</text>
+<text x="734" y="314.0" text-anchor="middle" font-size="12.5" fill="#111827">Checkout &amp; Confirm Page</text>
 <rect x="848" y="266" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="950" y="314.0" text-anchor="middle" font-size="12.5" fill="#111827">核销凭证弹窗</text>
+<text x="950" y="314.0" text-anchor="middle" font-size="12.5" fill="#111827">Redeem Voucher Modal</text>
 <rect x="1064" y="266" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="1166" y="314.0" text-anchor="middle" font-size="12.5" fill="#111827">评价激励表单</text>
+<text x="1166" y="314.0" text-anchor="middle" font-size="12.5" fill="#111827">Review Incentive Form</text>
 <line x1="44" y1="366" x2="1272" y2="366" stroke="#D9533F" stroke-width="2" stroke-dasharray="6,4"/>
 <rect x="590" y="355" width="140" height="22" rx="11" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1"/>
-<text x="660" y="370.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">前后台可见分界线</text>
+<text x="660" y="370.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">Line of Visibility</text>
 <rect x="44" y="374" width="144" height="92" rx="6" fill="#FEF7EB" stroke="#CBD5E1" stroke-width="1.2"/>
-<text x="116" y="414.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">后台流程</text>
-<text x="116" y="430.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">(不可见)</text>
+<text x="116" y="414.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">Backstage Process</text>
+<text x="116" y="430.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">(Hidden)</text>
 <rect x="200" y="374" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="302" y="422.0" text-anchor="middle" font-size="12.5" fill="#111827">推荐召回与重排</text>
+<text x="302" y="422.0" text-anchor="middle" font-size="12.5" fill="#111827">Recs Recall &amp; Rerank</text>
 <rect x="416" y="374" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="518" y="422.0" text-anchor="middle" font-size="12.5" fill="#111827">实时算价快照</text>
+<text x="518" y="422.0" text-anchor="middle" font-size="12.5" fill="#111827">Live Pricing Snapshot</text>
 <rect x="632" y="374" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="734" y="422.0" text-anchor="middle" font-size="12.5" fill="#111827">锁库存与风控</text>
+<text x="734" y="422.0" text-anchor="middle" font-size="12.5" fill="#111827">Inventory Lock &amp; Risk</text>
 <rect x="848" y="374" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="950" y="422.0" text-anchor="middle" font-size="12.5" fill="#111827">POS 验码核销</text>
+<text x="950" y="422.0" text-anchor="middle" font-size="12.5" fill="#111827">POS Code Redemption</text>
 <rect x="1064" y="374" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="1166" y="422.0" text-anchor="middle" font-size="12.5" fill="#111827">激励发券归因</text>
+<text x="1166" y="422.0" text-anchor="middle" font-size="12.5" fill="#111827">Promo Coupon Attribution</text>
 <rect x="44" y="482" width="144" height="92" rx="6" fill="#F4F5F7" stroke="#CBD5E1" stroke-width="1.2"/>
-<text x="116" y="530.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">支撑系统</text>
+<text x="116" y="530.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#111827">Supporting Systems</text>
 <rect x="200" y="482" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="302" y="530.0" text-anchor="middle" font-size="12.5" fill="#111827">内容/推荐中台</text>
+<text x="302" y="530.0" text-anchor="middle" font-size="12.5" fill="#111827">Content / Recs Platform</text>
 <rect x="416" y="482" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="518" y="530.0" text-anchor="middle" font-size="12.5" fill="#111827">BFF / 营销中心</text>
+<text x="518" y="530.0" text-anchor="middle" font-size="12.5" fill="#111827">BFF / Marketing Hub</text>
 <rect x="632" y="482" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="734" y="530.0" text-anchor="middle" font-size="12.5" fill="#111827">订单/支付网关</text>
+<text x="734" y="530.0" text-anchor="middle" font-size="12.5" fill="#111827">Order/Payment Gateway</text>
 <rect x="848" y="482" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="950" y="530.0" text-anchor="middle" font-size="12.5" fill="#111827">履约与对账服务</text>
+<text x="950" y="530.0" text-anchor="middle" font-size="12.5" fill="#111827">Fulfillment &amp; Recon Service</text>
 <rect x="1064" y="482" width="204" height="92" rx="6" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="1166" y="530.0" text-anchor="middle" font-size="12.5" fill="#111827">结算与积分系统</text>
+<text x="1166" y="530.0" text-anchor="middle" font-size="12.5" fill="#111827">Settlement &amp; Loyalty System</text>
 </svg>

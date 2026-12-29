@@ -3,65 +3,65 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">咨询双联矩阵：BCG 波士顿矩阵 × Ansoff 安索夫增长矩阵</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">左侧管“业务组合现金流平衡（投谁/收谁）”，右侧管“未来增长路径风险评估（往哪长）”</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Consulting Dual Matrix: BCG × Ansoff Growth</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Left: Portfolio Cash Balance (Invest/Harvest) · Right: Growth Path Risk</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍全集 · 3/12</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Classic Books · 3/12</text>
 <rect x="52" y="134" width="626" height="632" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
-<text x="365" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. BCG 波士顿增长-份额矩阵（现金流组合）</text>
+<text x="365" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">A. BCG Growth-Share Matrix</text>
 <rect x="118" y="206" width="251.0" height="228.0" rx="10" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.5"/>
-<text x="243.5" y="238" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6" text-anchor="middle">明星 Stars</text>
-<text x="243.5" y="260" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">高增长 · 高份额</text>
+<text x="243.5" y="238" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#2B5CE6" text-anchor="middle">Stars</text>
+<text x="243.5" y="260" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">High Growth · High Share</text>
 <circle cx="243.5" cy="328" r="34" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="3"/>
-<text x="243.5" y="406" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#111827" text-anchor="middle">持续重投，巩固龙头</text>
+<text x="243.5" y="406" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#111827" text-anchor="middle">Reinvest to Cement Lead</text>
 <rect x="381.0" y="206" width="251.0" height="228.0" rx="10" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.5"/>
-<text x="506.5" y="238" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#B87314" text-anchor="middle">问题 Question Marks</text>
-<text x="506.5" y="260" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">高增长 · 低份额</text>
+<text x="506.5" y="238" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#B87314" text-anchor="middle">Question Marks</text>
+<text x="506.5" y="260" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">High Growth · Low Share</text>
 <circle cx="506.5" cy="328" r="22" fill="#B87314" stroke="#FFFFFF" stroke-width="3"/>
-<text x="506.5" y="406" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#111827" text-anchor="middle">择优下注或果断止损</text>
+<text x="506.5" y="406" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#111827" text-anchor="middle">Double Down or Cut Losses</text>
 <rect x="118" y="446.0" width="251.0" height="228.0" rx="10" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.5"/>
-<text x="243.5" y="478.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C" text-anchor="middle">现金牛 Cash Cows</text>
-<text x="243.5" y="500.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">低增长 · 高份额</text>
+<text x="243.5" y="478.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#0F8A6C" text-anchor="middle">Cash Cows</text>
+<text x="243.5" y="500.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Low Growth · High Share</text>
 <circle cx="243.5" cy="568.0" r="44" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="3"/>
-<text x="243.5" y="646.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#111827" text-anchor="middle">收割利润，供血明星/问题</text>
+<text x="243.5" y="646.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#111827" text-anchor="middle">Harvest Cash to Fund Stars / ?s</text>
 <rect x="381.0" y="446.0" width="251.0" height="228.0" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
-<text x="506.5" y="478.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">瘦狗 Dogs</text>
-<text x="506.5" y="500.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">低增长 · 低份额</text>
+<text x="506.5" y="478.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">Dogs</text>
+<text x="506.5" y="500.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Low Growth · Low Share</text>
 <circle cx="506.5" cy="568.0" r="18" fill="#475569" stroke="#FFFFFF" stroke-width="3"/>
-<text x="506.5" y="646.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#111827" text-anchor="middle">剥离/缩减，释放人力</text>
+<text x="506.5" y="646.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#111827" text-anchor="middle">Spin Off / Cut to Free HC</text>
 <line x1="243.5" y1="464.0" x2="243.5" y2="428.0" stroke="#0F8A6C" stroke-width="2.2"/><polygon points="243.5,422.0 238.95,429.0 248.05,429.0" fill="#0F8A6C"/>
-<text x="375" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="middle">← 相对市场份额（高 → 低）  ·  纵轴：市场增长率（高在上）</text>
+<text x="375" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="middle">← Relative Market Share (High → Low) · Y: Market Growth</text>
 <rect x="718" y="134" width="630" height="632" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
-<text x="1033" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. Ansoff 安索夫增长矩阵（扩张风险阶梯）</text>
-<text x="910.5" y="212" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6B7280" text-anchor="middle">现有产品</text>
-<text x="1175.5" y="212" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6B7280" text-anchor="middle">新产品 / AI 新形态</text>
+<text x="1033" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15.5" font-weight="700" fill="#111827" text-anchor="middle">B. Ansoff Growth Matrix (Risk Ladder)</text>
+<text x="910.5" y="212" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6B7280" text-anchor="middle">Existing Products</text>
+<text x="1175.5" y="212" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#6B7280" text-anchor="middle">New Product / AI Form</text>
 <rect x="784" y="230" width="253.0" height="216.0" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
 <rect x="784" y="230" width="253.0" height="6" rx="3" fill="#0F8A6C"/>
-<text x="910.5" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#0F8A6C" text-anchor="middle">市场渗透</text>
+<text x="910.5" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#0F8A6C" text-anchor="middle">Market Penetration</text>
 <rect x="862.5" y="288" width="96" height="22" rx="11" fill="#ECF7F4"/>
-<text x="910.5" y="303" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C" text-anchor="middle">风险：最低</text>
-<text x="910.5" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">提频、提转化、抢对手份额</text>
-<text x="910.5" y="372" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">现有市场深耕（Q1–Q2 首选）</text>
+<text x="910.5" y="303" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C" text-anchor="middle">Risk: Lowest</text>
+<text x="910.5" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Boost Freq, Conv &amp; Share</text>
+<text x="910.5" y="372" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Core Market Deepening (Q1–Q2 Top)</text>
 <rect x="1049.0" y="230" width="253.0" height="216.0" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
 <rect x="1049.0" y="230" width="253.0" height="6" rx="3" fill="#2B5CE6"/>
-<text x="1175.5" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#2B5CE6" text-anchor="middle">产品开发</text>
+<text x="1175.5" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#2B5CE6" text-anchor="middle">Product Dev</text>
 <rect x="1127.5" y="288" width="96" height="22" rx="11" fill="#EEF2FF"/>
-<text x="1175.5" y="303" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6" text-anchor="middle">风险：中等</text>
-<text x="1175.5" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">向老客户交叉销售新模块</text>
-<text x="1175.5" y="372" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">如 SaaS 叠加 AI Copilot</text>
+<text x="1175.5" y="303" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6" text-anchor="middle">Risk: Medium</text>
+<text x="1175.5" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Cross-Sell Modules to Base</text>
+<text x="1175.5" y="372" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">e.g. SaaS + AI Copilot Add-On</text>
 <rect x="784" y="458.0" width="253.0" height="216.0" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1.6"/>
 <rect x="784" y="458.0" width="253.0" height="6" rx="3" fill="#B87314"/>
-<text x="910.5" y="502.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#B87314" text-anchor="middle">市场开发</text>
+<text x="910.5" y="502.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#B87314" text-anchor="middle">Market Development</text>
 <rect x="862.5" y="516.0" width="96" height="22" rx="11" fill="#FEF7EB"/>
-<text x="910.5" y="531.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#B87314" text-anchor="middle">风险：中等</text>
-<text x="910.5" y="576.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">成熟产品切入新区域/新行业</text>
-<text x="910.5" y="600.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">如 SMB 向上拓展 Enterprise</text>
+<text x="910.5" y="531.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#B87314" text-anchor="middle">Risk: Medium</text>
+<text x="910.5" y="576.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Mature Product → New Region/Vertical</text>
+<text x="910.5" y="600.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">e.g. SMB Moving Upmarket to Enterprise</text>
 <rect x="1049.0" y="458.0" width="253.0" height="216.0" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.6"/>
 <rect x="1049.0" y="458.0" width="253.0" height="6" rx="3" fill="#D9533F"/>
-<text x="1175.5" y="502.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#D9533F" text-anchor="middle">多元化</text>
+<text x="1175.5" y="502.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#D9533F" text-anchor="middle">Diversification</text>
 <rect x="1127.5" y="516.0" width="96" height="22" rx="11" fill="#FDF2F0"/>
-<text x="1175.5" y="531.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#D9533F" text-anchor="middle">风险：最高</text>
-<text x="1175.5" y="576.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">新产品打新市场（双盲区）</text>
-<text x="1175.5" y="600.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">仅在主业饱和或并购时启动</text>
-<text x="1043" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="middle">纵轴：现有市场（上） → 新市场（下） · 沿对角线风险递增</text>
+<text x="1175.5" y="531.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#D9533F" text-anchor="middle">Risk: Highest</text>
+<text x="1175.5" y="576.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">New Product in New Market (Dual Blind)</text>
+<text x="1175.5" y="600.0" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Trigger only at core saturation or M&amp;A</text>
+<text x="1043" y="712" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#6B7280" text-anchor="middle">Y: Existing (Top) → New Market (Bottom) · Risk Rises Diagonally</text>
 </svg>

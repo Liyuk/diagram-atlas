@@ -3,35 +3,35 @@
 <rect x="16" y="16" width="1288" height="728" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1288" height="96" rx="14" fill="#0F172A"/>
 <rect x="16" y="76" width="1288" height="36" fill="#0F172A"/>
-<text x="54" y="60" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">架构图图元语法与现代语义色彩规范</text>
-<text x="54" y="88" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">90% 中性克制底色 + 10% 语义强调 · 告别高饱和“红黄绿蓝大杂烩”</text>
+<text x="54" y="60" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">Diagram Grammar &amp; Semantic Color Spec</text>
+<text x="54" y="88" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">90% Neutral Base + 10% Semantic Accent · No Loud Color Clutter</text>
 <rect x="1108" y="46" width="158" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
 <text x="1187" y="68" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#93C5FD" text-anchor="middle">Design System v2</text>
-<text x="54" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#111827">01 · 图元几何语法（Box Grammar）</text>
-<text x="54" y="174" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280">用容器边界与左色条表达层级和状态，保持 100+ 模块高密度画布依然清爽</text>
+<text x="54" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#111827">01 · Box Geometry Grammar</text>
+<text x="54" y="174" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280">Container borders &amp; left bars show hierarchy/status, keeping 100+ nodes clean</text>
 <rect x="54" y="200" width="530" height="134" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="78" y="226" width="136" height="58" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
 <text x="146" y="260" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#4B5563" text-anchor="middle">SOLID</text>
-<text x="234" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">Group · 实线大容器</text>
-<text x="234" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">抽象聚合模块 / 业务域 / 系统分层</text>
-<text x="78" y="312" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">建议使用 #F8FAFC 或纯白底色 + #CBD5E1 细边框，避免浓重底色压过内部卡片。</text>
+<text x="234" y="244" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">Group · Solid Container</text>
+<text x="234" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">Aggregators / Domains / Layers</text>
+<text x="78" y="312" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">Use #F8FAFC / White Fill + #CBD5E1 Thin Border to Keep Inner Cards Clear</text>
 <rect x="54" y="356" width="530" height="134" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="78" y="382" width="136" height="58" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="6,4"/>
 <text x="146" y="416" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#4B5563" text-anchor="middle">DASHED</text>
-<text x="234" y="400" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">Concept · 虚线概念抽象</text>
-<text x="234" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">非实体抽象类 / 远期规划 / 待建设能力</text>
-<text x="78" y="468" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">使用虚线边框（dasharray 6,4）表达尚未固化或边界仍在演进的概念模块。</text>
+<text x="234" y="400" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">Concept · Dashed Abstraction</text>
+<text x="234" y="424" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">Abstract / Far-Term / Planned Capability</text>
+<text x="78" y="468" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">Dashed border (dasharray 6,4) marks evolving or unsolidified modules.</text>
 <rect x="54" y="512" width="530" height="134" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="78" y="538" width="136" height="58" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.6"/>
 <rect x="78" y="538" width="6" height="58" rx="3" fill="#2B5CE6"/>
 <text x="146" y="572" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#4B5563" text-anchor="middle">ACCENT</text>
-<text x="234" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">Module · 左色条圆角功能块</text>
-<text x="234" y="580" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">具体业务功能模块 / 核心技术关键点</text>
-<text x="78" y="624" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">用 4px 左侧语义色条取代整块满铺底色，既保留 6 态可读性，又让重点投入一眼跳出。</text>
-<text x="630" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#111827">02 · 现代语义色彩体系（Restrained Color Grammar）</text>
-<text x="630" y="174" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280">禁止荧光薄荷 / 亮粉 / 亮紫大面积平铺；仅对“重点投入 / 瓶颈”使用浅底色</text>
+<text x="234" y="556" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#111827">Module · Left-Accent Rounded Block</text>
+<text x="234" y="580" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563">Business Module / Core Tech Pillar</text>
+<text x="78" y="624" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280">4px left status bar replaces full fills: keeps 6-state clarity, highlights key bets.</text>
+<text x="630" y="152" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#111827">02 · Restrained Color Grammar</text>
+<text x="630" y="174" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#6B7280">No neon mint/pink/purple fills; tint only Focus / Bottlenecks</text>
 <rect x="630" y="200" width="636" height="170" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="654" y="230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">容器底色阶梯（3 阶中性 + 3 阶极浅主题色）</text>
+<text x="654" y="230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Container Fill Scale (3 Neutral + 3 Subtle Tint)</text>
 <rect x="654" y="248" width="186" height="42" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <text x="668" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">Card Pure</text>
 <text x="826" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="end">#FFFFFF</text>
@@ -51,29 +51,29 @@
 <text x="1072" y="330" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#111827">Plum Wash</text>
 <text x="1230" y="330" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="end">#F8F6FE</text>
 <rect x="630" y="390" width="636" height="256" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="654" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">模块 6 态语义编码（升级版：左色条 + 克制底色）</text>
+<text x="654" y="420" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">6-State Module Encoding (Left Bar + Muted Fill)</text>
 <rect x="654" y="438" width="286" height="52" rx="7" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.3"/>
 <rect x="654" y="438" width="5" height="52" rx="2.5" fill="#D9533F"/>
-<text x="672" y="460" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">重点投入方向</text>
-<text x="672" y="478" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">唯一允许浅底色高亮，确保一眼聚焦</text>
+<text x="672" y="460" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Key Focus Areas</text>
+<text x="672" y="478" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">Only Light-Fill Highlight for Instant Focus</text>
 <rect x="956" y="438" width="286" height="52" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="956" y="438" width="5" height="52" rx="2.5" fill="#D97706"/>
-<text x="974" y="460" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">持续建设 · 长期项目</text>
-<text x="974" y="478" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">纯白卡片 + 琥珀左色条，沉稳不抢眼</text>
+<text x="974" y="460" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Ongoing Build · Long-Term</text>
+<text x="974" y="478" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">White card + amber left bar, calm &amp; subtle</text>
 <rect x="654" y="502" width="286" height="52" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="654" y="502" width="5" height="52" rx="2.5" fill="#0F8A6C"/>
-<text x="672" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">已建设 · 低成本维护</text>
-<text x="672" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">纯白卡片 + 翡翠左色条，传递稳定感</text>
+<text x="672" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Built · Low Maintenance</text>
+<text x="672" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">White card + emerald left bar, signals stability</text>
 <rect x="956" y="502" width="286" height="52" rx="7" fill="#F8FAFC" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="956" y="502" width="5" height="52" rx="2.5" fill="#2B5CE6"/>
-<text x="974" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">基础服务 · 公共工具</text>
-<text x="974" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">极浅灰底 + 靛蓝左色条，体现底座属性</text>
+<text x="974" y="524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Core Services · Shared Tools</text>
+<text x="974" y="542" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">Pale Gray + Indigo Left Bar for Infra Layer</text>
 <rect x="654" y="566" width="286" height="52" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3" stroke-dasharray="5,3"/>
-<text x="672" y="588" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#6B7280">暂未启动 · 远期规划</text>
-<text x="672" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">浅灰底 + 虚线边框，降低视觉权重</text>
+<text x="672" y="588" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#6B7280">Not Started · Long-Term</text>
+<text x="672" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">Light gray fill + dashed border, low visual weight</text>
 <rect x="956" y="566" width="286" height="52" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
-<text x="974" y="588" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">基础概念 · 无状态模块</text>
-<text x="974" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">纯白底 + 细灰边框，作为中性参照</text>
+<text x="974" y="588" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Core Concepts · Stateless Modules</text>
+<text x="974" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280">White fill + thin gray border, neutral baseline</text>
 <rect x="54" y="668" width="1212" height="50" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="660" y="698" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#4B5563" text-anchor="middle">核心设计原则：同一张高密度架构图里，彩色面积控制在 10% 以内；只有“重点投入 / 阻塞风险”享有填色特权，其余一律用左色条区分。</text>
+<text x="660" y="698" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#4B5563" text-anchor="middle">Design Rule: Keep color ≤ 10% in dense diagrams; fill only Key Bets &amp; Blockers, use left bars elsewhere.</text>
 </svg>

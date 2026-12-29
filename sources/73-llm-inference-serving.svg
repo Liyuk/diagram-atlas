@@ -9,94 +9,94 @@
 </defs>
 <rect x="0" y="0" width="1400" height="820" fill="#FAFAF9"/>
 <rect x="0" y="0" width="1400" height="6" fill="#0F172A"/>
-<text x="40" y="46" font-size="22" font-weight="700" fill="#111827">大模型高性能推理服务架构（High-Throughput Inference Serving）</text>
-<text x="40" y="72" font-size="13" fill="#4B5563">PD 分离（Prefill / Decode Disaggregation）、PagedAttention 多级 KV 缓存与投机解码生产拓扑</text>
+<text x="40" y="46" font-size="22" font-weight="700" fill="#111827">High-Throughput LLM Inference Serving Architecture</text>
+<text x="40" y="72" font-size="13" fill="#4B5563">PD Disaggregation, PagedAttention Tiered KV Cache &amp; Speculative Decoding Topology</text>
 <line x1="40" y1="86" x2="1360" y2="86" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="40" y="108" width="240" height="584" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="40" y="108" width="240" height="4" rx="2" fill="#475569"/>
-<text x="58" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">入口与智能路由</text>
+<text x="58" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Entry &amp; Smart Routing</text>
 <rect x="60" y="168" width="200" height="86" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
 <rect x="60" y="168" width="200" height="5" rx="2" fill="#475569"/>
 <text x="160.0" y="198.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Client Stream</text>
-<text x="160.0" y="222.7" text-anchor="middle" font-size="11" fill="#4B5563">SSE / gRPC 流式响应</text>
-<text x="160.0" y="237.3" text-anchor="middle" font-size="11" fill="#4B5563">多租户并发请求</text>
+<text x="160.0" y="222.7" text-anchor="middle" font-size="11" fill="#4B5563">SSE / gRPC Streaming</text>
+<text x="160.0" y="237.3" text-anchor="middle" font-size="11" fill="#4B5563">Multi-Tenant Concurrent Requests</text>
 <line x1="160" y1="254" x2="160" y2="304" stroke="#4B5563" stroke-width="2.0" marker-end="url(#arr-slate)"/>
 <rect x="60" y="308" width="200" height="174" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.6"/>
 <rect x="60" y="308" width="200" height="5" rx="2" fill="#2B5CE6"/>
 <text x="160" y="338.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">KV-Aware Router</text>
 <text x="160" y="360.0" text-anchor="middle" font-size="11" font-weight="700" fill="#2B5CE6">Prefix Router / LB</text>
-<text x="160" y="388.7" text-anchor="middle" font-size="10.8" fill="#4B5563">• 共享系统提示词亲和路由</text>
-<text x="160" y="404.0" text-anchor="middle" font-size="10.8" fill="#4B5563">• 路由至热 KV 缓存节点</text>
-<text x="160" y="419.3" text-anchor="middle" font-size="10.8" fill="#4B5563">• SLA 准入控制与限流</text>
+<text x="160" y="388.7" text-anchor="middle" font-size="10.8" fill="#4B5563">• Shared SysPrompt Affinity Route</text>
+<text x="160" y="404.0" text-anchor="middle" font-size="10.8" fill="#4B5563">• Route to Hot KV-Cache Node</text>
+<text x="160" y="419.3" text-anchor="middle" font-size="10.8" fill="#4B5563">• SLA Admission &amp; Rate Limit</text>
 <rect x="60" y="524" width="200" height="134" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.4"/>
 <rect x="60" y="524" width="200" height="5" rx="2" fill="#0F8A6C"/>
 <text x="160.0" y="556.0" text-anchor="middle" font-size="12.8" font-weight="700" fill="#111827">Token Streaming</text>
-<text x="160.0" y="589.7" text-anchor="middle" font-size="10.8" fill="#4B5563">响应聚合与背压控制</text>
-<text x="160.0" y="604.0" text-anchor="middle" font-size="10.8" fill="#4B5563">首字与字间延迟埋点</text>
-<text x="160.0" y="618.3" text-anchor="middle" font-size="10.8" fill="#4B5563">(TTFT / TPOT 追踪)</text>
+<text x="160.0" y="589.7" text-anchor="middle" font-size="10.8" fill="#4B5563">Response Aggregation &amp; Backpressure</text>
+<text x="160.0" y="604.0" text-anchor="middle" font-size="10.8" fill="#4B5563">TTFT &amp; ITL Telemetry</text>
+<text x="160.0" y="618.3" text-anchor="middle" font-size="10.8" fill="#4B5563">(TTFT / TPOT Tracking)</text>
 <rect x="306" y="108" width="766" height="358" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="306" y="108" width="766" height="4" rx="2" fill="#2B5CE6"/>
-<text x="324" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">PD 分离推理集群（Disaggregated Serving Pool）</text>
+<text x="324" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">PD Disaggregated Serving Pool</text>
 <rect x="328" y="152" width="286" height="288" rx="9" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.6"/>
 <rect x="328" y="152" width="286" height="5" rx="2" fill="#2B5CE6"/>
-<text x="471" y="180.0" text-anchor="middle" font-size="13.8" font-weight="700" fill="#2B5CE6">Prefill Pool（算力密集）</text>
-<text x="471" y="200.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Compute-Bound · 优化 TTFT</text>
+<text x="471" y="180.0" text-anchor="middle" font-size="13.8" font-weight="700" fill="#2B5CE6">Prefill Pool (Compute-Bound)</text>
+<text x="471" y="200.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Compute-Bound · Optimize TTFT</text>
 <rect x="346" y="222" width="250" height="58" rx="7" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
 <text x="471" y="245.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Chunked Prefill</text>
-<text x="471" y="265.0" text-anchor="middle" font-size="10.4" fill="#4B5563">分块预填充，避免长提示阻塞</text>
+<text x="471" y="265.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Chunked Prefill (Avoid Blocking)</text>
 <rect x="346" y="292" width="250" height="58" rx="7" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
 <text x="471" y="315.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Large Batch GEMM</text>
-<text x="471" y="335.0" text-anchor="middle" font-size="10.4" fill="#4B5563">最大化 Tensor Core 算力利用率</text>
+<text x="471" y="335.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Maximize Tensor Core Utilization</text>
 <rect x="346" y="362" width="250" height="58" rx="7" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
 <text x="471" y="385.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Prefix Reuse</text>
-<text x="471" y="405.0" text-anchor="middle" font-size="10.4" fill="#4B5563">命中热前缀跳过重复计算</text>
+<text x="471" y="405.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Hot-Prefix Hit Skips Recomputation</text>
 <rect x="632" y="232" width="114" height="134" rx="8" fill="#FEF7EB" stroke="#B87314" stroke-width="1.6"/>
 <text x="689" y="266.0" text-anchor="middle" font-size="12" font-weight="700" fill="#B87314">KV Transfer</text>
 <text x="689" y="286.0" text-anchor="middle" font-size="11" font-weight="700" fill="#B87314">Layer</text>
 <text x="689" y="307.7" text-anchor="middle" font-size="10.8" fill="#4B5563">RDMA /</text>
 <text x="689" y="322.0" text-anchor="middle" font-size="10.8" fill="#4B5563">NVLink</text>
-<text x="689" y="336.3" text-anchor="middle" font-size="10.8" fill="#4B5563">高速零拷贝</text>
+<text x="689" y="336.3" text-anchor="middle" font-size="10.8" fill="#4B5563">High-Speed Zero-Copy</text>
 <line x1="614" y1="298" x2="630" y2="298" stroke="#B87314" stroke-width="2.2" marker-end="url(#arr-amber)"/>
 <line x1="746" y1="298" x2="762" y2="298" stroke="#B87314" stroke-width="2.2" marker-end="url(#arr-amber)"/>
 <rect x="764" y="152" width="286" height="288" rx="9" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.6"/>
 <rect x="764" y="152" width="286" height="5" rx="2" fill="#0F8A6C"/>
-<text x="907" y="180.0" text-anchor="middle" font-size="13.8" font-weight="700" fill="#0F8A6C">Decode Pool（访存密集）</text>
-<text x="907" y="200.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Memory-BW-Bound · 优化 TPOT</text>
+<text x="907" y="180.0" text-anchor="middle" font-size="13.8" font-weight="700" fill="#0F8A6C">Decode Pool (Memory-Bound)</text>
+<text x="907" y="200.0" text-anchor="middle" font-size="10.8" fill="#4B5563">Memory-BW-Bound · Optimize TPOT</text>
 <rect x="782" y="222" width="250" height="58" rx="7" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
 <text x="907" y="245.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Continuous Batching</text>
-<text x="907" y="265.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Iteration 级动态组批，无气泡等待</text>
+<text x="907" y="265.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Iteration-Level Batching, Zero Bubbles</text>
 <rect x="782" y="292" width="250" height="58" rx="7" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
 <text x="907" y="315.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">Speculative Decoding</text>
-<text x="907" y="335.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Draft/MTP 投机解码 ~2.4× 加速</text>
+<text x="907" y="335.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Draft/MTP Speculative Decode ~2.4×</text>
 <rect x="782" y="362" width="250" height="58" rx="7" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
 <text x="907" y="385.0" text-anchor="middle" font-size="12" font-weight="700" fill="#111827">CUDA Graphs</text>
-<text x="907" y="405.0" text-anchor="middle" font-size="10.4" fill="#4B5563">消除 Kernel Launch CPU 开销</text>
+<text x="907" y="405.0" text-anchor="middle" font-size="10.4" fill="#4B5563">Eliminate Kernel Launch CPU Overhead</text>
 <polyline points="260,390 294,390 294,298 324,298" fill="none" stroke="#2B5CE6" stroke-width="2.0" stroke-linejoin="round" marker-end="url(#arr-indigo)"/>
 <polyline points="907,440 907,456 296,456 296,590 264,590" fill="none" stroke="#0F8A6C" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5,3" marker-end="url(#arr-teal)"/>
 <rect x="306" y="488" width="766" height="204" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="306" y="488" width="766" height="4" rx="2" fill="#6D4DC4"/>
-<text x="324" y="514.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">PagedAttention 多级 KV 缓存体系（KV Cache Hierarchy）</text>
+<text x="324" y="514.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">PagedAttention KV Cache Hierarchy</text>
 <rect x="330" y="530" width="216" height="82" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
 <rect x="330" y="530" width="216" height="5" rx="2" fill="#2B5CE6"/>
 <text x="438.0" y="556.0" text-anchor="middle" font-size="12.8" font-weight="700" fill="#111827">GPU HBM</text>
 <text x="438.0" y="581.0" text-anchor="middle" font-size="10.6" fill="#4B5563">Active KV Blocks</text>
-<text x="438.0" y="595.0" text-anchor="middle" font-size="10.6" fill="#4B5563">微秒级读写 · 活跃推理</text>
+<text x="438.0" y="595.0" text-anchor="middle" font-size="10.6" fill="#4B5563">µs Read/Write · Active Inference</text>
 <line x1="549" y1="571" x2="577" y2="571" stroke="#6D4DC4" stroke-width="1.8" marker-end="url(#arr-plum)"/>
 <line x1="577" y1="581" x2="549" y2="581" stroke="#6D4DC4" stroke-width="1.4" marker-end="url(#arr-plum)"/>
 <rect x="580" y="530" width="216" height="82" rx="8" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.4"/>
 <rect x="580" y="530" width="216" height="5" rx="2" fill="#6D4DC4"/>
 <text x="688.0" y="556.0" text-anchor="middle" font-size="12.8" font-weight="700" fill="#111827">CPU DRAM</text>
 <text x="688.0" y="581.0" text-anchor="middle" font-size="10.6" fill="#4B5563">Swapped Prefix Blocks</text>
-<text x="688.0" y="595.0" text-anchor="middle" font-size="10.6" fill="#4B5563">高带宽卸载 · 热前缀驻留</text>
+<text x="688.0" y="595.0" text-anchor="middle" font-size="10.6" fill="#4B5563">High-BW Offload · Hot Prefix Pin</text>
 <line x1="799" y1="571" x2="827" y2="571" stroke="#6D4DC4" stroke-width="1.8" marker-end="url(#arr-plum)"/>
 <line x1="827" y1="581" x2="799" y2="581" stroke="#6D4DC4" stroke-width="1.4" marker-end="url(#arr-plum)"/>
 <rect x="830" y="530" width="216" height="82" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
 <rect x="830" y="530" width="216" height="5" rx="2" fill="#475569"/>
 <text x="938.0" y="556.0" text-anchor="middle" font-size="12.8" font-weight="700" fill="#111827">NVMe / Shared KV</text>
 <text x="938.0" y="581.0" text-anchor="middle" font-size="10.6" fill="#4B5563">Cold Prefix Cache</text>
-<text x="938.0" y="595.0" text-anchor="middle" font-size="10.6" fill="#4B5563">跨实例共享 · 极低成本</text>
+<text x="938.0" y="595.0" text-anchor="middle" font-size="10.6" fill="#4B5563">Cross-Instance Share · Ultra-Low Cost</text>
 <rect x="330" y="626" width="718" height="50" rx="7" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.1"/>
-<text x="346" y="655.0" text-anchor="start" font-size="11" font-weight="700" fill="#111827">Paged Block Table（逻辑 Token → 非连续物理页）：</text>
+<text x="346" y="655.0" text-anchor="start" font-size="11" font-weight="700" fill="#111827">Paged Block Table (Logical Token → Physical Pages):</text>
 <rect x="682" y="636" width="78" height="30" rx="5" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.1"/>
 <text x="721" y="655.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#6D4DC4">T0-15→P7</text>
 <rect x="770" y="636" width="78" height="30" rx="5" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.1"/>
@@ -107,40 +107,40 @@
 <text x="985" y="655.0" text-anchor="middle" font-size="10.2" font-weight="700" fill="#6D4DC4">T48-63→P4</text>
 <rect x="1098" y="108" width="262" height="584" rx="10" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="1098" y="108" width="262" height="4" rx="2" fill="#B87314"/>
-<text x="1116" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">加速与治理组件</text>
+<text x="1116" y="134.0" text-anchor="start" font-size="13.5" font-weight="700" fill="#111827">Acceleration &amp; Governance</text>
 <rect x="1118" y="160" width="222" height="112" rx="8" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.4"/>
 <rect x="1118" y="160" width="222" height="5" rx="2" fill="#B87314"/>
-<text x="1229.0" y="198.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Quantization 量化</text>
-<text x="1229.0" y="229.0" text-anchor="middle" font-size="10.6" fill="#4B5563">FP8 / INT4 AWQ 权重量化</text>
-<text x="1229.0" y="243.0" text-anchor="middle" font-size="10.6" fill="#4B5563">显存占用减半、吞吐翻倍</text>
+<text x="1229.0" y="198.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Quantization</text>
+<text x="1229.0" y="229.0" text-anchor="middle" font-size="10.6" fill="#4B5563">FP8 / INT4 AWQ Quantization</text>
+<text x="1229.0" y="243.0" text-anchor="middle" font-size="10.6" fill="#4B5563">Half VRAM, 2× Throughput</text>
 <rect x="1118" y="292" width="222" height="112" rx="8" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.4"/>
 <rect x="1118" y="292" width="222" height="5" rx="2" fill="#2B5CE6"/>
 <text x="1229.0" y="330.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">RadixAttention</text>
-<text x="1229.0" y="361.0" text-anchor="middle" font-size="10.6" fill="#4B5563">前缀树共享 System Prompt</text>
-<text x="1229.0" y="375.0" text-anchor="middle" font-size="10.6" fill="#4B5563">多轮对话零重复计算</text>
+<text x="1229.0" y="361.0" text-anchor="middle" font-size="10.6" fill="#4B5563">Radix-Tree Shared System Prompt</text>
+<text x="1229.0" y="375.0" text-anchor="middle" font-size="10.6" fill="#4B5563">Zero Recomputation Across Turns</text>
 <rect x="1118" y="424" width="222" height="112" rx="8" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.4"/>
 <rect x="1118" y="424" width="222" height="5" rx="2" fill="#0F8A6C"/>
 <text x="1229.0" y="462.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">Structured Output</text>
-<text x="1229.0" y="493.0" text-anchor="middle" font-size="10.6" fill="#4B5563">FSM 状态机约束解码</text>
-<text x="1229.0" y="507.0" text-anchor="middle" font-size="10.6" fill="#4B5563">100% 合法 JSON Schema</text>
+<text x="1229.0" y="493.0" text-anchor="middle" font-size="10.6" fill="#4B5563">FSM Constrained Decoding</text>
+<text x="1229.0" y="507.0" text-anchor="middle" font-size="10.6" fill="#4B5563">100% Valid JSON Schema</text>
 <rect x="1118" y="556" width="222" height="112" rx="8" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.4"/>
 <rect x="1118" y="556" width="222" height="5" rx="2" fill="#6D4DC4"/>
 <text x="1229.0" y="594.0" text-anchor="middle" font-size="12.6" font-weight="700" fill="#111827">SLA Autoscaler</text>
-<text x="1229.0" y="625.0" text-anchor="middle" font-size="10.6" fill="#4B5563">按 Queue Depth + KV 利用率</text>
-<text x="1229.0" y="639.0" text-anchor="middle" font-size="10.6" fill="#4B5563">弹性扩缩容 P/D 节点池</text>
+<text x="1229.0" y="625.0" text-anchor="middle" font-size="10.6" fill="#4B5563">By Queue Depth + KV Utilization</text>
+<text x="1229.0" y="639.0" text-anchor="middle" font-size="10.6" fill="#4B5563">Elastic P/D Node Pool Scaling</text>
 <rect x="40" y="714" width="1320" height="70" rx="10" fill="#0F172A" stroke="#0F172A" stroke-width="1"/>
 <rect x="64" y="728" width="306" height="42" rx="7" fill="#1E293B" stroke="#334155" stroke-width="1.1"/>
 <text x="82" y="754.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#CBD5E1">TTFT P95</text>
 <text x="244" y="754.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#34D399">&lt; 180 ms</text>
-<text x="356" y="754.0" text-anchor="end" font-size="10.2" fill="#94A3B8">首字延迟</text>
+<text x="356" y="754.0" text-anchor="end" font-size="10.2" fill="#94A3B8">Time to First Token</text>
 <rect x="386" y="728" width="306" height="42" rx="7" fill="#1E293B" stroke="#334155" stroke-width="1.1"/>
 <text x="404" y="754.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#CBD5E1">TPOT P95</text>
 <text x="566" y="754.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#34D399">&lt; 25 ms</text>
-<text x="678" y="754.0" text-anchor="end" font-size="10.2" fill="#94A3B8">字间生成延迟</text>
+<text x="678" y="754.0" text-anchor="end" font-size="10.2" fill="#94A3B8">Inter-Token Latency</text>
 <rect x="708" y="728" width="306" height="42" rx="7" fill="#1E293B" stroke="#334155" stroke-width="1.1"/>
 <text x="726" y="754.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#CBD5E1">KV Cache Hit</text>
 <text x="888" y="754.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#34D399">&gt; 72%</text>
-<text x="1000" y="754.0" text-anchor="end" font-size="10.2" fill="#94A3B8">热前缀命中率</text>
+<text x="1000" y="754.0" text-anchor="end" font-size="10.2" fill="#94A3B8">Hot Prefix Hit Rate</text>
 <rect x="1030" y="728" width="306" height="42" rx="7" fill="#1E293B" stroke="#334155" stroke-width="1.1"/>
 <text x="1048" y="754.0" text-anchor="start" font-size="11.5" font-weight="700" fill="#CBD5E1">Throughput Gain</text>
 <text x="1210" y="754.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#34D399">4.1×</text>

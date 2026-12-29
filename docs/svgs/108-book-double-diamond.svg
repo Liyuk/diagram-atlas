@@ -3,45 +3,45 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">双钻模型（Double Diamond · Problem Space → Solution Space）</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">英国设计委员会经典创新流程 · 先“做正确的事（问题发散→收敛）”，再“正确地做事（方案发散→收敛）”</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Double Diamond (Problem → Solution Space)</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">UK Design Council Double Diamond: Right Problem (Div→Conv) → Right Solution (Div→Conv)</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍全集 · 5/12</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Classic Books · 5/12</text>
 <polygon points="90,410 390,232 690,410 390,588" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="2.4"/>
 <polygon points="710,410 1010,232 1310,410 1010,588" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="2.4"/>
 <line x1="390" y1="232" x2="390" y2="588" stroke="#B8C8FA" stroke-width="1.6" stroke-dasharray="6,4"/>
 <line x1="1010" y1="232" x2="1010" y2="588" stroke="#9AD6C5" stroke-width="1.6" stroke-dasharray="6,4"/>
 <rect x="190" y="156" width="400" height="40" rx="20" fill="#2B5CE6"/>
-<text x="390" y="181" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">问题空间 Problem Space · 做正确的事</text>
+<text x="390" y="181" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Problem Space · Do the Right Thing</text>
 <rect x="810" y="156" width="400" height="40" rx="20" fill="#0F8A6C"/>
-<text x="1010" y="181" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">方案空间 Solution Space · 正确地做事</text>
-<text x="285" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#2B5CE6" text-anchor="middle">1. 发现 Discover</text>
-<text x="285" y="418" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">发散洞察 · 用户深访</text>
-<text x="285" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">埋点漏斗 · 现场观察</text>
-<text x="495" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#2B5CE6" text-anchor="middle">2. 定义 Define</text>
-<text x="495" y="418" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">收敛聚焦 · 根因归因</text>
-<text x="495" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">问题陈述 · 成功指标</text>
-<text x="905" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#0F8A6C" text-anchor="middle">3. 构思 Develop</text>
-<text x="905" y="418" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">发散原型 · 面包板草图</text>
-<text x="905" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">多方案对比 · 快速实验</text>
-<text x="1115" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#0F8A6C" text-anchor="middle">4. 交付 Deliver</text>
-<text x="1115" y="418" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">收敛上线 · 灰度放量</text>
-<text x="1115" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">指标复盘 · 迭代闭环</text>
+<text x="1010" y="181" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Solution Space · Do Things Right</text>
+<text x="285" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#2B5CE6" text-anchor="middle">1. Discover</text>
+<text x="285" y="418" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Diverge Insights · User Interviews</text>
+<text x="285" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Funnel Tracking · Field Observation</text>
+<text x="495" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#2B5CE6" text-anchor="middle">2. Define</text>
+<text x="495" y="418" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Converge &amp; Root-Cause</text>
+<text x="495" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Problem Statement · Success Metrics</text>
+<text x="905" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#0F8A6C" text-anchor="middle">3. Develop</text>
+<text x="905" y="418" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Diverge Prototypes · Breadboards</text>
+<text x="905" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Multi-Option Diff · Rapid Experiments</text>
+<text x="1115" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#0F8A6C" text-anchor="middle">4. Deliver</text>
+<text x="1115" y="418" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Ship &amp; Canary Rollout</text>
+<text x="1115" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Metrics Review · Iteration Loop</text>
 <circle cx="140" cy="410" r="14" fill="#475569" stroke="#FFFFFF" stroke-width="3"/>
 <rect x="34" y="622" width="212" height="72" rx="10" fill="#FFFFFF" stroke="#475569" stroke-width="1.6"/>
-<text x="140" y="652" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#475569" text-anchor="middle">起点 · 模糊挑战</text>
-<text x="140" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">业务目标或痛点信号</text>
+<text x="140" y="652" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#475569" text-anchor="middle">Start · Ambiguous Challenge</text>
+<text x="140" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Business Goal or Pain Signal</text>
 <line x1="140" y1="426" x2="140" y2="622" stroke="#475569" stroke-width="1.2" stroke-dasharray="4,3"/>
 <circle cx="700" cy="410" r="14" fill="#0B1554" stroke="#FFFFFF" stroke-width="3"/>
 <rect x="594" y="622" width="212" height="72" rx="10" fill="#FFFFFF" stroke="#0B1554" stroke-width="1.6"/>
-<text x="700" y="652" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0B1554" text-anchor="middle">中间 Gate · Problem Brief</text>
-<text x="700" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">唯一锁定的真问题与指标</text>
+<text x="700" y="652" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0B1554" text-anchor="middle">Mid Gate · Problem Brief</text>
+<text x="700" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Single Locked Problem &amp; Metric</text>
 <line x1="700" y1="426" x2="700" y2="622" stroke="#0B1554" stroke-width="1.2" stroke-dasharray="4,3"/>
 <circle cx="1260" cy="410" r="14" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="3"/>
 <rect x="1154" y="622" width="212" height="72" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
-<text x="1260" y="652" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">终点 · 可衡量结果</text>
-<text x="1260" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">上线达标 + 复盘沉淀</text>
+<text x="1260" y="652" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#0F8A6C" text-anchor="middle">End · Measurable Result</text>
+<text x="1260" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Ship on Target + Postmortem</text>
 <line x1="1260" y1="426" x2="1260" y2="622" stroke="#0F8A6C" stroke-width="1.2" stroke-dasharray="4,3"/>
 <rect x="52" y="726" width="1296" height="48" rx="10" fill="#F4F5F7"/>
-<text x="700" y="755" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#4B5563" text-anchor="middle">最常见失败模式：跳过左钻（问题定义），一接到需求直接跳进右钻画方案，导致“把错误的事情做得特别精致”。</text>
+<text x="700" y="755" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="600" fill="#4B5563" text-anchor="middle">Top Failure Mode: Skipping Left Diamond (Problem) straight to Solution—polishing the wrong thing.</text>
 </svg>

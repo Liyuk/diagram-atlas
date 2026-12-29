@@ -3,17 +3,17 @@
 <rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
 <rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">股权架构与 Cap Table 融资稀释瀑布图（Founder / ESOP / Seed → B）</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">开公司 · 融资与治理：从创始 100% 到 B 轮各股东持股稀释 · 投票权 AB 股防失控线</text>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Cap Table &amp; Dilution Waterfall (Founder / ESOP / Seed → B)</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Cap Table &amp; Gov: 100% Founder to Series B Dilution · Dual-Class Voting Control</text>
 <rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
 <text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">FOUNDER · #183</text>
 <rect x="48" y="132" width="1424" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
-<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">各轮次股权结构堆叠变化（100% 柱状演进 · 含期权池 ESOP 扩充）</text>
+<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">100% Stacked Cap Table Evolution by Round (incl. ESOP)</text>
 <rect x="110" y="206" width="240" height="324" rx="4" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="1.5"/>
 <text x="230" y="373" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Founders 90%</text>
 <rect x="110" y="530" width="240" height="36" rx="4" fill="#0F8A6C" stroke="#FFFFFF" stroke-width="1.5"/>
 <text x="230" y="553" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">ESOP 10%</text>
-<text x="230" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">创始Day 1</text>
+<text x="230" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">Founding Day 1</text>
 <line x1="364" y1="386" x2="426.5" y2="386" stroke="#475569" stroke-width="2.0"/><polygon points="432,386 425.5,381.775 425.5,390.225" fill="#475569"/>
 <rect x="446" y="206" width="240" height="259" rx="4" fill="#2B5CE6" stroke="#FFFFFF" stroke-width="1.5"/>
 <text x="566" y="340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Founders 72%</text>
@@ -49,21 +49,21 @@
 <text x="1238" y="612" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#6B7280" text-anchor="middle">($45M · 18%)</text>
 <line x1="74" y1="386" x2="1450" y2="386" stroke="#D9533F" stroke-width="1.6" stroke-dasharray="7,5"/>
 <rect x="1364" y="356" width="92" height="22" rx="11" fill="#FDF2F0" stroke="#D9533F" stroke-width="1"/>
-<text x="1410" y="371" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#D9533F" text-anchor="middle">50% 参考线</text>
+<text x="1410" y="371" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" font-weight="700" fill="#D9533F" text-anchor="middle">50% Reference</text>
 <rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="48" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
-<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">创始人股权留存 (B轮后)</text>
-<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">42% (经济权)</text>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Founder Equity Post-B</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">42% (Economic)</text>
 <rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="409" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
-<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">ESOP 期权池水位</text>
-<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">13% (吸引核心高管)</text>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">ESOP Pool Level</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">13% (Key Execs)</text>
 <rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="770" y="690" width="4" height="74" rx="2" fill="#6D4DC4"/>
-<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">超级投票权 (AB 股)</text>
-<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">1:10 (保 85% 投票权)</text>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Super-Voting (Dual-Class AB)</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">1:10 (85% Voting)</text>
 <rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="1132" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
-<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">核心防坑提示</text>
-<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">警惕 Pre-Money 扩池</text>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Key Pitfall Alerts</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Watch Pre-Money Pool Expansion</text>
 </svg>

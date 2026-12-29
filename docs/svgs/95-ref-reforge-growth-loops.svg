@@ -3,66 +3,66 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Reforge · 复利增长闭环 vs 传统线性漏斗对照图</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">用“上一轮产出驱动下一轮输入”的 Growth Loops 替代一次性消耗的 Funnel，打破获客/留存部门墙</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Reforge · Compounding Growth Loops vs Linear Funnel</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Growth Loops (output feeds next input) replace one-off Funnels &amp; silos</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">湾区业务与增长范式</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Bay Area Business &amp; Growth Paradigms</text>
 <rect x="52" y="132" width="388" height="584" rx="12" fill="#FDF2F0" stroke="#F2B6AD" stroke-width="1.5"/>
-<text x="246" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#D9533F" text-anchor="middle">传统线性漏斗（Funnel）</text>
-<text x="246" y="191" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">依赖持续砸钱买量 · 部门各自为战</text>
+<text x="246" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#D9533F" text-anchor="middle">Legacy Linear Funnel</text>
+<text x="246" y="191" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Paid-UA dependent · Siloed teams</text>
 <rect x="86.0" y="236" width="320" height="76" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
-<text x="246" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">1. Acquisition（获客投放）</text>
-<text x="246" y="291" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">Paid Ads / 渠道采买</text>
+<text x="246" y="268" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">1. Acquisition</text>
+<text x="246" y="291" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">Paid Ads / Acquisition</text>
 <line x1="246" y1="312" x2="246" y2="346.5" stroke="#D9533F" stroke-width="2"/><polygon points="246,352 241.775,345.5 250.225,345.5" fill="#D9533F"/>
 <rect x="112.0" y="352" width="268" height="76" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
-<text x="246" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">2. Activation（激活转化）</text>
-<text x="246" y="407" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">注册 / 首次体验</text>
+<text x="246" y="384" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">2. Activation</text>
+<text x="246" y="407" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">Sign Up / First-Run UX</text>
 <line x1="246" y1="428" x2="246" y2="462.5" stroke="#D9533F" stroke-width="2"/><polygon points="246,468 241.775,461.5 250.225,461.5" fill="#D9533F"/>
 <rect x="138.0" y="468" width="216" height="76" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
-<text x="246" y="500" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">3. Revenue（付费变现）</text>
-<text x="246" y="523" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">单次转化结束 · 无回流</text>
+<text x="246" y="500" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">3. Revenue</text>
+<text x="246" y="523" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#6B7280" text-anchor="middle">One-Off CVR · No Loopback</text>
 <rect x="84" y="592" width="324" height="96" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.2" stroke-dasharray="5,3"/>
-<text x="246" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#D9533F" text-anchor="middle">结构性缺陷</text>
-<text x="246" y="647" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">• 顶部停止投放 → 增长立刻归零</text>
-<text x="246" y="669" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">• 缺乏跨阶段复利与护城河累积</text>
+<text x="246" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#D9533F" text-anchor="middle">Structural Flaw</text>
+<text x="246" y="647" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">• Stop top-funnel spend → zero growth</text>
+<text x="246" y="669" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">• Lacks cross-stage compounding moat</text>
 <rect x="468" y="132" width="880" height="584" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.5"/>
-<text x="908" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#0F8A6C" text-anchor="middle">复利增长闭环（Compounding Growth Loops）</text>
-<text x="908" y="191" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">一个用户的产出（内容 / 协作文档）直接成为下一批新用户的入口</text>
+<text x="908" y="168" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#0F8A6C" text-anchor="middle">Compounding Growth Loops</text>
+<text x="908" y="191" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">One user's output becomes the next user's entry</text>
 <circle cx="692" cy="434" r="148" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="2" stroke-dasharray="7,4"/>
 <circle cx="692" cy="434" r="60" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="2"/>
 <text x="692" y="429" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#2B5CE6" text-anchor="middle">Loop A</text>
-<text x="692" y="450" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">SEO / 内容闭环</text>
+<text x="692" y="450" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">SEO / Content Loop</text>
 <rect x="614" y="252" width="156" height="68" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
-<text x="692" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">1. 新用户访问</text>
-<text x="692" y="303" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">搜索进入落地页</text>
+<text x="692" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">1. New User Visit</text>
+<text x="692" y="303" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">Search → Landing Page</text>
 <rect x="764" y="400" width="156" height="68" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
-<text x="842" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">2. 产出公开内容</text>
-<text x="842" y="451" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">评价 / 模板 / 攻略</text>
+<text x="842" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">2. Public Content Output</text>
+<text x="842" y="451" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">Reviews / Templates / Guides</text>
 <rect x="614" y="548" width="156" height="68" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
-<text x="692" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">3. 搜索引擎索引</text>
-<text x="692" y="599" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">长尾词权重提升</text>
+<text x="692" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">3. Search Engine Indexing</text>
+<text x="692" y="599" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">Boost Long-Tail Terms</text>
 <rect x="464" y="400" width="156" height="68" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
-<text x="542" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">4. 自然流量回流</text>
-<text x="542" y="451" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">零 CAC 新增用户</text>
+<text x="542" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">4. Organic Traffic Loop</text>
+<text x="542" y="451" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">Zero-CAC New Users</text>
 <circle cx="1124" cy="434" r="148" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="2" stroke-dasharray="7,4"/>
 <circle cx="1124" cy="434" r="60" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="2"/>
 <text x="1124" y="429" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#0F8A6C" text-anchor="middle">Loop B</text>
-<text x="1124" y="450" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">协作 / 邀请闭环</text>
+<text x="1124" y="450" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Collab / Invite Loop</text>
 <rect x="1046" y="252" width="156" height="68" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
-<text x="1124" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">1. 核心用户使用</text>
-<text x="1124" y="303" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">创建项目与看板</text>
+<text x="1124" y="282" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">1. Core User Usage</text>
+<text x="1124" y="303" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">Create Project &amp; Board</text>
 <rect x="1196" y="400" width="156" height="68" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
-<text x="1274" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">2. 分享协作链接</text>
-<text x="1274" y="451" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">跨部门/外部评审</text>
+<text x="1274" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">2. Share Collab Link</text>
+<text x="1274" y="451" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">Cross-Dept / External Review</text>
 <rect x="1046" y="548" width="156" height="68" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
-<text x="1124" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">3. 新访客免登体验</text>
-<text x="1124" y="599" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">低摩擦价值感知</text>
+<text x="1124" y="578" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">3. Guest Try-Before-Signup</text>
+<text x="1124" y="599" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">Low-Friction Value Feel</text>
 <rect x="896" y="400" width="156" height="68" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
-<text x="974" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">4. 转化新工作区</text>
-<text x="974" y="451" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">带来更多协作者</text>
+<text x="974" y="430" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827" text-anchor="middle">4. Convert New Workspace</text>
+<text x="974" y="451" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#6B7280" text-anchor="middle">Brings More Collaborators</text>
 <line x1="842" y1="434" x2="968" y2="434" stroke="#6D4DC4" stroke-width="2.2"/><polygon points="974,434 967,429.45 967,438.55" fill="#6D4DC4"/>
 <rect x="858" y="400" width="100" height="24" rx="12" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1"/>
-<text x="908" y="416" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#6D4DC4" text-anchor="middle">双轮互相放大</text>
+<text x="908" y="416" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#6D4DC4" text-anchor="middle">Reinforcing Flywheels</text>
 <rect x="52" y="736" width="1296" height="50" rx="10" fill="#F4F5F7" stroke="#DFE3EA" stroke-width="1.2"/>
-<text x="700" y="766" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827" text-anchor="middle">诊断公式：闭环加速度 = 推力（分享动机 / 内容质量） ÷ 阻力（登录墙 / 索引延迟 / 首屏慢）；优先消除阻力，而非盲目加大投放。</text>
+<text x="700" y="766" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="600" fill="#111827" text-anchor="middle">Diagnosis: Loop Accel = Thrust (Share/Quality) ÷ Drag (Login Wall / Index Lag / Slow FMP); cut drag before scaling spend.</text>
 </svg>

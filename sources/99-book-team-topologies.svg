@@ -3,42 +3,42 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">《团队拓扑》4 团队形态 × 3 交互模式架构图（Team Topologies）</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Matthew Skelton &amp; Manuel Pais 组织设计语言 · 以认知负荷为边界优化“快流交付”</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Team Topologies: 4 Team Types × 3 Interaction Modes</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Skelton &amp; Pais Team Topologies · Fast flow via cognitive load bounds</text>
 <rect x="1148" y="44" width="200" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">经典书籍蒸馏 · 2/6</text>
+<text x="1248" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Book Distillation · 2/6</text>
 <rect x="76" y="146" width="640" height="82" rx="10" fill="#FEF7EB" stroke="#B87314" stroke-width="2"/>
 <text x="104" y="180" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#B87314">Stream-Aligned Team A</text>
-<text x="104" y="205" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">消费端交易流团队（端到端对转化负责）</text>
+<text x="104" y="205" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Checkout Flow Team (E2E Conversion Owner)</text>
 <rect x="76" y="274" width="640" height="82" rx="10" fill="#FEF7EB" stroke="#B87314" stroke-width="2"/>
 <text x="104" y="308" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#B87314">Stream-Aligned Team B</text>
-<text x="104" y="333" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">商户经营流团队（端到端对入驻与留存负责）</text>
+<text x="104" y="333" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Merchant Ops Stream Team (E2E Onboarding &amp; Retention)</text>
 <rect x="76" y="402" width="640" height="82" rx="10" fill="#FEF7EB" stroke="#B87314" stroke-width="2"/>
 <text x="104" y="436" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#B87314">Stream-Aligned Team C</text>
-<text x="104" y="461" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">增长与营销流团队（端到端对获客与复购负责）</text>
+<text x="104" y="461" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Growth Stream Team (E2E Acquisition &amp; Retention)</text>
 <line x1="260" y1="484" x2="260" y2="535.5" stroke="#2B5CE6" stroke-width="1.5"/><polygon points="260,540 256.425,534.5 263.575,534.5" fill="#2B5CE6"/>
 <rect x="332" y="232" width="128" height="38" rx="6" fill="#F3F0FC" stroke="#6D4DC4" stroke-width="1.4" stroke-dasharray="4,2"/>
-<text x="396" y="255" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6D4DC4" text-anchor="middle">Collaboration 短期协作</text>
+<text x="396" y="255" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6D4DC4" text-anchor="middle">Short-Term Collaboration</text>
 <rect x="772" y="146" width="286" height="198" rx="12" fill="#FDF2F0" stroke="#D9533F" stroke-width="2"/>
 <text x="915" y="206" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14.5" font-weight="700" fill="#D9533F" text-anchor="middle">Complicated-Subsystem</text>
-<text x="915" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">复杂子系统团队</text>
-<text x="915" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">推荐排序 / AI 推理引擎</text>
-<text x="915" y="286" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">保护专家深度 · 屏蔽底层复杂度</text>
+<text x="915" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Complicated Subsystem Team</text>
+<text x="915" y="264" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Ranking / AI Inference Engine</text>
+<text x="915" y="286" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Protect deep work · Hide infra complexity</text>
 <line x1="716" y1="200" x2="766" y2="200" stroke="#D9533F" stroke-width="1.8"/><polygon points="772,200 765,195.45 765,204.55" fill="#D9533F"/>
 <rect x="716" y="168" width="56" height="20" rx="10" fill="#FFFFFF" stroke="#F2B6AD" stroke-width="1"/>
 <text x="744" y="182" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9" font-weight="700" fill="#D9533F" text-anchor="middle">XaaS</text>
 <rect x="1114" y="146" width="234" height="338" rx="12" fill="#F3F0FC" stroke="#6D4DC4" stroke-width="2"/>
 <text x="1231" y="256" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="15" font-weight="700" fill="#6D4DC4" text-anchor="middle">Enabling Team</text>
-<text x="1231" y="284" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">赋能团队</text>
-<text x="1231" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">架构治理 / SRE / AI 工程</text>
-<text x="1231" y="342" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">弥合能力缺口 · 不代写业务</text>
+<text x="1231" y="284" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Empower Team</text>
+<text x="1231" y="318" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563" text-anchor="middle">Arch Gov / SRE / AI Eng</text>
+<text x="1231" y="342" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#6B7280" text-anchor="middle">Bridge Skill Gaps · Don't Own Biz Code</text>
 <line x1="1114" y1="442" x2="716" y2="442" stroke="#6D4DC4" stroke-width="1.8" stroke-dasharray="6,4"/>
 <line x1="730" y1="442" x2="721" y2="442" stroke="#6D4DC4" stroke-width="1.8"/><polygon points="716,442 722,438.1 722,445.9" fill="#6D4DC4"/>
 <rect x="854" y="426" width="150" height="24" rx="12" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1"/>
-<text x="929" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#6D4DC4" text-anchor="middle">Facilitating 虚线赋能</text>
+<text x="929" y="442" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#6D4DC4" text-anchor="middle">Facilitating (Dashed)</text>
 <rect x="76" y="538" width="1272" height="96" rx="12" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="2.2"/>
-<text x="110" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#2B5CE6">Platform Team · 内部开发者平台（IDP）</text>
-<text x="110" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">CI/CD 流水线  ·  可观测平台  ·  K8s 算力编排  ·  AI Gateway  ·  安全合规底座（以 X-as-a-Service 自助方式降低业务团队认知负荷）</text>
+<text x="110" y="576" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="16" font-weight="700" fill="#2B5CE6">Platform Team · Internal Dev Platform (IDP)</text>
+<text x="110" y="604" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">CI/CD · Observability · K8s · AI Gateway · Security (XaaS Self-Serve)</text>
 <rect x="196" y="502" width="128" height="24" rx="12" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
 <text x="260" y="518" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">X-as-a-Service</text>
 <rect x="556" y="502" width="128" height="24" rx="12" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
@@ -47,14 +47,14 @@
 <text x="915" y="518" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#2B5CE6" text-anchor="middle">X-as-a-Service</text>
 <rect x="76" y="666" width="410" height="82" rx="10" fill="#FAFAF9" stroke="#C9BAF2" stroke-width="1.4"/>
 <rect x="76" y="666" width="5" height="82" rx="2.5" fill="#6D4DC4"/>
-<text x="96" y="698" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#6D4DC4">Collaboration 协作</text>
-<text x="96" y="724" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">两团队紧密结对探索未知边界（限时数周，切忌常态化）</text>
+<text x="96" y="698" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#6D4DC4">Collaboration</text>
+<text x="96" y="724" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Tight pairing to explore unknowns (time-boxed weeks)</text>
 <rect x="507" y="666" width="410" height="82" rx="10" fill="#FAFAF9" stroke="#B8C8FA" stroke-width="1.4"/>
 <rect x="507" y="666" width="5" height="82" rx="2.5" fill="#2B5CE6"/>
-<text x="527" y="698" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">X-as-a-Service 即服务</text>
-<text x="527" y="724" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">清晰 API / SLA 契约自助消费（规模化后默认首选）</text>
+<text x="527" y="698" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#2B5CE6">X-as-a-Service</text>
+<text x="527" y="724" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Self-Serve API / SLA Contract (Scale Default)</text>
 <rect x="938" y="666" width="410" height="82" rx="10" fill="#FAFAF9" stroke="#9AD6C5" stroke-width="1.4"/>
 <rect x="938" y="666" width="5" height="82" rx="2.5" fill="#0F8A6C"/>
-<text x="958" y="698" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C">Facilitating 赋能</text>
-<text x="958" y="724" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">专家短期辅导消除阻塞（完成后即抽离，不形成依赖）</text>
+<text x="958" y="698" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#0F8A6C">Facilitating</text>
+<text x="958" y="724" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Short expert coaching to unblock (exit once done)</text>
 </svg>

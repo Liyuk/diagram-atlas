@@ -3,8 +3,8 @@
 <rect x="16" y="16" width="1488" height="828" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
 <rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">AI 算力集群互联与 4D 并行拓扑（NVLink/IB × TP/PP/DP/EP）</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">节点内 8×GPU NVSwitch 全互联（TP/EP）· 跨机 Rail-Optimized IB/RoCE（PP/DP）· 带宽阶梯</text>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">AI Cluster Interconnect &amp; 4D Parallelism (NVLink/IB × TP/PP/DP/EP)</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Intra-Node 8×GPU NVSwitch (TP/EP) · Inter-Node IB/RoCE (PP/DP) · BW Tiers</text>
 <rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
 <text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">AI INFRA · #169</text>
 <rect x="48" y="132" width="672" height="398" rx="14" fill="#FAFAF9" stroke="#2B5CE6" stroke-width="1.8"/>
@@ -58,7 +58,7 @@
 <text x="618" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#111827" text-anchor="middle">TP Rank 3</text>
 <text x="618" y="374" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280" text-anchor="middle">EP Expert #3</text>
 <rect x="72" y="426" width="624" height="46" rx="8" fill="#0F172A"/>
-<text x="384" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#93C5FD" text-anchor="middle">NVLink / NVSwitch 全互联（900 GB/s 双向 / GPU · 承载 TP &amp; MoE EP）</text>
+<text x="384" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#93C5FD" text-anchor="middle">NVLink / NVSwitch Mesh (900 GB/s Bidir/GPU · TP &amp; MoE EP)</text>
 <rect x="72" y="484" width="624" height="32" rx="6" fill="#FEF7EB" stroke="#B87314" stroke-width="1.2"/>
 <text x="384" y="505" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#B87314" text-anchor="middle">8× 400G InfiniBand / RoCEv2 NICs (Rail-Optimized Leaf-Spine)</text>
 <rect x="800" y="132" width="672" height="398" rx="14" fill="#FAFAF9" stroke="#2B5CE6" stroke-width="1.8"/>
@@ -112,36 +112,36 @@
 <text x="1370" y="354" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#111827" text-anchor="middle">TP Rank 3</text>
 <text x="1370" y="374" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280" text-anchor="middle">EP Expert #3</text>
 <rect x="824" y="426" width="624" height="46" rx="8" fill="#0F172A"/>
-<text x="1136" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#93C5FD" text-anchor="middle">NVLink / NVSwitch 全互联（900 GB/s 双向 / GPU · 承载 TP &amp; MoE EP）</text>
+<text x="1136" y="454" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#93C5FD" text-anchor="middle">NVLink / NVSwitch Mesh (900 GB/s Bidir/GPU · TP &amp; MoE EP)</text>
 <rect x="824" y="484" width="624" height="32" rx="6" fill="#FEF7EB" stroke="#B87314" stroke-width="1.2"/>
 <text x="1136" y="505" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#B87314" text-anchor="middle">8× 400G InfiniBand / RoCEv2 NICs (Rail-Optimized Leaf-Spine)</text>
 <line x1="720" y1="449" x2="794" y2="449" stroke="#D9533F" stroke-width="2.6"/><polygon points="800,449 793,444.45 793,453.55" fill="#D9533F"/>
 <text x="760" y="438" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" fill="#D9533F" text-anchor="middle">PP / DP</text>
 <rect x="48" y="562" width="326" height="140" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.5"/>
 <rect x="48" y="562" width="6" height="140" rx="3" fill="#0F8A6C"/>
-<text x="68" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">TP · 张量并行</text>
-<text x="68" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">切分单层矩阵 W_qkv</text>
-<text x="68" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">通信：AllReduce（高频率）</text>
-<text x="68" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">部署：严格机内 NVLink</text>
+<text x="68" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">TP · Tensor Parallel</text>
+<text x="68" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Split Layer Matrix W_qkv</text>
+<text x="68" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Comm: AllReduce (High Freq)</text>
+<text x="68" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#0F8A6C">Deploy: Strict Intra-Node NVLink</text>
 <rect x="414" y="562" width="326" height="140" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.5"/>
 <rect x="414" y="562" width="6" height="140" rx="3" fill="#2B5CE6"/>
-<text x="434" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">PP · 流水线并行</text>
-<text x="434" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">按 Transformer 层切分</text>
-<text x="434" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">通信：P2P 激活值（低量）</text>
-<text x="434" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6">部署：跨机 IB/RoCE</text>
+<text x="434" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">PP · Pipeline Parallel</text>
+<text x="434" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Split by Transformer Layer</text>
+<text x="434" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Comm: P2P Activations (Low Vol)</text>
+<text x="434" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#2B5CE6">Deploy: Cross-Node IB/RoCE</text>
 <rect x="780" y="562" width="326" height="140" rx="10" fill="#FFFFFF" stroke="#B87314" stroke-width="1.5"/>
 <rect x="780" y="562" width="6" height="140" rx="3" fill="#B87314"/>
-<text x="800" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">DP / FSDP · 数据并行</text>
-<text x="800" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">切分样本 &amp; 优化器状态</text>
-<text x="800" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">通信：ReduceScatter/AllGather</text>
-<text x="800" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#B87314">部署：全局 Fat-Tree</text>
+<text x="800" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">DP / FSDP · Data Parallel</text>
+<text x="800" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Shard Samples &amp; Optimizer State</text>
+<text x="800" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Comm: ReduceScatter / AllGather</text>
+<text x="800" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#B87314">Deploy: Global Fat-Tree</text>
 <rect x="1146" y="562" width="326" height="140" rx="10" fill="#FFFFFF" stroke="#6D4DC4" stroke-width="1.5"/>
 <rect x="1146" y="562" width="6" height="140" rx="3" fill="#6D4DC4"/>
-<text x="1166" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">EP · 专家并行 (MoE)</text>
-<text x="1166" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">不同专家驻留不同 GPU</text>
-<text x="1166" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">通信：All-to-All Token 路由</text>
-<text x="1166" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6D4DC4">部署：机内优先/防拥塞</text>
+<text x="1166" y="592" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827">EP · Expert Parallel (MoE)</text>
+<text x="1166" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Experts Sharded Across GPUs</text>
+<text x="1166" y="648" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">Comm: All-to-All Token Routing</text>
+<text x="1166" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="700" fill="#6D4DC4">Deploy: Intra-Node First / Anti-Congestion</text>
 <rect x="48" y="728" width="1424" height="88" rx="10" fill="#0F172A"/>
-<text x="760" y="766" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">带宽阶梯（决定并行切分边界）：HBM3e (3.35 TB/s)  &gt;  NVLink (900 GB/s)  &gt;  IB/RoCE (50 GB/s/NIC)  &gt;  NVMe Storage</text>
-<text x="760" y="794" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">黄金法则：高频通信锁在最高带宽域内 · 启用 ZeRO-3 / 1F1B 流水线气泡压缩 · 计算通信重叠（Overlap）拉升 MFU ≥ 45%</text>
+<text x="760" y="766" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Bandwidth Tiers: HBM3e (3.35 TB/s) &gt; NVLink (900 GB/s) &gt; IB/RoCE (50 GB/s/NIC) &gt; NVMe Storage</text>
+<text x="760" y="794" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#CBD5E1" text-anchor="middle">Golden Rule: Pin High-Freq Comm to Max-BW Domain · ZeRO-3 / 1F1B Bubble Cut · Compute-Comm Overlap for MFU ≥ 45%</text>
 </svg>

@@ -9,49 +9,49 @@
 </defs>
 <rect x="0" y="0" width="1400" height="780" fill="#FFFFFF"/>
 <rect x="16" y="16" width="1368" height="748" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
-<text x="48" y="60" font-size="22" font-weight="700" fill="#111827">双向蝴蝶对比图与调度时间线（Butterfly Chart + Timeline Swimlanes）</text>
-<text x="48" y="86" font-size="13" fill="#6B7280">上半区用中轴双向条形图横向对比两套引擎特性，下半区用离散时间槽展示三种调度范式的吞吐差异</text>
+<text x="48" y="60" font-size="22" font-weight="700" fill="#111827">Butterfly Chart + Timeline Swimlanes</text>
+<text x="48" y="86" font-size="13" fill="#6B7280">Top: Diverging Bar Engine Comparison · Bottom: 3 Scheduling Paradigms</text>
 <line x1="48" y1="100" x2="1352" y2="100" stroke="#E5E7EB" stroke-width="1.2"/>
 <line x1="48" y1="726" x2="1352" y2="726" stroke="#E5E7EB" stroke-width="1"/>
-<text x="48" y="748" font-size="11" fill="#6B7280">风格提炼：参考引擎对比蝴蝶图与 PD 调度时间线组合样式（已脱敏，通用推理基准）</text>
+<text x="48" y="748" font-size="11" fill="#6B7280">Style Ref: Engine Butterfly Chart + PD Timeline (Sanitized, Generic Benchmark)</text>
 <rect x="48" y="118" width="1304" height="290" rx="12" fill="#F8FAFC" stroke="#E5E7EB" stroke-width="1.2"/>
-<text x="74" y="146.0" text-anchor="start" font-size="13.8" font-weight="700" fill="#111827">A. 双向蝴蝶指标对比：Engine A（蓝 · 左）vs Engine B（橙 · 右）</text>
+<text x="74" y="146.0" text-anchor="start" font-size="13.8" font-weight="700" fill="#111827">A. Butterfly Chart: Engine A (Blue) vs Engine B (Orange)</text>
 <rect x="1042" y="132" width="136" height="22" rx="11.0" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1"/>
-<text x="1110.0" y="146.8" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1D4ED8">Engine A（高复用）</text>
+<text x="1110.0" y="146.8" text-anchor="middle" font-size="10.2" font-weight="700" fill="#1D4ED8">Engine A (High Reuse)</text>
 <rect x="1190" y="132" width="136" height="22" rx="11.0" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.1"/>
-<text x="1258.0" y="146.8" text-anchor="middle" font-size="10.2" font-weight="700" fill="#C2410C">Engine B（大批量）</text>
+<text x="1258.0" y="146.8" text-anchor="middle" font-size="10.2" font-weight="700" fill="#C2410C">Engine B (High Volume)</text>
 <line x1="596" y1="168" x2="596" y2="356" stroke="#E5E7EB" stroke-width="1.2"/>
 <line x1="804" y1="168" x2="804" y2="356" stroke="#E5E7EB" stroke-width="1.2"/>
-<text x="700" y="196.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#111827">热前缀命中吞吐</text>
+<text x="700" y="196.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#111827">Hot Prefix Hit Throughput</text>
 <rect x="265" y="184" width="331" height="22" rx="5" fill="#2563EB" stroke="#2563EB" stroke-width="0"/>
 <text x="255" y="199.0" text-anchor="end" font-size="11" font-weight="700" fill="#1D4ED8">92%</text>
 <rect x="804" y="184" width="230" height="22" rx="5" fill="#EA580C" stroke="#EA580C" stroke-width="0"/>
 <text x="1044" y="199.0" text-anchor="start" font-size="11" font-weight="700" fill="#C2410C">64%</text>
-<text x="700" y="232.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#111827">长上下文 TTFT</text>
+<text x="700" y="232.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#111827">Long-Context TTFT</text>
 <rect x="316" y="220" width="280" height="22" rx="5" fill="#2563EB" stroke="#2563EB" stroke-width="0"/>
 <text x="306" y="235.0" text-anchor="end" font-size="11" font-weight="700" fill="#1D4ED8">142ms</text>
 <rect x="804" y="220" width="316" height="22" rx="5" fill="#EA580C" stroke="#EA580C" stroke-width="0"/>
 <text x="1130" y="235.0" text-anchor="start" font-size="11" font-weight="700" fill="#C2410C">185ms</text>
-<text x="700" y="268.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#111827">低并发 Decode 延迟</text>
+<text x="700" y="268.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#111827">Low-Concurrency Decode Latency</text>
 <rect x="287" y="256" width="309" height="22" rx="5" fill="#2563EB" stroke="#2563EB" stroke-width="0"/>
 <text x="277" y="271.0" text-anchor="end" font-size="11" font-weight="700" fill="#1D4ED8">18ms</text>
 <rect x="804" y="256" width="252" height="22" rx="5" fill="#EA580C" stroke="#EA580C" stroke-width="0"/>
 <text x="1066" y="271.0" text-anchor="start" font-size="11" font-weight="700" fill="#C2410C">24ms</text>
-<text x="700" y="304.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#111827">极限满载吞吐</text>
+<text x="700" y="304.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#111827">Peak Saturated Throughput</text>
 <rect x="323" y="292" width="273" height="22" rx="5" fill="#2563EB" stroke="#2563EB" stroke-width="0"/>
 <text x="313" y="307.0" text-anchor="end" font-size="11" font-weight="700" fill="#1D4ED8">76%</text>
 <rect x="804" y="292" width="338" height="22" rx="5" fill="#EA580C" stroke="#EA580C" stroke-width="0"/>
 <text x="1152" y="307.0" text-anchor="start" font-size="11" font-weight="700" fill="#C2410C">94%</text>
-<text x="700" y="340.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#111827">冷启动编译耗时</text>
+<text x="700" y="340.0" text-anchor="middle" font-size="11.8" font-weight="700" fill="#111827">Cold-Start Compile Time</text>
 <rect x="280" y="328" width="316" height="22" rx="5" fill="#2563EB" stroke="#2563EB" stroke-width="0"/>
 <text x="270" y="343.0" text-anchor="end" font-size="11" font-weight="700" fill="#1D4ED8">Fast</text>
 <rect x="804" y="328" width="187" height="22" rx="5" fill="#EA580C" stroke="#EA580C" stroke-width="0"/>
 <text x="1001" y="343.0" text-anchor="start" font-size="11" font-weight="700" fill="#C2410C">Slow</text>
 <rect x="74" y="366" width="1252" height="30" rx="7" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.1"/>
-<text x="700" y="386.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#15803D">选型结论：多轮对话 / Agent 高前缀复用场景优选 Engine A；离线批处理与满载吞吐场景可叠加 Engine B 优化策略。</text>
+<text x="700" y="386.0" text-anchor="middle" font-size="11.2" font-weight="700" fill="#15803D">Verdict: Multi-Turn/Agent Prefix Reuse → Engine A; Offline Batch/Max Throughput → Stack Engine B Opts.</text>
 <rect x="48" y="428" width="1304" height="274" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
-<text x="74" y="458.0" text-anchor="start" font-size="13.8" font-weight="700" fill="#111827">B. 三种调度策略时间线对比（Time-Slot Swimlanes）</text>
-<text x="74" y="508.0" text-anchor="start" font-size="11.8" font-weight="700" fill="#111827">Prefill-First（传统串行）</text>
+<text x="74" y="458.0" text-anchor="start" font-size="13.8" font-weight="700" fill="#111827">B. 3 Scheduling Policies Timeline (Swimlanes)</text>
+<text x="74" y="508.0" text-anchor="start" font-size="11.8" font-weight="700" fill="#111827">Prefill-First (Serial)</text>
 <rect x="290" y="490" width="140" height="32" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
 <text x="360.0" y="510.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#1D4ED8">P</text>
 <rect x="438" y="490" width="110" height="32" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
@@ -68,8 +68,8 @@
 <text x="963.0" y="510.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#15803D">D</text>
 <rect x="1006" y="490" width="70" height="32" rx="6" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.3"/>
 <text x="1041.0" y="510.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#15803D">D</text>
-<text x="1108" y="510.0" text-anchor="start" font-size="11" fill="#6B7280">长 P 阻塞 D，TPOT 抖动大</text>
-<text x="74" y="560.0" text-anchor="start" font-size="11.8" font-weight="700" fill="#111827">Chunked + Mixed（分块混部）</text>
+<text x="1108" y="510.0" text-anchor="start" font-size="11" fill="#6B7280">Long Prefill Blocks Decode; High TPOT Jitter</text>
+<text x="74" y="560.0" text-anchor="start" font-size="11.8" font-weight="700" fill="#111827">Chunked + Mixed</text>
 <rect x="290" y="542" width="72" height="32" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
 <text x="326.0" y="562.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#1D4ED8">P1</text>
 <rect x="370" y="542" width="54" height="32" rx="6" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.3"/>
@@ -88,8 +88,8 @@
 <text x="882.0" y="562.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#6D28D9">P+D</text>
 <rect x="936" y="542" width="54" height="32" rx="6" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.3"/>
 <text x="963.0" y="562.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#15803D">D</text>
-<text x="1108" y="562.0" text-anchor="start" font-size="11" fill="#6B7280">平滑首字与字间延迟</text>
-<text x="74" y="612.0" text-anchor="start" font-size="11.8" font-weight="700" fill="#111827">PD Disaggregated（分离池）</text>
+<text x="1108" y="562.0" text-anchor="start" font-size="11" fill="#6B7280">Smooth TTFT &amp; Inter-Token Latency</text>
+<text x="74" y="612.0" text-anchor="start" font-size="11.8" font-weight="700" fill="#111827">PD Disaggregated Pool</text>
 <rect x="290" y="594" width="120" height="32" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
 <text x="350.0" y="614.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#1D4ED8">P-Pool</text>
 <rect x="418" y="594" width="44" height="32" rx="6" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.3"/>
@@ -99,10 +99,10 @@
 <rect x="598" y="594" width="44" height="32" rx="6" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.3"/>
 <text x="620.0" y="614.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#C2410C">KV</text>
 <rect x="650" y="594" width="340" height="32" rx="6" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.3"/>
-<text x="820.0" y="614.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#15803D">D-Pool 连续生成</text>
-<text x="1108" y="614.0" text-anchor="start" font-size="11" fill="#6B7280">算力/访存解耦，P99 最稳</text>
+<text x="820.0" y="614.0" text-anchor="middle" font-size="10.6" font-weight="700" fill="#15803D">D-Pool Continuous Gen</text>
+<text x="1108" y="614.0" text-anchor="start" font-size="11" fill="#6B7280">Compute/Memory Split, Best P99</text>
 <rect x="74" y="646" width="610" height="42" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1"/>
-<text x="94" y="672.0" text-anchor="start" font-size="11.2" font-weight="700" fill="#1D4ED8">Chunked + Mixed：适合单机/中小集群，零额外 KV 传输开销。</text>
+<text x="94" y="672.0" text-anchor="start" font-size="11.2" font-weight="700" fill="#1D4ED8">Chunked + Mixed: Ideal for small clusters; zero KV transfer.</text>
 <rect x="716" y="646" width="610" height="42" rx="8" fill="#ECFDF5" stroke="#86EFAC" stroke-width="1.1"/>
-<text x="736" y="672.0" text-anchor="start" font-size="11.2" font-weight="700" fill="#15803D">PD Disaggregated：适合大规模集群，需高速 RDMA / NVLink 支撑。</text>
+<text x="736" y="672.0" text-anchor="start" font-size="11.2" font-weight="700" fill="#15803D">PD Disaggregated: For large clusters; requires high-speed RDMA / NVLink.</text>
 </svg>

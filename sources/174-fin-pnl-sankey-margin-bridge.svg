@@ -3,19 +3,19 @@
 <rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
 <rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">高管损益表（P&amp;L）桑基流与毛利敏感度拆解（Rule of 40）</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">参考 App Economy Insights 爆款财报图型：总收入 → COGS / 毛利 → R&amp;D / S&amp;M / G&amp;A → 营业利润与 FCF</text>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Exec P&amp;L Sankey &amp; Margin Sensitivity (Rule of 40)</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">P&amp;L Flow: Revenue → COGS/Gross Profit → R&amp;D/S&amp;M/G&amp;A → Op Profit &amp; FCF</text>
 <rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
 <text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">STRATEGY FIN · #174</text>
 <rect x="48" y="132" width="1020" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
-<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. 年度损益表（P&amp;L）资金流向图（示例：$100M ARR）</text>
+<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. Annual P&amp;L Flow ($100M ARR Example)</text>
 <rect x="90" y="210" width="54" height="390" rx="6" fill="#2B5CE6"/>
-<text x="117" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#2B5CE6" text-anchor="middle">总收入</text>
+<text x="117" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#2B5CE6" text-anchor="middle">Total Revenue</text>
 <text x="117" y="410" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">$100M</text>
 <polygon points="144,210 380,210 380,490 144,490" fill="#ECF7F4"/>
 <polygon points="144,490 380,520 380,628 144,600" fill="#FDF2F0"/>
 <rect x="380" y="210" width="54" height="280" rx="6" fill="#0F8A6C"/>
-<text x="407" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#0F8A6C" text-anchor="middle">毛利 72%</text>
+<text x="407" y="198" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#0F8A6C" text-anchor="middle">72% Gross Margin</text>
 <text x="407" y="356" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">$72M</text>
 <rect x="380" y="520" width="54" height="108" rx="6" fill="#D9533F"/>
 <text x="407" y="646" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#D9533F" text-anchor="middle">COGS $28M</text>
@@ -24,51 +24,51 @@
 <polygon points="434,374 700,414 700,500 434,460" fill="#FEF7EB"/>
 <polygon points="434,460 700,525 700,565 434,490" fill="#F1F5F9"/>
 <rect x="700" y="200" width="54" height="70" rx="6" fill="#2B5CE6"/>
-<text x="770" y="233" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">营业利润 (EBIT)</text>
+<text x="770" y="233" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Operating Profit (EBIT)</text>
 <text x="770" y="251" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#2B5CE6">$18M · 18%</text>
 <rect x="700" y="295" width="54" height="94" rx="6" fill="#6D4DC4"/>
-<text x="770" y="340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">R&amp;D 研发投入</text>
+<text x="770" y="340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">R&amp;D Investment</text>
 <text x="770" y="358" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#6D4DC4">$24M · 24%</text>
 <rect x="700" y="414" width="54" height="86" rx="6" fill="#B87314"/>
-<text x="770" y="455" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">S&amp;M 销售市场</text>
+<text x="770" y="455" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">S&amp;M Sales &amp; Marketing</text>
 <text x="770" y="473" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#B87314">$22M · 22%</text>
 <rect x="700" y="525" width="54" height="40" rx="6" fill="#475569"/>
-<text x="770" y="543" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">G&amp;A 行政管理</text>
+<text x="770" y="543" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">G&amp;A Admin</text>
 <text x="770" y="561" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#475569">$8M · 8%</text>
 <rect x="1096" y="132" width="376" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
-<text x="1120" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. AI 毛利敏感度与 Rule of 40</text>
+<text x="1120" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. AI Gross Margin &amp; Rule of 40</text>
 <rect x="1120" y="190" width="328" height="108" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
 <rect x="1120" y="190" width="5" height="108" rx="2.5" fill="#D9533F"/>
-<text x="1134" y="214" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">COGS 拆解（$28M）</text>
-<text x="1134" y="233" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">大模型 Token / GPU 算力：$16M</text>
-<text x="1134" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">云基础 / 支持 / 支付通道：$12M</text>
+<text x="1134" y="214" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">COGS Breakdown ($28M)</text>
+<text x="1134" y="233" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">LLM Tokens / GPU Compute: $16M</text>
+<text x="1134" y="250" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">Cloud / Support / Payment Rails: $12M</text>
 <rect x="1120" y="318" width="328" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="1120" y="318" width="5" height="108" rx="2.5" fill="#0F8A6C"/>
-<text x="1134" y="342" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">提毛利杠杆（+6 pct）</text>
-<text x="1134" y="361" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">1. 大小模型路由：省 35% Token 费</text>
-<text x="1134" y="378" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">2. Prompt Cache 命中率 &gt; 60%</text>
+<text x="1134" y="342" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Margin Lever (+6 pct)</text>
+<text x="1134" y="361" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">1. Model Routing: Save 35% Tokens</text>
+<text x="1134" y="378" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">2. Prompt Cache Hit &gt; 60%</text>
 <rect x="1120" y="446" width="328" height="108" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="1120" y="446" width="5" height="108" rx="2.5" fill="#2B5CE6"/>
-<text x="1134" y="470" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Rule of 40 计算卡</text>
-<text x="1134" y="489" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">YoY 增速 (28%) + FCF 利润率 (18%)</text>
-<text x="1134" y="506" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">= 46（健康优秀线 ≥ 40）</text>
+<text x="1134" y="470" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Rule of 40 Card</text>
+<text x="1134" y="489" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#4B5563">YoY Growth (28%) + FCF Margin (18%)</text>
+<text x="1134" y="506" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#6B7280">= 46 (Healthy ≥ 40)</text>
 <rect x="1120" y="574" width="328" height="72" rx="10" fill="#0F172A"/>
 <text x="1284" y="606" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#93C5FD" text-anchor="middle">Rule of 40 = 46</text>
-<text x="1284" y="630" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">高成长且具备正向现金流造血能力</text>
+<text x="1284" y="630" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" fill="#CBD5E1" text-anchor="middle">High Growth w/ Positive Cash Flow</text>
 <rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="48" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
-<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">总收入 (ARR)</text>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Total Revenue (ARR)</text>
 <text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">$100M (+28%)</text>
 <rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="409" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
-<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">综合毛利率</text>
-<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">72% (AI 压降前 80%)</text>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Gross Margin</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">72% (80% Pre-AI)</text>
 <rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="770" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
-<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">AI 算力占收入比</text>
-<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">16%（重点优化）</text>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">AI Compute % of Rev</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">16% (Optimize)</text>
 <rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="1132" y="690" width="4" height="74" rx="2" fill="#6D4DC4"/>
-<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">营业利润率</text>
-<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">18% (FCF 正向)</text>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Operating Margin</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">18% (FCF Positive)</text>
 </svg>

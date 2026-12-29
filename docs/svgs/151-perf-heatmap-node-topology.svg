@@ -3,10 +3,10 @@
 <rect x="16" y="16" width="1368" height="788" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1368" height="92" rx="14" fill="#0F172A"/>
 <rect x="16" y="72" width="1368" height="36" fill="#0F172A"/>
-<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">服务调用热力节点拓扑图（Heatmap Node Graph）</text>
-<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">节点大小 = QPS 流量规模 · 节点颜色 = P99/错误率热力等级 · 连线粗细 = RPS · 一眼定位级联故障源头</text>
+<text x="52" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Service Call Heatmap Node Graph</text>
+<text x="52" y="85" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">Size = QPS · Color = P99/Error Heat · Edge = RPS · Pinpoint Cascade Root</text>
 <rect x="1138" y="44" width="210" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">可观测 / 拓扑招牌图</text>
+<text x="1243" y="66" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#93C5FD" text-anchor="middle">Observability / Topology Map</text>
 <rect x="52" y="136" width="1296" height="510" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
 <line x1="210" y1="386" x2="480" y2="236" stroke="#0F8A6C" stroke-width="3.0"/>
 <rect x="305.0" y="299.0" width="80" height="20" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1"/>
@@ -62,21 +62,21 @@
 <text x="1140" y="240" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">Hit 98%</text>
 <circle cx="1140" cy="396" r="66" fill="#991B1B" stroke="#FCA5A5" stroke-width="4"/>
 <text x="1140" y="392" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">★ Inv DB</text>
-<text x="1140" y="412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">P99 1.8s 熔断</text>
+<text x="1140" y="412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">P99 1.8s Circuit Break</text>
 <circle cx="1140" cy="556" r="44" fill="#0F8A6C" stroke="#A7F3D0" stroke-width="4"/>
 <text x="1140" y="552" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Event Bus</text>
 <text x="1140" y="572" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle">Lag 0.4s</text>
 <rect x="52" y="668" width="600" height="92" rx="12" fill="#FAFAF9" stroke="#DFE3EA" stroke-width="1.3"/>
-<text x="76" y="700" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827">热力等级色阶（4 阶健康度）</text>
+<text x="76" y="700" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#111827">Heat Scale (4 Health Tiers)</text>
 <circle cx="86" cy="730" r="9" fill="#0F8A6C"/>
-<text x="102" y="735" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563">健康 (&lt;50ms)</text>
+<text x="102" y="735" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563">Healthy (&lt;50ms)</text>
 <circle cx="226" cy="730" r="9" fill="#D97706"/>
-<text x="242" y="735" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563">亚健康 (&gt;300ms)</text>
+<text x="242" y="735" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563">Degraded (&gt;300ms)</text>
 <circle cx="366" cy="730" r="9" fill="#EA580C"/>
-<text x="382" y="735" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563">告警 (Err&gt;1%)</text>
+<text x="382" y="735" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563">Alert (Err&gt;1%)</text>
 <circle cx="506" cy="730" r="9" fill="#991B1B"/>
-<text x="522" y="735" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563">过载/熔断</text>
+<text x="522" y="735" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">Overload / Circuit Break</text>
 <rect x="676" y="668" width="672" height="92" rx="12" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.5"/>
-<text x="702" y="702" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">根因传导诊断（红 → 橙 → 黄）：</text>
-<text x="702" y="734" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Inv DB 慢查询锁表 (1.8s) 拖垮 Inventory → Order 线程池打满 → 反向污染 API Gateway 延迟。</text>
+<text x="702" y="702" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F">Root-Cause Propagation (Red → Orange → Yellow):</text>
+<text x="702" y="734" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563">Inv DB lock (1.8s) stalls Inventory → Order pool full → API Gateway latency</text>
 </svg>

@@ -1,102 +1,102 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 760" width="1380" height="760">
 <rect x="0" y="0" width="1380" height="760" rx="16" fill="#FAFAF9"/>
 <rect x="18" y="18" width="1344" height="724" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<text x="56" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#111827">系统流转链路与可观测盲区图</text>
-<text x="56" y="92" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#6B7280">红框标注 = 核心性能瓶颈 / 监控盲区  |  底部 3 张修复卡对应闭环治理动作</text>
+<text x="56" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#111827">System Flow &amp; Observability Blind Spots</text>
+<text x="56" y="92" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#6B7280">Red Box = Key Bottleneck / Blind Spot | Bottom 3 Cards = Fix Actions</text>
 <rect x="1032" y="44" width="136" height="30" rx="15" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.4"/>
-<text x="1100" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#D9533F" text-anchor="middle">★ 瓶颈 / 盲区</text>
+<text x="1100" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.7" font-weight="600" fill="#D9533F" text-anchor="middle">★ Bottleneck / Blind Spot</text>
 <rect x="1182" y="44" width="140" height="30" rx="15" fill="#F4F5F7" stroke="#C4CBD7" stroke-width="1.2"/>
-<text x="1252" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#4B5563" text-anchor="middle">正常流转节点</text>
+<text x="1252" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="600" fill="#4B5563" text-anchor="middle">Normal Flow Node</text>
 <polyline points="200,152 200,124 1180,124 1180,152" fill="none" stroke="#6B7280" stroke-width="1.6"/>
 <polygon points="200,152 195.45,145 204.55,145" fill="#6B7280"/>
 <rect x="570" y="112" width="240" height="24" rx="12" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1"/>
-<text x="690" y="129" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="middle">反馈闭环：异常告警 → 端侧降级与止血</text>
+<text x="690" y="129" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280" text-anchor="middle">Feedback Loop: Alert → Edge Fallback</text>
 <rect x="56" y="156" width="278" height="414" rx="12" fill="#EEF2FF" stroke="#B8C8FA" stroke-width="1.5"/>
 <rect x="56" y="156" width="278" height="42" rx="12" fill="#2B5CE6"/>
 <rect x="56" y="180" width="278" height="18" fill="#2B5CE6"/>
-<text x="195.0" y="183" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">端侧业务触点</text>
+<text x="195.0" y="183" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">On-Device Touchpoints</text>
 <line x1="338" y1="363.0" x2="370" y2="363.0" stroke="#6B7280" stroke-width="1.8"/>
 <polygon points="376,363.0 369,358.45 369,367.55" fill="#6B7280"/>
 <rect x="72" y="214" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
-<text x="195.0" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">交易 H5（核心基本盘）</text>
-<text x="195.0" y="269" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">商品 · 加购 · 下单 · 支付</text>
+<text x="195.0" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Commerce H5 (Core Base)</text>
+<text x="195.0" y="269" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Item · Cart · Order · Pay</text>
 <rect x="72" y="304" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
-<text x="195.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">站点自助大屏（新建）</text>
-<text x="195.0" y="359" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">自助下单 · 断网续传</text>
+<text x="195.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Site Self-Serve Dashboard (New)</text>
+<text x="195.0" y="359" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Self-Order · Offline Resume</text>
 <rect x="72" y="394" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
-<text x="195.0" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">私域消息入口</text>
-<text x="195.0" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">会话触达 · 通知跳转</text>
+<text x="195.0" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Private Channel Entry</text>
+<text x="195.0" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Session Push · Deep Link</text>
 <rect x="72" y="484" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#B8C8FA" stroke-width="1.2"/>
-<text x="195.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">官网与营销落地页</text>
-<text x="195.0" y="539" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">品牌承接 · 自然增长试点</text>
+<text x="195.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Website &amp; Landing Pages</text>
+<text x="195.0" y="539" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Brand Capture · Organic Pilot</text>
 <rect x="380" y="156" width="278" height="414" rx="12" fill="#ECF7F4" stroke="#9AD6C5" stroke-width="1.5"/>
 <rect x="380" y="156" width="278" height="42" rx="12" fill="#0F8A6C"/>
 <rect x="380" y="180" width="278" height="18" fill="#0F8A6C"/>
-<text x="519.0" y="183" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">接入与前端底座</text>
+<text x="519.0" y="183" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Ingestion &amp; Frontend Base</text>
 <line x1="662" y1="363.0" x2="694" y2="363.0" stroke="#6B7280" stroke-width="1.8"/>
 <polygon points="700,363.0 693,358.45 693,367.55" fill="#6B7280"/>
 <rect x="396" y="214" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
-<text x="519.0" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">CDN / 拆包 / 缓存</text>
-<text x="519.0" y="269" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">骨架屏与弱网加载策略</text>
+<text x="519.0" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">CDN / Chunking / Cache</text>
+<text x="519.0" y="269" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Skeleton &amp; Slow-Net Loading</text>
 <rect x="396" y="304" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
-<text x="519.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">跨端协议与配置渲染</text>
-<text x="519.0" y="359" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">H5 / 大屏同源 Schema</text>
+<text x="519.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Cross-Platform Protocol &amp; Config UI</text>
+<text x="519.0" y="359" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">H5 / TV Unified Schema</text>
 <rect x="396" y="394" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
-<text x="519.0" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">私域适配热更新层</text>
-<text x="519.0" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">独立客户端发版下发</text>
+<text x="519.0" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Private-Domain Hotfix Adapter</text>
+<text x="519.0" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Independent Client Release</text>
 <rect x="396" y="484" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#9AD6C5" stroke-width="1.2"/>
-<text x="519.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">统一业务埋点 SDK</text>
-<text x="519.0" y="539" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">按站点与版本聚合上报</text>
+<text x="519.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Unified Tracking SDK</text>
+<text x="519.0" y="539" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Aggregate Report by Site &amp; Version</text>
 <rect x="704" y="156" width="278" height="414" rx="12" fill="#FEF7EB" stroke="#EED09D" stroke-width="1.5"/>
 <rect x="704" y="156" width="278" height="42" rx="12" fill="#B87314"/>
 <rect x="704" y="180" width="278" height="18" fill="#B87314"/>
-<text x="843.0" y="183" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">服务端与外部依赖</text>
+<text x="843.0" y="183" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Backend &amp; External Deps</text>
 <line x1="986" y1="363.0" x2="1018" y2="363.0" stroke="#6B7280" stroke-width="1.8"/>
 <polygon points="1024,363.0 1017,358.45 1017,367.55" fill="#6B7280"/>
 <rect x="720" y="214" width="246" height="76" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="2.0"/>
-<text x="843.0" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">★ 首页聚合接口瓶颈</text>
-<text x="843.0" y="269" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">均值 RT 1.4s + 端侧重渲染</text>
+<text x="843.0" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">★ Home Aggregator API Bottleneck</text>
+<text x="843.0" y="269" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Avg RT 1.4s + Client Re-render</text>
 <rect x="720" y="304" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.2"/>
-<text x="843.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">订单与结算核心服务</text>
-<text x="843.0" y="359" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">交易与状态流转主链</text>
+<text x="843.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Order &amp; Settlement Core</text>
+<text x="843.0" y="359" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Core Txn &amp; State Machine</text>
 <rect x="720" y="394" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#EED09D" stroke-width="1.2"/>
-<text x="843.0" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">支付网关 &amp; 履约通知</text>
-<text x="843.0" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">闭环下游强依赖接口</text>
+<text x="843.0" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Payment Gateway &amp; Fulfillment</text>
+<text x="843.0" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Close Hard Downstream Deps</text>
 <rect x="720" y="484" width="246" height="76" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="2.0"/>
-<text x="843.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">★ 外部消息通道易变</text>
-<text x="843.0" y="539" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">接口与页面结构易受限</text>
+<text x="843.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">★ Volatile External Channels</text>
+<text x="843.0" y="539" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">API &amp; DOM Constraints</text>
 <rect x="1028" y="156" width="278" height="414" rx="12" fill="#F3F0FC" stroke="#C9BAF2" stroke-width="1.5"/>
 <rect x="1028" y="156" width="278" height="42" rx="12" fill="#6D4DC4"/>
 <rect x="1028" y="180" width="278" height="18" fill="#6D4DC4"/>
-<text x="1167.0" y="183" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">监控 · 告警 · AI 闭环</text>
+<text x="1167.0" y="183" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Monitor · Alert · AI Loop</text>
 <rect x="1044" y="214" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
-<text x="1167.0" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">基础监控（已建）</text>
-<text x="1167.0" y="269" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">APM / 服务存活与错误率</text>
+<text x="1167.0" y="246" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Basic Monitoring (Built)</text>
+<text x="1167.0" y="269" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">APM / Service Health &amp; Errors</text>
 <rect x="1044" y="304" width="246" height="76" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="2.0"/>
-<text x="1167.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">★ 盲区：业务漏斗监控</text>
-<text x="1167.0" y="359" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">缺 P0–P2 分级与认领</text>
+<text x="1167.0" y="336" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#D9533F" text-anchor="middle">★ Blind Spot: Funnel Monitoring</text>
+<text x="1167.0" y="359" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Missing P0–P2 Triage &amp; Owners</text>
 <rect x="1044" y="394" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
-<text x="1167.0" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">主动探测（每 5 分钟）</text>
-<text x="1167.0" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">关键链路与接口拨测</text>
+<text x="1167.0" y="426" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">Active Probe (Every 5 min)</text>
+<text x="1167.0" y="449" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Critical Path &amp; API Probing</text>
 <rect x="1044" y="484" width="246" height="76" rx="8" fill="#FFFFFF" stroke="#C9BAF2" stroke-width="1.2"/>
-<text x="1167.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">AI 告警分析 Agent</text>
-<text x="1167.0" y="539" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">关联变更自动定位根因</text>
+<text x="1167.0" y="516" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle">AI Alert Triage Agent</text>
+<text x="1167.0" y="539" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" fill="#4B5563" text-anchor="middle">Change-Correlated Auto RCA</text>
 <rect x="56" y="616" width="384" height="82" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
 <rect x="56" y="616" width="384" height="5" rx="2.5" fill="#D9533F"/>
-<text x="248.0" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">断点修复 1：首页接口 1.4s</text>
-<text x="248.0" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">→  BFF / 聚合瘦身压至 ≤ 800ms</text>
+<text x="248.0" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Fix Break 1: Home API 1.4s</text>
+<text x="248.0" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">→  BFF Trim down to ≤ 800ms</text>
 <line x1="248.0" y1="616" x2="248.0" y2="578" stroke="#D9533F" stroke-width="1.8"/>
 <polygon points="248.0,572 243.45,579 252.55,579" fill="#D9533F"/>
 <rect x="498" y="616" width="384" height="82" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
 <rect x="498" y="616" width="384" height="5" rx="2.5" fill="#D9533F"/>
-<text x="690.0" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">断点修复 2：业务监控空白</text>
-<text x="690.0" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">→  漏斗埋点 + 分级认领 + AI 定位</text>
+<text x="690.0" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Fix Break 2: Monitoring Blind Spot</text>
+<text x="690.0" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">→  Funnel Track + Triage + AI Locate</text>
 <line x1="690.0" y1="616" x2="690.0" y2="578" stroke="#D9533F" stroke-width="1.8"/>
 <polygon points="690.0,572 685.45,579 694.55,579" fill="#D9533F"/>
 <rect x="940" y="616" width="384" height="82" rx="10" fill="#FFFFFF" stroke="#D9533F" stroke-width="1.5"/>
 <rect x="940" y="616" width="384" height="5" rx="2.5" fill="#D9533F"/>
-<text x="1132.0" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">断点修复 3：外部通道靠人工</text>
-<text x="1132.0" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">→  主动探测 + 热更新 + 通道降级</text>
+<text x="1132.0" y="650" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Fix Break 3: Manual External Channel</text>
+<text x="1132.0" y="676" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#4B5563" text-anchor="middle">→  Probing + Hotfix + Fallback</text>
 <line x1="1132.0" y1="616" x2="1132.0" y2="578" stroke="#D9533F" stroke-width="1.8"/>
 <polygon points="1132.0,572 1127.45,579 1136.55,579" fill="#D9533F"/>
 </svg>

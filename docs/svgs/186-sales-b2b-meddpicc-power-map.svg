@@ -3,96 +3,96 @@
 <rect x="16" y="16" width="1488" height="764" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
 <rect x="16" y="16" width="1488" height="90" rx="14" fill="#0F172A"/>
 <rect x="16" y="70" width="1488" height="36" fill="#0F172A"/>
-<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">B2B 大客户采购决策链与权力地图（MEDDPICC 标杆大单作战）</text>
-<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">开公司 · B2B 拿单：经济决策者 / Champion / 技术否决人 / 法务采购关系与攻防状态</text>
+<text x="48" y="56" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">B2B Enterprise Buying Map (MEDDPICC Playbook)</text>
+<text x="48" y="83" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" fill="#CBD5E1">B2B Deal Map: Economic Buyer / Champion / Tech Blocker / Legal &amp; Status</text>
 <rect x="1264" y="42" width="208" height="34" rx="17" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
 <text x="1368" y="64" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="600" fill="#93C5FD" text-anchor="middle">SALES · #186</text>
 <rect x="48" y="132" width="960" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
-<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. 客户内部权力拓扑图（红=反对/否决 · 绿=支持/Champion · 蓝=待突破）</text>
+<text x="72" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">A. Stakeholder Power Map (Red=Blocker · Green=Champion · Blue=Target)</text>
 <rect x="360" y="190" width="320" height="92" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="360" y="190" width="5" height="92" rx="2.5" fill="#2B5CE6"/>
 <text x="374" y="214" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">CIO / VP Eng（Economic Buyer）</text>
-<text x="374" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">掌握 $500K 预算签字权</text>
-<text x="374" y="253" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">状态：中立 · 需证明 ROI &amp; 降本</text>
+<text x="374" y="234" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Holds $500K Budget Sign-Off</text>
+<text x="374" y="253" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Status: Neutral · Prove ROI &amp; Cost Cut</text>
 <line x1="520" y1="282" x2="520" y2="319.5" stroke="#475569" stroke-width="1.8"/><polygon points="520,324 516.425,318.5 523.575,318.5" fill="#475569"/>
 <line x1="220" y1="304" x2="220" y2="319.5" stroke="#475569" stroke-width="1.6"/><polygon points="220,324 216.425,318.5 223.575,318.5" fill="#475569"/>
 <line x1="820" y1="304" x2="820" y2="319.5" stroke="#475569" stroke-width="1.6"/><polygon points="820,324 816.425,318.5 823.575,318.5" fill="#475569"/>
 <line x1="220" y1="304" x2="820" y2="304" stroke="#475569" stroke-width="1.5"/>
 <rect x="80" y="324" width="280" height="114" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.3"/>
 <rect x="80" y="324" width="5" height="114" rx="2.5" fill="#0F8A6C"/>
-<text x="94" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">平台负责人（Champion ★）</text>
-<text x="94" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">痛点最深 · 愿带我们见 EB</text>
-<text x="94" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">动作：共同打磨内部立项 PPT</text>
+<text x="94" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Platform Lead (Champion ★)</text>
+<text x="94" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Deepest Pain · Introduces EB</text>
+<text x="94" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Act: Co-Build Internal Pitch</text>
 <rect x="390" y="324" width="260" height="114" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.3"/>
 <rect x="390" y="324" width="5" height="114" rx="2.5" fill="#D9533F"/>
-<text x="404" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">安全架构师（Blocker !）</text>
-<text x="404" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">担忧数据出境与合规</text>
-<text x="404" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">动作：输出 SOC2 + 私有化 POC</text>
+<text x="404" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Security Architect (Blocker !)</text>
+<text x="404" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Cross-Border &amp; Compliance Concerns</text>
+<text x="404" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Act: Deliver SOC2 + Priv POC</text>
 <rect x="680" y="324" width="300" height="114" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="680" y="324" width="5" height="114" rx="2.5" fill="#B87314"/>
-<text x="694" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">采购 &amp; 法务（Paper Process）</text>
-<text x="694" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">关注 MSA 条款与折扣</text>
-<text x="694" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">动作：提前 30 天发标准合同</text>
+<text x="694" y="348" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Procurement &amp; Legal (Paper Process)</text>
+<text x="694" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Watch MSA Terms &amp; Discounts</text>
+<text x="694" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Act: Send Std MSA 30d Early</text>
 <rect x="80" y="496" width="420" height="136" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="80" y="496" width="5" height="136" rx="2.5" fill="#0F8A6C"/>
-<text x="94" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">一线研发 / 业务终端用户（200 人）</text>
-<text x="94" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">POC 评分 4.7/5 · 强烈支持替换旧工具</text>
-<text x="94" y="559" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">风险：需配套迁移脚本降低切换摩擦</text>
+<text x="94" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Frontline Devs / End Users (200)</text>
+<text x="94" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">POC 4.7/5 · Strong Legacy Replacement</text>
+<text x="94" y="559" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Risk: Needs Migration Scripts to Cut Friction</text>
 <rect x="540" y="496" width="440" height="136" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.3"/>
 <rect x="540" y="496" width="5" height="136" rx="2.5" fill="#D9533F"/>
-<text x="554" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">竞品在位厂商（Incumbent Threat）</text>
-<text x="554" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">年框还有 2 个月到期 · 正在降价 30% 留客</text>
-<text x="554" y="559" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">破局：卖 AI 自动化提效而非拼单价</text>
+<text x="554" y="520" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#111827">Incumbent Threat</text>
+<text x="554" y="540" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#4B5563">Annual Contract Ends in 2m · 30% Retention Discount</text>
+<text x="554" y="559" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.2" fill="#6B7280">Move: Sell AI Efficiency, Not Price Cuts</text>
 <line x1="220" y1="438" x2="220" y2="491.5" stroke="#0F8A6C" stroke-width="1.8"/><polygon points="220,496 216.425,490.5 223.575,490.5" fill="#0F8A6C"/>
 <line x1="820" y1="438" x2="820" y2="491.5" stroke="#D9533F" stroke-width="1.6" stroke-dasharray="5,4"/><polygon points="820,496 816.425,490.5 823.575,490.5" fill="#D9533F"/>
 <rect x="1032" y="132" width="440" height="538" rx="12" fill="#FAFAF9" stroke="#C4CBD7" stroke-width="1.3"/>
-<text x="1056" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. MEDDPICC 赢单体检卡</text>
+<text x="1056" y="164" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="14" font-weight="700" fill="#111827">B. MEDDPICC Deal Scorecard</text>
 <rect x="1056" y="188" width="392" height="46" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="1056" y="188" width="5" height="46" rx="2.5" fill="#0F8A6C"/>
 <text x="1072" y="216" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">M · Metrics</text>
-<text x="1434" y="216" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#0F8A6C" text-anchor="end">年省人力成本 $1.2M</text>
+<text x="1434" y="216" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#0F8A6C" text-anchor="end">Saves $1.2M/yr Labor</text>
 <rect x="1056" y="246" width="392" height="46" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="1056" y="246" width="5" height="46" rx="2.5" fill="#2B5CE6"/>
 <text x="1072" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">E · Economic Buyer</text>
-<text x="1434" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#2B5CE6" text-anchor="end">CIO 待高层 1v1 确认</text>
+<text x="1434" y="274" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#2B5CE6" text-anchor="end">CIO Pending Exec 1:1</text>
 <rect x="1056" y="304" width="392" height="46" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="1056" y="304" width="5" height="46" rx="2.5" fill="#0F8A6C"/>
 <text x="1072" y="332" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">D · Decision Criteria</text>
-<text x="1434" y="332" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#0F8A6C" text-anchor="end">安全 &gt; 性能 &gt; 价格</text>
+<text x="1434" y="332" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#0F8A6C" text-anchor="end">Security &gt; Performance &gt; Price</text>
 <rect x="1056" y="362" width="392" height="46" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="1056" y="362" width="5" height="46" rx="2.5" fill="#2B5CE6"/>
 <text x="1072" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">D · Decision Process</text>
-<text x="1434" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#2B5CE6" text-anchor="end">POC -&gt; 安全审 -&gt; 采购</text>
+<text x="1434" y="390" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#2B5CE6" text-anchor="end">POC -&gt; Security -&gt; Procurement</text>
 <rect x="1056" y="420" width="392" height="46" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="1056" y="420" width="5" height="46" rx="2.5" fill="#B87314"/>
 <text x="1072" y="448" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">P · Paper Process</text>
-<text x="1434" y="448" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#B87314" text-anchor="end">MSA 红线预审已完成</text>
+<text x="1434" y="448" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#B87314" text-anchor="end">MSA Redlines Pre-Cleared</text>
 <rect x="1056" y="478" width="392" height="46" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="1056" y="478" width="5" height="46" rx="2.5" fill="#0F8A6C"/>
 <text x="1072" y="506" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">I · Identify Pain</text>
-<text x="1434" y="506" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#0F8A6C" text-anchor="end">发布回滚耗时 4 小时</text>
+<text x="1434" y="506" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#0F8A6C" text-anchor="end">4h Release Rollback</text>
 <rect x="1056" y="536" width="392" height="46" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="1056" y="536" width="5" height="46" rx="2.5" fill="#0F8A6C"/>
 <text x="1072" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">C · Champion</text>
-<text x="1434" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#0F8A6C" text-anchor="end">平台总监已强力背书</text>
+<text x="1434" y="564" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#0F8A6C" text-anchor="end">Platform Director Strongly Endorses</text>
 <rect x="1056" y="594" width="392" height="46" rx="7" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
 <rect x="1056" y="594" width="5" height="46" rx="2.5" fill="#D9533F"/>
 <text x="1072" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#111827">C · Competition</text>
-<text x="1434" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#D9533F" text-anchor="end">竞品降价威胁需防</text>
+<text x="1434" y="622" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" font-weight="600" fill="#D9533F" text-anchor="end">Guard Against Rival Price Cuts</text>
 <rect x="48" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="48" y="690" width="4" height="74" rx="2" fill="#2B5CE6"/>
-<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">商机金额 (ACV)</text>
-<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">$480K / 年</text>
+<text x="62" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Deal Size (ACV)</text>
+<text x="62" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">$480K / yr</text>
 <rect x="409" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="409" y="690" width="4" height="74" rx="2" fill="#0F8A6C"/>
-<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">预测赢单概率</text>
-<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">68% (Commit 冲刺)</text>
+<text x="423" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Predict Win Probability</text>
+<text x="423" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">68% (Commit Sprint)</text>
 <rect x="770" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="770" y="690" width="4" height="74" rx="2" fill="#D9533F"/>
-<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">最大卡点</text>
-<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">安全架构师否决权</text>
+<text x="784" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Biggest Bottleneck</text>
+<text x="784" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Security Architect Veto</text>
 <rect x="1132" y="690" width="340" height="74" rx="8" fill="#F8FAFC" stroke="#C4CBD7" stroke-width="1.2"/>
 <rect x="1132" y="690" width="4" height="74" rx="2" fill="#B87314"/>
-<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">下次高层动作</text>
-<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">本周五 CIO 对齐会</text>
+<text x="1146" y="714" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11" font-weight="600" fill="#6B7280">Next Exec Action</text>
+<text x="1146" y="742" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="17.5" font-weight="800" fill="#111827">Friday CIO Alignment</text>
 </svg>

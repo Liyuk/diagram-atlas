@@ -803,9 +803,9 @@ python3 pipeline/run_pipeline.py --input docs/arch.md --mode once --sink cmd --s
         <button class="btn btn-primary" style="width:100%;justify-content:center;padding:11px" onclick="copyText(document.getElementById('agent-prompt').value)"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="btn_copy_prompt">复制完整 Agent 指令</span></button>
         <div style="display:flex;gap:6px;flex-wrap:wrap;padding-top:6px;border-top:1px solid var(--glass-bdr)">
           <button class="btn" style="flex:1;justify-content:center;padding:7px 8px;font-size:11.5px" onclick="downloadCurrentSvg()"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>SVG</span></button>
-          <button class="btn" style="flex:1;justify-content:center;padding:7px 8px;font-size:11.5px" onclick="copyCurrentPng()"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy PNG</span></button>
+          <button class="btn" style="flex:1;justify-content:center;padding:7px 8px;font-size:11.5px" onclick="copyCurrentPng()"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="btn_copy_png">复制 PNG</span></button>
           <button class="btn" style="flex:1;justify-content:center;padding:7px 8px;font-size:11.5px" onclick="downloadCurrentPng()"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>2x PNG</span></button>
-          <button class="btn" style="flex:1;justify-content:center;padding:7px 8px;font-size:11.5px" onclick="copyDetailShareLink()"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Share</span></button>
+          <button class="btn" style="flex:1;justify-content:center;padding:7px 8px;font-size:11.5px" onclick="copyDetailShareLink()"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="btn_share">分享</span></button>
           <button class="btn" style="justify-content:center;padding:7px 10px;font-size:11.5px" data-i18n="btn_copy_path" onclick="copyText(curSource)">Path</button>
         </div>
       </div>
@@ -931,7 +931,7 @@ const I18N = {
     b2_1:'#002 演进全景', b2_2:'#168 Multi-Agent', b2_3:'#196 红队攻击树', b2_4:'#165 OTel 瀑布',
     b3_1:'#206 Method 总览', b3_2:'#218 雷达图', b3_3:'#225 综述分类树', b3_4:'#228 森林图',
     end_cta_title:'准备好挑一张骨架直接开画了吗？', end_cta_studio:'浏览全部 146 张图谱 →', end_cta_pipe:'10 秒接入 Agent Skill →', io_in_h3:'原始文档 / 指标表输入', io_out_h3:'自动产出 100% 兼容矢量图',
-    footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A 纯 SVG · 零外部 CDN · 零私有文档链接',
+    btn_copy_png:'复制 PNG', btn_share:'分享', footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A 纯 SVG · 零外部 CDN · 零私有文档链接',
   },
   en: {
     doc_title: 'DiagramAtlas · 146 S+A Pure Vector Diagrams & Agent Skill',
@@ -1017,7 +1017,7 @@ const I18N = {
     b2_1:'#002 Panorama', b2_2:'#168 Multi-Agent', b2_3:'#196 Attack Tree', b2_4:'#165 OTel Trace',
     b3_1:'#206 Method Overview', b3_2:'#218 Radar Chart', b3_3:'#225 Survey Taxonomy', b3_4:'#228 Forest Plot',
     end_cta_title:'Ready to pick a skeleton and start diagramming?', end_cta_studio:'Browse all 146 diagrams →', end_cta_pipe:'10-sec Agent Install →', io_in_h3:'Markdown PRD / Metrics Input', io_out_h3:'Clean Editable SVG Output',
-    footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A Pure SVGs · Zero external CDNs · Zero private doc links',
+    btn_copy_png:'Copy PNG', btn_share:'Share', footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A Pure SVGs · Zero external CDNs · Zero private doc links',
   },
   ja: {
     doc_title: 'DiagramAtlas · 146 S+A ベクター図譜 & Agent Skill',
@@ -1103,7 +1103,7 @@ const I18N = {
     b2_1:'#002 進化全景', b2_2:'#168 Multi-Agent', b2_3:'#196 攻撃ツリー', b2_4:'#165 OTel 滝図',
     b3_1:'#206 Method 概要', b3_2:'#218 レーダー図', b3_3:'#225 分類ツリー', b3_4:'#228 フォレスト図',
     end_cta_title:'骨格を選んで今すぐ作図しますか？', end_cta_studio:'全 146 図を見る →', end_cta_pipe:'10 秒で Agent 導入 →', io_in_h3:'Markdown / 指標入力', io_out_h3:'編集可能 SVG 出力',
-    footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A 純 SVG · CDN 不要',
+    btn_copy_png:'PNG コピー', btn_share:'共有', footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A 純 SVG · CDN 不要',
   },
   ko: {
     doc_title: 'DiagramAtlas · 146 S+A 순수 벡터 다이어그램 & Agent Skill',
@@ -1189,7 +1189,7 @@ const I18N = {
     b2_1:'#002 진화 전경', b2_2:'#168 Multi-Agent', b2_3:'#196 공격 트리', b2_4:'#165 OTel 추적',
     b3_1:'#206 Method 개요', b3_2:'#218 레이더 차트', b3_3:'#225 분류 트리', b3_4:'#228 포레스트 플롯',
     end_cta_title:'골격을 선택해 바로 시작해 볼까요?', end_cta_studio:'146개 도표 모두 보기 →', end_cta_pipe:'10초 Agent 설치 →', io_in_h3:'Markdown / 지표 입력', io_out_h3:'편집 가능 SVG 출력',
-    footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A SVG · 외부 CDN 없음',
+    btn_copy_png:'PNG 복사', btn_share:'공유', footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A SVG · 외부 CDN 없음',
   },
   es: {
     doc_title: 'DiagramAtlas · 146 Diagramas Vectoriales S+A y Agent Skill',
@@ -1275,7 +1275,7 @@ const I18N = {
     b2_1:'#002 Panorama', b2_2:'#168 Multi-Agent', b2_3:'#196 Árbol Ataque', b2_4:'#165 OTel Trace',
     b3_1:'#206 Método', b3_2:'#218 Radar', b3_3:'#225 Taxonomía', b3_4:'#228 Forest Plot',
     end_cta_title:'¿Listo para elegir un esqueleto y crear tu diagrama?', end_cta_studio:'Ver los 146 diagramas →', end_cta_pipe:'Instalar Skill en 10s →', io_in_h3:'Entrada Markdown / Métricas', io_out_h3:'Salida SVG editable',
-    footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 SVG S+A · Sin CDN externos',
+    btn_copy_png:'Copiar PNG', btn_share:'Compartir', footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 SVG S+A · Sin CDN externos',
   },
 };
 
@@ -1659,13 +1659,20 @@ function updateAgentPrompt() {
   const x = BY_ID[curDetailId];
   if (!x) return;
   const topic = document.getElementById('agent-topic').value.trim() || t('prompt_topic_default');
-  const prompt = [
+  const prompt = curLang === 'zh' ? [
+    `1. Skill 规范：skills/feishu-diagram-studio/SKILL.md`,
+    `2. 参考骨架：${x.source}  （#${String(x.id).padStart(3,'0')} · ${x.domain} · ${x.structure}）`,
+    `3. 我的内容：${topic}`,
+    `4. 设计系统：${curTheme}（通过 design_tokens.py 或 pipeline --theme ${curTheme} 换肤）`,
+    `5. 输出语言：中文（图内标题与节点文案使用简体中文）`,
+    `6. 输出要求：100% 飞书白板兼容纯净 SVG（禁 opacity 与禁用标签，<polygon> 箭头），并用 scripts/svg_qa_check.py 校验 0 告警。`,
+  ].join('\n') : [
     `1. Skill: skills/feishu-diagram-studio/SKILL.md`,
     `2. Skeleton: ${x.source}  (#${String(x.id).padStart(3,'0')} · ${x.domain} · ${x.structure})`,
     `3. Input: ${topic}`,
     `4. Design System: ${curTheme} (re-theme via design_tokens.py / pipeline --theme ${curTheme})`,
     `5. Target Language: ${curLang} (write all diagram labels/titles in ${curLang})`,
-    `6. Output: 100% Feishu-compatible SVG (no opacity, no forbidden tags, <polygon> arrows). Validate with scripts/svg_qa_check.py (0 warnings).`,
+    `6. Output: 100% clean editable SVG (no opacity, no forbidden tags, <polygon> arrows). Validate with scripts/svg_qa_check.py (0 warnings).`,
   ].join('\n');
   document.getElementById('agent-prompt').value = prompt;
 }

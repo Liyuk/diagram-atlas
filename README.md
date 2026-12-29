@@ -33,6 +33,8 @@
 
 ---
 
+> Read the launch post: **[Introducing DiagramAtlas](blog/introducing-diagram-atlas.md)** ([中文博客](blog/introducing-diagram-atlas.zh-CN.md))
+
 ## Why DiagramAtlas?
 
 - **Zero-MCP Agent Skill (`SKILL.md`)** — No daemon server, no ports, no OAuth. Drop the skill into Claude Code, Cursor, Codex, or Antigravity and let your agent read `SKILL.md` + 146 SVG skeletons directly.

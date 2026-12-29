@@ -24,6 +24,8 @@
 
 ---
 
+> 阅读发布博客：**[开源发布 DiagramAtlas](blog/introducing-diagram-atlas.zh-CN.md)**（[English Post](blog/introducing-diagram-atlas.md)）
+
 ## 核心数据（口径已全局统一）
 
 | 集合 | 数量 | 说明 |

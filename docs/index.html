@@ -513,7 +513,7 @@
           <button class="btn" type="button" onclick="toggleHeroInstall()" data-i18n="hero_cta_cmd">1 行命令接入 Agent</button>
         </div>
         <div id="hero-install" style="display:none;max-width:720px;margin:16px auto 0;text-align:left">
-          <pre class="cmd" style="margin:0;padding:12px 14px;font-size:11.8px;white-space:pre-wrap;display:flex;justify-content:space-between;align-items:center;gap:10px"><code id="hero-install-cmd">git clone https://github.com/liyuk/diagram-atlas.git &amp;&amp; mkdir -p ~/.agents/skills &amp;&amp; cp -r diagram-atlas/skills/feishu-diagram-studio ~/.agents/skills/</code><button class="btn btn-primary" type="button" style="padding:6px 12px;font-size:11.5px;flex-shrink:0" onclick="copyText(document.getElementById('hero-install-cmd').innerText)"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg></button></pre>
+          <pre class="cmd" style="margin:0;padding:12px 14px;font-size:11.8px;white-space:pre-wrap;display:flex;justify-content:space-between;align-items:center;gap:10px"><code id="hero-install-cmd">curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash</code><button class="btn btn-primary" type="button" style="padding:6px 12px;font-size:11.5px;flex-shrink:0" onclick="copyText(document.getElementById('hero-install-cmd').innerText)"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg></button></pre>
         </div>
         <div class="stat-row">
           <div class="stat-chip"><b data-i18n="stat1_v">146 张</b><span data-i18n="stat1_l">S+A 纯 SVG</span></div>
@@ -591,6 +591,13 @@
         </div>
         <div class="mosaic" id="mosaic-paper"></div>
       </div>
+      <div class="glass" style="margin-top:34px;padding:18px 24px;border-radius:18px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px">
+        <strong style="font-size:15px;color:var(--ink)" data-i18n="end_cta_title">准备好挑一张骨架直接开画了吗？</strong>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#/studio" style="padding:10px 18px;font-size:13px" data-i18n="end_cta_studio">浏览全部 146 张图谱 →</a>
+          <a class="btn" href="#/pipeline" style="padding:10px 18px;font-size:13px" data-i18n="end_cta_pipe">10 秒接入 Agent Skill →</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -659,10 +666,11 @@
     <div class="pipe-card glass" style="margin-bottom:24px">
       <span class="story-eyebrow" data-i18n="inst_eye">QUICK START · 30 SECONDS</span>
       <h3 data-i18n="inst_h3">30 秒接入 Zero-MCP Skill（安装与验证）</h3>
-      <pre class="cmd" id="install-cmd" style="margin:12px 0"><code># 1. Clone repo
-git clone https://github.com/liyuk/diagram-atlas.git
+      <pre class="cmd" id="install-cmd" style="margin:12px 0"><code># 0. One-line install (recommended: clones to ~/.diagram-atlas &amp; syncs Skill)
+curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
-# 2. Install Zero-MCP Skill (Antigravity / Claude Code / Codex)
+# Or manual:
+git clone https://github.com/liyuk/diagram-atlas.git
 mkdir -p ~/.agents/skills &amp;&amp; cp -r diagram-atlas/skills/feishu-diagram-studio ~/.agents/skills/
 
 # 3. Verify environment (0 external Python deps required)
@@ -711,6 +719,27 @@ python3 diagram-atlas/pipeline/run_pipeline.py --input diagram-atlas/examples/sa
         <h3 data-i18n="rc3_h3">顶会论文 Method / 实验图</h3>
         <p data-i18n="rc3_p" style="margin-bottom:14px">选用 Okabe-Ito 纯白底 academic-paper 骨架，一键产出可直接进 Overleaf 的矢量图。</p>
         <button class="btn" style="padding:8px 14px;font-size:12.5px" onclick="copyText(t('rc3_prompt'))"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="rc_copy">复制指令</span></button>
+      </div>
+    </div>
+
+    <div class="pipe-grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr));margin-bottom:24px">
+      <div class="pipe-card glass">
+        <span class="story-eyebrow">INPUT · MARKDOWN PRD</span>
+        <h3 data-i18n="io_in_h3">原始文档 / 指标表输入</h3>
+        <pre class="cmd" style="margin:10px 0 0;font-size:11.5px;white-space:pre-wrap"><code># Multi-Agent Context Architecture
+## Control Plane
+- Orchestrator: Intent routing &amp; planning
+- Policy Guard: Safety &amp; budget limits
+## Context &amp; Memory
+- Working Memory: Active session window
+- Vector Store: Hybrid RAG retrieval</code></pre>
+      </div>
+      <div class="pipe-card glass">
+        <span class="story-eyebrow">OUTPUT · CLEAN EDITABLE SVG</span>
+        <h3 data-i18n="io_out_h3">自动产出 100% 兼容矢量图</h3>
+        <div style="background:#fff;border-radius:10px;padding:8px;margin-top:10px;border:1px solid var(--glass-bdr)">
+          <img loading="lazy" src="svgs/168-ai-multi-agent-context-mcp.svg" alt="Example output SVG" style="width:100%;height:auto;display:block;border-radius:6px"/>
+        </div>
       </div>
     </div>
 
@@ -774,6 +803,7 @@ python3 pipeline/run_pipeline.py --input docs/arch.md --mode once --sink cmd --s
         <button class="btn btn-primary" style="width:100%;justify-content:center;padding:11px" onclick="copyText(document.getElementById('agent-prompt').value)"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="btn_copy_prompt">复制完整 Agent 指令</span></button>
         <div style="display:flex;gap:6px;flex-wrap:wrap;padding-top:6px;border-top:1px solid var(--glass-bdr)">
           <button class="btn" style="flex:1;justify-content:center;padding:7px 8px;font-size:11.5px" onclick="downloadCurrentSvg()"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>SVG</span></button>
+          <button class="btn" style="flex:1;justify-content:center;padding:7px 8px;font-size:11.5px" onclick="copyCurrentPng()"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy PNG</span></button>
           <button class="btn" style="flex:1;justify-content:center;padding:7px 8px;font-size:11.5px" onclick="downloadCurrentPng()"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>2x PNG</span></button>
           <button class="btn" style="flex:1;justify-content:center;padding:7px 8px;font-size:11.5px" onclick="copyDetailShareLink()"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Share</span></button>
           <button class="btn" style="justify-content:center;padding:7px 10px;font-size:11.5px" data-i18n="btn_copy_path" onclick="copyText(curSource)">Path</button>
@@ -900,6 +930,7 @@ const I18N = {
     b1_1:'#001 战略屋', b1_2:'#119 ARR 桥接', b1_3:'#174 P&L 桑基流', b1_4:'#183 Cap Table',
     b2_1:'#002 演进全景', b2_2:'#168 Multi-Agent', b2_3:'#196 红队攻击树', b2_4:'#165 OTel 瀑布',
     b3_1:'#206 Method 总览', b3_2:'#218 雷达图', b3_3:'#225 综述分类树', b3_4:'#228 森林图',
+    end_cta_title:'准备好挑一张骨架直接开画了吗？', end_cta_studio:'浏览全部 146 张图谱 →', end_cta_pipe:'10 秒接入 Agent Skill →', io_in_h3:'原始文档 / 指标表输入', io_out_h3:'自动产出 100% 兼容矢量图',
     footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A 纯 SVG · 零外部 CDN · 零私有文档链接',
   },
   en: {
@@ -985,6 +1016,7 @@ const I18N = {
     b1_1:'#001 Strategy House', b1_2:'#119 ARR Bridge', b1_3:'#174 P&L Sankey', b1_4:'#183 Cap Table',
     b2_1:'#002 Panorama', b2_2:'#168 Multi-Agent', b2_3:'#196 Attack Tree', b2_4:'#165 OTel Trace',
     b3_1:'#206 Method Overview', b3_2:'#218 Radar Chart', b3_3:'#225 Survey Taxonomy', b3_4:'#228 Forest Plot',
+    end_cta_title:'Ready to pick a skeleton and start diagramming?', end_cta_studio:'Browse all 146 diagrams →', end_cta_pipe:'10-sec Agent Install →', io_in_h3:'Markdown PRD / Metrics Input', io_out_h3:'Clean Editable SVG Output',
     footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A Pure SVGs · Zero external CDNs · Zero private doc links',
   },
   ja: {
@@ -1070,6 +1102,7 @@ const I18N = {
     b1_1:'#001 戦略ハウス', b1_2:'#119 ARR ブリッジ', b1_3:'#174 P&L サンキー', b1_4:'#183 Cap Table',
     b2_1:'#002 進化全景', b2_2:'#168 Multi-Agent', b2_3:'#196 攻撃ツリー', b2_4:'#165 OTel 滝図',
     b3_1:'#206 Method 概要', b3_2:'#218 レーダー図', b3_3:'#225 分類ツリー', b3_4:'#228 フォレスト図',
+    end_cta_title:'骨格を選んで今すぐ作図しますか？', end_cta_studio:'全 146 図を見る →', end_cta_pipe:'10 秒で Agent 導入 →', io_in_h3:'Markdown / 指標入力', io_out_h3:'編集可能 SVG 出力',
     footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A 純 SVG · CDN 不要',
   },
   ko: {
@@ -1155,6 +1188,7 @@ const I18N = {
     b1_1:'#001 전략 하우스', b1_2:'#119 ARR 브릿지', b1_3:'#174 P&L 생키', b1_4:'#183 Cap Table',
     b2_1:'#002 진화 전경', b2_2:'#168 Multi-Agent', b2_3:'#196 공격 트리', b2_4:'#165 OTel 추적',
     b3_1:'#206 Method 개요', b3_2:'#218 레이더 차트', b3_3:'#225 분류 트리', b3_4:'#228 포레스트 플롯',
+    end_cta_title:'골격을 선택해 바로 시작해 볼까요?', end_cta_studio:'146개 도표 모두 보기 →', end_cta_pipe:'10초 Agent 설치 →', io_in_h3:'Markdown / 지표 입력', io_out_h3:'편집 가능 SVG 출력',
     footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 S+A SVG · 외부 CDN 없음',
   },
   es: {
@@ -1240,6 +1274,7 @@ const I18N = {
     b1_1:'#001 Casa Estratégica', b1_2:'#119 Puente ARR', b1_3:'#174 Sankey P&L', b1_4:'#183 Cap Table',
     b2_1:'#002 Panorama', b2_2:'#168 Multi-Agent', b2_3:'#196 Árbol Ataque', b2_4:'#165 OTel Trace',
     b3_1:'#206 Método', b3_2:'#218 Radar', b3_3:'#225 Taxonomía', b3_4:'#228 Forest Plot',
+    end_cta_title:'¿Listo para elegir un esqueleto y crear tu diagrama?', end_cta_studio:'Ver los 146 diagramas →', end_cta_pipe:'Instalar Skill en 10s →', io_in_h3:'Entrada Markdown / Métricas', io_out_h3:'Salida SVG editable',
     footer_txt:'© 2026 DiagramAtlas · MIT License · 5 Domain × 4 Structure × 7 Style · 146 SVG S+A · Sin CDN externos',
   },
 };
@@ -1361,9 +1396,35 @@ function renderHomeVisuals() {
   fillMosaic('mosaic-paper', [206, 218, 225, 228]);
 }
 
+
+let __studioHydrating = false;
+function syncStudioUrl() {
+  if (__studioHydrating) return;
+  const sp = document.getElementById('page-studio');
+  if (!sp || !sp.classList.contains('active')) return;
+  const activeTab = document.querySelector('.tab-btn.active')?.dataset?.tab || 'need';
+  const ps = new URLSearchParams();
+  ps.set('tab', activeTab);
+  if (activeTab === 'need') {
+    ps.set('sc', curScenario);
+    const nq = document.getElementById('need-q')?.value.trim();
+    if (nq) ps.set('nq', nq);
+  } else if (activeTab === 'role') {
+    ps.set('role', curRole);
+  } else {
+    const q = document.getElementById('exp-q')?.value.trim(); if (q) ps.set('q', q);
+    const dom = document.getElementById('exp-dom')?.value; if (dom && dom !== 'ALL') ps.set('dom', dom);
+    const str = document.getElementById('exp-str')?.value; if (str && str !== 'ALL') ps.set('str', str);
+    const sty = document.getElementById('exp-sty')?.value; if (sty && sty !== 'ALL') ps.set('sty', sty);
+    const tier = document.getElementById('exp-tier')?.value; if (tier && tier !== 'ALL') ps.set('tier', tier);
+  }
+  history.replaceState(null, '', '#/studio?' + ps.toString());
+}
+
 function setStudioTab(tab) {
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
   document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + tab));
+  syncStudioUrl();
 }
 
 function renderNeed() {
@@ -1381,6 +1442,7 @@ function renderNeed() {
   }
   if (document.getElementById('tab-need')?.classList.contains('active')) modalList = list.map(x => x.id);
   document.getElementById('need-grid').innerHTML = list.map(cardHtml).join('') || `<p style="color:var(--muted)">${t('need_empty')}</p>`;
+  syncStudioUrl();
 }
 
 function renderRole() {
@@ -1391,6 +1453,7 @@ function renderRole() {
   const list = role.ids.map(id => BY_ID[id]).filter(Boolean);
   if (document.getElementById('tab-role')?.classList.contains('active')) modalList = list.map(x => x.id);
   document.getElementById('role-grid').innerHTML = list.map(cardHtml).join('');
+  syncStudioUrl();
 }
 
 function renderExplorer() {
@@ -1403,6 +1466,7 @@ function renderExplorer() {
   if (document.getElementById('tab-explorer')?.classList.contains('active')) modalList = list.map(x => x.id);
   document.getElementById('exp-cnt').textContent = list.length;
   document.getElementById('exp-grid').innerHTML = list.map(cardHtml).join('');
+  syncStudioUrl();
 }
 
 const SVG_CACHE = {};
@@ -1738,10 +1802,19 @@ function handleRoute() {
     showPage('studio');
     const qStr = raw.split('?')[1] || '';
     const params = new URLSearchParams(qStr);
-    if (params.get('q')) { document.getElementById('exp-q').value = params.get('q'); renderExplorer(); setStudioTab('explorer'); }
-    if (params.get('dom')) { document.getElementById('exp-dom').value = params.get('dom'); renderExplorer(); }
-    if (params.get('sc')) { curScenario = params.get('sc'); renderNeed(); }
-    if (params.get('tab')) setStudioTab(params.get('tab'));
+    __studioHydrating = true;
+    const reqTab = params.get('tab') || (params.get('q') || params.get('dom') || params.get('str') || params.get('sty') || params.get('tier') ? 'explorer' : (params.get('role') ? 'role' : 'need'));
+    setStudioTab(reqTab);
+    if (params.get('sc')) curScenario = params.get('sc');
+    if (params.get('nq')) document.getElementById('need-q').value = params.get('nq');
+    if (params.get('role')) curRole = params.get('role');
+    if (params.get('q')) document.getElementById('exp-q').value = params.get('q');
+    if (params.get('dom')) document.getElementById('exp-dom').value = params.get('dom');
+    if (params.get('str')) document.getElementById('exp-str').value = params.get('str');
+    if (params.get('sty')) document.getElementById('exp-sty').value = params.get('sty');
+    if (params.get('tier')) document.getElementById('exp-tier').value = params.get('tier');
+    renderNeed(); renderRole(); renderExplorer();
+    __studioHydrating = false;
   } else if (raw.startsWith('#/pipeline')) {
     showPage('pipeline');
   } else {
@@ -1770,7 +1843,7 @@ document.addEventListener('keydown', e => {
 let __expTimer = null;
 function debouncedExplorer() { clearTimeout(__expTimer); __expTimer = setTimeout(renderExplorer, 120); }
 
-async function svgToPngDownload(svgStr, filename, scale = 2) {
+async function svgToPngBlob(svgStr, scale = 2) {
   const blob = new Blob([svgStr], {type: 'image/svg+xml;charset=utf-8'});
   const url = URL.createObjectURL(blob);
   const img = new Image();
@@ -1784,12 +1857,36 @@ async function svgToPngDownload(svgStr, filename, scale = 2) {
   ctx.fillStyle = '#FFFFFF'; ctx.fillRect(0, 0, c.width, c.height);
   ctx.drawImage(img, 0, 0, c.width, c.height);
   URL.revokeObjectURL(url);
-  c.toBlob(b => {
-    if (!b) return;
-    const pu = URL.createObjectURL(b);
-    const a = document.createElement('a'); a.href = pu; a.download = filename; a.click();
-    setTimeout(() => URL.revokeObjectURL(pu), 1000);
-  }, 'image/png');
+  return await new Promise(res => c.toBlob(res, 'image/png'));
+}
+async function svgToPngDownload(svgStr, filename, scale = 2) {
+  const b = await svgToPngBlob(svgStr, scale);
+  if (!b) return;
+  const pu = URL.createObjectURL(b);
+  const a = document.createElement('a'); a.href = pu; a.download = filename; a.click();
+  setTimeout(() => URL.revokeObjectURL(pu), 1000);
+}
+async function copyCurrentPng() {
+  const x = BY_ID[curDetailId]; if (!x) return;
+  let txt = curThemedSvg;
+  if (!txt) {
+    if (!SVG_CACHE[x.id]) SVG_CACHE[x.id] = await (await fetch(x.svg_url)).text();
+    txt = SVG_CACHE[x.id];
+  }
+  const b = await svgToPngBlob(txt, 2);
+  if (!b) return;
+  try {
+    if (navigator.clipboard && window.ClipboardItem) {
+      await navigator.clipboard.write([new ClipboardItem({'image/png': b})]);
+      const el = document.getElementById('toast');
+      el.style.display = 'block';
+      setTimeout(() => el.style.display = 'none', 1500);
+      return;
+    }
+  } catch (e) {}
+  const pu = URL.createObjectURL(b);
+  const a = document.createElement('a'); a.href = pu; a.download = `${String(x.id).padStart(3,'0')}-${curTheme}.png`; a.click();
+  setTimeout(() => URL.revokeObjectURL(pu), 1000);
 }
 
 async function downloadCurrentPng() {

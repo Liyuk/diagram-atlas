@@ -625,9 +625,10 @@ def main():
 <main class="page active" id="page-home">
   <nav class="screen-rail" aria-label="Screens">
     <a class="rail-dot active" href="#scene-hero" data-sec="scene-hero"><i></i><span>01</span></a>
-    <a class="rail-dot" href="#scene-biz" data-sec="scene-biz"><i></i><span>02</span></a>
-    <a class="rail-dot" href="#scene-arch" data-sec="scene-arch"><i></i><span>03</span></a>
-    <a class="rail-dot" href="#scene-paper" data-sec="scene-paper"><i></i><span>04</span></a>
+    <a class="rail-dot" href="#scene-compare" data-sec="scene-compare"><i></i><span>02</span></a>
+    <a class="rail-dot" href="#scene-biz" data-sec="scene-biz"><i></i><span>03</span></a>
+    <a class="rail-dot" href="#scene-arch" data-sec="scene-arch"><i></i><span>04</span></a>
+    <a class="rail-dot" href="#scene-paper" data-sec="scene-paper"><i></i><span>05</span></a>
   </nav>
   <!-- Screen 1: Giant Hero -->
   <section class="band hero-band" id="scene-hero">
@@ -676,7 +677,63 @@ def main():
     </div>
   </section>
 
-  <!-- Screen 2: Business & Exec -->
+  <!-- Screen 2: Before / After Comparison -->
+  <section class="band" id="scene-compare">
+    <div class="band-inner" style="max-width:1240px;margin:0 auto">
+      <div style="text-align:center;margin-bottom:26px">
+        <span class="story-eyebrow" data-i18n="ba_eye">BEFORE / AFTER · SAME DOC, TWO PASSES</span>
+        <h2 style="margin:8px 0 0;font-size:clamp(24px,3.2vw,38px);line-height:1.18;color:var(--ink)" data-i18n="ba_h2">同一份架构文档：裸问大模型 vs 用 DiagramAtlas</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;align-items:stretch">
+        <div class="glass" style="padding:18px;border-radius:16px;display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+            <span style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:700;background:#FEE2E2;color:#991B1B" data-i18n="ba_before_tag">BEFORE · 裸问大模型</span>
+            <span style="font-size:11px;color:var(--muted);font-family:ui-monospace,Menlo,monospace">raw prompt</span>
+          </div>
+          <div style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:12px;padding:18px;flex:1;display:flex;align-items:center;justify-content:center;min-height:260px">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" style="width:100%;height:auto;display:block">
+              <rect x="0" y="0" width="640" height="340" rx="8" fill="#F9FAFB"/>
+              <text x="320" y="34" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#6B7280">Agent Architecture (Generic Boxes)</text>
+              <rect x="28" y="128" width="96" height="48" rx="8" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+              <text x="76" y="157" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#374151">User</text>
+              <line x1="124" y1="152" x2="154" y2="152" stroke="#6B7280" stroke-width="1.5"/>
+              <polygon points="154,152 146,147 146,157" fill="#6B7280"/>
+              <rect x="156" y="128" width="96" height="48" rx="8" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+              <text x="204" y="157" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#374151">API</text>
+              <line x1="252" y1="152" x2="282" y2="152" stroke="#6B7280" stroke-width="1.5"/>
+              <polygon points="282,152 274,147 274,157" fill="#6B7280"/>
+              <rect x="284" y="128" width="104" height="48" rx="8" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+              <text x="336" y="157" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#374151">LLM Agent</text>
+              <line x1="388" y1="142" x2="430" y2="96" stroke="#6B7280" stroke-width="1.5"/>
+              <polygon points="430,96 421,98 428,105" fill="#6B7280"/>
+              <line x1="388" y1="162" x2="430" y2="210" stroke="#6B7280" stroke-width="1.5"/>
+              <polygon points="430,210 428,201 421,208" fill="#6B7280"/>
+              <rect x="434" y="68" width="160" height="48" rx="8" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+              <text x="514" y="97" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#374151">Tools / MCP</text>
+              <rect x="434" y="190" width="160" height="48" rx="8" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+              <text x="514" y="219" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#374151">Memory / Vector DB</text>
+              <rect x="190" y="264" width="260" height="40" rx="8" fill="#F3F4F6" stroke="#D1D5DB" stroke-dasharray="4 4"/>
+              <text x="320" y="289" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#9CA3AF">No hierarchy · No perspective · No budget</text>
+            </svg>
+          </div>
+          <p style="margin:0;font-size:13px;color:var(--muted)" data-i18n="ba_before_p">平铺灰框、缺少结构层级与角色视角，评审时还得重新解释一遍重点。</p>
+        </div>
+
+        <div class="glass" style="padding:18px;border-radius:16px;display:flex;flex-direction:column;gap:12px;border:1.5px solid rgba(37,99,235,0.45)">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+            <span style="display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:700;background:#DBEAFE;color:#1E40AF" data-i18n="ba_after_tag">AFTER · /diagram-atlas</span>
+            <a href="#/diagram/168" style="font-size:11.5px;font-weight:600;color:var(--blue);text-decoration:none">#168 →</a>
+          </div>
+          <a href="#/diagram/168" style="background:#FFFFFF;border:1px solid #CBD5E1;border-radius:12px;padding:10px;flex:1;display:flex;align-items:center;justify-content:center;min-height:260px;overflow:hidden">
+            <img loading="lazy" src="svgs/168-ai-multi-agent-context-mcp.svg" alt="DiagramAtlas #168 Multi-Agent Context MCP" style="width:100%;height:auto;display:block;border-radius:6px"/>
+          </a>
+          <p style="margin:0;font-size:13px;color:var(--muted)" data-i18n="ba_after_p">按视角套用拓扑骨架 + 上下文预算 + 记忆分层，支持 6 套风格切换与无痛导入飞书/Lark 白板。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screen 3: Business & Exec -->
   <section class="band" id="scene-biz">
     <img class="hero-bg scene-bg" src="assets/bg-biz.jpg" alt=""/>
     <div class="hero-veil scene-veil"></div>
@@ -1039,6 +1096,7 @@ const I18N = {{
     hero_search_ph: '搜图谱：战略屋、Multi-Agent、攻击树、论文、漏斗...', hero_search_btn: '搜索', hero_cta_cmd: '1 行命令接入 Agent', hero_inst_tip: '首选第一张卡片，点击任意卡片即可复制。', hero_cta1: '浏览 146 张图谱 →', hero_cta2: '往下滚看场景 ↓',
     stat1_v: '146 张', stat1_l: 'S+A 纯 SVG', stat2_v: '24 张', stat2_l: '全学科论文配图',
     stat3_v: '7 大风格', stat3_l: '含 Okabe-Ito', stat4_v: 'Zero MCP', stat4_l: '纯 Skill 驱动',
+    ba_eye: 'BEFORE / AFTER · SAME DOC, TWO PASSES', ba_h2: '同一份架构文档：裸问大模型 vs 用 DiagramAtlas', ba_before_tag: 'BEFORE · 裸问大模型', ba_before_p: '平铺灰框、缺少结构层级与角色视角，评审时还得重新解释一遍重点。', ba_after_tag: 'AFTER · /diagram-atlas', ba_after_p: '按视角套用拓扑骨架 + 上下文预算 + 记忆分层，支持 6 套风格切换与无痛导入飞书/Lark 白板。',
     s1_eye: 'SCENE 01 · 商业决策与高管汇报',
     s1_h2: '一页说清战略取舍、<br/>收入归因与现金流跑道',
     s1_p: '不再用堆满字的大 PPT 拼凑汇报。直接选用战略屋、ARR 瀑布桥、P&L 桑基流与 Cap Table 稀释图，塞给 Agent 填入你的最新季度数据。',
@@ -1128,6 +1186,7 @@ const I18N = {{
     hero_search_ph: 'Search diagrams: strategy, Multi-Agent, attack tree, paper, funnel...', hero_search_btn: 'Search', hero_cta_cmd: '1-Line Agent Install', hero_inst_tip: 'Start with the first card. Click any card to copy.', hero_cta1: 'Browse 146 Diagrams →', hero_cta2: 'Scroll scenarios ↓',
     stat1_v: '146', stat1_l: 'S+A Pure SVGs', stat2_v: '24', stat2_l: 'Academic Paper Figs',
     stat3_v: '7 Styles', stat3_l: 'incl. Okabe-Ito', stat4_v: 'Zero MCP', stat4_l: 'Skill-Driven',
+    ba_eye: 'BEFORE / AFTER · SAME DOC, TWO PASSES', ba_h2: 'Same architecture doc: raw LLM prompt vs. DiagramAtlas', ba_before_tag: 'BEFORE · Raw LLM Prompt', ba_before_p: 'Flat gray boxes with no hierarchy, token budget, or role perspective.', ba_after_tag: 'AFTER · /diagram-atlas', ba_after_p: 'Role-matched topology, context budget, memory tiers, 6 Design Systems, and clean Feishu/Lark whiteboard import.',
     s1_eye: 'SCENE 01 · BUSINESS & EXECUTIVE BRIEFINGS',
     s1_h2: 'Clarify strategy trade-offs,<br/>revenue drivers & runway in one page',
     s1_p: 'Skip bloated slide decks. Pick Strategic House, ARR Bridge, P&L Sankey, or Cap Table dilution charts and feed your Agent fresh quarterly numbers.',
@@ -1217,6 +1276,7 @@ const I18N = {{
     hero_search_ph: '図を検索: 戦略, Multi-Agent, 攻撃ツリー, 論文...', hero_search_btn: '検索', hero_cta_cmd: '1 行で Agent 導入', hero_cta1: '146 図譜を見る →', hero_cta2: 'シーンを見る ↓',
     stat1_v: '146', stat1_l: 'S+A 純 SVG', stat2_v: '24', stat2_l: '学術論文図',
     stat3_v: '7 スタイル', stat3_l: 'Okabe-Ito 含む', stat4_v: 'Zero MCP', stat4_l: 'Skill 駆動',
+    ba_eye: 'BEFORE / AFTER · SAME DOC, TWO PASSES', ba_h2: '同じ設計書：素のプロンプト vs DiagramAtlas', ba_before_tag: 'BEFORE · 素のプロンプト', ba_before_p: '均一なグレー枠だけで階層や視点が欠落。', ba_after_tag: 'AFTER · /diagram-atlas', ba_after_p: '役割別の骨格＋コンテキスト予算＋6 Design System、Feishu/Lark へそのまま導入。',
     s1_eye: 'SCENE 01 · 経営報告・事業判断',
     s1_h2: '戦略・収益要因・キャッシュを<br/>1 枚で明確に可視化',
     s1_p: '文字だらけのスライドは不要。戦略ハウス、ARR ブリッジ、P&L サンキー、Cap Table を選んで最新データを Agent に渡すだけです。',
@@ -1303,6 +1363,7 @@ const I18N = {{
     hero_search_ph: '도표 검색: 전략, Multi-Agent, 공격 트리, 논문...', hero_search_btn: '검색', hero_cta_cmd: '1줄 Agent 설치', hero_cta1: '146개 도표 보기 →', hero_cta2: '시나리오 보기 ↓',
     stat1_v: '146', stat1_l: 'S+A 순수 SVG', stat2_v: '24', stat2_l: '논문 도표',
     stat3_v: '7 스타일', stat3_l: 'Okabe-Ito 포함', stat4_v: 'Zero MCP', stat4_l: 'Skill 기반',
+    ba_eye: 'BEFORE / AFTER · SAME DOC, TWO PASSES', ba_h2: '동일한 설계 문서: 일반 프롬프트 vs DiagramAtlas', ba_before_tag: 'BEFORE · 일반 프롬프트', ba_before_p: '평면 회색 박스만 나열되어 계층과 관점이 없습니다.', ba_after_tag: 'AFTER · /diagram-atlas', ba_after_p: '역할별 골격 + 컨텍스트 예산 + 6개 Design System, Feishu/Lark 즉시 임포트.',
     s1_eye: 'SCENE 01 · 경영 보고 & 전략',
     s1_h2: '전략 선택과 매출 원인,<br/>런웨이를 한 장에 정리',
     s1_p: '글로 가득한 슬라이드 대신 전략 하우스, ARR 브릿지, P&L 생키, Cap Table을 골라 분기 데이터를 Agent에 전달하세요.',
@@ -1389,6 +1450,7 @@ const I18N = {{
     hero_search_ph: 'Buscar: estrategia, Multi-Agent, ataque, paper...', hero_search_btn: 'Buscar', hero_cta_cmd: 'Instalar Agent en 1 línea', hero_cta1: 'Ver 146 Diagramas →', hero_cta2: 'Ver escenarios ↓',
     stat1_v: '146', stat1_l: 'SVG Puros S+A', stat2_v: '24', stat2_l: 'Figuras Académicas',
     stat3_v: '7 Estilos', stat3_l: 'incl. Okabe-Ito', stat4_v: 'Zero MCP', stat4_l: 'Basado en Skill',
+    ba_eye: 'BEFORE / AFTER · SAME DOC, TWO PASSES', ba_h2: 'El mismo doc: prompt directo vs. DiagramAtlas', ba_before_tag: 'BEFORE · Prompt directo', ba_before_p: 'Cajas grises planas sin jerarquía ni perspectiva.', ba_after_tag: 'AFTER · /diagram-atlas', ba_after_p: 'Esqueleto por rol, presupuesto de contexto, 6 Design Systems e importación directa a Feishu/Lark.',
     s1_eye: 'SCENE 01 · ESTRATEGIA Y EJECUTIVOS',
     s1_h2: 'Explica estrategia, ingresos<br/>y runway en una sola página',
     s1_p: 'Olvida presentaciones saturadas. Elige Casa Estratégica, puente ARR, Sankey de P&L o Cap Table y pásale tus cifras al Agent.',
@@ -1968,7 +2030,7 @@ function handleRoute() {{
     renderDetail(id);
     return;
   }}
-  if (raw === '#scene-biz' || raw === '#scene-arch' || raw === '#scene-paper') {{
+  if (raw === '#scene-compare' || raw === '#scene-biz' || raw === '#scene-arch' || raw === '#scene-paper') {{
     showPage('home');
     setTimeout(() => document.querySelector(raw)?.scrollIntoView({{behavior:'smooth'}}), 40);
     return;
@@ -2094,7 +2156,7 @@ handleRoute();
 
 (function bindScreenRail() {{
   const dots = document.querySelectorAll('.rail-dot');
-  const secs = ['scene-hero','scene-biz','scene-arch','scene-paper'].map(id => document.getElementById(id)).filter(Boolean);
+  const secs = ['scene-hero','scene-compare','scene-biz','scene-arch','scene-paper'].map(id => document.getElementById(id)).filter(Boolean);
   if (!dots.length || !secs.length || typeof IntersectionObserver === 'undefined') return;
   const io = new IntersectionObserver(entries => {{
     entries.forEach(en => {{

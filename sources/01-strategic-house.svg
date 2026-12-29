@@ -1,147 +1,178 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020">
-<rect x="0" y="0" width="1600" height="1020" rx="16" fill="#FAFAF9"/>
-<rect x="16" y="16" width="1568" height="988" rx="14" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.5"/>
-<rect x="16" y="16" width="1568" height="74" rx="14" fill="#0F172A"/>
-<rect x="16" y="56" width="1568" height="34" fill="#0F172A"/>
-<text x="48" y="52" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">AI-Native Global SaaS · 2026 Strategic House</text>
-<text x="48" y="75" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" fill="#CBD5E1">North Star Formula · 3 Annual Battles · 4 Pillars · Cross-Platform Beams · Non-Goals</text>
-<rect x="1352" y="36" width="200" height="32" rx="16" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
-<text x="1452" y="57" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#93C5FD" text-anchor="middle">STRATEGIC HOUSE · #001</text>
-<polygon points="800,104 60,256 1540,256" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="2.2"/>
-<text x="800" y="160" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#2B5CE6" text-anchor="middle">STRATEGIC NORTH STAR</text>
-<text x="800" y="190" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="22" font-weight="800" fill="#111827" text-anchor="middle">Become Global Enterprise AI-Native Collaboration Hub</text>
-<rect x="440" y="206" width="720" height="36" rx="18" fill="#0F172A"/>
-<text x="800" y="229" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="700" fill="#93C5FD" text-anchor="middle">ARR = (Active Orgs × Seat Expansion × AI Usage) × NDR  |  2026: ARR $120M · NDR ≥ 125% · GM ≥ 74%</text>
-<text x="58" y="286" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="800" fill="#6B7280">3 Annual Battles</text>
-<rect x="160" y="268" width="444" height="58" rx="8" fill="#EEF2FF" stroke="#2B5CE6" stroke-width="1.5"/>
-<rect x="160" y="268" width="6" height="58" rx="3" fill="#2B5CE6"/>
-<text x="178" y="292" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#111827">01 · NA Enterprise GTM Breakthrough</text>
-<text x="178" y="313" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#2B5CE6">Goal: +80 $100K+ Logos · MEDDPICC Win ≥ 32%</text>
-<rect x="634" y="268" width="444" height="58" rx="8" fill="#ECF7F4" stroke="#0F8A6C" stroke-width="1.5"/>
-<rect x="634" y="268" width="6" height="58" rx="3" fill="#0F8A6C"/>
-<text x="652" y="292" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#111827">02 · EU Sovereign Cloud Expansion</text>
-<text x="652" y="313" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#0F8A6C">Goal: Frankfurt Region Live · SOC2 + GDPR Pass</text>
-<rect x="1108" y="268" width="444" height="58" rx="8" fill="#FDF2F0" stroke="#D9533F" stroke-width="1.5"/>
-<rect x="1108" y="268" width="6" height="58" rx="3" fill="#D9533F"/>
-<text x="1126" y="292" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12.5" font-weight="800" fill="#111827">03 · AI Copilot Monetization (Seat + Token)</text>
-<text x="1126" y="313" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.5" font-weight="600" fill="#D9533F">Goal: Paid Pen ≥ 38% · AI Rev Share 30%</text>
-<rect x="60" y="344" width="356" height="412" rx="12" fill="#FAFAF9" stroke="#2B5CE6" stroke-width="1.8"/>
-<rect x="60" y="344" width="356" height="52" rx="12" fill="#2B5CE6"/>
-<rect x="60" y="380" width="356" height="16" fill="#2B5CE6"/>
-<text x="76" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">Pillar A · Product &amp; PLG Engine</text>
-<text x="76" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#F1F5F9">North Star: W4 Retention ≥ 48%</text>
-<rect x="74" y="410" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="74" y="410" width="5" height="74" rx="2.5" fill="#2B5CE6"/>
-<text x="88" y="433" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Multi-Agent Workflow Orchestration</text>
-<text x="88" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">Orchestrator / Swarm View</text>
-<text x="88" y="470" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">E2E Automated Execution</text>
-<rect x="74" y="494" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="74" y="494" width="5" height="74" rx="2.5" fill="#2B5CE6"/>
-<text x="88" y="517" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Zero-Friction PLG Activation</text>
-<text x="88" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">TTFV &lt; 10 min · Template Hub</text>
-<text x="88" y="554" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Free Team Viral Loop</text>
-<rect x="74" y="578" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="74" y="578" width="5" height="74" rx="2.5" fill="#2B5CE6"/>
-<text x="88" y="601" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Real-Time Multiplayer Canvas</text>
-<text x="88" y="620" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">Conflict-Free CRDT · 120Hz</text>
-<text x="88" y="638" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Smooth Editing for 500+ Nodes</text>
-<rect x="74" y="662" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="74" y="662" width="5" height="74" rx="2.5" fill="#2B5CE6"/>
-<text x="88" y="685" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Offline-First &amp; Edge-Cloud Sync</text>
-<text x="88" y="704" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">SQLite WASM · Delta Sync</text>
-<text x="88" y="722" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">0ms Optimistic UI on Weak Net</text>
-<rect x="438" y="344" width="356" height="412" rx="12" fill="#FAFAF9" stroke="#6D4DC4" stroke-width="1.8"/>
-<rect x="438" y="344" width="356" height="52" rx="12" fill="#6D4DC4"/>
-<rect x="438" y="380" width="356" height="16" fill="#6D4DC4"/>
-<text x="454" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">Pillar B · AI Inference &amp; Data Moat</text>
-<text x="454" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#F1F5F9">North Star: Task Infer Cost -40%</text>
-<rect x="452" y="410" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="452" y="410" width="5" height="74" rx="2.5" fill="#6D4DC4"/>
-<text x="466" y="433" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Dynamic Small/Large Model Routing</text>
-<text x="466" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">Small Model for Easy / Flagship for Hard</text>
-<text x="466" y="470" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Cut Cost 35% w/ Same Quality</text>
-<rect x="452" y="494" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="452" y="494" width="5" height="74" rx="2.5" fill="#6D4DC4"/>
-<text x="466" y="517" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Enterprise RAG Knowledge Graph</text>
-<text x="466" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">Hybrid Search + ACL Trimming</text>
-<text x="466" y="554" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Cross-Doc Citations Anti-Hallucination</text>
-<rect x="452" y="578" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="452" y="578" width="5" height="74" rx="2.5" fill="#6D4DC4"/>
-<text x="466" y="601" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Prompt Cache Prefix Reuse</text>
-<text x="466" y="620" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">Radix Tree Hit Rate &gt; 65%</text>
-<text x="466" y="638" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">TTFT P99 &lt; 450ms</text>
-<rect x="452" y="662" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="452" y="662" width="5" height="74" rx="2.5" fill="#6D4DC4"/>
-<text x="466" y="685" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Online Guardrails &amp; Offline Evals</text>
-<text x="466" y="704" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">LLM-as-Judge Golden Regression</text>
-<text x="466" y="722" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Enforce HITL on Risky Writes</text>
-<rect x="816" y="344" width="356" height="412" rx="12" fill="#FAFAF9" stroke="#B87314" stroke-width="1.8"/>
-<rect x="816" y="344" width="356" height="52" rx="12" fill="#B87314"/>
-<rect x="816" y="380" width="356" height="16" fill="#B87314"/>
-<text x="832" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">Pillar C · Monetization &amp; GTM Flywheel</text>
-<text x="832" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#F1F5F9">North Star: LTV/CAC ≥ 4.2×</text>
-<rect x="830" y="410" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="830" y="410" width="5" height="74" rx="2.5" fill="#B87314"/>
-<text x="844" y="433" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">PLG → Sales-Assist Funnel</text>
-<text x="844" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">PQL Score Triggers Sales Touch</text>
-<text x="844" y="470" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Conversion +2.6×</text>
-<rect x="830" y="494" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="830" y="494" width="5" height="74" rx="2.5" fill="#B87314"/>
-<text x="844" y="517" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">MEDDPICC Enterprise Playbook</text>
-<text x="844" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">Economic Buyer + Champion</text>
-<text x="844" y="554" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Enterprise Cycle -28%</text>
-<rect x="830" y="578" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="830" y="578" width="5" height="74" rx="2.5" fill="#B87314"/>
-<text x="844" y="601" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Ecosystem &amp; Plugin Marketplace</text>
-<text x="844" y="620" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">MCP / Webhook / Slack / Lark</text>
-<text x="844" y="638" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Ecosystem Drives 25% New Leads</text>
-<rect x="830" y="662" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="830" y="662" width="5" height="74" rx="2.5" fill="#B87314"/>
-<text x="844" y="685" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Customer Health &amp; Expansion Loop</text>
-<text x="844" y="704" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">Green: Expand · Red: 48h Action</text>
-<text x="844" y="722" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Annual NDR ≥ 125%</text>
-<rect x="1194" y="344" width="356" height="412" rx="12" fill="#FAFAF9" stroke="#0F8A6C" stroke-width="1.8"/>
-<rect x="1194" y="344" width="356" height="52" rx="12" fill="#0F8A6C"/>
-<rect x="1194" y="380" width="356" height="16" fill="#0F8A6C"/>
-<text x="1210" y="368" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="800" fill="#FFFFFF">Pillar D · Global Compliance &amp; Cloud Base</text>
-<text x="1210" y="387" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.8" fill="#F1F5F9">North Star: 99.99% Availability</text>
-<rect x="1208" y="410" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="1208" y="410" width="5" height="74" rx="2.5" fill="#0F8A6C"/>
-<text x="1222" y="433" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Multi-Jurisdiction Data Residency</text>
-<text x="1222" y="452" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">US / EU / APAC Isolated Regions &amp; KMS</text>
-<text x="1222" y="470" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">No Cross-Region Plaintext PII</text>
-<rect x="1208" y="494" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="1208" y="494" width="5" height="74" rx="2.5" fill="#0F8A6C"/>
-<text x="1222" y="517" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Security &amp; Enterprise Certs</text>
-<text x="1222" y="536" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">SOC2 Type II + ISO27001</text>
-<text x="1222" y="554" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">OAuth 2.1 / ReBAC Fine Auth</text>
-<rect x="1208" y="578" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="1208" y="578" width="5" height="74" rx="2.5" fill="#0F8A6C"/>
-<text x="1222" y="601" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">Active-Active DR &amp; Auto-Failover</text>
-<text x="1222" y="620" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">RPO = 0 · RTO &lt; 30s</text>
-<text x="1222" y="638" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Quarterly Chaos Failover Drills</text>
-<rect x="1208" y="662" width="328" height="74" rx="8" fill="#FFFFFF" stroke="#DFE3EA" stroke-width="1.2"/>
-<rect x="1208" y="662" width="5" height="74" rx="2.5" fill="#0F8A6C"/>
-<text x="1222" y="685" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#111827">FinOps Compute &amp; Cloud Gov</text>
-<text x="1222" y="704" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10.3" font-weight="600" fill="#4B5563">Attribute GPU/Storage Cost by Tenant</text>
-<text x="1222" y="722" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="9.8" fill="#6B7280">Margin Alert Auto-Optimizes</text>
-<rect x="60" y="776" width="734" height="72" rx="10" fill="#FFFFFF" stroke="#2B5CE6" stroke-width="1.6"/>
-<rect x="60" y="776" width="8" height="72" rx="4" fill="#2B5CE6"/>
-<text x="82" y="805" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="800" fill="#111827">Beam 1 · Org &amp; Talent Flywheel</text>
-<text x="82" y="831" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">IC/M Dual Track · E2E Squads · 9-Box Retention · KPI Owner Holds Budget</text>
-<rect x="816" y="776" width="734" height="72" rx="10" fill="#FFFFFF" stroke="#0F8A6C" stroke-width="1.6"/>
-<rect x="816" y="776" width="8" height="72" rx="4" fill="#0F8A6C"/>
-<text x="838" y="805" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13.5" font-weight="800" fill="#111827">Beam 2 · Eng Productivity &amp; Reliability</text>
-<text x="838" y="831" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" fill="#4B5563">GitOps Canary · OTel Span Tracing · 30s Auto-Rollback · Blameless Postmortem</text>
-<rect x="60" y="868" width="1490" height="108" rx="12" fill="#0F172A"/>
-<text x="86" y="898" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="13" font-weight="800" fill="#93C5FD">Strategic Foundation · Hard Guardrails &amp; Non-Goals</text>
-<rect x="86" y="912" width="464" height="48" rx="8" fill="#1E293B" stroke="#0F8A6C" stroke-width="1.2"/>
-<text x="100" y="932" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Rule 1 · Finance &amp; Margin Discipline</text>
-<text x="100" y="949" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#CBD5E1">GM ≥ 70% · Burn Multiple ≤ 1.3× · Runway ≥ 18 Mo</text>
-<rect x="574" y="912" width="464" height="48" rx="8" fill="#1E293B" stroke="#2B5CE6" stroke-width="1.2"/>
-<text x="588" y="932" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Rule 2 · Zero-Trust Security</text>
-<text x="588" y="949" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#CBD5E1">Zero Cross-Tenant Leak · Default Deny-All · 365d Tool Call Trace</text>
-<rect x="1062" y="912" width="464" height="48" rx="8" fill="#1E293B" stroke="#D9533F" stroke-width="1.2"/>
-<text x="1076" y="932" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Explicit Non-Goals · Stay Focused</text>
-<text x="1076" y="949" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif" font-size="10" fill="#CBD5E1">No free B2C · No custom base LLM · No bespoke on-prem</text>
+  <!-- Outer frame: pure editorial white -->
+  <rect x="0" y="0" width="1600" height="1020" rx="16" fill="#F8FAFC"/>
+  <rect x="16" y="16" width="1568" height="988" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- Clean typographic header (no heavy dark banner) -->
+  <text x="60" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="24" font-weight="800" fill="#0F172A">AI-Native Global SaaS · 2026 Strategic House</text>
+  <text x="60" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" fill="#64748B">North Star Formula · 3 Annual Battles · 4 Pillars · Cross-Platform Beams · Non-Goals</text>
+  <text x="1550" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#94A3B8" text-anchor="end">01 / STRATEGIC HOUSE</text>
+  <line x1="60" y1="98" x2="1550" y2="98" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Roof: strictly aligned x=60..1550, apex x=805 -->
+  <polygon points="805,114 60,250 1550,250" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="805" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#2563EB" text-anchor="middle">STRATEGIC NORTH STAR</text>
+  <text x="805" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="22" font-weight="800" fill="#0F172A" text-anchor="middle">Become Global Enterprise AI-Native Collaboration Hub</text>
+  <rect x="445" y="204" width="720" height="34" rx="17" fill="#0F172A"/>
+  <text x="805" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#F8FAFC" text-anchor="middle">ARR = (Active Orgs × Seat Expansion × AI Usage) × NDR  |  2026: ARR $120M · NDR ≥ 125% · GM ≥ 74%</text>
+
+  <!-- 3 Annual Battles: strictly aligned x=60..1550 (3 × 482 + 2 × 22 = 1490) -->
+  <text x="60" y="274" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" font-weight="700" fill="#64748B">3 ANNUAL BATTLES</text>
+
+  <rect x="60" y="284" width="482" height="52" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="76" y="297" width="28" height="24" rx="6" fill="#EFF6FF"/>
+  <text x="90" y="313" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#2563EB" text-anchor="middle">01</text>
+  <text x="116" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">NA Enterprise GTM Breakthrough</text>
+  <text x="116" y="324" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#64748B">Goal: +80 $100K+ Logos · Enterprise Win ≥ 32%</text>
+
+  <rect x="564" y="284" width="482" height="52" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="580" y="297" width="28" height="24" rx="6" fill="#EFF6FF"/>
+  <text x="594" y="313" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#2563EB" text-anchor="middle">02</text>
+  <text x="620" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">EU Sovereign Cloud Expansion</text>
+  <text x="620" y="324" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#64748B">Goal: Frankfurt Region Live · SOC2 + GDPR Pass</text>
+
+  <rect x="1068" y="284" width="482" height="52" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1084" y="297" width="28" height="24" rx="6" fill="#EFF6FF"/>
+  <text x="1098" y="313" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#2563EB" text-anchor="middle">03</text>
+  <text x="1124" y="306" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">AI Copilot Monetization (Seat + Token)</text>
+  <text x="1124" y="324" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#64748B">Goal: Paid Pen ≥ 38% · AI Rev Share 30%</text>
+
+  <!-- 4 Pillars: x=60, 438, 816, 1194 (4 × 356 + 3 × 22 = 1490), clean hairline rows (no box-in-box) -->
+
+  <!-- Pillar A -->
+  <rect x="60" y="352" width="356" height="402" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="60" y="352" width="356" height="54" rx="10" fill="#F8FAFC"/>
+  <rect x="60" y="392" width="356" height="14" fill="#F8FAFC"/>
+  <rect x="60" y="352" width="356" height="3" rx="1.5" fill="#2563EB"/>
+  <line x1="60" y1="406" x2="416" y2="406" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="80" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Pillar A · Product &amp; PLG Engine</text>
+  <text x="80" y="395" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" font-weight="600" fill="#2563EB">North Star: W4 Retention ≥ 48%</text>
+
+  <text x="80" y="436" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Multi-Agent Workflow Orchestration</text>
+  <text x="80" y="455" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">Orchestrator / Swarm View</text>
+  <text x="80" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Full automated task execution</text>
+  <line x1="80" y1="490" x2="396" y2="490" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="80" y="518" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Zero-Friction PLG Activation</text>
+  <text x="80" y="537" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">TTFV &lt; 10 min · Template Hub</text>
+  <text x="80" y="554" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Free team viral loop</text>
+  <line x1="80" y1="572" x2="396" y2="572" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="80" y="600" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Real-Time Multiplayer Canvas</text>
+  <text x="80" y="619" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">Conflict-Free CRDT · 120Hz</text>
+  <text x="80" y="636" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Smooth editing for 500+ nodes</text>
+  <line x1="80" y1="654" x2="396" y2="654" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="80" y="682" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Offline-First &amp; Edge-Cloud Sync</text>
+  <text x="80" y="701" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">SQLite WASM · Delta Sync</text>
+  <text x="80" y="718" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">0ms optimistic UI on weak net</text>
+
+  <!-- Pillar B -->
+  <rect x="438" y="352" width="356" height="402" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="438" y="352" width="356" height="54" rx="10" fill="#F8FAFC"/>
+  <rect x="438" y="392" width="356" height="14" fill="#F8FAFC"/>
+  <rect x="438" y="352" width="356" height="3" rx="1.5" fill="#0F172A"/>
+  <line x1="438" y1="406" x2="794" y2="406" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="458" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Pillar B · AI Inference &amp; Data Moat</text>
+  <text x="458" y="395" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" font-weight="600" fill="#475569">North Star: Task Infer Cost -40%</text>
+
+  <text x="458" y="436" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Dynamic Small/Large Model Routing</text>
+  <text x="458" y="455" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">Small for easy / flagship for hard</text>
+  <text x="458" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Cut cost 35% with same quality</text>
+  <line x1="458" y1="490" x2="774" y2="490" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="458" y="518" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Enterprise RAG Knowledge Graph</text>
+  <text x="458" y="537" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">Hybrid search + ACL trimming</text>
+  <text x="458" y="554" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Cross-doc citations, less drift</text>
+  <line x1="458" y1="572" x2="774" y2="572" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="458" y="600" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Prompt Cache Prefix Reuse</text>
+  <text x="458" y="619" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">Radix tree hit rate &gt; 65%</text>
+  <text x="458" y="636" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">TTFT P99 &lt; 450ms</text>
+  <line x1="458" y1="654" x2="774" y2="654" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="458" y="682" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Online Guardrails &amp; Offline Evals</text>
+  <text x="458" y="701" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">LLM-as-judge golden regression</text>
+  <text x="458" y="718" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Human approval on risky writes</text>
+
+  <!-- Pillar C -->
+  <rect x="816" y="352" width="356" height="402" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="816" y="352" width="356" height="54" rx="10" fill="#F8FAFC"/>
+  <rect x="816" y="392" width="356" height="14" fill="#F8FAFC"/>
+  <rect x="816" y="352" width="356" height="3" rx="1.5" fill="#0F172A"/>
+  <line x1="816" y1="406" x2="1172" y2="406" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="836" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Pillar C · Monetization &amp; GTM</text>
+  <text x="836" y="395" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" font-weight="600" fill="#475569">North Star: LTV/CAC ≥ 4.2×</text>
+
+  <text x="836" y="436" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">PLG → Sales-Assist Funnel</text>
+  <text x="836" y="455" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">Usage score triggers sales touch</text>
+  <text x="836" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Conversion +2.6×</text>
+  <line x1="836" y1="490" x2="1152" y2="490" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="836" y="518" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Enterprise Sales Playbook</text>
+  <text x="836" y="537" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">Economic buyer + champion map</text>
+  <text x="836" y="554" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Enterprise cycle -28%</text>
+  <line x1="836" y1="572" x2="1152" y2="572" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="836" y="600" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Ecosystem &amp; Plugin Marketplace</text>
+  <text x="836" y="619" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">MCP / Webhook / Slack / Workspace</text>
+  <text x="836" y="636" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Ecosystem drives 25% new leads</text>
+  <line x1="836" y1="654" x2="1152" y2="654" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="836" y="682" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Customer Health &amp; Expansion Loop</text>
+  <text x="836" y="701" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">Green: expand · Red: 48h action</text>
+  <text x="836" y="718" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Annual NDR ≥ 125%</text>
+
+  <!-- Pillar D -->
+  <rect x="1194" y="352" width="356" height="402" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="1194" y="352" width="356" height="54" rx="10" fill="#F8FAFC"/>
+  <rect x="1194" y="392" width="356" height="14" fill="#F8FAFC"/>
+  <rect x="1194" y="352" width="356" height="3" rx="1.5" fill="#0F172A"/>
+  <line x1="1194" y1="406" x2="1550" y2="406" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1214" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="13.5" font-weight="800" fill="#0F172A">Pillar D · Compliance &amp; Cloud Base</text>
+  <text x="1214" y="395" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" font-weight="600" fill="#475569">North Star: 99.99% Availability</text>
+
+  <text x="1214" y="436" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Multi-Region Data Residency</text>
+  <text x="1214" y="455" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">US / EU / APAC isolated regions</text>
+  <text x="1214" y="472" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">No cross-region plaintext PII</text>
+  <line x1="1214" y1="490" x2="1530" y2="490" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="1214" y="518" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Security &amp; Enterprise Certs</text>
+  <text x="1214" y="537" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">SOC2 Type II + ISO27001</text>
+  <text x="1214" y="554" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">OAuth 2.1 / fine-grained access</text>
+  <line x1="1214" y1="572" x2="1530" y2="572" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="1214" y="600" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Active-Active DR &amp; Auto-Failover</text>
+  <text x="1214" y="619" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">RPO = 0 · RTO &lt; 30s</text>
+  <text x="1214" y="636" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Quarterly chaos failover drills</text>
+  <line x1="1214" y1="654" x2="1530" y2="654" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="1214" y="682" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">FinOps Compute &amp; Cloud Gov</text>
+  <text x="1214" y="701" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10.5" fill="#475569">GPU/storage cost per tenant</text>
+  <text x="1214" y="718" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#64748B">Margin alert auto-optimizes</text>
+
+  <!-- 2 Cross-Platform Beams: strictly aligned x=60..1550 (2 × 734 + 22 = 1490) -->
+  <rect x="60" y="772" width="734" height="72" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="84" y="801" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#0F172A">Beam 1 · Org &amp; Talent Flywheel</text>
+  <text x="84" y="824" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11" fill="#475569">IC/M dual track · end-to-end squads · 9-box retention · KPI owner holds budget</text>
+
+  <rect x="816" y="772" width="734" height="72" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="840" y="801" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="13" font-weight="700" fill="#0F172A">Beam 2 · Engineering Productivity &amp; Reliability</text>
+  <text x="840" y="824" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11" fill="#475569">GitOps canary · distributed tracing · 30s auto-rollback · blameless postmortem</text>
+
+  <!-- Strategic Foundation: strictly aligned x=60..1550, dark anchor bar with neutral inner cards -->
+  <rect x="60" y="862" width="1490" height="114" rx="10" fill="#0F172A"/>
+  <text x="84" y="892" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11" font-weight="700" fill="#93C5FD">STRATEGIC FOUNDATION · HARD GUARDRAILS &amp; NON-GOALS</text>
+
+  <rect x="84" y="906" width="466" height="50" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <text x="100" y="927" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Rule 1 · Finance &amp; Margin Discipline</text>
+  <text x="100" y="944" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#CBD5E1">GM ≥ 70% · Burn Multiple ≤ 1.3× · Runway ≥ 18 Mo</text>
+
+  <rect x="572" y="906" width="466" height="50" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <text x="588" y="927" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Rule 2 · Zero-Trust Security</text>
+  <text x="588" y="944" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#CBD5E1">Zero cross-tenant leak · default deny-all · 365d tool audit</text>
+
+  <rect x="1060" y="906" width="466" height="50" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <text x="1076" y="927" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">Explicit Non-Goals · Stay Focused</text>
+  <text x="1076" y="944" font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', sans-serif" font-size="10" fill="#CBD5E1">No free B2C · No custom base LLM · No bespoke on-prem</text>
 </svg>

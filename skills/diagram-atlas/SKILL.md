@@ -49,7 +49,17 @@ description: Agent-First, zero-MCP Design System diagramming & Feishu native-edi
 
 ---
 
-## 三、Agent 默认 100% 飞书画板兼容铁律（硬门禁）
+## 三、去 AI 味：人类精修视觉纪律（Human-Crafted Visual Discipline）
+
+1. **轻顶栏优先**：优先用干净的纯白/暖纸底 + 大号标题 + 1px 细灰线替代厚重 `#0F172A` 黑条顶栏（仅深色座舱等高对比场景保留深底）。
+2. **90% 中性色 + 1–2 个焦点强调色**：禁止满屏彩虹柱子/红黄绿混战；把饱和色只留给真正需要读者 0.5 秒锁定的 1–2 个结论或关键路径。
+3. **克制嵌套**：禁止 3 层以上框套框，列内条目优先用留白、对齐和 1px 细分割线组织，减少无意义的左色条。
+4. **严格垂直网格对齐**：屋顶、战役行、支柱列、横梁、底座等各层共享完全一致的左右边界与列间距。
+5. **拉开字号阶梯**：`24px` 标题 / `10.5px` 大写眉标 / `12.5px` 粗体项 / `10.5px` 浅灰指标，每个格子只保留核心词与数字，删掉凑字数的副标题。
+
+---
+
+## 四、Agent 默认 100% 飞书画板兼容铁律（硬门禁）
 
 生成或修改任意 SVG 推入飞书画板前，**必须全部满足**：
 
@@ -68,7 +78,7 @@ description: Agent-First, zero-MCP Design System diagramming & Feishu native-edi
 
 ---
 
-## 四、三阶段端到端流水线（输入 → 理解清洗/IR → 多端输出）
+## 五、三阶段端到端流水线（输入 → 理解清洗/IR → 多端输出）
 
 无需手写 SVG，直接跑零依赖 CLI `pipeline/run_pipeline.py`：
 
@@ -100,7 +110,7 @@ python3 "$ATLAS/pipeline/run_pipeline.py" \
   --input docs/arch.md --mode once --sink cmd --sink-cmd "cat {ir}"
 ```
 
-## 五、五大厂视觉配方速查表 & 两阶段省 Token 闭环
+## 六、五大厂视觉配方速查表 & 两阶段省 Token 闭环
 
 | 实验室 / 品牌 | 参考编号 | 核心视觉配方（可直接复用 `design_tokens.py` 的 `LAB_TOKENS`） |
 | :--- | :---: | :--- |

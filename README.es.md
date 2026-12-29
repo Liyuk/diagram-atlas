@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo-atlas.svg" width="64" height="64" alt="DiagramAtlas Logo"/>
+</p>
+
 <h1 align="center">DiagramAtlas</h1>
 
 <p align="center">
@@ -8,27 +12,73 @@
   <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <b>Español</b>
 </p>
 
-## Inicio Rápido (Skill Zero-MCP)
+<p align="center">
+  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/SVGs-146%20S%2BA%20(234%20Archive)-10B981.svg" alt="146 S+A Pure SVGs"/>
+  <img src="https://img.shields.io/badge/Academic-24%20Okabe--Ito%20Figs-0072B2.svg" alt="24 Academic Figures"/>
+  <img src="https://img.shields.io/badge/Design%20Systems-10%20Live%20Themes-6366F1.svg" alt="10 Design Systems"/>
+  <img src="https://img.shields.io/badge/Agent-Zero--MCP%20Skill-F59E0B.svg" alt="Zero-MCP Skill"/>
+  <a href="https://liyuk.github.io/diagram-atlas/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2563EB.svg" alt="Live Demo"/></a>
+</p>
+
+---
+
+## Escaparate Visual
+
+| Casa Estratégica (`#001`) | Multi-Agent × MCP (`#168`) | Árbol de Ataque (`#196`) |
+| :---: | :---: | :---: |
+| <a href="https://liyuk.github.io/diagram-atlas/#/diagram/1"><img src="docs/svgs/01-strategic-house.svg" width="280" alt="Strategy House"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/168"><img src="docs/svgs/168-ai-multi-agent-context-mcp.svg" width="280" alt="Multi-Agent MCP"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/196"><img src="docs/svgs/196-lens-redteam-attack-tree.svg" width="280" alt="Red-Team Attack Tree"/></a> |
+| **Resumen de Método (`#206`)** | **Anthropic Arena Cálida (`#230`)** | **Apple Bento Grid (`#231`)** |
+| <a href="https://liyuk.github.io/diagram-atlas/#/diagram/206"><img src="docs/svgs/206-paper-method-overview.svg" width="280" alt="Method Overview"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/230"><img src="docs/svgs/230-lab-anthropic-agent-patterns.svg" width="280" alt="Anthropic Patterns"/></a> | <a href="https://liyuk.github.io/diagram-atlas/#/diagram/231"><img src="docs/svgs/231-lab-apple-bento-architecture.svg" width="280" alt="Apple Bento"/></a> |
+
+---
+
+## Conteo Unificado de la Biblioteca
+
+| Colección | Cantidad | Notas |
+| --- | ---: | --- |
+| **SVG Puros S+A Seleccionados** | **146** | `99` esqueletos S-Tier + `47` variantes A-Tier |
+| **Archivo Local Completo** | **234** | Incluye `88` fuentes archivadas SVG / Mermaid / PlantUML |
+| **Suite Académica** | **24** | `#206–#229`, Okabe-Ito apto para daltonismo sobre `#FFFFFF` |
+| **Laboratorios Big-Tech** | **5** | Anthropic (`#230`), **Apple Bento** (`#231`), DeepMind (`#232`), OpenAI (`#233`), Meta (`#234`) |
+| **Plantillas Golden QA** | **30** | Verificadas `0 hard fails, 0 overflow warnings` |
+
+---
+
+## Inicio Rápido en 30 Segundos (Skill Zero-MCP)
 
 ```bash
+# Opción 1: Instalación en 1 línea (clona en ~/.diagram-atlas y sincroniza el Skill)
+curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
+
+# Opción 2: Clonación manual
 git clone https://github.com/liyuk/diagram-atlas.git
 cd diagram-atlas
-
-# Instalar Skill en Claude Code / Antigravity / Codex
 mkdir -p ~/.agents/skills && cp -r skills/feishu-diagram-studio ~/.agents/skills/
 
 # Vista previa local (sin CDN externos)
 python3 -m http.server -d docs 8765
+# Abre http://127.0.0.1:8765
 ```
 
-## Características Principales
+> **Nota sobre MCP**: DiagramAtlas es **Zero-MCP / Skill-first** por defecto. `mcp_server.py` es solo un adaptador opcional para clientes MCP aislados sin acceso a archivos locales.
 
-- **146 SVG puros S+A** (234 en archivo completo, 30 Golden QA)
-- **24 figuras académicas Okabe-Ito** (`#206–#229`, fondo blanco apto para impresión y daltonismo)
-- **5 laboratorios Big-Tech**: Anthropic (`#230`), **Apple Bento** (`#231`), Google DeepMind (`#232`), OpenAI (`#233`), Meta (`#234`)
-- **10 Design Systems en vivo**: cambia el estilo de los 146 diagramas y exporta a 2x PNG / SVG limpio / enlace compartible
-- **Zero-MCP por defecto**: `mcp_server.py` es solo un adaptador opcional para clientes MCP cerrados.
+---
 
-## Licencia
+## 5 Paradigmas Visuales Big-Tech
 
-Copyright (c) 2026 DiagramAtlas Contributors. [MIT License](LICENSE).
+| Laboratorio | Plantilla | Firma Visual |
+| --- | :---: | --- |
+| **Anthropic** | `#230` | Fondo arena cálida `#FAF7F2`, acento `#C96442`, mapeo 1:1 con código |
+| **Apple Bento** | `#231` | Fondo `#F5F5F7`, rejilla 12 columnas, esquinas `14px`, tipografía SF Pro |
+| **Google DeepMind** | `#232` | Familias cromáticas funcionales (Encoder / Dynamics / Environment) + bucle cerrado |
+| **OpenAI Research** | `#233` | 92% monocromo alto contraste + 8% énfasis `#10A37F` |
+| **Meta / PyTorch** | `#234` | Topología de cómputo de alta densidad con frontera SW/HW explícita |
+
+---
+
+## Privacidad y Licencia
+
+- Cero URLs privadas de Feishu y cero CDN externos en el repositorio público.
+- Consulta [SECURITY.md](SECURITY.md) y [CONTRIBUTING.md](CONTRIBUTING.md).
+- Copyright (c) 2026 DiagramAtlas Contributors. [MIT License](LICENSE).

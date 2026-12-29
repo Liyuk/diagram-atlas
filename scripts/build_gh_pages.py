@@ -653,8 +653,18 @@ def main():
           <a class="btn btn-primary" href="#/studio" data-i18n="hero_cta1">浏览 146 张图谱 →</a>
           <button class="btn" type="button" onclick="toggleHeroInstall()" data-i18n="hero_cta_cmd">1 行命令接入 Agent</button>
         </div>
-        <div id="hero-install" style="display:none;max-width:720px;margin:16px auto 0;text-align:left">
-          <pre class="cmd" style="margin:0;padding:12px 14px;font-size:11.8px;white-space:pre-wrap;display:flex;justify-content:space-between;align-items:center;gap:10px"><code id="hero-install-cmd">curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash</code><button class="btn btn-primary" type="button" style="padding:6px 12px;font-size:11.5px;flex-shrink:0" onclick="copyText(document.getElementById('hero-install-cmd').innerText)"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg></button></pre>
+        <div id="hero-install" style="display:none;max-width:760px;margin:16px auto 0;text-align:left">
+          <p style="font-size:12px;color:var(--muted);margin:0 0 8px;text-align:center" data-i18n="hero_inst_tip">Start with the first card. Click any card to copy.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px">
+            <div onclick="copyText('npx skills add Liyuk/diagram-atlas')" role="button" tabindex="0" style="cursor:pointer;background:rgba(15,23,42,.92);color:#e2e8f0;border:1px solid rgba(99,102,241,.45);border-radius:12px;padding:12px 14px">
+              <div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#93c5fd;font-weight:700;margin-bottom:6px"><span>UNIVERSAL · SKILLS CLI</span><span>Click to copy</span></div>
+              <code style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;word-break:break-all">npx skills add Liyuk/diagram-atlas</code>
+            </div>
+            <div onclick="copyText('curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash')" role="button" tabindex="0" style="cursor:pointer;background:rgba(15,23,42,.86);color:#e2e8f0;border:1px solid rgba(148,163,184,.28);border-radius:12px;padding:12px 14px">
+              <div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#cbd5e1;font-weight:700;margin-bottom:6px"><span>FULL KIT + LIVE SYNC</span><span>Click to copy</span></div>
+              <code style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.2px;word-break:break-all">curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash</code>
+            </div>
+          </div>
         </div>
         <div class="stat-row">
           <div class="stat-chip"><b data-i18n="stat1_v">146 张</b><span data-i18n="stat1_l">S+A 纯 SVG</span></div>
@@ -791,31 +801,40 @@ def main():
       <p data-i18n="pipe_p">零服务一键接入 Claude Code / Cursor / Antigravity / Codex，支持可选飞书 CLI 与外部 MCP 桥接</p>
     </div>
 
-    <div class="pipe-card glass" style="margin-bottom:24px;border-left:4px solid var(--blue)">
-      <span class="story-eyebrow" data-i18n="inst_eye">STEP 1 · 10-SECOND INSTALL</span>
-      <h3 data-i18n="inst_h3">1. 一行命令安装到 ~/.diagram-atlas 并同步 Skill</h3>
-      <p style="font-size:13px;color:var(--muted);margin:6px 0 0" data-i18n-html="inst_desc">自动同步 <code>diagram-atlas</code> Skill 到 <code>~/.agents/skills</code>、<code>~/.claude/skills</code> 与 <code>~/.codex/skills</code>（并自动清理旧目录）。</p>
-      <pre class="cmd" id="install-cmd" style="margin:12px 0"><code># Recommended: 1-line install (clones to ~/.diagram-atlas &amp; syncs /diagram-atlas)
-curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
-
-# Or manual:
-git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
-for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do mkdir -p "$d" &amp;&amp; cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"; done</code></pre>
-      <button class="btn btn-primary" style="padding:9px 16px;font-size:13px" onclick="copyText(document.getElementById('install-cmd').innerText)"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="inst_btn">复制安装命令</span></button>
+    <div class="pipe-card glass" id="install" style="margin-bottom:24px;border-left:4px solid var(--blue)">
+      <span class="story-eyebrow" data-i18n="inst_eye">STEP 1 · INSTALL (CLICK ANY CARD TO COPY)</span>
+      <h3 data-i18n="inst_h3">1. 一行安装 Skill 到你的编码 Agent</h3>
+      <p style="font-size:13px;color:var(--muted);margin:6px 0 14px" data-i18n-html="inst_desc">首选第一张通用卡片（<code>npx skills add</code>）；需要本地全量 146 骨架与 Live Sync 流水线时选第二张。</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px">
+        <div onclick="copyText('npx skills add Liyuk/diagram-atlas')" role="button" tabindex="0" style="cursor:pointer;background:rgba(15,23,42,.95);color:#f1f5f9;border:1.5px solid #3b82f6;border-radius:12px;padding:14px 16px">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#93c5fd;font-weight:700;margin-bottom:8px"><span>UNIVERSAL · RECOMMENDED</span><span>Copy</span></div>
+          <code style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;display:block;margin-bottom:8px">npx skills add Liyuk/diagram-atlas</code>
+          <div style="font-size:11.5px;color:#94a3b8">Claude Code · Codex · Cursor · Antigravity</div>
+        </div>
+        <div onclick="copyText('curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash')" role="button" tabindex="0" style="cursor:pointer;background:rgba(15,23,42,.9);color:#f1f5f9;border:1px solid rgba(148,163,184,.3);border-radius:12px;padding:14px 16px">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#6ee7b7;font-weight:700;margin-bottom:8px"><span>FULL KIT + LIVE SYNC</span><span>Copy</span></div>
+          <code style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;display:block;word-break:break-all;margin-bottom:8px">curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash</code>
+          <div style="font-size:11.5px;color:#94a3b8">Clones 146 SVGs &amp; pipeline to ~/.diagram-atlas</div>
+        </div>
+        <div onclick="copyText('git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas')" role="button" tabindex="0" style="cursor:pointer;background:rgba(15,23,42,.9);color:#f1f5f9;border:1px solid rgba(148,163,184,.3);border-radius:12px;padding:14px 16px">
+          <div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#cbd5e1;font-weight:700;margin-bottom:8px"><span>MANUAL CLONE</span><span>Copy</span></div>
+          <code style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;display:block;word-break:break-all;margin-bottom:8px">git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas</code>
+          <div style="font-size:11.5px;color:#94a3b8">Copy skills/diagram-atlas into your host</div>
+        </div>
+      </div>
     </div>
 
     <div class="pipe-card glass" style="margin-bottom:24px;border-left:4px solid #10b981">
-      <span class="story-eyebrow">STEP 2 · INVOKE THE SKILL</span>
-      <h3 data-i18n="invoke_h3">2. 在对话框直接敲指令开画（任意仓库目录通用）</h3>
-      <pre class="cmd" id="invoke-cmd" style="margin:12px 0;white-space:pre-wrap"><code># Claude Code
-/diagram-atlas Read docs/arch.md and generate a clean architecture SVG
+      <span class="story-eyebrow">STEP 2 · THEN JUST ASK</span>
+      <h3 data-i18n="invoke_h3">2. 在对话框直接说需求（任意仓库目录通用）</h3>
+      <pre class="cmd" id="invoke-cmd" style="margin:12px 0;white-space:pre-wrap;line-height:1.65"><code>&gt; /diagram-atlas Read docs/arch.md and prep diagrams for our CTO review
+  picks perspective: CTO / RFC · matches #046 C4 + #196 Attack Tree
+  applies Design System: Apple Bento · redacts secrets · QA 0 warnings
+  wrote arch.svg (Feishu Whiteboard native-editable) · hash synced
 
-# Codex
-$diagram-atlas Read docs/arch.md and generate a clean architecture SVG
-
-# Cursor / Antigravity
-Use diagram-atlas (~/.diagram-atlas/skills/diagram-atlas/SKILL.md) to turn docs/arch.md into an editable SVG</code></pre>
-      <button class="btn" style="padding:8px 14px;font-size:12.5px" onclick="copyText(document.getElementById('invoke-cmd').innerText)"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="rc_copy">复制指令</span></button>
+# Codex: $diagram-atlas Read docs/arch.md and draw a system architecture SVG
+# Cursor / Antigravity: Use ~/.diagram-atlas/skills/diagram-atlas/SKILL.md</code></pre>
+      <button class="btn" style="padding:8px 14px;font-size:12.5px" onclick="copyText('/diagram-atlas Read docs/arch.md and prep diagrams for our CTO review')"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span data-i18n="rc_copy">复制指令</span></button>
     </div>
 
     <div class="pipe-card glass" style="margin-bottom:24px;border-left:4px solid #f59e0b">
@@ -1019,9 +1038,9 @@ const I18N = {{
     nav_guide_prompt: '/diagram-atlas 请阅读 ~/.diagram-atlas/skills/diagram-atlas/SKILL.md，基于 S+A 146 张纯 SVG 图谱库，为我的文档/需求挑选最合适的骨架并生成 100% 兼容飞书白板的矢量图。',
     theme_title: '切换深色/浅色主题',
     hero_badge: '146 S+A 纯矢量图谱 · 5 Domain × 4 Structure × 7 Style · Zero MCP',
-    hero_h1: '从一张图到<span class="grad">永不过期的<br/>全场景决策图谱</span>',
-    hero_lead: '点击任意参考图直接「塞给 Agent」—— 自动读取 Skill 规范与对应骨架，把你的业务规划、系统代码或论文草稿转化为 100% 原生可编辑 SVG。',
-    hero_search_ph: '搜图谱：战略屋、Multi-Agent、攻击树、论文、漏斗...', hero_search_btn: '搜索', hero_cta_cmd: '1 行命令接入 Agent', hero_cta1: '浏览 146 张图谱 →', hero_cta2: '往下滚看场景 ↓',
+    hero_h1: '模型早就会画图了，<span class="grad">缺的是<br/>对的决策框架</span>',
+    hero_lead: '在线按场景与角色挑好 146 套成品骨架并预览风格，把指令交给你的 Agent —— 标准化出图，直接落进飞书白板、Overleaf 或 MCP 工作流。',
+    hero_search_ph: '搜图谱：战略屋、Multi-Agent、攻击树、论文、漏斗...', hero_search_btn: '搜索', hero_cta_cmd: '1 行命令接入 Agent', hero_inst_tip: '首选第一张卡片，点击任意卡片即可复制。', hero_cta1: '浏览 146 张图谱 →', hero_cta2: '往下滚看场景 ↓',
     stat1_v: '146 张', stat1_l: 'S+A 纯 SVG', stat2_v: '24 张', stat2_l: '全学科论文配图',
     stat3_v: '7 大风格', stat3_l: '含 Okabe-Ito', stat4_v: 'Zero MCP', stat4_l: '纯 Skill 驱动',
     s1_eye: 'SCENE 01 · 商业决策与高管汇报',
@@ -1051,8 +1070,8 @@ const I18N = {{
     mcp1_p: '无需常驻 MCP Server、端口或 OAuth 配置。把 <code>~/.diagram-atlas/skills/diagram-atlas/SKILL.md</code> 放进 Agent 的 skills 目录后，Agent 直接读取规范 + 146 个 SVG 骨架并调用本地 Python 脚本完成生成与校验。',
     mcp2_eye: 'BRIDGE · OPTIONAL', mcp2_h3: '如何对接飞书 CLI 或外部 MCP（可选）',
     mcp2_p: '流水线默认产出标准 <code>DiagramIR JSON</code> + 100% 飞书兼容 SVG。你可以通过 <code>--sink feishu-whiteboard</code>（<code>lark-cli</code>）、<code>--sink feishu-doc</code> 推送飞书，或用 <code>--sink cmd --sink-cmd "..."</code> 桥接任意外部 CLI / MCP 工具。',
-    inst_eye: 'STEP 1 · 10-SECOND INSTALL', inst_h3: '1. 一行命令安装到 ~/.diagram-atlas 并同步 Skill', inst_desc: '自动同步 <code>diagram-atlas</code> Skill 到 <code>~/.agents/skills</code>、<code>~/.claude/skills</code> 与 <code>~/.codex/skills</code>（并自动清理旧目录）。', inst_btn: '复制安装命令',
-    invoke_h3: '2. 在对话框直接敲指令开画（任意仓库目录通用）',
+    inst_eye: 'STEP 1 · INSTALL (CLICK ANY CARD TO COPY)', inst_h3: '1. 一行安装 Skill 到你的编码 Agent', inst_desc: '首选第一张通用卡片（<code>npx skills add</code>）；需要本地全量 146 骨架与 Live Sync 流水线时选第二张。', inst_btn: '复制安装命令',
+    invoke_h3: '2. 在对话框直接说需求（任意仓库目录通用）',
     sync3_h3: '3. 接入自动更新（3 种方式，零外部 Python 依赖）',
     sync3_desc: '默认使用 <code>~/.diagram-atlas</code>；内置 <code>source_hash</code> 幂等跳过（真源未变不重绘）。使用飞书白板有两条路：① 导出纯净 SVG 后直接拖进飞书白板二次编辑（零 CLI 依赖）；② 安装并登录 <code>lark-cli</code> 后用 <code>--sink feishu-whiteboard --token &lt;TOKEN&gt;</code> 原地增量更新。',
     wf1_h3: '选骨架或丢文档', wf1_p: '在图谱工作台挑一张骨架（点击详情复制指令），或直接把 PRD、代码仓库、论文草稿交给 Agent。',
@@ -1108,9 +1127,9 @@ const I18N = {{
     nav_guide_prompt: '/diagram-atlas Please read ~/.diagram-atlas/skills/diagram-atlas/SKILL.md and pick the best skeleton from the 146 S+A pure SVG library for my doc/request, generating 100% Feishu-compatible SVG.',
     theme_title: 'Toggle dark/light theme',
     hero_badge: '146 S+A Pure SVGs · 5 Domain × 4 Structure × 7 Style · Zero MCP',
-    hero_h1: 'From one diagram to<span class="grad"> evergreen<br/>decision diagrams</span>',
-    hero_lead: 'Click any diagram to send it to your Agent — it reads SKILL.md and the exact SVG skeleton to turn PRDs, codebases, or paper drafts into 100% editable SVGs.',
-    hero_search_ph: 'Search diagrams: strategy, Multi-Agent, attack tree, paper, funnel...', hero_search_btn: 'Search', hero_cta_cmd: '1-Line Agent Install', hero_cta1: 'Browse 146 Diagrams →', hero_cta2: 'Scroll scenarios ↓',
+    hero_h1: 'The model can draw.<span class="grad"><br/>It was missing the right framework.</span>',
+    hero_lead: 'Pick from 146 scenario- and role-tested skeletons online, then hand the prompt to your coding agent — standardized, editable SVGs ready for Feishu Whiteboard, Overleaf, or MCP workflows.',
+    hero_search_ph: 'Search diagrams: strategy, Multi-Agent, attack tree, paper, funnel...', hero_search_btn: 'Search', hero_cta_cmd: '1-Line Agent Install', hero_inst_tip: 'Start with the first card. Click any card to copy.', hero_cta1: 'Browse 146 Diagrams →', hero_cta2: 'Scroll scenarios ↓',
     stat1_v: '146', stat1_l: 'S+A Pure SVGs', stat2_v: '24', stat2_l: 'Academic Paper Figs',
     stat3_v: '7 Styles', stat3_l: 'incl. Okabe-Ito', stat4_v: 'Zero MCP', stat4_l: 'Skill-Driven',
     s1_eye: 'SCENE 01 · BUSINESS & EXECUTIVE BRIEFINGS',
@@ -1140,8 +1159,8 @@ const I18N = {{
     mcp1_p: 'No daemon server, ports, or OAuth setup. Place <code>~/.diagram-atlas/skills/diagram-atlas/SKILL.md</code> in your Agent skills folder and let it read the spec + 146 SVG skeletons and run local Python checks directly.',
     mcp2_eye: 'BRIDGE · OPTIONAL', mcp2_h3: 'Feishu CLI & External MCP Bridge (Optional)',
     mcp2_p: 'Outputs standard <code>DiagramIR JSON</code> + 100% Feishu-compatible SVG. Push via <code>--sink feishu-whiteboard</code> (<code>lark-cli</code>), <code>--sink feishu-doc</code>, or bridge any external CLI / MCP tool via <code>--sink cmd --sink-cmd "..."</code>.',
-    inst_eye: 'STEP 1 · 10-SECOND INSTALL', inst_h3: '1. One-Line Install to ~/.diagram-atlas & Sync Skill', inst_desc: 'Automatically syncs <code>diagram-atlas</code> to <code>~/.agents/skills</code>, <code>~/.claude/skills</code>, and <code>~/.codex/skills</code> (and removes legacy folders).', inst_btn: 'Copy Install Commands',
-    invoke_h3: '2. Invoke in Your Agent (Works in Any Repo)',
+    inst_eye: 'STEP 1 · INSTALL (CLICK ANY CARD TO COPY)', inst_h3: '1. Install the Skill Into Your Coding Agent', inst_desc: 'Start with the universal <code>npx skills add</code> card; use the second card for all 146 local skeletons + Live Sync pipeline.', inst_btn: 'Copy Install Commands',
+    invoke_h3: '2. Then Just Ask (Works in Any Repo)',
     sync3_h3: '3. Auto-Update (Live Sync — 3 Ways, Zero Python Deps)',
     sync3_desc: 'Defaults to <code>~/.diagram-atlas</code> with <code>source_hash</code> idempotent skipping. Two ways to use Feishu Whiteboard: (1) drag any exported clean SVG straight into a board for native editing (no CLI needed); (2) install &amp; log in with <code>lark-cli</code> and push in place via <code>--sink feishu-whiteboard --token &lt;TOKEN&gt;</code>.',
     wf1_h3: 'Pick Skeleton or Input Doc', wf1_p: 'Choose a skeleton in Studio (or hand a PRD, codebase, or paper draft straight to your Agent).',
@@ -1197,8 +1216,8 @@ const I18N = {{
     nav_guide_prompt: '/diagram-atlas ~/.diagram-atlas/skills/diagram-atlas/SKILL.md を読み、146 個の S+A 純 SVG から最適な骨格を選んで Feishu ホワイトボード 100% 互換 SVG を生成してください。',
     theme_title: 'ダーク/ライト切替',
     hero_badge: '146 S+A 純 SVG · 5 Domain × 4 Structure × 7 Style · Zero MCP',
-    hero_h1: '1 枚の図から<span class="grad">陳腐化しない<br/>意思決定図譜へ</span>',
-    hero_lead: '任意の図をクリックして Agent に渡すだけ。SKILL.md と骨格を読み込み、PRD・コード・論文草稿を編集可能な SVG に変換します。',
+    hero_h1: 'モデルはすでに描ける。<span class="grad"><br/>足りないのは適切な枠組み。</span>',
+    hero_lead: '146 のシーン別・役割別骨格をオンラインで選び、指示を Agent に渡すだけ — 標準化された編集可能 SVG を Feishu・Overleaf・MCP へ。',
     hero_search_ph: '図を検索: 戦略, Multi-Agent, 攻撃ツリー, 論文...', hero_search_btn: '検索', hero_cta_cmd: '1 行で Agent 導入', hero_cta1: '146 図譜を見る →', hero_cta2: 'シーンを見る ↓',
     stat1_v: '146', stat1_l: 'S+A 純 SVG', stat2_v: '24', stat2_l: '学術論文図',
     stat3_v: '7 スタイル', stat3_l: 'Okabe-Ito 含む', stat4_v: 'Zero MCP', stat4_l: 'Skill 駆動',
@@ -1283,8 +1302,8 @@ const I18N = {{
     nav_guide_prompt: '/diagram-atlas ~/.diagram-atlas/skills/diagram-atlas/SKILL.md를 읽고 146개 S+A SVG 라이브러리에서 최적의 골격을 골라 Feishu 호환 SVG를 생성해 주세요.',
     theme_title: '다크/라이트 전환',
     hero_badge: '146 S+A 순수 SVG · 5 Domain × 4 Structure × 7 Style · Zero MCP',
-    hero_h1: '한 장의 도표에서<span class="grad">항상 최신인<br/>의사결정 도감으로</span>',
-    hero_lead: '아무 다이어그램이나 클릭해 Agent에 전달하세요. SKILL.md와 골격을 읽어 PRD·코드·논문 초안을 편집 가능한 SVG로 변환합니다.',
+    hero_h1: '모델은 이미 그릴 수 있다.<span class="grad"><br/>부족한 건 맞는 프레임워크.</span>',
+    hero_lead: '146개 시나리오·역할별 골격을 온라인에서 고르고 지침을 Agent에 전달하세요 — Feishu·Overleaf·MCP용 표준 편집 가능 SVG 완성.',
     hero_search_ph: '도표 검색: 전략, Multi-Agent, 공격 트리, 논문...', hero_search_btn: '검색', hero_cta_cmd: '1줄 Agent 설치', hero_cta1: '146개 도표 보기 →', hero_cta2: '시나리오 보기 ↓',
     stat1_v: '146', stat1_l: 'S+A 순수 SVG', stat2_v: '24', stat2_l: '논문 도표',
     stat3_v: '7 스타일', stat3_l: 'Okabe-Ito 포함', stat4_v: 'Zero MCP', stat4_l: 'Skill 기반',
@@ -1369,8 +1388,8 @@ const I18N = {{
     nav_guide_prompt: '/diagram-atlas Lee ~/.diagram-atlas/skills/diagram-atlas/SKILL.md y elige el mejor esqueleto de los 146 SVG S+A para generar un diagrama SVG 100% compatible con Feishu.',
     theme_title: 'Cambiar tema claro/oscuro',
     hero_badge: '146 SVG S+A · 5 Domain × 4 Structure × 7 Style · Zero MCP',
-    hero_h1: 'De un diagrama a<span class="grad"> mapas de decisión<br/>siempre actualizados</span>',
-    hero_lead: 'Haz clic en cualquier diagrama para enviarlo a tu Agent: lee SKILL.md y el esqueleto SVG para convertir PRDs, código o artículos en SVG editables.',
+    hero_h1: 'El modelo ya sabe dibujar.<span class="grad"><br/>Le faltaba el marco adecuado.</span>',
+    hero_lead: 'Elige entre 146 esqueletos por rol y escenario y entrega el prompt a tu Agent: SVGs estandarizados para Feishu, Overleaf o MCP.',
     hero_search_ph: 'Buscar: estrategia, Multi-Agent, ataque, paper...', hero_search_btn: 'Buscar', hero_cta_cmd: 'Instalar Agent en 1 línea', hero_cta1: 'Ver 146 Diagramas →', hero_cta2: 'Ver escenarios ↓',
     stat1_v: '146', stat1_l: 'SVG Puros S+A', stat2_v: '24', stat2_l: 'Figuras Académicas',
     stat3_v: '7 Estilos', stat3_l: 'incl. Okabe-Ito', stat4_v: 'Zero MCP', stat4_l: 'Basado en Skill',

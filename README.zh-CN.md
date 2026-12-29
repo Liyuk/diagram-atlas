@@ -46,11 +46,16 @@
 
 ## 30 秒快速上手（Zero-MCP 纯 Skill）
 
+在线工作台负责**按场景与角色挑框架、拿指令**；真正填内容、画图与交付交给你的编码 Agent：
+
 ```bash
-# 方式 1：一行命令安装到 ~/.diagram-atlas 并同步 /diagram-atlas 到 ~/.agents/skills、~/.claude/skills、~/.codex/skills（自动清理旧名目录）
+# 方式 1（推荐 · 通用 Skills CLI）：适配 Claude Code / Codex / Cursor / Antigravity
+npx skills add Liyuk/diagram-atlas
+
+# 方式 2（全量本地库 + Live Sync）：克隆 146 骨架与流水线到 ~/.diagram-atlas
 curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
-# 方式 2：手动克隆安装
+# 方式 3：手动克隆安装
 git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
 for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do
   mkdir -p "$d" && cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"

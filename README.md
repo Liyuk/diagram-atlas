@@ -68,11 +68,16 @@ DiagramAtlas is designed to plug cleanly into the way you already work—includi
 
 ## 30-Second Quick Start (Zero-MCP Skill)
 
+Start with the first command—the web studio is for picking frameworks & copying prompts, while your Agent handles the drawing & delivery:
+
 ```bash
-# Option 1: 1-line install (clones to ~/.diagram-atlas & syncs /diagram-atlas to ~/.agents/skills, ~/.claude/skills, ~/.codex/skills)
+# Option 1 (Quickest · Universal Skills CLI): works across Claude Code, Codex, Cursor, Antigravity
+npx skills add Liyuk/diagram-atlas
+
+# Option 2 (Full Local Kit + Live Sync): clones 146 skeletons & pipeline to ~/.diagram-atlas
 curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
-# Option 2: Manual clone & install
+# Option 3: Manual clone & install
 git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
 for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do
   mkdir -p "$d" && cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"

@@ -54,10 +54,13 @@
 ## 30 秒クイックスタート（Zero-MCP Skill）
 
 ```bash
-# 方法 1：1 行で自動導入（~/.diagram-atlas に clone し、~/.agents/skills・~/.claude/skills・~/.codex/skills に同期）
+# 方法 1（推奨・汎用 Skills CLI）
+npx skills add Liyuk/diagram-atlas
+
+# 方法 2（ローカル 146 骨格 + Live Sync 一括導入）
 curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
-# 方法 2：手動クローン
+# 方法 3：手動クローン
 git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
 for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do
   mkdir -p "$d" && cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"

@@ -54,10 +54,13 @@
 ## Inicio Rápido en 30 Segundos (Skill Zero-MCP)
 
 ```bash
-# Opción 1: Instalación en 1 línea (clona en ~/.diagram-atlas y sincroniza /diagram-atlas)
+# Opción 1 (Recomendada · Skills CLI universal)
+npx skills add Liyuk/diagram-atlas
+
+# Opción 2 (Kit completo + Live Sync en ~/.diagram-atlas)
 curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
-# Opción 2: Clonación manual
+# Opción 3: Clonación manual
 git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
 for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do
   mkdir -p "$d" && cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"

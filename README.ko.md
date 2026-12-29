@@ -54,10 +54,13 @@
 ## 30초 빠른 시작 (Zero-MCP Skill)
 
 ```bash
-# 방법 1: 한 줄 자동 설치 (~/.diagram-atlas에 clone 후 ~/.agents/skills, ~/.claude/skills, ~/.codex/skills에 동기화)
+# 방법 1 (추천 · 범용 Skills CLI)
+npx skills add Liyuk/diagram-atlas
+
+# 방법 2 (로컬 146 골격 + Live Sync 전체 설치)
 curl -fsSL https://raw.githubusercontent.com/Liyuk/diagram-atlas/main/install.sh | bash
 
-# 방법 2: 수동 클론
+# 방법 3: 수동 클론
 git clone https://github.com/Liyuk/diagram-atlas.git ~/.diagram-atlas
 for d in ~/.agents/skills ~/.claude/skills ~/.codex/skills; do
   mkdir -p "$d" && cp -r ~/.diagram-atlas/skills/diagram-atlas "$d/"

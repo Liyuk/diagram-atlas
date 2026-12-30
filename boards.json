@@ -1636,5 +1636,26 @@
     "token": "<FEISHU_BOARD_TOKEN_234>",
     "source": "sources/234-lab-meta-pytorch-stack.svg",
     "title": "Meta / PyTorch 工程范式 · 分布式训练软硬件边界栈"
+  },
+  {
+    "id": 235,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_235>",
+    "source": "sources/235-biz-double-entry-ledger-gate.svg",
+    "title": "Double-Entry Four-Ledger & Reconciliation Gate"
+  },
+  {
+    "id": 236,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_236>",
+    "source": "sources/236-ai-cost-gated-production-pipeline.svg",
+    "title": "Cost-Gated AI Production Pipeline & Rework Loops"
+  },
+  {
+    "id": 237,
+    "format": "svg",
+    "token": "<FEISHU_BOARD_TOKEN_237>",
+    "source": "sources/237-paper-probabilistic-fan-chart.svg",
+    "title": "Probabilistic Forecast Fan Chart & Rolling Backtest"
   }
 ]

@@ -5458,5 +5458,77 @@
       "stack"
     ],
     "use_when": "[Software & Cloud Arch · ds-executive · hierarchy-topology] 适用于「Meta / PyTorch 工程范式 · 分布式训练软硬件边界栈」"
+  },
+  {
+    "id": 235,
+    "title": "Double-Entry Four-Ledger & Reconciliation Gate",
+    "chapter": "Ch24 真实语料缺口原型补齐",
+    "domain": "Strategy & Finance",
+    "structure": "flow-sequence",
+    "style": "ds-executive",
+    "tier": "S",
+    "curated": true,
+    "format": "svg",
+    "source": "sources/235-biz-double-entry-ledger-gate.svg",
+    "golden_path": null,
+    "token": "<FEISHU_BOARD_TOKEN_235>",
+    "tags": [
+      "svg",
+      "ds-executive",
+      "flow-sequence",
+      "ledger",
+      "double-entry",
+      "reconciliation",
+      "finance"
+    ],
+    "use_when": "[Strategy & Finance · ds-executive · flow-sequence] Canonical T-account double-entry ledger & $0.00 trial balance gate"
+  },
+  {
+    "id": 236,
+    "title": "Cost-Gated AI Production Pipeline & Rework Loops",
+    "chapter": "Ch24 真实语料缺口原型补齐",
+    "domain": "AI, LLM & Data",
+    "structure": "loop-feedback",
+    "style": "ds-executive",
+    "tier": "S",
+    "curated": true,
+    "format": "svg",
+    "source": "sources/236-ai-cost-gated-production-pipeline.svg",
+    "golden_path": null,
+    "token": "<FEISHU_BOARD_TOKEN_236>",
+    "tags": [
+      "svg",
+      "ds-executive",
+      "loop-feedback",
+      "pipeline",
+      "cost-gate",
+      "qa",
+      "rework"
+    ],
+    "use_when": "[AI, LLM & Data · ds-executive · loop-feedback] Zero-cost pre-flight gates ahead of paid generation with P0 rework loops"
+  },
+  {
+    "id": 237,
+    "title": "Probabilistic Forecast Fan Chart & Rolling Backtest",
+    "chapter": "Ch24 真实语料缺口原型补齐",
+    "domain": "AI, LLM & Data",
+    "structure": "matrix-compare",
+    "style": "academic-paper",
+    "tier": "S",
+    "curated": true,
+    "format": "svg",
+    "source": "sources/237-paper-probabilistic-fan-chart.svg",
+    "golden_path": null,
+    "token": "<FEISHU_BOARD_TOKEN_237>",
+    "tags": [
+      "svg",
+      "academic-paper",
+      "matrix-compare",
+      "forecast",
+      "fan-chart",
+      "backtest",
+      "uncertainty"
+    ],
+    "use_when": "[AI, LLM & Data · academic-paper · matrix-compare] Time-series fan chart with rolling backtest calibration & horizon boundary"
   }
 ]

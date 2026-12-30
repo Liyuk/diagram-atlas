@@ -72,14 +72,14 @@ class TestKitIntegrity(unittest.TestCase):
         ]
         self.assertEqual(bad_structs, [], f"Non-canonical structures found: {bad_structs}")
         curated = [c for c in self.catalog if c.get("curated")]
-        self.assertEqual(len(curated), 146, f"Expected 146 curated S+A boards, got {len(curated)}")
-        self.assertEqual(sum(1 for c in curated if c.get("tier") == "S"), 99)
+        self.assertEqual(len(curated), 149, f"Expected 149 curated S+A boards, got {len(curated)}")
+        self.assertEqual(sum(1 for c in curated if c.get("tier") == "S"), 102)
         self.assertEqual(sum(1 for c in curated if c.get("tier") == "A"), 47)
         self.assertEqual(sum(1 for c in curated if c.get("tier") == "B"), 0)
         cur_file = ROOT / "curated_boards.json"
         if cur_file.exists():
             cb = json.loads(cur_file.read_text(encoding="utf-8"))
-            self.assertEqual(len(cb["boards"]), 146)
+            self.assertEqual(len(cb["boards"]), 149)
             missing_toks = [b["id"] for b in cb["boards"] if not b.get("token")]
             self.assertEqual(missing_toks, [], f"Missing tokens in curated_boards.json: {missing_toks}")
 
@@ -236,7 +236,7 @@ class TestKitIntegrity(unittest.TestCase):
         self.assertTrue((docs / ".nojekyll").exists())
         self.assertTrue((docs / "data" / "catalog_117.json").exists())
         svgs = list((docs / "svgs").glob("*.svg"))
-        self.assertEqual(len(svgs), 146)
+        self.assertEqual(len(svgs), 149)
 
     def test_no_feishu_doc_urls_in_public_repo(self):
         targets = [

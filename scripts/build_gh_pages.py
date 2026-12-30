@@ -87,7 +87,7 @@ def slug_to_english_title(filename: str) -> str:
 def main():
     catalog = json.loads(CATALOG_FILE.read_text(encoding="utf-8"))
     sa = [c for c in catalog if c.get("tier") in ("S", "A")]
-    assert len(sa) == 146, f"Expected 146 S+A boards, got {len(sa)}"
+    assert len(sa) == 149, f"Expected 149 S+A boards, got {len(sa)}"
 
     if DOCS.exists():
         shutil.rmtree(DOCS)
@@ -843,7 +843,7 @@ def main():
         <input class="glass-input" id="exp-q" type="search" data-i18n-ph="exp_ph" placeholder="搜索标题 / 编号 / 标签..." oninput="debouncedExplorer()"/>
         <select class="glass-sel" id="exp-dom" onchange="renderExplorer()"><option value="ALL" data-i18n="flt_dom">全部 Domain (5)</option><option>Strategy &amp; Finance</option><option>Product, Market &amp; Sales</option><option>Software &amp; Cloud Arch</option><option>AI, LLM &amp; Data</option><option>Org, Mgmt &amp; Career</option></select>
         <select class="glass-sel" id="exp-str" onchange="renderExplorer()"><option value="ALL" data-i18n="flt_str">全部 Structure (4)</option><option>hierarchy-topology</option><option>flow-sequence</option><option>loop-feedback</option><option>matrix-compare</option></select>
-        <select class="glass-sel" id="exp-sty" onchange="renderExplorer()"><option value="ALL" data-i18n="flt_sty">全部 Style (7)</option><option value="ds-executive">ds-executive (99)</option><option value="academic-paper">academic-paper (25)</option><option value="tool-native">tool-native · Engineering Tools (Eraser / D2 / Draw.io) (8)</option><option value="sketch-handdrawn">sketch-handdrawn · Sketch (5)</option><option value="editorial-journal">editorial-journal · Editorial (4)</option><option value="isometric-metaphor">isometric-metaphor (4)</option><option value="dark-cockpit">dark-cockpit (1)</option></select>
+        <select class="glass-sel" id="exp-sty" onchange="renderExplorer()"><option value="ALL" data-i18n="flt_sty">全部 Style (7)</option><option value="ds-executive">ds-executive (101)</option><option value="academic-paper">academic-paper (26)</option><option value="tool-native">tool-native · Engineering Tools (Eraser / D2 / Draw.io) (8)</option><option value="sketch-handdrawn">sketch-handdrawn · Sketch (5)</option><option value="editorial-journal">editorial-journal · Editorial (4)</option><option value="isometric-metaphor">isometric-metaphor (4)</option><option value="dark-cockpit">dark-cockpit (1)</option></select>
         <select class="glass-sel" id="exp-tier" onchange="renderExplorer()"><option value="ALL" data-i18n="flt_tier">全部 Tier</option><option value="S">S-Tier (99)</option><option value="A">A-Tier (47)</option></select>
       </div>
       <p style="font-size:13px;color:var(--muted);margin:0 0 16px"><span data-i18n="exp_cnt_pre">当前展示</span> <b id="exp-cnt">146</b> / <span data-i18n="exp_cnt_post">146 张纯 SVG 图谱</span></p>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 796" width="1520" height="796">
+<rect x="0" y="0" width="1520" height="796" rx="0" fill="#FAFAF9" stroke="none" stroke-width="0"/>
+<rect x="16" y="16" width="1488" height="764" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4"/>
+<rect x="48" y="38" width="4" height="48" rx="2" fill="#B45309" stroke="none" stroke-width="0"/>
+<text x="64" y="61" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A" text-anchor="start">Cost-Gated AI Production Pipeline &amp; Rework Loops</text>
+<text x="64" y="83" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">Gate 0–3 archetype placing zero-cost filters ahead of paid generation, with targeted P0 rework edges and decoupled packaging</text>
+<rect x="1238" y="46" width="234" height="28" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1355" y="64" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">AI PIPELINE · S-TIER · #236</text>
+<line x1="48" y1="102" x2="1472" y2="102" stroke="#E2E8F0" stroke-width="1.2"/>
+<text x="48" y="138" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="start">COST GRADIENT RULER (CATCH DEFECTS AT ZERO CREDIT BEFORE SPENDING ON GENERATION)</text>
+<rect x="48" y="152" width="250" height="30" rx="15" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="173.0" y="171" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">0 cr · FREE</text>
+<rect x="338" y="152" width="250" height="30" rx="15" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="463.0" y="171" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">0 cr · FREE</text>
+<rect x="628" y="152" width="250" height="30" rx="15" fill="#FFFBEB" stroke="#CBD5E1" stroke-width="1"/>
+<text x="753.0" y="171" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#B45309" text-anchor="middle">12 cr / 4s SHOT</text>
+<rect x="918" y="152" width="250" height="30" rx="15" fill="#F0FDFA" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1043.0" y="171" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="middle">0 cr · SCRIPT</text>
+<rect x="1208" y="152" width="264" height="30" rx="15" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1340.0" y="171" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="middle">0 cr · AUDIT</text>
+<rect x="48" y="212" width="250" height="198" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="48" y="212" width="250" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="64" y="234" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="start">Gate 0</text>
+<text x="64" y="272" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Prompt Pre-flight</text>
+<text x="64" y="304" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- Safety &amp; policy scan</text>
+<text x="64" y="334" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- Closed-mouth lock check</text>
+<text x="64" y="364" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- Character bible rules</text>
+<line x1="298" y1="311" x2="332" y2="311" stroke="#64748B" stroke-width="1.9"/>
+<polygon points="338,311 331,307 331,315" fill="#64748B"/>
+<rect x="338" y="212" width="250" height="198" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="338" y="212" width="250" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="354" y="234" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="start">Gate 1</text>
+<text x="354" y="272" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Keyframe Lock</text>
+<text x="354" y="304" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- Still image composition</text>
+<text x="354" y="334" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- Prop &amp; outfit continuity</text>
+<text x="354" y="364" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- Reject bad framing early</text>
+<line x1="588" y1="311" x2="622" y2="311" stroke="#1D4ED8" stroke-width="1.9"/>
+<polygon points="628,311 621,307 621,315" fill="#1D4ED8"/>
+<rect x="628" y="212" width="250" height="198" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+<rect x="628" y="212" width="250" height="34" rx="8" fill="#FFFBEB" stroke="#E2E8F0" stroke-width="1"/>
+<text x="644" y="234" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#B45309" text-anchor="start">GENERATE</text>
+<text x="644" y="272" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Video Shot Render</text>
+<text x="644" y="304" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- Paid compute / 12 credits</text>
+<text x="644" y="334" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- 4s clip per approved frame</text>
+<text x="644" y="364" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- No blind batch rerolls</text>
+<line x1="878" y1="311" x2="912" y2="311" stroke="#B45309" stroke-width="1.9"/>
+<polygon points="918,311 911,307 911,315" fill="#B45309"/>
+<rect x="918" y="212" width="250" height="198" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="918" y="212" width="250" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="934" y="234" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="start">Gate 2</text>
+<text x="934" y="272" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">3-Frame Strip QA</text>
+<text x="934" y="304" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- Sample 0.5s / 2.0s / 3.4s</text>
+<text x="934" y="334" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- P0: deform / ghost / cut</text>
+<text x="934" y="364" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- P1: minor jitter -&gt; pass</text>
+<line x1="1168" y1="311" x2="1202" y2="311" stroke="#0F766E" stroke-width="1.9"/>
+<polygon points="1208,311 1201,307 1201,315" fill="#0F766E"/>
+<rect x="1208" y="212" width="264" height="198" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="1208" y="212" width="264" height="34" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1224" y="234" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0F172A" text-anchor="start">Gate 3</text>
+<text x="1224" y="272" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="14" font-weight="700" fill="#0F172A" text-anchor="start">Master Audio Audit</text>
+<text x="1224" y="304" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- RMS energy vs subtitles</text>
+<text x="1224" y="334" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- White/black frame scan</text>
+<text x="1224" y="364" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#334155" text-anchor="start">- Lock final episode master</text>
+<polyline points="1043,410 1043,466 753,466 753.0,415.5" fill="none" stroke="#B45309" stroke-width="1.7" stroke-dasharray="6,3"/>
+<polygon points="753.0,410.0 757.0,417.0 749.0,417.0" fill="#B45309"/>
+<rect x="804" y="452" width="188" height="24" rx="12" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+<text x="898" y="468" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#B45309" text-anchor="middle">P0 defect: reroll 1 shot</text>
+<polyline points="1340,410 1340,520 173,520 173.0,415.5" fill="none" stroke="#B91C1C" stroke-width="1.6" stroke-dasharray="6,3"/>
+<polygon points="173.0,410.0 177.0,417.0 169.0,417.0" fill="#B91C1C"/>
+<rect x="632" y="506" width="260" height="24" rx="12" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+<text x="762" y="522" font-family="Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#B91C1C" text-anchor="middle">Rule / prompt leak: patch Gate 0</text>
+<rect x="48" y="566" width="696" height="126" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.2"/>
+<text x="72" y="598" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0F766E" text-anchor="start">TRACK A · Clean Visual Master (Decoupled)</text>
+<text x="72" y="628" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">No burned-in subtitles. Reusable across all locales and remixes.</text>
+<text x="72" y="656" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">P1 policy: accept minor flaws to prevent runaway credit spend.</text>
+<rect x="776" y="566" width="696" height="126" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+<text x="800" y="598" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#1D4ED8" text-anchor="start">TRACK B · Language &amp; Audio Packaging (ffmpeg)</text>
+<text x="800" y="628" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Voiceover, subtitles, and SFX muxed independently from video clips.</text>
+<text x="800" y="656" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Fix script or add a language without re-spending generation credits.</text>
+<line x1="48" y1="734" x2="1472" y2="734" stroke="#E2E8F0" stroke-width="1"/>
+<text x="48" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">DiagramAtlas Ch24 · #236 · Cost-Gated Pipeline Archetype · 100% Feishu Whiteboard Compatible</text>
+</svg>

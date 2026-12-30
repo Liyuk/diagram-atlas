@@ -1,15 +1,15 @@
 ---
 name: diagram-atlas
-description: Agent-First, zero-MCP Design System diagramming & Feishu native-editable whiteboard studio built on 146 S+A pure SVG templates (S-Tier 99 core skeletons including 24 cross-disciplinary academic paper figures + 5 Big-Tech lab paradigms + A-Tier 47 high-frequency variants), 5 Domain x 4 Structure x 7 Style taxonomy, 100% Feishu whiteboard compatibility rules, and a runnable 3-stage Live Sync pipeline (once/watch/schedule -> IR + sanitize -> Feishu/multi-sink). Use when creating, upgrading, auditing, or automating architecture, strategy, market, product, LLM, academic paper, or management diagrams.
+description: Agent-First, zero-MCP Design System diagramming & Feishu native-editable whiteboard studio built on 149 S+A pure SVG templates (S-Tier 102 core skeletons including 24 cross-disciplinary academic paper figures + 5 Big-Tech lab paradigms + 3 real-corpus gap archetypes + A-Tier 47 high-frequency variants), 5 Domain x 4 Structure x 7 Style taxonomy, 100% Feishu whiteboard compatibility rules, and a runnable 3-stage Live Sync pipeline (once/watch/schedule -> IR + sanitize -> Feishu/multi-sink). Use when creating, upgrading, auditing, or automating architecture, strategy, market, product, LLM, academic paper, or management diagrams.
 ---
 
-# DiagramAtlas · Zero-MCP Agent Skill（146 S+A 纯 SVG · 6 套正交 Design System · Live Sync）
+# DiagramAtlas · Zero-MCP Agent Skill（149 S+A 纯 SVG · 6 套正交 Design System · Live Sync）
 
 本 Skill **不依赖任何 MCP Server**，任何能读写文件并执行 Python / Shell 的 Agent 直接读本文件 + `catalog.json` + `sources/*.svg` 即可开箱工作。
 
 - **工程根目录**：`${DIAGRAM_ATLAS_HOME:-$HOME/.diagram-atlas}`（未设置环境变量时默认读取 `~/.diagram-atlas`；仅当你在本仓库目录内工作时回退到 `.`）
 - **交互式预览站点**：`https://liyuk.github.io/diagram-atlas/`（或本地 `docs/index.html`）
-- **三维正交索引**：**`5 Domain × 4 Structure × 7 Style`**（S-Tier 99 核心骨架含 17 张个人招牌 + **24 张全学科学术论文配图** + **5 张大厂视觉范式** + A-Tier 47 高频变体 = **146 张纯 SVG**）
+- **三维正交索引**：**`5 Domain × 4 Structure × 7 Style`**（S-Tier 102 核心骨架含 17 张个人招牌 + **24 张全学科学术论文配图** + **5 张大厂视觉范式** + **3 张真实语料缺口原型 `#235–#237`** + A-Tier 47 高频变体 = **149 张纯 SVG**）
 
 ### 怎么调用（How to Invoke）
 
@@ -26,13 +26,13 @@ description: Agent-First, zero-MCP Design System diagramming & Feishu native-edi
 | 角色 | 首选核心图谱（S-Tier 优先） |
 | :--- | :--- |
 | **CTO / 架构师** | `#002` 演进全景 · `#046` C4 容器 · `#048` 六边形 · `#056` K8s Service Mesh · `#087` 左色条分层 · `#094` Uber DOMA · `#152` 上下游血缘 · `#196` 红队攻击树 |
-| **CEO / 创始人** | `#001` 战略屋 · `#007` 增长飞轮 · `#119` ARR 瀑布桥 · `#174` P&L 桑基流 · `#175` 三地平线 · `#183` Cap Table · `#184` 跑道仪表盘 |
+| **CEO / 创始人** | `#001` 战略屋 · `#007` 增长飞轮 · `#119` ARR 瀑布桥 · `#174` P&L 桑基流 · `#175` 三地平线 · `#183` Cap Table · `#184` 跑道仪表盘 · `#235` 复式记账四账本 |
 | **产品经理 / PM** | `#005` 问题→方案映射 · `#006` 诊断漏斗 · `#053` 服务蓝图 · `#093` Shape Up 面包板 · `#100` 机会解决方案树 OST · `#101` 用户故事地图 · `#103` Kano 曲线 · `#122` 情绪旅程 |
-| **AI / 算法工程师** | `#066` AI-Native 全景 · `#072` 大模型训练 · `#073` PD 分离推理 · `#074` Agent/RAG 护栏 · `#080` Roofline · `#168` Multi-Agent × MCP · `#169` 4D 并行 · `#171` 特征漂移闭环 |
+| **AI / 算法工程师** | `#066` AI-Native 全景 · `#072` 大模型训练 · `#073` PD 分离推理 · `#074` Agent/RAG 护栏 · `#080` Roofline · `#168` Multi-Agent × MCP · `#169` 4D 并行 · `#171` 特征漂移闭环 · `#236` 成本门禁生产管线 |
 | **研发 / SRE** | `#040` 时空图 · `#042` Quorum 环 · `#045` 状态机 FSM · `#063` 暗色风控 · `#083` 可观测盲区 · `#150` 火焰图 · `#151` 热力节点拓扑 · `#165` OTel 瀑布图 · `#167` GitOps 渐进发布 |
 | **运营 / 市场 / 售前** | `#054` Wardley Map · `#071` TAM/GTM · `#096` 生态全景 · `#104` 蓝海战略 · `#116` Marimekko · `#117` Gartner 双联 · `#118` Cohort 热力+回收 · `#186` MEDDPICC 权力地图 |
 | **HR / 团队管理者** | `#084` 季度校准路线图 · `#092` 情境领导坐标 · `#099` 团队拓扑 · `#113` VSM × DORA · `#176` CPM × 风险矩阵 · `#189` 人才九宫格 |
-| **学术研究者 / 论文作者** | `#206` Method 总览 · `#207` Pareto · `#208` Scaling+消融 · `#209` 延迟拆解 · `#210` Related Work · `#211` 算法×数据流 · `#218` 雷达 · `#222` 尾延迟 CDF · `#225` 综述分类树 · `#227` PRISMA · `#228` 森林图 · `#229` 因果 DAG |
+| **学术研究者 / 论文作者** | `#206` Method 总览 · `#207` Pareto · `#208` Scaling+消融 · `#209` 延迟拆解 · `#210` Related Work · `#211` 算法×数据流 · `#218` 雷达 · `#222` 尾延迟 CDF · `#225` 综述分类树 · `#227` PRISMA · `#228` 森林图 · `#229` 因果 DAG · `#237` 概率预测扇形图 |
 
 ---
 
@@ -64,7 +64,7 @@ description: Agent-First, zero-MCP Design System diagramming & Feishu native-edi
 生成或修改任意 SVG 推入飞书画板前，**必须全部满足**：
 
 1. **禁止标签/属性**：严禁 `<filter>`、`<clipPath>`、`<mask>`、`<pattern>`、`<foreignObject>`、`<script>`、`<image>`；严禁 `opacity` / `fill-opacity` / `stroke-opacity`；严禁 `ns0:` 前缀；箭头一律使用 `<polygon>`（不用 `marker-end` 粗线大三角）。
-2. **Design System v2 规范**：画布 `#FAFAF9`（`1520×796` 紧凑宽屏或按密度自适应），深石板顶栏 `#0F172A` + 白字 + 右侧胶囊徽章，90% 中性白/浅灰卡片 + `4px` 左色条语义强调，底部指标栏限高 **`74px`**（禁空洞大白卡）。
+2. **视觉规范与布局纪律**：画布 `#FAFAF9`（`1520×796` 紧凑宽屏或按密度自适应），**轻顶栏优先**（白/暖纸底 + 大号标题 + `1px` 细灰线；仅深色座舱等高对比场景使用深底），90% 中性白/浅灰卡片 + 克制语义强调，底部指标栏限高 **`74px`**（禁空洞大白卡），**禁止在交付配图页脚写“缺口测试”等元话语**。
 3. **XML 转义**：所有文本节点中的 `&` `<` `>` `"` 必须转义。
 4. **路径白名单**：`lark-cli whiteboard +update` 前必须把文件 copy 到 `/tmp/` 再传 `--source @/tmp/xxx.svg --input_format svg --overwrite --as user`。
 5. **先校验、后推送、必目检**：
@@ -126,9 +126,14 @@ python3 "$ATLAS/pipeline/run_pipeline.py" \
 
 **核心交付卖点**：所有默认导出 SVG 均通过硬门禁（零禁用标签与 `opacity`、`<polygon>` 箭头），可**无痛导入飞书/Lark 文档原生白板及其他画板 MCP** 继续协作编辑。
 
-**两阶段省 Token 绘图 + 自动自纠错闭环**（吸收开源 `SKILL.md` 最佳实践）：
+**Stage 0 事实与口径提取门禁 + 两阶段省 Token 绘图 + 自动自纠错闭环**：
+0. **Stage 0 · 原文事实与口径清单（Fact Sheet，必做）**：画图前先通读全文，逐字抽出**实体原名、精确数字+单位+分母口径、原始阶段/门禁编号**。严守四条红线：
+   - **禁止不同口径或方向相反的指标共轴**（如把「误答率 ↓」与「命中率 ↑」塞进同一根柱状图纵轴）；
+   - **禁止虚构 ID、耗时数值或案例细节**（没有精确 ms 时显式标注相对比例）；
+   - **禁止为了排版篡改原文模型/层级/门禁命名**（如将 `Gate 0–3` 改写成 `S1–S5`）；
+   - **禁止用重复填充句凑卡片高度**（同一句 ≥8 字的文案不得在单张图中出现 ≥3 次）。
 1. **先草图对齐结构**：复杂需求先用 10–20 行 `DiagramIR` 或精简伪 Mermaid 对齐模块与连线（比散文省 3–6× Token）；
 2. **再出原生 SVG**：挑选最接近的 S+A 骨架（`sources/*.svg`）填入真实数据，严守 100% 飞书兼容规则；
-3. **自动 QA 自纠错**：运行 `python3 scripts/svg_qa_check.py`，若报任何禁用标签或文字溢出，自动微调坐标/字号重跑直至 **`0 hard fails, 0 warnings`**。
+3. **自动 QA 自纠错**：运行 `python3 scripts/svg_qa_check.py --files <output.svg>`，若报任何禁用标签、文字溢出、孤立箭头/断连线段或重复填充句，自动微调后重跑直至 **`0 hard fails, 0 warnings`**。
 
 **自动化 Live Sync 工作流**：仓库自带 `.github/workflows/diagram-live-sync.yml`，支持 `push` 自动同步、每周 `schedule` 定时刷新与 `workflow_dispatch` 手动触发。

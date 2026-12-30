@@ -2269,6 +2269,78 @@
     "use_when": "[Software & Cloud Arch · ds-executive · hierarchy-topology] 适用于「Meta / PyTorch 工程范式 · 分布式训练软硬件边界栈」"
   },
   {
+    "id": 235,
+    "title": "Double-Entry Four-Ledger & Reconciliation Gate",
+    "title_en": "Double Entry Ledger Gate",
+    "domain": "Strategy & Finance",
+    "structure": "flow-sequence",
+    "style": "ds-executive",
+    "tier": "S",
+    "source": "sources/235-biz-double-entry-ledger-gate.svg",
+    "svg_url": "svgs/235-biz-double-entry-ledger-gate.svg",
+    "w": 1520,
+    "h": 796,
+    "golden": false,
+    "tags": [
+      "svg",
+      "ds-executive",
+      "flow-sequence",
+      "ledger",
+      "double-entry",
+      "reconciliation",
+      "finance"
+    ],
+    "use_when": "[Strategy & Finance · ds-executive · flow-sequence] Canonical T-account double-entry ledger & $0.00 trial balance gate"
+  },
+  {
+    "id": 236,
+    "title": "Cost-Gated AI Production Pipeline & Rework Loops",
+    "title_en": "Cost Gated Production Pipeline",
+    "domain": "AI, LLM & Data",
+    "structure": "loop-feedback",
+    "style": "ds-executive",
+    "tier": "S",
+    "source": "sources/236-ai-cost-gated-production-pipeline.svg",
+    "svg_url": "svgs/236-ai-cost-gated-production-pipeline.svg",
+    "w": 1520,
+    "h": 796,
+    "golden": false,
+    "tags": [
+      "svg",
+      "ds-executive",
+      "loop-feedback",
+      "pipeline",
+      "cost-gate",
+      "qa",
+      "rework"
+    ],
+    "use_when": "[AI, LLM & Data · ds-executive · loop-feedback] Zero-cost pre-flight gates ahead of paid generation with P0 rework loops"
+  },
+  {
+    "id": 237,
+    "title": "Probabilistic Forecast Fan Chart & Rolling Backtest",
+    "title_en": "Probabilistic Fan Chart",
+    "domain": "AI, LLM & Data",
+    "structure": "matrix-compare",
+    "style": "academic-paper",
+    "tier": "S",
+    "source": "sources/237-paper-probabilistic-fan-chart.svg",
+    "svg_url": "svgs/237-paper-probabilistic-fan-chart.svg",
+    "w": 1520,
+    "h": 796,
+    "golden": false,
+    "tags": [
+      "svg",
+      "academic-paper",
+      "matrix-compare",
+      "forecast",
+      "fan-chart",
+      "backtest",
+      "uncertainty"
+    ],
+    "use_when": "[AI, LLM & Data · academic-paper · matrix-compare] Time-series fan chart with rolling backtest calibration & horizon boundary"
+  },
+  {
     "id": 47,
     "title": "DDD 限界上下文映射图",
     "title_en": "DDD Context Map",

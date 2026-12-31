@@ -3,28 +3,28 @@
 <rect x="16" y="16" width="1488" height="764" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.4"/>
 <rect x="48" y="38" width="4" height="48" rx="2" fill="#0F766E" stroke="none" stroke-width="0"/>
 <text x="64" y="61" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#0F172A" text-anchor="start">Double-Entry Four-Ledger &amp; Reconciliation Gate</text>
-<text x="64" y="83" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">Canonical T-account archetype decomposing one business event into isolated Debit/Credit ledgers with a $0.00 trial balance gate</text>
+<text x="64" y="83" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">Canonical T-account archetype decomposing one business event into cross-account Debit/Credit entries with a $0.00 trial balance gate</text>
 <rect x="1238" y="46" width="234" height="28" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
 <text x="1355" y="64" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">STRATEGY · S-TIER · #235</text>
 <line x1="48" y1="102" x2="1472" y2="102" stroke="#E2E8F0" stroke-width="1.2"/>
 <rect x="48" y="168" width="290" height="412" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
-<text x="70" y="202" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="start">CHECKOUT EVENT</text>
-<text x="70" y="232" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start">Order #je_00014</text>
+<text x="70" y="202" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1D4ED8" text-anchor="start">BUSINESS EVENT</text>
+<text x="70" y="232" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="16.5" font-weight="700" fill="#0F172A" text-anchor="start">Order Event Example</text>
 <line x1="70" y1="248" x2="316" y2="248" stroke="#E2E8F0" stroke-width="1"/>
 <text x="70" y="282" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Gross Order Value</text>
-<text x="316" y="282" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#0F172A" text-anchor="end">$89.00</text>
-<text x="70" y="316" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Stripe Card Paid</text>
-<text x="316" y="316" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#0F766E" text-anchor="end">$69.00</text>
-<text x="70" y="350" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Promo Credit (FIFO)</text>
+<text x="316" y="282" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#0F172A" text-anchor="end">$100.00</text>
+<text x="70" y="316" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">External Cash Paid</text>
+<text x="316" y="316" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#0F766E" text-anchor="end">$80.00</text>
+<text x="70" y="350" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">Promo Credit Applied</text>
 <text x="316" y="350" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#B45309" text-anchor="end">$20.00</text>
 <line x1="70" y1="376" x2="316" y2="376" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,3"/>
 <text x="70" y="408" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A" text-anchor="start">3-Timestamp Gate</text>
 <text x="70" y="434" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">1. event_occurred_at</text>
 <text x="70" y="458" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">2. gateway_settled_at</text>
 <text x="70" y="482" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="400" fill="#334155" text-anchor="start">3. ledger_posted_at</text>
-<text x="70" y="520" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Immutable append-only fact.</text>
-<text x="70" y="542" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">Late callbacks never overwrite.</text>
-<text x="382" y="146" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start">Four Isolated Ledgers (T-Account Double-Entry)</text>
+<text x="70" y="520" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A" text-anchor="start">Cross-account journal:</text>
+<text x="70" y="542" font-family="Menlo, Consolas, monospace" font-size="9.6" font-weight="400" fill="#64748B" text-anchor="start">Dr Cash $80 + Dr Credit $20 = Cr Rev $100</text>
+<text x="382" y="146" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A" text-anchor="start">Four Isolated Ledgers (Cross-Account T-Entries)</text>
 <rect x="382" y="168" width="352" height="194" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
 <rect x="382" y="168" width="352" height="34" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
 <text x="558.0" y="190" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#0F766E" text-anchor="middle">1. CashSettlement (Read-Only)</text>
@@ -32,28 +32,28 @@
 <line x1="558.0" y1="206" x2="558.0" y2="348" stroke="#0F172A" stroke-width="1.5"/>
 <text x="470.0" y="222" font-family="Menlo, Consolas, monospace" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">DEBIT (Dr)</text>
 <text x="646.0" y="222" font-family="Menlo, Consolas, monospace" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">CREDIT (Cr)</text>
-<text x="398" y="252" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Stripe Cash</text>
-<text x="548.0" y="252" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$69.00</text>
-<text x="398" y="280" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Refund Reserve</text>
-<text x="548.0" y="280" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$0.00</text>
-<text x="568.0" y="252" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Settlement Clear</text>
-<text x="718" y="252" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$69.00</text>
+<text x="398" y="252" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Cash Clearing</text>
+<text x="548.0" y="252" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$80.00</text>
+<text x="398" y="280" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Refund Fact</text>
+<text x="548.0" y="280" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">Append-only</text>
+<text x="568.0" y="252" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Gateway Sync</text>
+<text x="718" y="252" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">External</text>
 <rect x="756" y="168" width="352" height="194" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
 <rect x="756" y="168" width="352" height="34" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
-<text x="932.0" y="190" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">2. WalletEquity (FIFO Lots)</text>
+<text x="932.0" y="190" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#1D4ED8" text-anchor="middle">2. EntitlementLedger (FIFO Lots)</text>
 <line x1="770" y1="228" x2="1094" y2="228" stroke="#0F172A" stroke-width="1.5"/>
 <line x1="932.0" y1="206" x2="932.0" y2="348" stroke="#0F172A" stroke-width="1.5"/>
 <text x="844.0" y="222" font-family="Menlo, Consolas, monospace" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">DEBIT (Dr)</text>
 <text x="1020.0" y="222" font-family="Menlo, Consolas, monospace" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">CREDIT (Cr)</text>
 <text x="772" y="252" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Credit Burn</text>
 <text x="922.0" y="252" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$20.00</text>
-<text x="942.0" y="252" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Available Lot</text>
-<text x="1092" y="252" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$20.00</text>
+<text x="942.0" y="252" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Issued Lot</text>
+<text x="1092" y="252" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">FIFO order</text>
 <text x="942.0" y="280" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Expiry Watch</text>
-<text x="1092" y="280" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">30d</text>
+<text x="1092" y="280" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">Tracked</text>
 <rect x="382" y="386" width="352" height="194" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
 <rect x="382" y="386" width="352" height="34" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
-<text x="558.0" y="408" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#B45309" text-anchor="middle">3. BudgetPool (Liab vs Expense)</text>
+<text x="558.0" y="408" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#B45309" text-anchor="middle">3. BudgetLedger (Liab vs Expense)</text>
 <line x1="396" y1="446" x2="720" y2="446" stroke="#0F172A" stroke-width="1.5"/>
 <line x1="558.0" y1="424" x2="558.0" y2="566" stroke="#0F172A" stroke-width="1.5"/>
 <text x="470.0" y="440" font-family="Menlo, Consolas, monospace" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">DEBIT (Dr)</text>
@@ -62,27 +62,31 @@
 <text x="548.0" y="470" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$20.00</text>
 <text x="568.0" y="470" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Committed Liab</text>
 <text x="718" y="470" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$20.00</text>
-<text x="568.0" y="498" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Pool Cap</text>
-<text x="718" y="498" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">Active</text>
+<text x="568.0" y="498" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Pool Reserve</text>
+<text x="718" y="498" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">Pre-booked</text>
 <rect x="756" y="386" width="352" height="194" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
 <rect x="756" y="386" width="352" height="34" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
-<text x="932.0" y="408" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">4. OrderPricing (Snapshot)</text>
+<text x="932.0" y="408" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="middle">4. PricingSnapshot (Immutable)</text>
 <line x1="770" y1="446" x2="1094" y2="446" stroke="#0F172A" stroke-width="1.5"/>
 <line x1="932.0" y1="424" x2="932.0" y2="566" stroke="#0F172A" stroke-width="1.5"/>
 <text x="844.0" y="440" font-family="Menlo, Consolas, monospace" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">DEBIT (Dr)</text>
 <text x="1020.0" y="440" font-family="Menlo, Consolas, monospace" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">CREDIT (Cr)</text>
-<text x="772" y="470" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Gross Clearing</text>
-<text x="922.0" y="470" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$89.00</text>
-<text x="942.0" y="470" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Net Revenue</text>
-<text x="1092" y="470" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$69.00</text>
-<text x="942.0" y="498" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Discount Contra</text>
-<text x="1092" y="498" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$20.00</text>
+<text x="772" y="470" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Order Record</text>
+<text x="922.0" y="470" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">Locked</text>
+<text x="942.0" y="470" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Gross Revenue</text>
+<text x="1092" y="470" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">$100.00</text>
+<text x="942.0" y="498" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.8" font-weight="400" fill="#334155" text-anchor="start">Contra Split</text>
+<text x="1092" y="498" font-family="Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#0F172A" text-anchor="end">80% / 20%</text>
 <line x1="338" y1="374" x2="360" y2="374" stroke="#0F172A" stroke-width="1.8"/>
 <line x1="360" y1="265" x2="360" y2="483" stroke="#0F172A" stroke-width="1.8"/>
 <line x1="360" y1="265" x2="376" y2="265" stroke="#0F766E" stroke-width="1.6"/>
 <polygon points="382,265 375,261 375,269" fill="#0F766E"/>
 <line x1="360" y1="483" x2="376" y2="483" stroke="#B45309" stroke-width="1.6"/>
 <polygon points="382,483 375,479 375,487" fill="#B45309"/>
+<line x1="734" y1="265" x2="750" y2="265" stroke="#1D4ED8" stroke-width="1.6"/>
+<polygon points="756,265 749,261 749,269" fill="#1D4ED8"/>
+<line x1="734" y1="483" x2="750" y2="483" stroke="#0F172A" stroke-width="1.6"/>
+<polygon points="756,483 749,479 749,487" fill="#0F172A"/>
 <line x1="1108" y1="265" x2="1134" y2="265" stroke="#1D4ED8" stroke-width="1.6"/>
 <line x1="1108" y1="483" x2="1134" y2="483" stroke="#0F172A" stroke-width="1.6"/>
 <line x1="1134" y1="265" x2="1134" y2="483" stroke="#0F172A" stroke-width="1.8"/>
@@ -90,10 +94,10 @@
 <polygon points="1166,374 1159,370 1159,378" fill="#0F172A"/>
 <rect x="1166" y="200" width="306" height="170" rx="8" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.6"/>
 <text x="1319" y="232" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#64748B" text-anchor="middle">TRIAL BALANCE GATE</text>
-<text x="1319" y="266" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">Dr $89.00 = Cr $89.00</text>
-<line x1="1188" y1="286" x2="1450" y2="286" stroke="#E2E8F0" stroke-width="1"/>
-<text x="1319" y="314" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">Check cash clearing, lot expiry,</text>
-<text x="1319" y="336" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">and pro-rata refund clawback.</text>
+<text x="1319" y="264" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle">Dr $100 = Cr $100</text>
+<line x1="1188" y1="284" x2="1450" y2="284" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1319" y="310" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" font-weight="400" fill="#334155" text-anchor="middle">Verify cross-account totals:</text>
+<text x="1319" y="334" font-family="Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#64748B" text-anchor="middle">Budget: Dr $20 = Cr $20</text>
 <line x1="1244" y1="370" x2="1244" y2="418" stroke="#0F766E" stroke-width="1.9"/>
 <polygon points="1244,424 1240,417 1248,417" fill="#0F766E"/>
 <line x1="1394" y1="370" x2="1394" y2="418" stroke="#B91C1C" stroke-width="1.9"/>
@@ -109,7 +113,7 @@
 <text x="1400" y="520" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="10.5" font-weight="400" fill="#334155" text-anchor="middle">Variance Ticket</text>
 <text x="1400" y="550" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" font-weight="700" fill="#B91C1C" text-anchor="middle">Block Payout</text>
 <rect x="48" y="636" width="1424" height="56" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.1"/>
-<text x="72" y="669" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">Key Invariant: Never mutate a single balance column. Separate external cash facts, wallet liabilities, promo budgets, and pricing snapshots.</text>
+<text x="72" y="669" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="12" font-weight="600" fill="#0F172A" text-anchor="start">Key Invariant: Never mutate a single balance column. Cross-account entries link external cash, entitlements, budgets, and pricing snapshots.</text>
 <line x1="48" y1="734" x2="1472" y2="734" stroke="#E2E8F0" stroke-width="1"/>
-<text x="48" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">DiagramAtlas Ch24 · #235 · Double-Entry Accounting Archetype · 100% Feishu Whiteboard Compatible</text>
+<text x="48" y="758" font-family="Helvetica Neue, Arial, PingFang SC, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">DiagramAtlas Ch24 · #235 · Double-Entry Accounting &amp; Reconciliation Archetype</text>
 </svg>

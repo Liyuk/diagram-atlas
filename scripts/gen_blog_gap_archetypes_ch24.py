@@ -131,39 +131,42 @@ def t_account(x, y, w, h, title, debit_rows, credit_rows, accent=C["blue"]):
 def gen_235():
     """#235 Double-Entry Four-Ledger & Reconciliation Gate."""
     p = []
-    # Left: Business Event Ticket
+    # Left: Business Event Ticket (abstract reusable archetype)
     p += [
         rect(48, 168, 290, 412, fill=C["muted"], stroke=C["border"], sw=1.3, rx=8),
-        t(70, 202, "CHECKOUT EVENT", size=10.5, fill=C["blue"], weight="700", font=MONO),
-        t(70, 232, "Order #je_00014", size=17, fill=C["ink"], weight="700"),
+        t(70, 202, "BUSINESS EVENT", size=10.5, fill=C["blue"], weight="700", font=MONO),
+        t(70, 232, "Order Event Example", size=16.5, fill=C["ink"], weight="700"),
         line(70, 248, 316, 248, C["line"], 1),
         t(70, 282, "Gross Order Value", size=11.5, fill=C["sub"], weight="400"),
-        t(316, 282, "$89.00", size=14, fill=C["ink"], weight="700", anchor="end", font=MONO),
-        t(70, 316, "Stripe Card Paid", size=11.5, fill=C["sub"], weight="400"),
-        t(316, 316, "$69.00", size=13, fill=C["teal"], weight="700", anchor="end", font=MONO),
-        t(70, 350, "Promo Credit (FIFO)", size=11.5, fill=C["sub"], weight="400"),
+        t(316, 282, "$100.00", size=14, fill=C["ink"], weight="700", anchor="end", font=MONO),
+        t(70, 316, "External Cash Paid", size=11.5, fill=C["sub"], weight="400"),
+        t(316, 316, "$80.00", size=13, fill=C["teal"], weight="700", anchor="end", font=MONO),
+        t(70, 350, "Promo Credit Applied", size=11.5, fill=C["sub"], weight="400"),
         t(316, 350, "$20.00", size=13, fill=C["amber"], weight="700", anchor="end", font=MONO),
         line(70, 376, 316, 376, C["line"], 1, dash="4,3"),
         t(70, 408, "3-Timestamp Gate", size=11.5, fill=C["ink"], weight="700"),
         t(70, 434, "1. event_occurred_at", size=10.5, fill=C["body"], weight="400", font=MONO),
         t(70, 458, "2. gateway_settled_at", size=10.5, fill=C["body"], weight="400", font=MONO),
         t(70, 482, "3. ledger_posted_at", size=10.5, fill=C["body"], weight="400", font=MONO),
-        t(70, 520, "Immutable append-only fact.", size=11, fill=C["sub"], weight="400"),
-        t(70, 542, "Late callbacks never overwrite.", size=11, fill=C["sub"], weight="400"),
+        t(70, 520, "Cross-account journal:", size=10.5, fill=C["ink"], weight="600"),
+        t(70, 542, "Dr Cash $80 + Dr Credit $20 = Cr Rev $100", size=9.6, fill=C["sub"], weight="400", font=MONO),
     ]
 
-    # Center: 2x2 Real T-Accounts
-    p.append(t(382, 146, "Four Isolated Ledgers (T-Account Double-Entry)", size=13.5, fill=C["ink"], weight="700"))
-    p.append(t_account(382, 168, 352, 194, "1. CashSettlement (Read-Only)", [("Stripe Cash", "$69.00"), ("Refund Reserve", "$0.00")], [("Settlement Clear", "$69.00")], C["teal"]))
-    p.append(t_account(756, 168, 352, 194, "2. WalletEquity (FIFO Lots)", [("Credit Burn", "$20.00")], [("Available Lot", "$20.00"), ("Expiry Watch", "30d")], C["blue"]))
-    p.append(t_account(382, 386, 352, 194, "3. BudgetPool (Liab vs Expense)", [("Promo Expense", "$20.00")], [("Committed Liab", "$20.00"), ("Pool Cap", "Active")], C["amber"]))
-    p.append(t_account(756, 386, 352, 194, "4. OrderPricing (Snapshot)", [("Gross Clearing", "$89.00")], [("Net Revenue", "$69.00"), ("Discount Contra", "$20.00")], C["ink"]))
+    # Center: 2x2 Real T-Accounts showing cross-account double-entry legs
+    p.append(t(382, 146, "Four Isolated Ledgers (Cross-Account T-Entries)", size=13.5, fill=C["ink"], weight="700"))
+    p.append(t_account(382, 168, 352, 194, "1. CashSettlement (Read-Only)", [("Cash Clearing", "$80.00"), ("Refund Fact", "Append-only")], [("Gateway Sync", "External")], C["teal"]))
+    p.append(t_account(756, 168, 352, 194, "2. EntitlementLedger (FIFO Lots)", [("Credit Burn", "$20.00")], [("Issued Lot", "FIFO order"), ("Expiry Watch", "Tracked")], C["blue"]))
+    p.append(t_account(382, 386, 352, 194, "3. BudgetLedger (Liab vs Expense)", [("Promo Expense", "$20.00")], [("Committed Liab", "$20.00"), ("Pool Reserve", "Pre-booked")], C["amber"]))
+    p.append(t_account(756, 386, 352, 194, "4. PricingSnapshot (Immutable)", [("Order Record", "Locked")], [("Gross Revenue", "$100.00"), ("Contra Split", "80% / 20%")], C["ink"]))
 
-    # Clean bus connectors: Event -> T-Accounts -> Trial Balance Gate
+    # Explicit bus connectors wired to ALL 4 ledger cards (1, 2, 3, 4)
     p.append(line(338, 374, 360, 374, C["ink"], 1.8))
     p.append(line(360, 265, 360, 483, C["ink"], 1.8))
     p.append(arrow_h(360, 382, 265, C["teal"], 1.6))
     p.append(arrow_h(360, 382, 483, C["amber"], 1.6))
+    # Horizontal bridges from col 1 -> col 2 so cards 2 & 4 are visibly wired
+    p.append(arrow_h(734, 756, 265, C["blue"], 1.6))
+    p.append(arrow_h(734, 756, 483, C["ink"], 1.6))
 
     p.append(line(1108, 265, 1134, 265, C["blue"], 1.6))
     p.append(line(1108, 483, 1134, 483, C["ink"], 1.6))
@@ -174,10 +177,10 @@ def gen_235():
     p += [
         rect(1166, 200, 306, 170, fill=C["muted"], stroke=C["ink"], sw=1.6, rx=8),
         t(1319, 232, "TRIAL BALANCE GATE", size=10.5, fill=C["sub"], weight="700", anchor="middle", font=MONO),
-        t(1319, 266, "Dr $89.00 = Cr $89.00", size=16, fill=C["ink"], weight="700", anchor="middle", font=MONO),
-        line(1188, 286, 1450, 286, C["line"], 1),
-        t(1319, 314, "Check cash clearing, lot expiry,", size=11, fill=C["body"], weight="400", anchor="middle"),
-        t(1319, 336, "and pro-rata refund clawback.", size=11, fill=C["body"], weight="400", anchor="middle"),
+        t(1319, 264, "Dr $100 = Cr $100", size=16, fill=C["ink"], weight="700", anchor="middle", font=MONO),
+        line(1188, 284, 1450, 284, C["line"], 1),
+        t(1319, 310, "Verify cross-account totals:", size=11, fill=C["body"], weight="400", anchor="middle"),
+        t(1319, 334, "Budget: Dr $20 = Cr $20", size=10.5, fill=C["sub"], weight="600", anchor="middle", font=MONO),
 
         arrow_v(1244, 370, 424, C["teal"], 1.9),
         arrow_v(1394, 370, 424, C["red"], 1.9),
@@ -198,13 +201,13 @@ def gen_235():
     # Bottom summary strip (height 56px <= 74px)
     p += [
         rect(48, 636, W - 96, 56, fill=C["muted"], stroke=C["line"], sw=1.1, rx=6),
-        t(72, 669, "Key Invariant: Never mutate a single balance column. Separate external cash facts, wallet liabilities, promo budgets, and pricing snapshots.", size=12, fill=C["ink"], weight="600"),
+        t(72, 669, "Key Invariant: Never mutate a single balance column. Cross-account entries link external cash, entitlements, budgets, and pricing snapshots.", size=12, fill=C["ink"], weight="600"),
     ]
     out = shell(
         "STRATEGY · S-TIER · #235",
         "Double-Entry Four-Ledger & Reconciliation Gate",
-        "Canonical T-account archetype decomposing one business event into isolated Debit/Credit ledgers with a $0.00 trial balance gate",
-        "DiagramAtlas Ch24 · #235 · Double-Entry Accounting Archetype · 100% Feishu Whiteboard Compatible",
+        "Canonical T-account archetype decomposing one business event into cross-account Debit/Credit entries with a $0.00 trial balance gate",
+        "DiagramAtlas Ch24 · #235 · Double-Entry Accounting & Reconciliation Archetype",
         p,
         accent=C["teal"],
     )
@@ -219,7 +222,7 @@ def gen_236():
     costs = [
         (48, 250, "0 cr · FREE", C["muted"], C["sub"]),
         (338, 250, "0 cr · FREE", C["blue_bg"], C["blue"]),
-        (628, 250, "12 cr / 4s SHOT", C["amber_bg"], C["amber"]),
+        (628, 250, "HIGH COST · PAID", C["amber_bg"], C["amber"]),
         (918, 250, "0 cr · SCRIPT", C["teal_bg"], C["teal"]),
         (1208, 264, "0 cr · AUDIT", C["muted"], C["ink"]),
     ]
@@ -227,13 +230,13 @@ def gen_236():
         p.append(rect(x, 152, w, 30, fill=bg, stroke=C["border"], sw=1, rx=15))
         p.append(t(x + w / 2, 171, txt, size=10.5, fill=fg, weight="700", anchor="middle", font=MONO))
 
-    # Main 5-Stage Spine with Gate numbering
+    # Main 5-Stage Spine with Gate numbering (generalized reusable archetype)
     stages = [
-        (48, 250, "Gate 0", "Prompt Pre-flight", ["Safety & policy scan", "Closed-mouth lock check", "Character bible rules"], C["sub"]),
-        (338, 250, "Gate 1", "Keyframe Lock", ["Still image composition", "Prop & outfit continuity", "Reject bad framing early"], C["blue"]),
-        (628, 250, "GENERATE", "Video Shot Render", ["Paid compute / 12 credits", "4s clip per approved frame", "No blind batch rerolls"], C["amber"]),
-        (918, 250, "Gate 2", "3-Frame Strip QA", ["Sample 0.5s / 2.0s / 3.4s", "P0: deform / ghost / cut", "P1: minor jitter -> pass"], C["teal"]),
-        (1208, 264, "Gate 3", "Master Audio Audit", ["RMS energy vs subtitles", "White/black frame scan", "Lock final episode master"], C["ink"]),
+        (48, 250, "Gate 0", "Spec & Policy Pre-flight", ["Schema & constraint check", "Safety / red-line rules", "Block malformed prompts"], C["sub"]),
+        (338, 250, "Gate 1", "Cheap Preview Check", ["Low-cost draft or keyframe", "Verify layout & continuity", "Reject bad starts early"], C["blue"]),
+        (628, 250, "GENERATE", "Paid Asset Generation", ["High-cost compute step", "One unit per approved input", "No blind batch rerolls"], C["amber"]),
+        (918, 250, "Gate 2", "Multi-Point Sample QA", ["Sample key checkpoints", "P0: structural defect -> fail", "P1: minor jitter -> pass"], C["teal"]),
+        (1208, 264, "Gate 3", "Automated Assembly Audit", ["Check sync, blanks, limits", "Verify artifact integrity", "Lock final release master"], C["ink"]),
     ]
     for i, (x, w, tag, ti, bullets, ac) in enumerate(stages):
         p.append(rect(x, 212, w, 198, fill=C["card"], stroke=ac if tag == "GENERATE" else C["border"], sw=1.8 if tag == "GENERATE" else 1.2, rx=8))
@@ -248,32 +251,36 @@ def gen_236():
             nx = stages[i + 1][0]
             p.append(arrow_h(x + w, nx, 311, ac, 1.9))
 
-    # Targeted Dashed Rework Loops (the signature geometry!)
+    # Targeted Dashed Rework Loops (Gate 1 -> Gate 0, Gate 2 -> Generate, Gate 3 -> Gate 0)
+    p.append(poly_arrow([(463, 410), (463, 452), (173, 452), (173, 410)], C["blue"], 1.5, dash="5,3"))
+    p.append(rect(226, 440, 184, 24, fill=C["blue_bg"], stroke=C["blue_bd"], sw=1, rx=12))
+    p.append(t(318, 456, "Preview fail: revise Gate 0", size=9.8, fill=C["blue"], weight="700", anchor="middle", font=MONO))
+
     p.append(poly_arrow([(1043, 410), (1043, 466), (753, 466), (753, 410)], C["amber"], 1.7, dash="6,3"))
-    p.append(rect(804, 452, 188, 24, fill=C["amber_bg"], stroke=C["amber_bd"], sw=1, rx=12))
-    p.append(t(898, 468, "P0 defect: reroll 1 shot", size=10, fill=C["amber"], weight="700", anchor="middle", font=MONO))
+    p.append(rect(800, 454, 196, 24, fill=C["amber_bg"], stroke=C["amber_bd"], sw=1, rx=12))
+    p.append(t(898, 470, "P0 defect: reroll 1 unit", size=9.8, fill=C["amber"], weight="700", anchor="middle", font=MONO))
 
     p.append(poly_arrow([(1340, 410), (1340, 520), (173, 520), (173, 410)], C["red"], 1.6, dash="6,3"))
-    p.append(rect(632, 506, 260, 24, fill=C["red_bg"], stroke=C["red_bd"], sw=1, rx=12))
-    p.append(t(762, 522, "Rule / prompt leak: patch Gate 0", size=10, fill=C["red"], weight="700", anchor="middle", font=MONO))
+    p.append(rect(632, 508, 260, 24, fill=C["red_bg"], stroke=C["red_bd"], sw=1, rx=12))
+    p.append(t(762, 524, "Rule / policy leak: patch Gate 0", size=9.8, fill=C["red"], weight="700", anchor="middle", font=MONO))
 
-    # Decoupled Output Track (bottom compact cards <= 120px)
+    # Decoupled Output Track (bottom compact cards <= 126px)
     p += [
         rect(48, 566, 696, 126, fill=C["teal_bg"], stroke=C["teal_bd"], sw=1.2, rx=8),
-        t(72, 598, "TRACK A · Clean Visual Master (Decoupled)", size=12, fill=C["teal"], weight="700", font=MONO),
-        t(72, 628, "No burned-in subtitles. Reusable across all locales and remixes.", size=12, fill=C["body"], weight="400"),
-        t(72, 656, "P1 policy: accept minor flaws to prevent runaway credit spend.", size=11.5, fill=C["sub"], weight="400"),
+        t(72, 598, "TRACK A · Clean Core Artifact (Decoupled)", size=12, fill=C["teal"], weight="700", font=MONO),
+        t(72, 628, "No baked-in locale or copy overlays. Reusable across downstream targets.", size=12, fill=C["body"], weight="400"),
+        t(72, 656, "P1 policy: accept minor non-blocking flaws to cap marginal spend.", size=11.5, fill=C["sub"], weight="400"),
 
         rect(776, 566, 696, 126, fill=C["blue_bg"], stroke=C["blue_bd"], sw=1.2, rx=8),
-        t(800, 598, "TRACK B · Language & Audio Packaging (ffmpeg)", size=12, fill=C["blue"], weight="700", font=MONO),
-        t(800, 628, "Voiceover, subtitles, and SFX muxed independently from video clips.", size=12, fill=C["body"], weight="400"),
-        t(800, 656, "Fix script or add a language without re-spending generation credits.", size=11.5, fill=C["sub"], weight="400"),
+        t(800, 598, "TRACK B · Downstream Packaging & Localization", size=12, fill=C["blue"], weight="700", font=MONO),
+        t(800, 628, "Copy, audio, subtitles, or metadata assembled independently.", size=12, fill=C["body"], weight="400"),
+        t(800, 656, "Patch downstream packaging without re-running expensive generation.", size=11.5, fill=C["sub"], weight="400"),
     ]
     out = shell(
         "AI PIPELINE · S-TIER · #236",
         "Cost-Gated AI Production Pipeline & Rework Loops",
         "Gate 0–3 archetype placing zero-cost filters ahead of paid generation, with targeted P0 rework edges and decoupled packaging",
-        "DiagramAtlas Ch24 · #236 · Cost-Gated Pipeline Archetype · 100% Feishu Whiteboard Compatible",
+        "DiagramAtlas Ch24 · #236 · Cost-Gated Production Pipeline Archetype",
         p,
         accent=C["amber"],
     )
@@ -392,13 +399,13 @@ def gen_237():
 
     p += [
         rect(48, 662, W - 96, 48, fill=C["muted"], stroke=C["line"], sw=1, rx=6),
-        t(72, 691, "Note: Solid-fill stacked polygons emulate semi-transparent CI bands with zero SVG opacity, ensuring full Feishu whiteboard compatibility.", size=11.5, fill=C["body"], weight="400"),
+        t(72, 691, "Reading Guide: Compare actuals vs rolling backtest left of T0; use 50%/90% fan bands right of T0 for risk-bounded decisions.", size=11.5, fill=C["body"], weight="400"),
     ]
     out = shell(
         "ACADEMIC · S-TIER · #237",
         "Probabilistic Forecast Fan Chart & Rolling Backtest",
         "Time-series uncertainty template separating historical actuals, backtest fit, and multi-band confidence intervals beyond T0",
-        "DiagramAtlas Ch24 · #237 · Probabilistic Fan Chart Archetype · Zero Opacity / Solid-Fill CI Bands",
+        "DiagramAtlas Ch24 · #237 · Probabilistic Forecast Fan Chart Archetype",
         p,
         accent=C["blue"],
     )
